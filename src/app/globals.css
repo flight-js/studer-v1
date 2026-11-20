@@ -1392,6 +1392,24 @@ html.fs-intro .ff-intro {
   --meny-hover: #fcedf2;
   --meny-linje: #f5dce6;
 }
+/* Ytelse i Sakura: kronbladene faller hele tiden, så alt som må regnes ut på
+   nytt når noe flytter seg under det, er skrudd av. Papirteksturen ligger over
+   hele skjermen med mix-blend-mode (hele skjermen blandes på nytt for hvert
+   blad som flytter seg) – blomstermønsteret erstatter den. Menyene er tette og
+   uten backdrop-filter, så uskarpheten bak dem ikke regnes ut hver ramme. */
+:root[data-premium="sakura"] body::before {
+  content: none;
+}
+:root[data-premium="sakura"] .fs-meny::before,
+:root[data-premium="sakura"] .dekk-topp::before {
+  content: none;
+}
+:root[data-premium="sakura"] .fs-meny:not([data-topp="true"]):not([data-flate="dag"]) {
+  --meny-bg: var(--natt);
+}
+:root[data-premium="sakura"] .dekk-topp {
+  background-color: var(--background);
+}
 :root[data-premium="sakura"] .fs-meny[data-flate="dag"] .logo-ordmerke {
   background-color: #c2185b;
 }
@@ -1424,10 +1442,10 @@ html:root[data-premium="sakura"] [data-flate="dag"] h2 {
   background-image: linear-gradient(rgb(248 187 208 / 0.75), rgb(248 187 208 / 0.75));
 }
 /* Japanske kirsebærblomster (fem kronblad) drysset over siden og natt-flatene,
-   oppå glød og kronblad fra paletten over. «html:root» gjør at reglene vinner
-   over den felles glød-regelen lenger ned. */
-html:root[data-premium="sakura"] body,
-html:root[data-premium="sakura"] [data-flate="dag"],
+   oppå glød og kronblad fra paletten over. På siden ligger de i det faste laget
+   (body::after, se under). «html:root» gjør at reglene vinner over den felles
+   glød-regelen lenger ned. */
+html:root[data-premium="sakura"] body::after,
 [data-premium="sakura"].premium-flate,
 [data-premium="sakura"] .premium-flate {
   background-image:
@@ -1445,19 +1463,30 @@ html:root[data-premium="sakura"] [data-flate="dag"],
   background-repeat: repeat, var(--natt-gjentak);
 }
 
-/* Gløden bak hele siden: på body (alle sidene) og på den lyse delen av
-   startsiden (data-flate="dag"), som ellers dekker den. Ligger fast mens man
-   ruller (på iPhone ruller den med, der fixed ikke støttes). */
-:root[data-premium] body,
-:root[data-premium] [data-flate="dag"],
+/* Gløden bak hele siden (og blomstene i Sakura) ligger i et eget, fast lag
+   bak innholdet (body::after) som skjermkortet holder i ro mens man ruller.
+   Før var det background-attachment: fixed på body og dag-flaten, og da må
+   nettleseren tegne bakgrunnen på nytt for hver rulleramme – det ga hakking.
+   Den lyse delen av startsiden (data-flate="dag") er nå gjennomsiktig, så
+   laget synes gjennom den. Samme utseende, også på iPhone. */
+:root[data-premium] body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--premium-bilde, none);
+  background-size: var(--premium-storrelse, auto);
+  background-repeat: var(--premium-gjentak, no-repeat);
+  transform: translateZ(0);
+}
+:root[data-premium] [data-flate="dag"]:not(.fs-meny) {
+  background-color: transparent;
+}
 .premium-flate {
   background-image: var(--premium-bilde, none);
   background-size: var(--premium-storrelse, auto);
   background-repeat: var(--premium-gjentak, no-repeat);
-  background-attachment: fixed;
-}
-.premium-flate {
-  background-attachment: scroll;
 }
 /* Natt-stripa i forhåndsvisningen: krem tekst som på .fs-natt, men med temaets
    natt-farger (en .fs-natt ville låst standardfargene). */
@@ -1475,11 +1504,26 @@ html:root[data-premium="sakura"] [data-flate="dag"],
    en glans som glir langs eggen fra parerplaten til spissen, og to kronblad
    som svever. Står stille for dem som har valgt redusert bevegelse. */
 .merke-katana {
+  position: relative;
+  isolation: isolate;
   width: 1.6em;
   height: 1.6em;
   margin-block: -0.15em;
   background: none;
   overflow: visible;
+  filter: drop-shadow(0 0 1.5px rgb(255 61 120 / 0.6));
+}
+/* Gløden pulserer med opasitet på et eget lag (skjermkortet), ikke med et
+   animert filter som må tegnes på nytt hver ramme. */
+.merke-katana::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(255 61 120 / 0.5), transparent);
+  opacity: 0.35;
+  pointer-events: none;
   animation: katana-glod 2.8s ease-in-out infinite;
 }
 .merke-katana svg {
@@ -1502,8 +1546,8 @@ html:root[data-premium="sakura"] [data-flate="dag"],
   animation-delay: -2.1s;
 }
 @keyframes katana-glod {
-  0%, 100% { filter: drop-shadow(0 0 1px rgb(255 61 120 / 0.45)); }
-  50% { filter: drop-shadow(0 0 3px rgb(255 61 120 / 0.9)); }
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 0.95; }
 }
 @keyframes katana-glans {
   0%, 50% { stroke-dashoffset: 14; opacity: 0; }
@@ -1516,7 +1560,7 @@ html:root[data-premium="sakura"] [data-flate="dag"],
   50% { transform: translate(-0.7px, 1.1px) rotate(28deg); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .merke-katana,
+  .merke-katana::before,
   .katana-blad { animation: none; }
   .katana-glans { display: none; }
 }
@@ -1577,12 +1621,51 @@ html:root[data-premium="sakura"] [data-flate="dag"],
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 13%, #000 87%, transparent 100%);
   mask-image: linear-gradient(90deg, transparent 0%, #000 13%, #000 87%, transparent 100%);
 }
-.so-blader {
+/* Bladene i vindkastet: banen (transform og opasitet) settes med WAAPI i
+   komponenten; vendingen er .kb-vend. Usynlige til banen starter. */
+.so-blad {
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+/* Kronbladregnet i Sakura (Kirsebaerregn.tsx). Fallet (.kb-fall) og vendingen
+   (.kb-vend) er WAAPI-animasjoner på transform med faste tall per blad, som
+   skjermkortet kjører uten å vente på JavaScript (se lib/kirsebaer.ts). Her
+   står bare oppsettet: to sider per blad, der baksiden vises når bladet har
+   snudd seg. */
+.kb-regn {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+.kb-fall {
+  position: absolute;
+  top: 0;
+  will-change: transform;
+}
+.kb-vend {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
+  transform-style: preserve-3d;
+}
+.kb-side {
+  position: absolute;
+  inset: 0;
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+.kb-bak {
+  transform: rotateY(180deg);
 }
 
 /* «Øving som faktisk virker» på forsiden (components/forside/Forskning.tsx).
