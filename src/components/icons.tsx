@@ -274,3 +274,40 @@ export const Fjaer = (p: IconProps) => (
     <path d="M4 20l9.5-9.5" />
   </Svg>
 );
+
+// Øv med egne notater (ta bilde, velg bilder, last opp fil, skriv inn).
+export const Kamera = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2.2l1.6-2.2h5.4L16.3 7h2.2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z" />
+    <circle cx="12" cy="12.8" r="3.3" />
+  </Svg>
+);
+
+export const Bilde = (p: IconProps) => (
+  <Svg {...p}>
+    <rect x="3.5" y="4.5" width="17" height="15" rx="2" />
+    <circle cx="9" cy="9.5" r="1.6" />
+    <path d="M20.5 15.5l-4.8-4.8L6 19.5" />
+  </Svg>
+);
+
+export const Dokument = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M14 3.5H7.5A1.5 1.5 0 0 0 6 5v14a1.5 1.5 0 0 0 1.5 1.5h9A1.5 1.5 0 0 0 18 19V7.5z" />
+    <path d="M14 3.5v4h4M9 12h6M9 15.5h6" />
+  </Svg>
+);
+
+export const Soppel = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M4.5 7h15M10 4h4M6.5 7l.9 11.6A1.5 1.5 0 0 0 8.9 20h6.2a1.5 1.5 0 0 0 1.5-1.4L17.5 7M10 10.5v6M14 10.5v6" />
+  </Svg>
+);
+
+export const Notater = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M8 3.5h9.5A1.5 1.5 0 0 1 19 5v12.5" />
+    <rect x="5" y="6.5" width="11" height="14" rx="1.5" />
+    <path d="M8 11h5M8 14.5h5" />
+  </Svg>
+);

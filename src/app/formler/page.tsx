@@ -7,6 +7,7 @@ import { Formelmatch } from "@/components/ovinger/Formelmatch";
 import { Ovingstopp, useOvingsinnhold } from "@/components/Ovingsramme";
 import { Laster } from "@/components/Tilstand";
 import { MINST, kanSpilles } from "@/lib/formelmatch";
+import { erEgetTema } from "@/lib/egne";
 import { REPETISJON, hentFormler, temaHref, temaId as lagTemaId, type Formel } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
 
@@ -40,13 +41,20 @@ function ForFaFormler({ temaId, formler, tilbake }: { temaId: string; formler: F
   const [fag, slug] = temaId.split(":");
   const repetisjon = lagTemaId(fag, REPETISJON);
   const erRepetisjon = slug === REPETISJON;
-  const faget = useHent(erRepetisjon ? null : `formler:${repetisjon}`, () => hentFormler(repetisjon).catch(() => []));
-  if (!erRepetisjon && faget.laster) return <Laster />;
-  const medFaget = !erRepetisjon && kanSpilles(faget.data ?? []);
+  // Egne temaer (notatene) har ikke noe fag å spille sammen med.
+  const eget = erEgetTema(temaId);
+  const utenFag = erRepetisjon || eget;
+  const faget = useHent(utenFag ? null : `formler:${repetisjon}`, () => hentFormler(repetisjon).catch(() => []));
+  if (!utenFag && faget.laster) return <Laster />;
+  const medFaget = !utenFag && kanSpilles(faget.data ?? []);
 
   const n = formler.length;
-  const tittel = n === 0 ? "Ingen formler i dette temaet" : "For få formler til en runde alene";
-  const tekst = erRepetisjon
+  const tittel = n === 0 ? (eget ? "Ingen formler i notatene" : "Ingen formler i dette temaet") : "For få formler til en runde alene";
+  const tekst = eget
+    ? n === 0
+      ? "Formelmatch trenger formler, og det var ingen i notatene dine. Prøv flashcards eller quiz i stedet."
+      : `Notatene har bare ${n === 1 ? "én formel" : `${n} formler`}, og en runde trenger minst ${MINST}. Prøv flashcards eller quiz i stedet.`
+    : erRepetisjon
     ? n === 0
       ? "Faget har ingen formler å koble. Prøv flashcards eller quiz i stedet."
       : `Faget har bare ${n === 1 ? "én formel" : `${n} formler`} til sammen, og en runde trenger minst ${MINST}. Prøv flashcards eller quiz i stedet.`

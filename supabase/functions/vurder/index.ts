@@ -2,6 +2,8 @@
 // funksjonen henter fasiten (som eleven ikke kan lese), lar språkmodellen
 // vurdere svaret og sender tilbake vurdering, poeng, tilbakemelding og fasit.
 // Krever abonnement. Svarene lagres ikke – bare antall vurderinger (ai_bruk).
+// Egne temaer (id «egne:<uuid>», se «notater») hentes fra egne_temaer, og bare
+// eleven som eier temaet, kan få det rettet.
 //
 // Hemmeligheter og innstillinger (i tillegg til AI_API_KEY og AI_BASE_URL fra «chat»):
 //   AI_MODELL_VURDERING         standard AI_MODELL, ellers gpt-6-luna
@@ -10,7 +12,7 @@
 //   AI_GRENSE_VURDERING_TOTALT  vurderinger per dag for hele appen, standard 30000
 // Grensene vises aldri for eleven.
 
-import { createClient } from "npm:@supabase/supabase-js@2";
+import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
 import { lagVurdering, lesVurdering, MAKS_SVAR, POENG, VURDERING_FORMAT } from "./prompt.ts";
 
 const cors = {
@@ -60,6 +62,36 @@ type Rad = {
   temaer: { navn: string; publisert: boolean; fag: { navn: string; trinn: { navn: string } } };
 };
 
+// Egne temaer: oppgaven ligger i innholdet til elevens eget tema.
+const EGNE = "egne:";
+const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
+async function egenOppgave(
+  admin: SupabaseClient,
+  id: string,
+  nokkel: string,
+  brukerId: string
+): Promise<Rad | null> {
+  if (!UUID.test(id)) return null;
+  const { data } = await admin
+    .from("egne_temaer")
+    .select("navn, fag, innhold")
+    .eq("id", id)
+    .eq("bruker_id", brukerId)
+    .eq("status", "klar")
+    .maybeSingle();
+  type Oppgave = { nokkel: string; tekst: string; fasit: string; kriterier: string[] };
+  const eget = data as { navn: string; fag: string | null; innhold: { skriv?: Oppgave[] } | null } | null;
+  const oppgave = eget?.innhold?.skriv?.find((s) => s.nokkel === nokkel);
+  if (!eget || !oppgave) return null;
+  return {
+    tekst: oppgave.tekst,
+    fasit: oppgave.fasit,
+    kriterier: oppgave.kriterier ?? [],
+    temaer: { navn: eget.navn, publisert: true, fag: { navn: eget.fag || "Egne notater", trinn: { navn: "elevens egne notater" } } },
+  };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
   if (req.method !== "POST") return svar(405, { feil: "metode" });
@@ -100,13 +132,17 @@ Deno.serve(async (req) => {
   const admin = createClient(SUPABASE_URL, supabaseNokkel("SECRET"), {
     auth: { persistSession: false, autoRefreshToken: false },
   });
-  const { data } = await admin
-    .from("skriveoppgaver")
-    .select("tekst, fasit, kriterier, temaer!inner(navn, publisert, fag(navn, trinn(navn)))")
-    .eq("tema_id", temaId)
-    .eq("nokkel", nokkel)
-    .maybeSingle();
-  const rad = data as unknown as Rad | null;
+  const rad = temaId.startsWith(EGNE)
+    ? await egenOppgave(admin, temaId.slice(EGNE.length), nokkel, brukerId)
+    : await (async () => {
+        const { data } = await admin
+          .from("skriveoppgaver")
+          .select("tekst, fasit, kriterier, temaer!inner(navn, publisert, fag(navn, trinn(navn)))")
+          .eq("tema_id", temaId)
+          .eq("nokkel", nokkel)
+          .maybeSingle();
+        return data as unknown as Rad | null;
+      })();
   if (!rad || !rad.temaer.publisert) return svar(404, { feil: "fant-ikke-oppgave" });
 
   const tekst = elevsvar.trim();

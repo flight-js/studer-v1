@@ -15,7 +15,9 @@ export const RUNDE = 20;
 // det som leser planen, venter på dem først.
 let lagres: Promise<unknown> = Promise.resolve();
 
-export function huskSvar(svar: Svar[]) {
+export function huskSvar(alle: Svar[]) {
+  // Kort og spørsmål uten nøkkel (egne temaer) er ikke med i repetisjonen.
+  const svar = alle.filter((s) => s.nokkel);
   if (!svar.length) return;
   const kall = supabase
     .rpc("husk_svar", { p_svar: svar })

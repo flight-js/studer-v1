@@ -123,6 +123,13 @@ export default function Vilkar() {
           Poengene i miniprøven er en pekepinn på hvordan du ligger an, ikke en karakter. For at tjenesten skal fungere
           for alle, er det en grense for hvor mye AI-hjelpen kan brukes per dag.
         </p>
+        <p>
+          <strong>Egne notater.</strong> Temaer du lager av egne notater, lages automatisk av en språkmodell ut fra det du
+          laster opp, og de kan inneholde feil eller mangler – sjekk mot notatene og læreboka. Du kan lage et begrenset
+          antall temaer per dag og per måned. Du er selv ansvarlig for at du har lov til å bruke det du laster opp, for
+          eksempel bilder av sider fra en bok. Temaene er bare for deg og kan ikke deles. Egne temaer gir ikke poeng og er
+          ikke med på rangeringene.
+        </p>
       </Avsnitt>
 
       <div id="poeng" className="scroll-mt-24">
@@ -191,6 +198,10 @@ export default function Vilkar() {
         </p>
         <p>
           Rapporter og forslag du sender oss, kan vi bruke fritt til å gjøre Studer bedre.
+        </p>
+        <p>
+          Notatene du laster opp, og temaene som lages av dem, er dine. Vi bruker dem bare til å lage og vise temaene til
+          deg, og ikke til noe annet.
         </p>
       </Avsnitt>
 

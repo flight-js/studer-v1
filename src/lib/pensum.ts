@@ -1,6 +1,20 @@
 // Henter pensum og fremdrift fra Supabase. Innholdet ligger bare i databasen;
 // fag- og temaoversikten kan leses av alle, selve innholdet krever innlogging.
+// Elevens egne temaer (laget av notatene, id «egne:<uuid>») hentes fra
+// lib/egne.ts i de samme funksjonene, så øvingene virker for dem også.
 
+import {
+  erEgetTema,
+  hentEgenFremdrift,
+  hentEgenMiniprove,
+  hentEgenQuiz,
+  hentEgetOmfang,
+  hentEgetSammendrag,
+  hentEgneDetaljer,
+  hentEgneFlashcards,
+  hentEgneFormler,
+  lagreEgetResultat,
+} from "./egne";
 import { sjekkNyeMerker, varsleOmPoeng } from "./konkurranse";
 import { supabase } from "./supabase";
 
@@ -96,6 +110,7 @@ export async function hentTemaer(fagId: string): Promise<TemaKort[]> {
 }
 
 export async function hentTema(id: string): Promise<TemaDetaljer> {
+  if (erEgetTema(id)) return hentEgneDetaljer(id);
   const t = sjekk(
     await supabase
       .from("temaer")
@@ -123,6 +138,7 @@ export async function hentTema(id: string): Promise<TemaDetaljer> {
 }
 
 export async function hentOmfang(id: string) {
+  if (erEgetTema(id)) return hentEgetOmfang(id);
   const antall = async (q: PromiseLike<{ count: number | null; error: { message: string } | null }>) => {
     const { count, error } = await q;
     if (error) throw new Error(error.message);
@@ -143,6 +159,7 @@ export async function hentOmfang(id: string) {
 
 // Kjernebegrepene først, så de som er merket «Ekstra».
 export async function hentFlashcards(id: string): Promise<Flashcard[]> {
+  if (erEgetTema(id)) return hentEgneFlashcards(id);
   return sjekk(
     await supabase
       .from("flashcards")
@@ -165,7 +182,7 @@ async function hentSporsmal(id: string, filter: "i_quiz" | "i_miniprove"): Promi
   return rader as Sporsmal[];
 }
 
-export const hentQuiz = (id: string) => hentSporsmal(id, "i_quiz");
+export const hentQuiz = (id: string) => (erEgetTema(id) ? hentEgenQuiz(id) : hentSporsmal(id, "i_quiz"));
 
 // Skriveoppgave i miniprøven. Fasiten kan ikke leses herfra – den kommer
 // sammen med vurderingen (se lib/miniprove.ts).
@@ -175,6 +192,7 @@ export type Skriveoppgave = { nokkel: string; tekst: string; kjerne: boolean; ki
 export type ProveSporsmal = Sporsmal & { kunProve: boolean };
 
 export async function hentMiniprove(id: string) {
+  if (erEgetTema(id)) return hentEgenMiniprove(id);
   const [sporsmal, skriv, prove] = await Promise.all([
     supabase
       .from("quiz_sporsmal")
@@ -193,6 +211,7 @@ export async function hentMiniprove(id: string) {
 }
 
 export async function hentSammendrag(id: string) {
+  if (erEgetTema(id)) return hentEgetSammendrag(id);
   const r = sjekk(
     await supabase.from("tema_innhold").select("sammendrag, tankekart").eq("tema_id", id).maybeSingle()
   );
@@ -200,6 +219,7 @@ export async function hentSammendrag(id: string) {
 }
 
 export async function hentFormler(id: string): Promise<Formel[]> {
+  if (erEgetTema(id)) return hentEgneFormler(id);
   const r = sjekk(await supabase.from("tema_innhold").select("formler").eq("tema_id", id).maybeSingle());
   return r.formler as unknown as Formel[];
 }
@@ -208,13 +228,16 @@ export async function hentFormler(id: string): Promise<Formel[]> {
 
 export async function hentFremdrift(temaIder: string[]): Promise<Record<string, Fremdrift>> {
   if (!temaIder.length) return {};
+  const egne = temaIder.filter(erEgetTema);
+  const vanlige = temaIder.filter((id) => !erEgetTema(id));
+  const ut: Record<string, Fremdrift> = egne.length ? await hentEgenFremdrift(egne) : {};
+  if (!vanlige.length) return ut;
   const rader = sjekk(
     await supabase
       .from("fremdrift")
       .select("tema_id, aktivitet, beste, av, sist_ovd")
-      .in("tema_id", temaIder)
+      .in("tema_id", vanlige)
   );
-  const ut: Record<string, Fremdrift> = {};
   for (const r of rader) {
     (ut[r.tema_id] ??= {})[r.aktivitet as Aktivitet] = { beste: r.beste, av: r.av, sistOvd: r.sist_ovd };
   }
@@ -312,6 +335,8 @@ export function sistOvd(f: Fremdrift | undefined): string | null {
 // svarer databasen med poengene eleven fikk, og Poengvarsel viser dem – og
 // eventuelle nye merker (100 kort, alt riktig …).
 export async function lagreResultat(id: string, aktivitet: Aktivitet, resultat: number, av: number) {
+  // Egne temaer: fremdriften lagres, men uten poeng og merker.
+  if (erEgetTema(id)) return lagreEgetResultat(id, aktivitet, resultat, av);
   const { data, error } = await supabase.rpc("lagre_resultat", {
     p_tema_id: id,
     p_aktivitet: aktivitet,

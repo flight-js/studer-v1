@@ -85,6 +85,15 @@ export default function Personvern() {
           telefonnummer eller helseopplysninger, til AI-hjelpen.
         </p>
         <p>
+          <strong>Egne notater.</strong> Når du lager et tema av egne notater, sendes bildene, filene eller teksten til
+          OpenAI, som leser dem og lager øvingene. Bildene og filene lagres ikke hos oss. Vi lagrer teksten som ble lest
+          av notatene og øvingene (flashcards, sammendrag, quiz og miniprøve), hva slags filer du lastet opp og
+          fremdriften din, slik at du kan øve på temaet og få svarene rettet. Bare du kan se temaene dine. Vi teller
+          også hvor mange temaer du lager, for å hindre misbruk. Grunnlaget er avtalen med deg, og for telleren vår
+          berettigede interesse (artikkel 6 nr. 1 bokstav f). Ikke last opp personopplysninger om andre, som navn på
+          medelever, eller noe som avslører helse.
+        </p>
+        <p>
           <strong>Abonnement og betaling.</strong> Hvilket abonnement du har, når det fornyes eller avsluttes, og en
           kunde-ID fra betalingsløsningen Stripe. Kortnummeret ditt håndteres av Stripe, og vi ser det aldri.
           Grunnlaget er avtalen med deg, og for regnskapet bokføringsloven (artikkel 6 nr. 1 bokstav c).
@@ -131,7 +140,7 @@ export default function Personvern() {
             <strong>Vercel</strong>: driften av nettsiden og besøksstatistikken.
           </li>
           <li>
-            <strong>OpenAI</strong>: AI-hjelpen og rettingen av skriveoppgaver. OpenAI bruker ikke opplysningene til å
+            <strong>OpenAI</strong>: AI-hjelpen, rettingen av skriveoppgaver og lesingen av egne notater. OpenAI bruker ikke opplysningene til å
             trene modellene sine, og kan lagre dem i inntil 30 dager for å oppdage misbruk før de slettes.
           </li>
           <li>
@@ -162,6 +171,11 @@ export default function Personvern() {
           <li>
             <strong>Kontoen og alt som hører til den</strong> (profil, fremdrift, poeng, belønninger, rapporter og
             forslag): til du sletter kontoen. Da slettes det med en gang.
+          </li>
+          <li>
+            <strong>Temaer laget av egne notater</strong>: til du sletter temaet eller kontoen. Et tema som ikke ble
+            laget (for eksempel fordi bildene var uleselige), slettes etter en uke. Telleren for hvor mange temaer du har
+            laget, slettes etter 60 dager.
           </li>
           <li>
             <strong>Tellerne for AI-bruk og kallenavnsjekk</strong>: slettes etter 90 dager.

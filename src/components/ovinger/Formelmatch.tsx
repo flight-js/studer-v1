@@ -25,6 +25,7 @@ import {
   type Brett,
   type Brikke,
 } from "@/lib/formelmatch";
+import { erEgetTema } from "@/lib/egne";
 import { avsluttFormelmatch, startFormelmatch, type Avslutning } from "@/lib/konkurranse";
 import { REPETISJON, temaHref, temaId as lagTemaId, type Formel } from "@/lib/pensum";
 import { stokk } from "@/lib/stokk";
@@ -122,9 +123,12 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
   const alleValgt = valgte.length === formler.length;
   // Hele faget (repetisjonstemaet) i samme fag: der velges flere temaer, og
   // lista der er reserven når få har spilt dette temaet.
+  // Egne temaer har verken fag-liste eller rangering.
   const [fagId, slug] = temaId.split(":");
   const erRepetisjon = slug === REPETISJON;
-  const faget = erRepetisjon ? null : { temaId: lagTemaId(fagId, REPETISJON), href: temaHref("/formler", lagTemaId(fagId, REPETISJON)) };
+  const eget = erEgetTema(temaId);
+  const faget =
+    erRepetisjon || eget ? null : { temaId: lagTemaId(fagId, REPETISJON), href: temaHref("/formler", lagTemaId(fagId, REPETISJON)) };
   // Om runden som spilles nå, er en standardrunde.
   const [standard, setStandard] = useState(true);
   const [start, setStart] = useState(0);
@@ -360,13 +364,15 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
             onVelg={() => setFase("start")}
             rekordpoeng={avslutning.res?.rekordpoeng ?? 0}
             toppliste={
-              <Toppliste
-                temaId={temaId}
-                avslutning={avslutning.res}
-                runde={avslutning.nr}
-                egetUtvalg={!standard}
-                faget={faget}
-              />
+              eget ? null : (
+                <Toppliste
+                  temaId={temaId}
+                  avslutning={avslutning.res}
+                  runde={avslutning.nr}
+                  egetUtvalg={!standard}
+                  faget={faget}
+                />
+              )
             }
           />
         )}

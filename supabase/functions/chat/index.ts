@@ -223,12 +223,49 @@ Deno.serve(async (req) => {
   if (tilgang !== true) return svar(403, { feil: "abonnement" });
 
   // Temaet hentes med elevens rettigheter, så RLS bestemmer hva som er lov.
-  const { data: tema } = await bruker
-    .from("temaer")
-    .select("navn, intro, fag(navn, trinn(navn)), tema_innhold(sammendrag), flashcards(begrep, forklaring, sortering)")
-    .eq("id", temaId)
-    .maybeSingle();
-  if (!tema || !tema.tema_innhold) return svar(404, { feil: "fant-ikke-tema" });
+  // Egne temaer (id «egne:<uuid>», se «notater») kan bare eieren lese.
+  let kontekst: Temakontekst | null = null;
+  if (temaId.startsWith("egne:")) {
+    const id = temaId.slice("egne:".length);
+    if (/^[0-9a-f-]{36}$/i.test(id)) {
+      const { data: eget } = await bruker
+        .from("egne_temaer")
+        .select("navn, fag, intro, innhold")
+        .eq("id", id)
+        .eq("status", "klar")
+        .maybeSingle();
+      const innhold = eget?.innhold as { sammendrag?: string; flashcards?: { begrep: string; forklaring: string }[] } | null;
+      if (eget && innhold) {
+        kontekst = {
+          trinn: "elevens egne notater",
+          fag: eget.fag || "Egne notater",
+          tema: eget.navn,
+          intro: eget.intro,
+          sammendrag: innhold.sammendrag ?? "",
+          begreper: (innhold.flashcards ?? []).slice(0, 60),
+        };
+      }
+    }
+  } else {
+    const { data: tema } = await bruker
+      .from("temaer")
+      .select("navn, intro, fag(navn, trinn(navn)), tema_innhold(sammendrag), flashcards(begrep, forklaring, sortering)")
+      .eq("id", temaId)
+      .maybeSingle();
+    if (tema && tema.tema_innhold) {
+      const fag = tema.fag as unknown as { navn: string; trinn: { navn: string } };
+      const innhold = tema.tema_innhold as unknown as { sammendrag: string };
+      kontekst = {
+        trinn: fag.trinn.navn,
+        fag: fag.navn,
+        tema: tema.navn,
+        intro: tema.intro,
+        sammendrag: innhold.sammendrag,
+        begreper: [...(tema.flashcards ?? [])].sort((a, b) => a.sortering - b.sortering),
+      };
+    }
+  }
+  if (!kontekst) return svar(404, { feil: "fant-ikke-tema" });
 
   const sisteSporsmal = meldinger[meldinger.length - 1].tekst;
   if (await trengerKrisesvar(sisteSporsmal)) return tekststrom(KRISESVAR);
@@ -249,16 +286,6 @@ Deno.serve(async (req) => {
   }
   if (utfall !== "ok") return svar(429, { feil: "grense", grunn: utfall });
 
-  const fag = tema.fag as unknown as { navn: string; trinn: { navn: string } };
-  const innhold = tema.tema_innhold as unknown as { sammendrag: string };
-  const kontekst: Temakontekst = {
-    trinn: fag.trinn.navn,
-    fag: fag.navn,
-    tema: tema.navn,
-    intro: tema.intro,
-    sammendrag: innhold.sammendrag,
-    begreper: [...(tema.flashcards ?? [])].sort((a, b) => a.sortering - b.sortering),
-  };
   const sikkerhetsId = await sha256(brukerId);
 
   const foresporsel: Record<string, unknown> = {

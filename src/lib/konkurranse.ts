@@ -4,6 +4,7 @@
 // Er ikke migrasjonen kjørt ennå, svarer funksjonene med eksempeldata og
 // demo: true, så sidene kan prøves – og sidene viser tydelig at tallene ikke er ekte.
 
+import { erEgetTema } from "./egne";
 import { ryddKallenavn } from "./kallenavn";
 import { supabase } from "./supabase";
 
@@ -215,6 +216,8 @@ export async function hentToppliste(temaId: string): Promise<Med<Toppplass[]>> {
 // Bare standardrunder teller på topplista og for rekordbonus; eget utvalg og
 // «øv på de du bommet på» er øving.
 export async function startFormelmatch(temaId: string, standard: boolean): Promise<string | null> {
+  // Egne temaer er ikke med på rangeringene: runden måles bare i appen.
+  if (erEgetTema(temaId)) return null;
   const { data, error } = await supabase.rpc("start_formelmatch", { p_tema_id: temaId, p_standard: standard });
   if (error) {
     if (!ikkeSattOpp(error)) console.error("Kunne ikke starte runden på serveren:", error.message);

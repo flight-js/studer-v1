@@ -1824,3 +1824,56 @@ html:root[data-premium="sakura"] body::after,
 @media (prefers-reduced-motion: reduce) {
   .premie[data-apen] { animation: none; }
 }
+
+/* Øv med egne notater (app/notater). Kildene – ta bilde, velg bilder, last
+   opp fil, skriv inn – er store trykkflater; den skjulte filvelgeren inni
+   etiketten får fokus, så fokusringen vises på kortet. */
+.kilde {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.2rem;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  text-align: left;
+  cursor: pointer;
+  transition-property: border-color, background-color, translate, box-shadow;
+  transition-duration: 200ms;
+}
+.kilde:hover {
+  border-color: color-mix(in oklab, var(--primary) 50%, var(--border));
+}
+.kilde:focus-within,
+.kilde:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.kilde:has(input:disabled),
+.kilde:disabled {
+  opacity: 0.55;
+  pointer-events: none;
+}
+.kilde-ikon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 0.5rem;
+  border-radius: 0.85rem;
+  background: var(--primary-tint);
+  color: var(--primary);
+}
+/* Rolig puls mens noe lages (bare opasitet). */
+.notat-puls {
+  animation: notat-puls 1.6s ease-in-out infinite;
+}
+@keyframes notat-puls {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .notat-puls { animation: none; }
+}

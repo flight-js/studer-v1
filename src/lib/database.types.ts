@@ -280,6 +280,29 @@ export type Database = {
           },
         ]
       }
+      // Øv med egne notater (supabase/migrations/20261125120000_egne_notater.sql).
+      // Innholdet skrives bare av serverfunksjonen «notater»; eleven kan lese,
+      // gi nytt navn (navn) og slette.
+      egne_temaer: {
+        Row: {
+          bruker_id: string
+          endret: string
+          fag: string | null
+          feil: string | null
+          fremdrift: Json
+          id: string
+          innhold: Json | null
+          intro: string
+          kilde: Json
+          navn: string
+          opprettet: string
+          status: string
+          tekst: string | null
+        }
+        Insert: { bruker_id: string; navn?: string; fag?: string | null; kilde?: Json }
+        Update: { navn?: string }
+        Relationships: []
+      }
       eiendeler: {
         Row: { belonning_id: string | null; bruker_id: string; kjopt: string; ting: string }
         Insert: { belonning_id?: string | null; bruker_id: string; kjopt?: string; ting: string }
@@ -776,6 +799,10 @@ export type Database = {
       }
       har_tilgang: { Args: never; Returns: boolean }
       husk_svar: { Args: { p_svar: Json }; Returns: undefined }
+      lagre_eget_resultat: {
+        Args: { p_id: string; p_aktivitet: string; p_resultat: number; p_av: number }
+        Returns: undefined
+      }
       lagre_resultat: {
         Args: {
           p_aktivitet: string

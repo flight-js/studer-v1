@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { Suspense } from "react";
+import { useRouter } from "next/navigation";
+import { Suspense, useState } from "react";
 import { SporAi } from "@/components/AiHjelp";
 import { Dot } from "@/components/Dot";
 import { AppBar } from "@/components/AppBar";
@@ -11,15 +12,19 @@ import {
   Formel,
   ChevronRight,
   Lock,
+  Pen,
   Quiz,
+  Soppel,
   Stjerne,
   Timer,
 } from "@/components/icons";
 import { Abonnementskort } from "@/components/Las";
+import { Feilet, Lager, useEgetTema } from "@/components/notater/Lagestatus";
 import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
+import { endreNavn, erEgetTema, slettEgetTema } from "@/lib/egne";
 import { MINST } from "@/lib/formelmatch";
 import { antallOppgaver, poengTekst } from "@/lib/miniprove";
 import {
@@ -56,14 +61,19 @@ function Tema() {
   const { bruker, laster: authLaster } = useAuth();
   const { laster: tilgangLaster, abonnement } = useTilgang();
   // Temaene kan bare leses av innloggede, så vent på innloggingen før de hentes.
-  const tema = useHent(id && bruker ? `${id}:${bruker.id}` : null, () => hentTema(id!));
-  const brukerNokkel = id && bruker ? `${id}:${bruker.id}` : null;
+  // Egne temaer (laget av notatene) lages i bakgrunnen: statusen hentes til
+  // temaet er klart, og alt annet hentes på nytt når den endrer seg.
+  const eget = erEgetTema(id);
+  const egen = useEgetTema(eget && bruker ? id : null);
+  const versjon = eget ? `:${egen.tema?.status ?? "–"}:${egen.tema?.navn ?? ""}` : "";
+  const tema = useHent(id && bruker ? `${id}:${bruker.id}${versjon}` : null, () => hentTema(id!));
+  const brukerNokkel = id && bruker ? `${id}:${bruker.id}${versjon}` : null;
   // Uten abonnement er innholdet låst, så antall kort og spørsmål hentes ikke.
   const omfang = useHent(abonnement ? brukerNokkel : null, () => hentOmfang(id!));
   const fremdrift = useHent(brukerNokkel, () => hentFremdrift([id!]));
 
   const t = tema.data;
-  const tilbake = t ? `/fag?trinn=${t.trinnId}&fag=${t.fagId}` : "/fag";
+  const tilbake = eget ? "/notater" : t ? `/fag?trinn=${t.trinnId}&fag=${t.fagId}` : "/fag";
 
   if (!authLaster && !bruker) {
     return (
@@ -73,6 +83,23 @@ function Tema() {
           tittel="Logg inn for å se temaet"
           tekst="Du trenger en konto for å se temaer, flashcards, quiz og miniprøver."
         />
+      </div>
+    );
+  }
+
+  if (eget && (egen.feil || !egen.tema || egen.tema.status !== "klar")) {
+    return (
+      <div className="flex flex-col flex-1">
+        <AppBar back="/notater" backLabel="Egne notater" />
+        {egen.feil ? (
+          <Feil tittel="Fant ikke temaet" tekst="Temaet kan være slettet." href="/notater" lenketekst="Til egne notater" />
+        ) : !egen.tema ? (
+          <Laster />
+        ) : egen.tema.status === "lager" ? (
+          <Lager tema={egen.tema} />
+        ) : (
+          <Feilet tema={egen.tema} />
+        )}
       </div>
     );
   }
@@ -94,7 +121,7 @@ function Tema() {
 
   return (
     <div className="flex flex-col flex-1">
-      <AppBar back={tilbake} backLabel={t ? `${t.trinnNavn} / ${t.fagNavn}` : "Fag"} />
+      <AppBar back={tilbake} backLabel={eget ? "Egne notater" : t ? `${t.trinnNavn} / ${t.fagNavn}` : "Fag"} />
 
       {!t ? (
         <Laster />
@@ -108,7 +135,11 @@ function Tema() {
               <p className="text-sm font-medium text-muted">
                 {t.fagNavn}
                 <Dot />
-                {t.slug === REPETISJON ? `Alle ${t.antallTemaer - 1} temaene samlet` : `Tema ${t.nummer} av ${t.antallTemaer}`}
+                {eget
+                  ? "Fra notatene dine"
+                  : t.slug === REPETISJON
+                    ? `Alle ${t.antallTemaer - 1} temaene samlet`
+                    : `Tema ${t.nummer} av ${t.antallTemaer}`}
               </p>
               <h1 className="font-display text-4xl sm:text-6xl font-semibold tracking-[-0.025em] leading-[1.02] hyphens-auto" lang="nb">
                 {t.navn}
@@ -181,8 +212,10 @@ function Tema() {
                 resultat={f?.miniprove}
                 icon={<Timer size={22} />}
               />
-              {/* Står på alle temaer. Har temaet for få formler, forklarer
-                  formelmatch-siden det og tilbyr formlene fra hele faget. */}
+              {/* Står på alle vanlige temaer. Har temaet for få formler, forklarer
+                  formelmatch-siden det og tilbyr formlene fra hele faget. Egne
+                  temaer får den bare når notatene har nok formler. */}
+              {(!eget || t.antallFormler >= MINST) && (
               <ModeCard
                 nr={4}
                 href={temaHref("/formler", id)}
@@ -202,14 +235,20 @@ function Tema() {
                 icon={<Formel size={22} />}
                 bred
               />
+              )}
 
             </div>
             <Abonnementskort neste={temaHref("/tema", id)} />
-            {t.status !== "godkjent" && (
-              <p className="text-sm text-muted">
-                Innholdet i dette temaet er nytt og blir kvalitetssikret av lærere.
-              </p>
+            {eget ? (
+              <p className="text-sm text-muted">Laget av KI fra notatene dine. Sjekk mot notatene hvis noe ser feil ut.</p>
+            ) : (
+              t.status !== "godkjent" && (
+                <p className="text-sm text-muted">
+                  Innholdet i dette temaet er nytt og blir kvalitetssikret av lærere.
+                </p>
+              )
             )}
+            {eget && <EgneValg id={id} navn={t.navn} />}
           </section>
         </main>
       )}
@@ -217,6 +256,105 @@ function Tema() {
       {/* AI-hjelp, og tips om den når eleven har tilgang til den */}
       {t && <SporAi temaId={id} temaNavn={t.navn} fagNavn={t.fagNavn} />}
       {t && !laast && !tilgangLaster && <Tips tips={TIPS.tema} flytende />}
+    </div>
+  );
+}
+
+// Eget tema: gi nytt navn eller slett det (med bekreftelse).
+function EgneValg({ id, navn }: { id: string; navn: string }) {
+  const router = useRouter();
+  const [modus, setModus] = useState<"ingen" | "navn" | "slett">("ingen");
+  const [nyttNavn, setNyttNavn] = useState(navn);
+  const [jobber, setJobber] = useState(false);
+  const [feil, setFeil] = useState<string | null>(null);
+
+  async function lagreNavn(e: React.FormEvent) {
+    e.preventDefault();
+    setJobber(true);
+    setFeil(null);
+    try {
+      await endreNavn(id, nyttNavn);
+      // Hent temaet på nytt, så det nye navnet vises overalt.
+      window.location.reload();
+    } catch (err) {
+      setFeil((err as Error).message);
+      setJobber(false);
+    }
+  }
+
+  async function slett() {
+    setJobber(true);
+    setFeil(null);
+    try {
+      await slettEgetTema(id);
+      router.push("/notater");
+    } catch (err) {
+      setFeil((err as Error).message);
+      setJobber(false);
+    }
+  }
+
+  return (
+    <div className="border-t border-border pt-6 flex flex-col gap-3">
+      {modus === "navn" ? (
+        <form onSubmit={lagreNavn} className="flex flex-col sm:flex-row gap-2 sm:items-center">
+          <label htmlFor="eget-navn" className="sr-only">
+            Nytt navn
+          </label>
+          <input
+            id="eget-navn"
+            value={nyttNavn}
+            onChange={(e) => setNyttNavn(e.target.value)}
+            maxLength={120}
+            autoFocus
+            className="flex-1 rounded-xl border-[1.5px] border-border-strong bg-background px-4 py-2.5 text-[15px] outline-none focus:border-primary"
+          />
+          <div className="flex gap-2">
+            <button type="submit" disabled={jobber} className="rounded-xl bg-foreground text-background px-4 py-2.5 text-sm font-semibold disabled:opacity-60">
+              {jobber ? "Lagrer …" : "Lagre"}
+            </button>
+            <button type="button" onClick={() => setModus("ingen")} className="rounded-xl px-4 py-2.5 text-sm font-semibold text-ink-soft hover:bg-sunken">
+              Avbryt
+            </button>
+          </div>
+        </form>
+      ) : modus === "slett" ? (
+        <div className="flex flex-col sm:flex-row sm:items-center gap-3">
+          <span className="text-sm text-ink-soft">Slette temaet og fremdriften? Det kan ikke angres.</span>
+          <div className="flex gap-2">
+            <button type="button" onClick={slett} disabled={jobber} className="rounded-xl bg-danger text-white px-4 py-2.5 text-sm font-semibold disabled:opacity-60">
+              {jobber ? "Sletter …" : "Slett"}
+            </button>
+            <button type="button" onClick={() => setModus("ingen")} className="rounded-xl px-4 py-2.5 text-sm font-semibold text-ink-soft hover:bg-sunken">
+              Avbryt
+            </button>
+          </div>
+        </div>
+      ) : (
+        <div className="flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => setModus("navn")}
+            className="inline-flex items-center gap-2 rounded-xl px-3 py-2 -ml-3 text-sm font-semibold text-ink-soft hover:text-foreground hover:bg-sunken"
+          >
+            <Pen size={16} />
+            Gi nytt navn
+          </button>
+          <button
+            type="button"
+            onClick={() => setModus("slett")}
+            className="inline-flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-ink-soft hover:text-danger-ink hover:bg-sunken"
+          >
+            <Soppel size={16} />
+            Slett temaet
+          </button>
+        </div>
+      )}
+      {feil && (
+        <p role="alert" className="text-sm text-danger-ink">
+          {feil}
+        </p>
+      )}
     </div>
   );
 }

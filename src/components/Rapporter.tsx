@@ -2,24 +2,28 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Flag } from "@/components/icons";
+import { erEgetTema } from "@/lib/egne";
 import { GRUNNER, sendRapport, type Rapportgrunn, type Rapporttype } from "@/lib/rapporter";
 
 const JUSTER = { midt: "items-center justify-center", venstre: "items-start justify-start", hoyre: "items-end justify-end" };
 
 // «Rapporter»: eleven sier fra om et kort eller spørsmål. Valgene vises rett
 // under knappen i stedet for i en meny som svever, så det virker likt på mobil.
-// Gi komponenten key={nokkel}, så den nullstilles for hvert nye kort.
-export function Rapporter({
-  temaId,
-  type,
-  nokkel,
-  plassering = "midt",
-}: {
+// Gi komponenten key={nokkel}, så den nullstilles for hvert nye kort. Ikke på
+// egne temaer – de er laget av elevens egne notater.
+type Egenskaper = {
   temaId: string;
   type: Rapporttype;
   nokkel: string;
   plassering?: keyof typeof JUSTER;
-}) {
+};
+
+export function Rapporter(props: Egenskaper) {
+  if (erEgetTema(props.temaId)) return null;
+  return <Rapporteringsknapp {...props} />;
+}
+
+function Rapporteringsknapp({ temaId, type, nokkel, plassering = "midt" }: Egenskaper) {
   const [apen, setApen] = useState(false);
   const [status, setStatus] = useState<"klar" | "sender" | "sendt" | "feil">("klar");
   const rot = useRef<HTMLDivElement>(null);
