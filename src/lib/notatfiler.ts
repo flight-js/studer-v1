@@ -8,7 +8,11 @@
 // - Tekstfiler (.txt, .md) leses som de er.
 
 export const MAKS_BILDER = 8;
-export const MAKS_PDF = 5 * 1024 * 1024;
+// Største fil eleven kan velge. Dokumenter og PDF sendes/leses som de er;
+// bilder krympes til 1600 px før de sendes, så store kamerabilder er greit.
+export const MAKS_FIL_MB = 10;
+export const MAKS_BILDE_MB = 25;
+const MB = 1024 * 1024;
 export const MAKS_TEKST = 40_000;
 const MAKS_SIDE = 1600;
 
@@ -42,6 +46,9 @@ async function tegnBilde(fil: File): Promise<{ bilde: CanvasImageSource; b: numb
 
 // Krymper bildet og gir en JPEG som data-URL.
 export async function krympBilde(fil: File): Promise<string> {
+  if (fil.size > MAKS_BILDE_MB * MB) {
+    throw new Filfeil(`Bildet «${fil.name}» er for stort (over ${MAKS_BILDE_MB} MB). Ta bildet med lavere oppløsning, eller ta et skjermbilde av det.`);
+  }
   const { bilde, b, h, lukk } = await tegnBilde(fil);
   try {
     const skala = Math.min(1, MAKS_SIDE / Math.max(b, h));
@@ -211,8 +218,12 @@ export function filtype(fil: File): LestFil["type"] | "bilde" | null {
 
 export async function lesFil(fil: File): Promise<LestFil> {
   const type = filtype(fil);
+  if (type && type !== "bilde" && fil.size > MAKS_FIL_MB * MB) {
+    throw new Filfeil(
+      `«${fil.name}» er for stor (over ${MAKS_FIL_MB} MB). Del den opp, lagre den uten bilder, eller ta bilde av sidene du trenger.`
+    );
+  }
   if (type === "pdf") {
-    if (fil.size > MAKS_PDF) throw new Filfeil("PDF-en er for stor (over 5 MB). Del den opp, eller ta bilde av sidene du trenger.");
     return { type, navn: fil.name, data: await lesDataUrl(fil), storrelse: fil.size };
   }
   if (type === "docx" || type === "pptx" || type === "odt") {

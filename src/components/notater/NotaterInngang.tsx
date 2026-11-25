@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Kamera, ChevronRight } from "@/components/icons";
+import { ChevronRight, Plus } from "@/components/icons";
 import { hentEgneTemaer } from "@/lib/egne";
 import { temaHref } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
@@ -37,9 +37,9 @@ export function NotaterInngang({ brukerId }: { brukerId: string }) {
               </span>
             </span>
             <span className="trykk trykk-gul shrink-0 inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold group-hover:bg-merke-dark">
-              <Kamera size={18} />
-              <span className="hidden sm:inline">Ta bilde</span>
-              <span className="sm:hidden">Start</span>
+              <Plus size={18} />
+              <span className="hidden sm:inline">Last opp notater</span>
+              <span className="sm:hidden">Last opp</span>
             </span>
           </Link>
         </li>

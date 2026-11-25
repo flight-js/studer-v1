@@ -13,7 +13,8 @@ quiz, miniprøve (rettet av KI) og formelmatch når notatene har formler.
    - Word (.docx), PowerPoint (.pptx) og OpenDocument (.odt/.odp) pakkes ut og
      blir tekst i nettleseren (ZIP-katalogen leses for hånd, DecompressionStream).
    - PDF sendes som den er (KI-en leser både tekst og skannede sider).
-   - Grenser i appen: 8 bilder, én PDF på høyst 5 MB, 40 000 tegn tekst og 9 MB totalt.
+   - Grenser i appen: 8 bilder (høyst 25 MB hvert før de krympes), høyst 10 MB
+     per dokument eller PDF (én PDF om gangen), 40 000 tegn tekst og 16 MB totalt.
 2. **Serverfunksjonen `notater`** (`supabase/functions/notater/`):
    - Sjekker innlogging, abonnement (`har_tilgang`) og grensene
      (`egne_notater_start`), lager raden i `egne_temaer` med status `lager` og

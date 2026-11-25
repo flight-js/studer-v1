@@ -9,7 +9,7 @@
 
 export const MAKS_TEKST = 40_000; // tegn notattekst som sendes videre
 export const MAKS_BILDER = 8;
-export const MAKS_FILSTORRELSE = 5 * 1024 * 1024; // én PDF (base64 blir ca. 4/3 så stor)
+export const MAKS_FILSTORRELSE = 10 * 1024 * 1024; // én PDF (base64 blir ca. 4/3 så stor)
 
 const FELLES = `Du jobber for Studer, en norsk øvingstjeneste for elever fra 8. trinn til Vg3.
 Eleven har lastet opp sine egne notater (bilder av notater, bokutdrag eller tavla, eller et dokument).

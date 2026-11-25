@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useId, useRef, useState } from "react";
 import { ArrowRight, Bilde, Close, Dokument, Kamera, Pen } from "@/components/icons";
 import { lagEgetTema, notatfeiltekst, type Notatkilde } from "@/lib/egne";
-import { Filfeil, filtype, krympBilde, lesFil, MAKS_BILDER, MAKS_TEKST, type Filtype, type LestFil } from "@/lib/notatfiler";
+import { Filfeil, filtype, krympBilde, lesFil, MAKS_BILDER, MAKS_FIL_MB, MAKS_TEKST, type Filtype, type LestFil } from "@/lib/notatfiler";
 import { temaHref } from "@/lib/pensum";
 
 // Skjemaet for et nytt tema fra egne notater (app/notater/ny): ta bilde
@@ -103,7 +103,8 @@ export function Notatskjema() {
       filtyper: [...new Set(filtyper)],
     };
     const storrelse = (kilde.tekst?.length ?? 0) + kilde.bilder!.reduce((n, b) => n + b.length, 0) + (kilde.pdf?.data.length ?? 0);
-    if (storrelse > 9_000_000) {
+    // En PDF på 10 MB blir ca. 13,4 MB som tekst, pluss bildene (krympet).
+    if (storrelse > 16_000_000) {
       setFeil("Det er for mye på én gang. Fjern noen bilder eller bruk en mindre fil.");
       return;
     }
@@ -191,6 +192,10 @@ export function Notatskjema() {
           <span className="text-xs text-muted">Eller lim inn tekst</span>
         </button>
       </div>
+
+      <p className="-mt-6 text-xs text-muted">
+        Maks {MAKS_FIL_MB} MB per fil og {MAKS_BILDER} bilder. Store bilder krympes automatisk.
+      </p>
 
       {(deler.length > 0 || skriver) && (
         <section aria-labelledby={`${id}-lagt-til`} className="flex flex-col gap-4 rise-rask">
