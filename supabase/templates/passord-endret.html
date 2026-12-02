@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="supported-color-schemes" content="light dark" />
+    <title>Passordet ditt på Studer er endret</title>
+    <!-- Samme skrifter som nettsiden. Apple Mail og iPhone viser dem; Gmail og Outlook bruker Georgia og Arial. -->
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      body { margin: 0; padding: 0; }
+      @media (max-width: 520px) {
+        .innhold { padding: 30px 22px 26px !important; }
+        .topp { padding: 26px 22px 22px !important; }
+        .tittel { font-size: 28px !important; }
+      }
+      @media (prefers-color-scheme: dark) {
+        .bakgrunn { background-color: #131418 !important; }
+        .kort { background-color: #1b1d23 !important; border-color: #2a2c33 !important; }
+        .tekst { color: #f3efe7 !important; }
+        .brodtekst { color: #d2ccc1 !important; }
+        .dempet { color: #a39d92 !important; }
+        .varsel { background-color: #2d1818 !important; color: #f2a7a3 !important; }
+        .blaa { color: #8ea2f7 !important; }
+      }
+    </style>
+  </head>
+  <body class="bakgrunn" style="margin:0;padding:0;background-color:#eef1fc;">
+    <!-- Står i forhåndsvisningen i innboksen og i varselet på telefonen. -->
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;mso-hide:all;">
+      Passordet for Studer-kontoen din ble endret. Var det ikke deg, lag et nytt med en gang.&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;
+    </div>
+
+    <table role="presentation" class="bakgrunn" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eef1fc" style="background-color:#eef1fc;">
+      <tr>
+        <td align="center" style="padding:32px 12px 40px;">
+          <table role="presentation" width="520" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:520px;">
+            <!-- Toppen: Studer-blått med det hvite ordmerket -->
+            <tr>
+              <td class="topp" bgcolor="#4a66ee" style="background-color:#4a66ee;border-radius:20px 20px 0 0;padding:30px 32px 26px;">
+                <img
+                  src="https://www.studer.no/merke/studer-ordmerke-epost.png"
+                  width="136"
+                  height="40"
+                  alt="Studer"
+                  style="display:block;width:136px;height:40px;border:0;outline:none;text-decoration:none;color:#ffffff;font-family:'Fraunces',Georgia,'Times New Roman',serif;font-size:28px;font-weight:600;line-height:40px;"
+                />
+                <p style="margin:14px 0 0;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:14px;line-height:1.4;color:#ffffff;">
+                  Øv på hele pensum, fra 8. trinn til Vg3
+                </p>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="kort innhold" bgcolor="#ffffff" style="background-color:#ffffff;border:1px solid #dfe5f8;border-top:0;border-radius:0 0 20px 20px;padding:36px 32px 32px;">
+                <p class="blaa" style="margin:0 0 8px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:13px;line-height:1.4;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#4a66ee;">
+                  Sikkerhet
+                </p>
+                <h1 class="tekst tittel" style="margin:0 0 14px;font-family:'Fraunces',Georgia,'Times New Roman',serif;font-size:32px;line-height:1.15;font-weight:600;color:#1b1a2e;">
+                  Passordet ditt er endret
+                </h1>
+                <p class="brodtekst" style="margin:0 0 12px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:#46434f;">
+                  Passordet for Studer-kontoen din, <strong class="tekst" style="color:#1b1a2e;">{{ .Email }}</strong>, ble nettopp endret.
+                </p>
+                <p class="brodtekst" style="margin:0 0 24px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.55;color:#46434f;">
+                  Var det deg, trenger du ikke gjøre noe.
+                </p>
+
+                <!-- Var det ikke deg? -->
+                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                  <tr>
+                    <td class="varsel" bgcolor="#f9e8e6" style="background-color:#f9e8e6;border-radius:12px;padding:16px 18px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:15px;line-height:1.5;color:#8c2626;">
+                      <strong>Var det ikke deg?</strong> Lag et nytt passord med en gang, så ingen andre kommer inn på kontoen din. Trenger du hjelp, skriv til konto@studer.no.
+                    </td>
+                  </tr>
+                </table>
+
+                <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;">
+                  <tr>
+                    <td bgcolor="#4a66ee" style="background-color:#4a66ee;border-radius:12px;">
+                      <a href="https://www.studer.no/glemt-passord" style="display:inline-block;padding:13px 22px;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:15px;line-height:1;font-weight:700;color:#ffffff;text-decoration:none;border-radius:12px;">Lag nytt passord</a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td align="center" class="dempet" style="padding:24px 16px 0;font-family:'Instrument Sans',Arial,Helvetica,sans-serif;font-size:12px;line-height:1.6;color:#7c8199;">
+                Du får denne e-posten fordi passordet for kontoen din på Studer ble endret.<br />
+                Studer UB, ungdomsbedrift ved Amalie Skram videregående skole<br />
+                <a href="https://www.studer.no" style="color:#7c8199;text-decoration:underline;">studer.no</a> · konto@studer.no
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
