@@ -581,18 +581,21 @@ export type Database = {
       }
       tema_innhold: {
         Row: {
+          begreper: Json
           formler: Json
           sammendrag: string
           tankekart: Json
           tema_id: string
         }
         Insert: {
+          begreper?: Json
           formler?: Json
           sammendrag: string
           tankekart: Json
           tema_id: string
         }
         Update: {
+          begreper?: Json
           formler?: Json
           sammendrag?: string
           tankekart?: Json
@@ -610,6 +613,7 @@ export type Database = {
       }
       temaer: {
         Row: {
+          antall_begreper: number
           antall_formler: number
           fag_id: string
           id: string
@@ -624,6 +628,7 @@ export type Database = {
           status: string
         }
         Insert: {
+          antall_begreper?: number
           antall_formler?: number
           fag_id: string
           id: string
@@ -638,6 +643,7 @@ export type Database = {
           status?: string
         }
         Update: {
+          antall_begreper?: number
           antall_formler?: number
           fag_id?: string
           id?: string
@@ -710,7 +716,7 @@ export type Database = {
         }[]
       }
       formelmatch_toppliste: {
-        Args: { p_antall?: number; p_tema_id: string }
+        Args: { p_antall?: number; p_modus?: string; p_tema_id: string }
         Returns: { antall: number; er_meg: boolean; merker: string[]; navn: string; plass: number; skole: string | null; tid_ms: number }[]
       }
       los_inn: {
@@ -777,7 +783,7 @@ export type Database = {
           snitt: number
         }[]
       }
-      start_formelmatch: { Args: { p_tema_id: string; p_standard?: boolean }; Returns: string }
+      start_formelmatch: { Args: { p_modus?: string; p_standard?: boolean; p_tema_id: string }; Returns: string }
       ai_angre_melding: { Args: { p_bruker_id: string }; Returns: undefined }
       ai_angre_vurdering: { Args: { p_bruker_id: string }; Returns: undefined }
       ai_registrer_melding: {
@@ -798,6 +804,7 @@ export type Database = {
         Returns: string
       }
       har_tilgang: { Args: never; Returns: boolean }
+      hent_begreper: { Args: { p_tema_id: string }; Returns: Json }
       hent_formler: { Args: { p_tema_id: string }; Returns: Json }
       hent_tankekart: { Args: { p_tema_id: string }; Returns: Json }
       husk_svar: { Args: { p_svar: Json }; Returns: undefined }

@@ -8,7 +8,7 @@
 import { readFileSync, readdirSync, existsSync, writeFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
-import { erSymbolformel, harGeneriskVenstreside } from "./lib/pensum-rader.mjs";
+import { erSymbolformel, harGeneriskVenstreside, kortForklaringFeil } from "./lib/pensum-rader.mjs";
 
 const ROOT = fileURLToPath(new URL("../content/", import.meta.url));
 const REPORT = join(ROOT, "GJENNOMGANG.md");
@@ -189,6 +189,32 @@ function checkTema(file, tema, fag) {
         const k = `${f.venstre}=${f.hoyre}`.replace(/\s/g, "");
         if (formler.has(k)) err(where, `formelen «${f.venstre} = ${f.hoyre}» finnes to ganger`);
         formler.add(k);
+      }
+    }
+  }
+
+  // Begrepene til begrepmatchen (valgfritt, se scripts/lag-begreper.mjs): bare
+  // begreper fra flashcardene, med en kort forklaring som ikke røper begrepet.
+  if (tema.begreper !== undefined) {
+    if (!Array.isArray(tema.begreper) || tema.id === "repetisjon") err(where, "begreper må være en liste, og ikke i repetisjonstemaet");
+    else {
+      const kortTermer = new Set(cards.map((c) => c.term?.trim().toLowerCase()));
+      const sett = new Set();
+      const forklaringer = new Set();
+      for (const b of tema.begreper) {
+        if (![b.begrep, b.kort].every(nonEmpty)) {
+          err(where, "et begrep i begrepmatchen mangler begrep eller kort forklaring");
+          continue;
+        }
+        const k = b.begrep.trim().toLowerCase();
+        const f = b.kort.trim().toLowerCase();
+        const feil = kortForklaringFeil(b.begrep, b.kort);
+        if (!kortTermer.has(k)) err(where, `begrepet «${b.begrep}» i begrepmatchen er ikke et flashcard`);
+        if (feil) err(where, `den korte forklaringen til «${b.begrep}» er ugyldig (${feil})`);
+        if (sett.has(k)) err(where, `begrepet «${b.begrep}» står to ganger i begrepmatchen`);
+        if (forklaringer.has(f)) err(where, `forklaringen «${b.kort}» står to ganger i begrepmatchen`);
+        sett.add(k);
+        forklaringer.add(f);
       }
     }
   }

@@ -6,7 +6,6 @@ import { Dot } from "@/components/Dot";
 import { Ekstramerke } from "@/components/Ekstramerke";
 import { Feiringsmerke, feiringFor } from "@/components/Feiringsmerke";
 import { ArrowRight, Check, Close, Pen, Repeat, Timer } from "@/components/icons";
-import { PremiumMerke, PremiumTilbud } from "@/components/Las";
 import { Ovingstopp } from "@/components/Ovingsramme";
 import { Rapporter } from "@/components/Rapporter";
 import { Tall } from "@/components/Tall";
@@ -46,7 +45,6 @@ export function Miniprove({
   fagNavn,
   meny,
   lagre = true,
-  premiumSkriv,
 }: {
   temaId: string;
   tilbake: string;
@@ -59,9 +57,6 @@ export function Miniprove({
   // bare noen temaer er valgt – da regnes ikke prøven med i fremdriften.
   meny?: React.ReactNode;
   lagre?: boolean;
-  // Uten Premium: prøven har bare raske spørsmål, og skriveoppgavene (som KI
-  // retter) vises som et tilbud – antallet og én oppgave fra temaet.
-  premiumSkriv?: { antall: number; eksempel: string };
 }) {
   const [fase, setFase] = useState<Fase>("start");
   const [utvalg, setUtvalg] = useState<ReturnType<typeof settSammen> | null>(null);
@@ -224,12 +219,6 @@ export function Miniprove({
               <p className="text-lg text-ink-soft max-w-[38ch]">
                 {antallRaske} spørsmål på {minutter} minutter, både flervalg og sant/usant. Du ser svarene og
                 forklaringene når du leverer.
-              </p>
-            )}
-            {premiumSkriv && (
-              <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm text-muted max-w-[44ch]">
-                <PremiumMerke />
-                Med Premium får du også {premiumSkriv.antall} skriveoppgaver som KI retter.
               </p>
             )}
             <button
@@ -448,18 +437,6 @@ export function Miniprove({
                 </Link>
               </div>
             </div>
-
-            {premiumSkriv && (
-              <PremiumTilbud
-                tittel="Klar for skriveoppgavene?"
-                tekst={`På prøven må du forklare med egne ord. Med Premium får du ${premiumSkriv.antall} skriveoppgaver i hver miniprøve, og KI retter svaret ditt med tilbakemelding og fasit.`}
-              >
-                <figure className="flex flex-col gap-2 rounded-2xl bg-sunken px-4 py-3.5">
-                  <figcaption className="text-xs font-medium text-muted">En av skriveoppgavene i temaet</figcaption>
-                  <p className="font-display text-lg font-semibold leading-snug">{premiumSkriv.eksempel}</p>
-                </figure>
-              </PremiumTilbud>
-            )}
 
             <section aria-labelledby="gjennomgang" className="flex flex-col gap-4">
               <h2 id="gjennomgang" className="font-body text-sm font-medium text-muted">

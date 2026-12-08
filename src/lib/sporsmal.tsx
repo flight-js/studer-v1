@@ -20,9 +20,9 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hva er Studer?",
         svar: (
           <p>
-            Studer er et sted å øve til prøver. Hvert tema i hvert fag har flashcards, quiz, formelmatch og en
-            miniprøve, og et sammendrag du kan lese først. Det er gratis. Med Premium får du også skriveoppgaver rettet
-            av KI, AI-hjelp når du står fast, tankekart og øvinger laget av dine egne notater.
+            Studer er et sted å øve til prøver. Hvert tema i hvert fag har flashcards, quiz, formelmatch og et
+            sammendrag du kan lese først. Det er gratis. Med Premium får du også miniprøver der KI retter
+            skriveoppgavene, AI-hjelp når du står fast, tankekart og øvinger laget av dine egne notater.
           </p>
         ),
       },
@@ -93,8 +93,8 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hva koster Studer?",
         svar: (
           <p>
-            Studer er gratis å bruke: flashcards, quiz, sammendrag, formelmatch, miniprøver med raske spørsmål, poeng og
-            konkurranser i alle fag og alle trinn. Premium koster {PRIS.maned} kr i måneden eller {PRIS.ar} kr i året
+            Studer er gratis å bruke: flashcards, quiz, sammendrag, formelmatch, poeng og konkurranser i alle fag og
+            alle trinn. Premium koster {PRIS.maned} kr i måneden eller {PRIS.ar} kr i året
             (du sparer {ARLIG_SPARING} kr med årlig betaling).
           </p>
         ),
@@ -104,9 +104,9 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hva får jeg med Premium?",
         svar: (
           <p>
-            Skriveoppgaver i miniprøvene som KI retter med tilbakemelding og fasit, AI-hjelp i alle temaer («Spør KI» og
-            «Forklar med AI»), øvinger laget av dine egne notater, repetisjon av hele faget før prøver og eksamen, og
-            tankekart. Det er funksjonene som koster oss penger hver gang de brukes, derfor er de i Premium.
+            Miniprøver på tid, der KI retter skriveoppgavene med tilbakemelding og fasit, AI-hjelp i alle temaer («Spør
+            KI» og «Forklar med AI»), øvinger laget av dine egne notater, repetisjon av hele faget før prøver og eksamen,
+            og tankekart. Du får også 50 % ekstra poeng til belønninger for øvingene – rangeringene er like for alle.
           </p>
         ),
       },
@@ -195,8 +195,8 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hvordan rettes miniprøven?",
         svar: (
           <p>
-            De raske spørsmålene rettes med en gang. Skriveoppgavene, som er med i Premium, rettes av KI, som gir poeng,
-            en tilbakemelding og et forslag til svar. Poengene er en pekepinn på hvordan du ligger an, ikke en karakter.
+            Miniprøven er med i Premium. De raske spørsmålene rettes med en gang, og skriveoppgavene rettes av KI, som
+            gir poeng, en tilbakemelding og et forslag til svar. Poengene er en pekepinn på hvordan du ligger an, ikke en karakter.
           </p>
         ),
       },

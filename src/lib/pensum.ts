@@ -37,6 +37,7 @@ export type TemaDetaljer = TemaKort & {
   nummer: number;
   antallTemaer: number;
   antallFormler: number;
+  antallBegreper: number;
 };
 
 // kjerne: noe nesten alle klasser lærer i temaet. Resten (eksempler som skoler
@@ -60,7 +61,8 @@ export type Sporsmal = {
 export type Tankekart = { label: string; note?: string; children?: Tankekart[] };
 
 // En formel i formelmatchen: venstre = hoyre, og hva den er (navn). I
-// repetisjonstemaet står det også hvilket tema den kommer fra.
+// repetisjonstemaet står det også hvilket tema den kommer fra. Begrepmatch
+// bruker samme form: venstre er begrepet, hoyre den korte forklaringen.
 export type Formel = { venstre: string; hoyre: string; navn: string; tema?: string };
 
 export type Aktivitet = "flashcards" | "quiz" | "miniprove";
@@ -120,7 +122,7 @@ export async function hentTema(id: string): Promise<TemaDetaljer> {
   const t = sjekk(
     await supabase
       .from("temaer")
-      .select("id, slug, navn, intro, status, sortering, antall_formler, fag(id, navn, trinn(id, navn))")
+      .select("id, slug, navn, intro, status, sortering, antall_formler, antall_begreper, fag(id, navn, trinn(id, navn))")
       .eq("id", id)
       .maybeSingle()
   );
@@ -140,6 +142,7 @@ export async function hentTema(id: string): Promise<TemaDetaljer> {
     nummer: alle.findIndex((a) => a.id === t.id) + 1,
     antallTemaer: alle.length,
     antallFormler: t.antall_formler,
+    antallBegreper: t.antall_begreper,
   };
 }
 
@@ -233,6 +236,13 @@ export async function hentTankekart(id: string): Promise<Tankekart> {
 export async function hentFormler(id: string): Promise<Formel[]> {
   if (erEgetTema(id)) return hentEgneFormler(id);
   return sjekk(await supabase.rpc("hent_formler", { p_tema_id: id })) as unknown as Formel[];
+}
+
+// Begrepmatch: begrepene i temaet med en kort forklaring (eller et synonym),
+// laget av flashcardene. Gratis, også for hele faget. Egne temaer har ingen.
+export async function hentBegreper(id: string): Promise<Formel[]> {
+  if (erEgetTema(id)) return [];
+  return sjekk(await supabase.rpc("hent_begreper", { p_tema_id: id })) as unknown as Formel[];
 }
 
 // Fremdrift ---------------------------------------------------------------------

@@ -3,10 +3,10 @@
 import Link from "next/link";
 import { ArrowRight, Pokal } from "@/components/icons";
 import { Navnemerker } from "@/components/konkurranse/Navnemerke";
-import { formaterTid, hentToppliste, type Avslutning } from "@/lib/konkurranse";
+import { formaterTid, hentToppliste, type Avslutning, type Matchmodus } from "@/lib/konkurranse";
 import { useHent } from "@/lib/useHent";
 
-// Topplista for formelmatch i et tema, på resultatskjermen. Bare standardrunder
+// Topplista for formelmatch (eller begrepmatch, modus) i et tema, på resultatskjermen. Bare standardrunder
 // teller (alle formlene i temaet, 12 tilfeldige når det er flere), så alle på
 // lista har spilt det samme. Har færre enn tre spilt temaet, vises også lista
 // for hele faget (repetisjonstemaet), der flest i faget møtes. Er konkurransen
@@ -17,6 +17,7 @@ const FAA = 3; // under så mange spillere vises lista for hele faget i tillegg
 
 export function Toppliste({
   temaId,
+  modus = "formel",
   avslutning,
   runde,
   egetUtvalg = false,
@@ -24,6 +25,7 @@ export function Toppliste({
   tittel = "Topplista for temaet",
 }: {
   temaId: string;
+  modus?: Matchmodus;
   avslutning: Avslutning | null;
   runde: number;
   // Runden var et eget utvalg (eller «øv på de du bommet på») og teller ikke.
@@ -32,7 +34,8 @@ export function Toppliste({
   faget?: { temaId: string; href: string } | null;
   tittel?: string;
 }) {
-  const liste = useHent(`toppliste:${temaId}:${runde}`, () => hentToppliste(temaId));
+  const liste = useHent(`toppliste:${modus}:${temaId}:${runde}`, () => hentToppliste(temaId, modus));
+  const de = modus === "begrep" ? "begrepene" : "formlene";
   const demo = !!liste.data?.demo;
   if (liste.feil || (demo && process.env.NODE_ENV === "production")) return null;
 
@@ -85,11 +88,11 @@ export function Toppliste({
         <p className="text-sm text-muted">
           {avslutning && !avslutning.teller
             ? egetUtvalg
-              ? "Denne runden teller ikke på topplista, fordi du spilte et eget utvalg. Spill med alle formlene for å komme med. "
-              : "Denne runden teller ikke på topplista: bare runder med alle formlene er med. "
+              ? `Denne runden teller ikke på topplista, fordi du spilte et eget utvalg. Spill med alle ${de} for å komme med. `
+              : `Denne runden teller ikke på topplista: bare runder med alle ${de} er med. `
             : meg && meg.navn === "Deg"
               ? "De andre ser ikke tiden din. "
-              : "Bare runder med alle formlene teller (12 tilfeldige når det er flere), så alle har spilt det samme. "}
+              : `Bare runder med alle ${de} teller (12 tilfeldige når det er flere), så alle har spilt det samme. `}
           {meg && meg.navn === "Deg" && (
             <Link
               href="/konto#konkurranse"
@@ -106,12 +109,12 @@ export function Toppliste({
           <p className="text-sm text-ink-soft">
             {spillere === 0 ? "Ingen" : "Få"} har spilt dette temaet ennå. Her er lista for hele faget, der flest er med.
           </p>
-          <Toppliste temaId={faget.temaId} avslutning={null} runde={runde} tittel="Topplista for hele faget" />
+          <Toppliste temaId={faget.temaId} modus={modus} avslutning={null} runde={runde} tittel="Topplista for hele faget" />
           <Link
             href={faget.href}
             className="group self-start inline-flex items-center gap-2 text-sm font-semibold text-foreground underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground"
           >
-            Spill formelmatch med hele faget
+            Spill {modus === "begrep" ? "begrepmatch" : "formelmatch"} med hele faget
             <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
           </Link>
         </div>

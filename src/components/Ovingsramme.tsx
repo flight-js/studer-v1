@@ -14,16 +14,20 @@ import { useTemaId } from "@/lib/useTemaId";
 // innholdet for temaet i adressen, og viser innlogging, Premium, lasting og
 // feil på samme måte. Øvingene er gratis for alle innloggede, men
 // repetisjonen av hele faget og egne temaer er Premium – unntatt formelmatch
-// med hele faget (gratisIRepetisjon).
+// og begrepmatch med hele faget (gratisIRepetisjon). Øvinger som alltid er
+// Premium (miniprøven), sender med teksten til låsesiden (premium).
 export function useOvingsinnhold<T>(
   navn: string,
   hent: (temaId: string) => Promise<T>,
-  { gratisIRepetisjon = false }: { gratisIRepetisjon?: boolean } = {}
+  {
+    gratisIRepetisjon = false,
+    premium: alltidPremium,
+  }: { gratisIRepetisjon?: boolean; premium?: { tittel: string; tekst: string } } = {}
 ) {
   const id = useTemaId();
   const { bruker } = useAuth();
   const { laster: tilgangLaster, premium } = useTilgang();
-  const krever = kreverPremium(id) && !(gratisIRepetisjon && !erEgetTema(id ?? ""));
+  const krever = !!alltidPremium || (kreverPremium(id) && !(gratisIRepetisjon && !erEgetTema(id ?? "")));
   const apen = !krever || premium;
   const innhold = useHent(id && bruker && apen ? `${navn}:${id}:${bruker.id}` : null, () => hent(id!));
   const tilbake = id ? temaHref("/tema", id) : "/fag";
@@ -33,7 +37,9 @@ export function useOvingsinnhold<T>(
   else if (tilgangLaster) tilstand = <Laster />;
   else if (!bruker) tilstand = <KreverInnlogging />;
   else if (!apen)
-    tilstand = erEgetTema(id) ? (
+    tilstand = alltidPremium ? (
+      <KreverPremium tittel={alltidPremium.tittel} tekst={alltidPremium.tekst} tilbake={tilbake} />
+    ) : erEgetTema(id) ? (
       <KreverPremium
         tittel="Egne notater er med i Premium"
         tekst="Med Premium lager Studer flashcards, quiz og miniprøver av notatene, bildene og dokumentene dine."

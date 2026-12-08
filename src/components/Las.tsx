@@ -7,8 +7,8 @@ import { abonnementHref } from "@/lib/betaling";
 import { FORDELER, PRIS, PROVEDAGER, premiumKnapp } from "@/lib/priser";
 
 // Det eleven ser når noe er med i Premium. Gratisplanen har flashcards, quiz,
-// sammendrag, formelmatch, miniprøver med raske spørsmål og konkurransen.
-// Premium låser opp det KI gjør (retting, AI-hjelp, egne notater),
+// sammendrag, formelmatch, begrepmatch og konkurransen. Premium låser opp
+// miniprøvene og det KI gjør (retting, AI-hjelp, egne notater),
 // repetisjonen av hele faget og tankekartene. Selve låsen sitter i databasen
 // og serverfunksjonene (public.har_tilgang) – dette er bare det eleven ser.
 
@@ -96,8 +96,8 @@ export function KreverPremium({
   );
 }
 
-// Et tilbud midt i en øving, der Premium gir mer (tankekartet, skriveoppgavene
-// i miniprøven). Vises bare for innloggede uten Premium.
+// Et tilbud midt i en øving, der Premium gir mer (tankekartet i sammendraget).
+// Vises bare for innloggede uten Premium.
 export function PremiumTilbud({
   tittel,
   tekst,

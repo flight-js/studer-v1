@@ -48,9 +48,10 @@ måte å løse inn på, men andre måter å tjene poeng på.
 | Flashcards | 0 (eleven svarer selv) |
 | Quizrunde | 10 + opptil 5 etter andel riktige |
 | Miniprøve | 15 + opptil 10 etter resultat |
-| Formelmatch-runde | 10 |
+| Formelmatch- eller begrepmatch-runde | 10 |
 | Dagens første øving | 5 + 1 per dag på rad (maks 15) |
 | Tak per døgn | 150 |
+| Premium | +50 % av poengene over (grunn `premium`, bare saldoen) |
 
 Poengene tildeles i `gi_poeng()`, som bare kalles av `lagre_resultat()` og
 `avslutt_formelmatch()`. Eleven kan aldri skrive poeng selv.

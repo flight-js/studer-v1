@@ -91,4 +91,19 @@ export const TIPS = {
         "Under «Velg formler» velger du hvilke temaer formlene skal komme fra. Topplista for hele faget teller bare runder med alle temaene.",
     },
   ],
+  // Begrepmatch i et vanlig tema og i «Repetisjon av hele faget».
+  begrepmatch: [
+    {
+      id: "begrep-kort",
+      tekst:
+        "Forklaringene i begrepmatch er korte med vilje, så du kjenner igjen begrepet raskt. Hele forklaringen står i flashcardene.",
+    },
+  ],
+  begrepmatchFaget: [
+    {
+      id: "begrep-faget",
+      tekst:
+        "Under «Velg begreper» velger du hvilke temaer begrepene skal komme fra. Topplista for hele faget teller bare runder med alle temaene.",
+    },
+  ],
 } satisfies Record<string, Tips[]>;

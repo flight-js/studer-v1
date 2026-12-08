@@ -193,8 +193,15 @@ export async function hentSkoleliste(): Promise<Med<Skoleplass[]>> {
 
 // ---------------------------------------------------------------- Formelmatch
 
-export async function hentToppliste(temaId: string): Promise<Med<Toppplass[]>> {
-  const res = await supabase.rpc("formelmatch_toppliste", { p_tema_id: temaId, p_antall: 10 });
+// Formelmatch og begrepmatch er samme spill med hver sin toppliste og rekord.
+export type Matchmodus = "formel" | "begrep";
+
+export async function hentToppliste(temaId: string, modus: Matchmodus = "formel"): Promise<Med<Toppplass[]>> {
+  const res = await supabase.rpc("formelmatch_toppliste", {
+    p_tema_id: temaId,
+    p_antall: 10,
+    ...(modus === "begrep" ? { p_modus: modus } : {}),
+  });
   const demo = svar(res, EKSEMPEL.toppliste);
   if (demo) return demo;
   return {
@@ -215,10 +222,18 @@ export async function hentToppliste(temaId: string): Promise<Med<Toppplass[]>> {
 // standard: runden har alle formlene i temaet (12 tilfeldige når det er flere).
 // Bare standardrunder teller på topplista og for rekordbonus; eget utvalg og
 // «øv på de du bommet på» er øving.
-export async function startFormelmatch(temaId: string, standard: boolean): Promise<string | null> {
+export async function startFormelmatch(
+  temaId: string,
+  standard: boolean,
+  modus: Matchmodus = "formel"
+): Promise<string | null> {
   // Egne temaer er ikke med på rangeringene: runden måles bare i appen.
   if (erEgetTema(temaId)) return null;
-  const { data, error } = await supabase.rpc("start_formelmatch", { p_tema_id: temaId, p_standard: standard });
+  const { data, error } = await supabase.rpc("start_formelmatch", {
+    p_tema_id: temaId,
+    p_standard: standard,
+    ...(modus === "begrep" ? { p_modus: modus } : {}),
+  });
   if (error) {
     if (!ikkeSattOpp(error)) console.error("Kunne ikke starte runden på serveren:", error.message);
     return null;
@@ -241,7 +256,8 @@ export async function avsluttFormelmatch(runde: string, tidMs: number, par: numb
   if (!r) return null;
   const rekordpoeng = r.rekordpoeng ?? 0;
   if (r.poeng + rekordpoeng > 0) {
-    varsleOmPoeng(r.poeng + rekordpoeng);
+    // Premium-bonusen regnes bare av rundepoengene, ikke av rekordbonusen.
+    varsleOmPoeng(r.poeng + rekordpoeng, r.poeng);
     void sjekkNyeMerker(); // dager på rad, «Første rekord»
   }
   return { tidMs: r.tid_ms, teller: r.teller, forrigeBeste: r.forrige_beste, poeng: r.poeng, rekordpoeng };
@@ -528,10 +544,20 @@ export async function lagreKonkurranseprofil(
 
 // ---------------------------------------------------------------- Poengvarsel
 
+// Med Premium får eleven 50 % ekstra poeng til belønningene for øvingene
+// (ikke for rekordbonusen). Ekstrapoengene lagres med grunn 'premium' og teller
+// bare i saldoen – ikke på rangeringene, i dagstaket eller i rekka. Databasen
+// (gi_poeng) regner det samme: round(grunnlag * 0.5).
+export const PREMIUM_BONUS = 0.5;
+export const premiumBonus = (grunnlag: number) => Math.round(grunnlag * PREMIUM_BONUS);
+
 // Øvingene sier fra her når eleven har fått poeng; Poengvarsel.tsx viser det.
+// grunnlag: poengene Premium-bonusen regnes av (standard: alle).
 export const POENG_HENDELSE = "studer:poeng";
-export function varsleOmPoeng(poeng: number) {
-  if (typeof window !== "undefined" && poeng > 0) window.dispatchEvent(new CustomEvent(POENG_HENDELSE, { detail: poeng }));
+export type Poenghendelse = { poeng: number; grunnlag: number };
+export function varsleOmPoeng(poeng: number, grunnlag = poeng) {
+  if (typeof window !== "undefined" && poeng > 0)
+    window.dispatchEvent(new CustomEvent<Poenghendelse>(POENG_HENDELSE, { detail: { poeng, grunnlag } }));
 }
 
 export const formaterTid = (ms: number) =>

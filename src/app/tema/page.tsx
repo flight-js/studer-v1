@@ -11,6 +11,7 @@ import {
   Cards,
   Formel,
   ChevronRight,
+  Koble,
   Pen,
   Quiz,
   Soppel,
@@ -83,7 +84,7 @@ function Tema() {
         <AppBar back="/" backLabel="Forsiden" />
         <KreverInnlogging
           tittel="Logg inn for å se temaet"
-          tekst="Med en gratis konto kan du øve med flashcards, quiz, sammendrag og miniprøver i alle fag."
+          tekst="Med en gratis konto kan du øve med flashcards, quiz, sammendrag og formelmatch i alle fag."
         />
       </div>
     );
@@ -120,9 +121,10 @@ function Tema() {
   const o = omfang.data;
   const innlogget = !!bruker;
   const laast = !tilgangLaster && premiumTema && !premium;
-  // Gratisplanen: alt er åpent, men skriveoppgavene i miniprøven og
-  // tankekartet er Premium.
+  // Gratisplanen: alt er åpent, men miniprøven og tankekartet er Premium.
   const gratis = !tilgangLaster && !premium;
+  // Begrepmatch vises bare når temaet har begreper nok (de lages fag for fag).
+  const medBegreper = !eget && t ? t.antallBegreper >= MINST : false;
 
   return (
     <div className="flex flex-col flex-1">
@@ -167,7 +169,9 @@ function Tema() {
               {laast
                 ? eget
                   ? "Egne notater er med i Premium"
-                  : "Repetisjonen av hele faget er med i Premium. Formelmatch er gratis."
+                  : medBegreper
+                    ? "Repetisjonen av hele faget er med i Premium. Formelmatch og begrepmatch er gratis."
+                    : "Repetisjonen av hele faget er med i Premium. Formelmatch er gratis."
                 : "Velg hvordan du vil øve"}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -207,13 +211,13 @@ function Tema() {
               <ModeCard
                 nr={3}
                 href={temaHref("/miniprove", id)}
-                laast={laast}
+                laast={laast || gratis}
                 title="Miniprøve"
                 text={
-                  gratis && o ? (
+                  gratis ? (
                     <>
-                      {Math.min(o.miniprove, antallOppgaver(id).raske + antallOppgaver(id).skriv)} raske spørsmål<Dot />
-                      KI-retting med Premium
+                      Prøve på tid<Dot />
+                      skriveoppgaver rettet av KI
                     </>
                   ) : o?.skriv ? (
                     <>
@@ -234,28 +238,49 @@ function Tema() {
               />
               {/* Står på alle vanlige temaer. Har temaet for få formler, forklarer
                   formelmatch-siden det og tilbyr formlene fra hele faget. Egne
-                  temaer får den bare når notatene har nok formler. */}
-              {(!eget || t.antallFormler >= MINST) && (
-              <ModeCard
-                nr={4}
-                href={temaHref("/formler", id)}
-                laast={laast && eget}
-                title="Formelmatch"
-                text={
-                  t.antallFormler >= MINST ? (
-                    <>
-                      {t.antallFormler} formler<Dot />koble sidene på tid
-                    </>
-                  ) : (
-                    <>
-                      Koble sidene på tid<Dot />få formler i dette temaet
-                    </>
-                  )
-                }
-                icon={<Formel size={22} />}
-                bred
-              />
-              )}
+                  temaer får den bare når notatene har nok formler. Begrepmatch
+                  står ved siden av når temaet har begreper; i temaer med få
+                  formler kommer begrepmatch først. */}
+              {(() => {
+                const formel = (!eget || t.antallFormler >= MINST) && (
+                  <ModeCard
+                    key="formel"
+                    nr={medBegreper && t.antallFormler < MINST ? 5 : 4}
+                    href={temaHref("/formler", id)}
+                    laast={laast && eget}
+                    title="Formelmatch"
+                    text={
+                      t.antallFormler >= MINST ? (
+                        <>
+                          {t.antallFormler} formler<Dot />koble sidene på tid
+                        </>
+                      ) : (
+                        <>
+                          Koble sidene på tid<Dot />få formler i dette temaet
+                        </>
+                      )
+                    }
+                    icon={<Formel size={22} />}
+                    bred={!medBegreper}
+                  />
+                );
+                const begrep = medBegreper && (
+                  <ModeCard
+                    key="begrep"
+                    nr={t.antallFormler < MINST ? 4 : 5}
+                    href={temaHref("/begreper", id)}
+                    laast={false}
+                    title="Begrepmatch"
+                    text={
+                      <>
+                        {t.antallBegreper} begreper<Dot />koble begrep og forklaring på tid
+                      </>
+                    }
+                    icon={<Koble size={22} />}
+                  />
+                );
+                return t.antallFormler < MINST ? [begrep, formel] : [formel, begrep];
+              })()}
 
             </div>
             <Premiumkort neste={temaHref("/tema", id)} />

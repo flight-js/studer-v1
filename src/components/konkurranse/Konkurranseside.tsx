@@ -229,7 +229,7 @@ export function Konkurranseside({ brukerId }: { brukerId: string }) {
             </h2>
             <ul className="grid sm:grid-cols-2 gap-x-10 border-t border-border-strong">
               <Regel navn="Quizrunde" poeng="10–15" forklaring="Flere poeng jo flere du har riktig." />
-              <Regel navn="Miniprøve" poeng="15–25" forklaring="Flere poeng jo bedre resultat." />
+              <Regel navn="Miniprøve" poeng="15–25" forklaring="Flere poeng jo bedre resultat. Miniprøvene er med i Premium." />
               <Regel
                 navn="Formelmatch"
                 poeng="10"
@@ -246,6 +246,11 @@ export function Konkurranseside({ brukerId }: { brukerId: string }) {
                 navn="Ny rekord i formelmatch"
                 poeng="+15"
                 forklaring="Slå din egen beste tid i et tema. Teller ikke mot taket – høyst tre om dagen, én per tema."
+              />
+              <Regel
+                navn="Med Premium"
+                poeng="+50 %"
+                forklaring="Ekstra poeng for øvingene, til belønninger. Teller ikke på rangeringene, i taket eller i rekka."
               />
             </ul>
             <p className="text-sm text-muted max-w-[70ch]">

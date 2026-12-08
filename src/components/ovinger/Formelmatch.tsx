@@ -26,7 +26,7 @@ import {
   type Brikke,
 } from "@/lib/formelmatch";
 import { erEgetTema } from "@/lib/egne";
-import { avsluttFormelmatch, startFormelmatch, type Avslutning } from "@/lib/konkurranse";
+import { avsluttFormelmatch, startFormelmatch, type Avslutning, type Matchmodus } from "@/lib/konkurranse";
 import { REPETISJON, temaHref, temaId as lagTemaId, type Formel } from "@/lib/pensum";
 import { stokk } from "@/lib/stokk";
 import { TIPS } from "@/lib/tips";
@@ -42,6 +42,42 @@ import { TIPS } from "@/lib/tips";
 // spilt det samme. Eget utvalg og «øv på de du bommet på» er øving. Formler fra
 // flere temaer velger eleven i «Repetisjon av hele faget», som har sin egen
 // liste for hele faget.
+//
+// Begrepmatch (modus "begrep") er det samme spillet med begreper: et begrep
+// kobles med en kort forklaring eller et synonym, laget av flashcardene. Den har
+// egen toppliste, egen rekord og eget utvalg.
+
+// Ordene som skiller de to spillene.
+const ORD = {
+  formel: {
+    navn: "Formelmatch",
+    sti: "/formler",
+    flere: "formler",
+    de: "formlene",
+    De: "Formlene",
+    velg: "Velg formler",
+    forFa: "Velg minst tre formler med ulik venstreside.",
+    instruks:
+      "Trykk på en brikke, så havner den foran likhetstegnet. Trykk så på det som står på den andre siden. Feil koster ett sekund.",
+    eksempel: "n",
+  },
+  begrep: {
+    navn: "Begrepmatch",
+    sti: "/begreper",
+    flere: "begreper",
+    de: "begrepene",
+    De: "Begrepene",
+    velg: "Velg begreper",
+    forFa: "Velg minst tre begreper.",
+    instruks:
+      "Trykk på et begrep eller en forklaring, så havner det i feltet øverst. Trykk så på det som hører sammen med det. Feil koster ett sekund.",
+    eksempel: "Begrep",
+  },
+} as const;
+type Ord = (typeof ORD)[Matchmodus];
+
+// Rekorden og utvalget lagres per tema, og for begrepmatch for seg.
+const lagringsnokkel = (temaId: string, modus: Matchmodus) => (modus === "begrep" ? `begrep:${temaId}` : temaId);
 
 const STRAFF = 1000;
 const VIS_RIKTIG = 420; // ms likningen står grønn før paret forsvinner
@@ -109,13 +145,26 @@ function spill(s: Spill, h: Handling): Spill {
   }
 }
 
-export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; formler: Formel[]; tilbake: string }) {
+export function Formelmatch({
+  temaId,
+  formler,
+  tilbake,
+  modus = "formel",
+}: {
+  temaId: string;
+  formler: Formel[];
+  tilbake: string;
+  modus?: Matchmodus;
+}) {
+  const ord = ORD[modus];
+  const begrep = modus === "begrep";
+  const lager = lagringsnokkel(temaId, modus);
   const [fase, setFase] = useState<Fase>("start");
   const [runde, setRunde] = useState<Brett[]>([]);
   const [s, send] = useReducer(spill, NY);
   // Utvalget: det eleven har valgt i denne økten, ellers det som ble lagret sist,
   // ellers alle formlene. undefined: ikke endret ennå, null: alle.
-  const lagret = useSyncExternalStore(ingen, () => lesUtvalg(temaId), () => null);
+  const lagret = useSyncExternalStore(ingen, () => lesUtvalg(lager), () => null);
   const [endret, setEndret] = useState<Set<string> | null | undefined>(undefined);
   const alle = formler.map(formelNokkel);
   const valgt = endret !== undefined ? (endret ?? new Set(alle)) : tolkUtvalg(lagret, alle);
@@ -128,7 +177,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
   const erRepetisjon = slug === REPETISJON;
   const eget = erEgetTema(temaId);
   const faget =
-    erRepetisjon || eget ? null : { temaId: lagTemaId(fagId, REPETISJON), href: temaHref("/formler", lagTemaId(fagId, REPETISJON)) };
+    erRepetisjon || eget ? null : { temaId: lagTemaId(fagId, REPETISJON), href: temaHref(ord.sti, lagTemaId(fagId, REPETISJON)) };
   // Om runden som spilles nå, er en standardrunde.
   const [standard, setStandard] = useState(true);
   const [start, setStart] = useState(0);
@@ -179,9 +228,9 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
       if (s.brettNr + 1 < runde.length) return send({ type: "neste" });
       const ms = s.sist - start + s.straffer * STRAFF;
       // Rekorden gjelder bare standardrunder (samme regel som topplista).
-      const forrige = lesRekord(temaId);
+      const forrige = lesRekord(lager);
       const ny = standard && (forrige === null || ms < forrige);
-      if (ny) lagreRekord(temaId, ms);
+      if (ny) lagreRekord(lager, ms);
       setTid(ms);
       setRekord({ forrige, ny });
       setFase("ferdig");
@@ -195,7 +244,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
         .then((res) => setAvslutning((a) => ({ nr: a.nr + 1, res })));
     }, BORTE);
     return () => clearTimeout(t);
-  }, [fase, tomt, s.brettNr, s.sist, s.straffer, runde.length, start, temaId, antallPar, standard]);
+  }, [fase, tomt, s.brettNr, s.sist, s.straffer, runde.length, start, lager, antallPar, standard]);
 
   // Brikken glir opp i likningen: innholdet i plassen begynner der brikken står,
   // og glir på plass (FLIP).
@@ -212,7 +261,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
   }, [s.likning]);
 
   function begynn(ny: Brett[], erStandard: boolean) {
-    serverRunde.current = startFormelmatch(temaId, erStandard);
+    serverRunde.current = startFormelmatch(temaId, erStandard, modus);
     setStandard(erStandard);
     setRunde(ny);
     send({ type: "ny" });
@@ -241,7 +290,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
     <>
       <Ovingstopp
         tilbake={tilbake}
-        avsluttTekst="Avslutt formelmatch"
+        avsluttTekst={`Avslutt ${ord.navn.toLowerCase()}`}
         bred
         hoyre={
           fase === "start" ? undefined : (
@@ -259,7 +308,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
             aria-valuenow={Math.round(fremdrift)}
             aria-valuemin={0}
             aria-valuemax={100}
-            aria-label="Formler koblet sammen"
+            aria-label={`${ord.De} koblet sammen`}
           >
             <div
               className="h-full bg-primary rounded-full origin-left transition-transform duration-500 ease-out-soft"
@@ -277,10 +326,12 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
             onEndre={(ny) => {
               const allevalgt = ny.size === alle.length;
               setEndret(allevalgt ? null : ny);
-              lagreUtvalg(temaId, allevalgt ? null : ny);
+              lagreUtvalg(lager, allevalgt ? null : ny);
             }}
             kan={kanSpilles(valgte)}
-            temaId={temaId}
+            lager={lager}
+            ord={ord}
+            begrep={begrep}
             faget={faget}
             onStart={() => begynn(lagRunde(valgte), alleValgt)}
           />
@@ -289,7 +340,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
         {fase === "spiller" && brett && (
           <div className="w-full max-w-4xl mx-auto flex flex-col gap-4 sm:gap-5">
             <p className="text-sm font-medium text-muted">
-              {runde.length > 1 ? `Brett ${s.brettNr + 1} av ${runde.length}` : "Koble sammen formlene"}
+              {runde.length > 1 ? `Brett ${s.brettNr + 1} av ${runde.length}` : `Koble sammen ${ord.de}`}
               <span className="sr-only">. Trykk på en brikke, og så på den som står på den andre siden av likhetstegnet.</span>
             </p>
 
@@ -304,7 +355,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
                     : "border-border bg-surface"
               }`}
             >
-              <Plass brikke={a} svar={s.svar} settRef={(el) => (plasser.current[0] = el)} />
+              <Plass brikke={a} svar={s.svar} begrep={begrep} settRef={(el) => (plasser.current[0] = el)} />
               <span
                 key={s.svar === "riktig" ? s.nr : "lik"}
                 ref={likhet}
@@ -315,7 +366,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
               >
                 =
               </span>
-              <Plass brikke={b} svar={s.svar} settRef={(el) => (plasser.current[1] = el)} />
+              <Plass brikke={b} svar={s.svar} begrep={begrep} settRef={(el) => (plasser.current[1] = el)} />
               {s.straffer > 0 && (
                 <span
                   key={s.straffer}
@@ -339,6 +390,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
                   brikke={brikke}
                   iLikning={s.likning.includes(brikke.id)}
                   borte={s.borte.includes(brikke.id)}
+                  begrep={begrep}
                   onTrykk={(el, t) => trykk(brikke, el, t)}
                 />
               ))}
@@ -359,6 +411,8 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
             flere={valgte.length > MAKS_PER_RUNDE}
             tilbake={tilbake}
             standard={standard}
+            ord={ord}
+            begrep={begrep}
             onIgjen={() => begynn(lagRunde(valgte), alleValgt)}
             onBommet={() => begynn(lagRunde(medBommet(runde.flatMap((r) => r.formler), s.bommet, valgte)), false)}
             onVelg={() => setFase("start")}
@@ -367,6 +421,7 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
               eget ? null : (
                 <Toppliste
                   temaId={temaId}
+                  modus={modus}
                   avslutning={avslutning.res}
                   runde={avslutning.nr}
                   egetUtvalg={!standard}
@@ -385,15 +440,19 @@ export function Formelmatch({ temaId, formler, tilbake }: { temaId: string; form
 function Plass({
   brikke,
   svar,
+  begrep,
   settRef,
 }: {
   brikke?: Brikke;
   svar: Spill["svar"];
+  begrep: boolean;
   settRef: (el: HTMLSpanElement | null) => void;
 }) {
   return (
     <span
-      className={`flex-1 min-w-0 min-h-14 sm:min-h-16 flex items-center justify-center rounded-xl border-[1.5px] px-3 py-2 text-center font-display text-lg sm:text-2xl leading-snug break-words transition-[border-color,background-color,color] duration-200 ${
+      className={`flex-1 min-w-0 min-h-14 sm:min-h-16 flex items-center justify-center rounded-xl border-[1.5px] px-3 py-2 text-center font-display ${
+        begrep ? "text-base sm:text-xl" : "text-lg sm:text-2xl"
+      } leading-snug break-words transition-[border-color,background-color,color] duration-200 ${
         !brikke
           ? "border-dashed border-border-strong"
           : svar === "riktig"
@@ -405,7 +464,7 @@ function Plass({
     >
       {brikke && (
         <span key={brikke.id} ref={settRef} className="block min-w-0">
-          <Formeltekst tekst={brikke.tekst} />
+          <Tekst tekst={brikke.tekst} begrep={begrep} />
         </span>
       )}
     </span>
@@ -416,11 +475,13 @@ function Brikkeknapp({
   brikke,
   iLikning,
   borte,
+  begrep,
   onTrykk,
 }: {
   brikke: Brikke;
   iLikning: boolean;
   borte: boolean;
+  begrep: boolean;
   onTrykk: (el: HTMLElement, tidspunkt: number) => void;
 }) {
   return (
@@ -430,7 +491,9 @@ function Brikkeknapp({
       disabled={borte}
       aria-pressed={iLikning}
       aria-label={borte ? `${brikke.tekst}, koblet` : brikke.tekst}
-      className={`min-h-[76px] sm:min-h-24 flex items-center justify-center px-3 py-3 rounded-2xl border-[1.5px] text-center font-display text-[17px] sm:text-xl leading-snug break-words transition-[border-color,background-color,color,opacity,scale,visibility] duration-200 ease-out-soft ${
+      className={`min-h-[76px] sm:min-h-24 flex items-center justify-center px-3 py-3 rounded-2xl border-[1.5px] text-center font-display ${
+        begrep ? "text-[15px] sm:text-lg" : "text-[17px] sm:text-xl"
+      } leading-snug break-words hyphens-auto transition-[border-color,background-color,color,opacity,scale,visibility] duration-200 ease-out-soft ${
         borte
           ? "invisible opacity-0 scale-75"
           : iLikning
@@ -439,7 +502,7 @@ function Brikkeknapp({
       }`}
     >
       <span className="min-w-0">
-        <Formeltekst tekst={brikke.tekst} />
+        <Tekst tekst={brikke.tekst} begrep={begrep} />
       </span>
     </button>
   );
@@ -466,6 +529,11 @@ export function Formeltekst({ tekst }: { tekst: string }) {
   return <>{deler}</>;
 }
 
+// Begreper står som vanlig tekst; formler får senket og hevet skrift.
+function Tekst({ tekst, begrep }: { tekst: string; begrep: boolean }) {
+  return begrep ? <>{tekst}</> : <Formeltekst tekst={tekst} />;
+}
+
 // Rekorden ligger i nettleseren, så den leses først etter at siden er tegnet.
 const ingen = () => () => {};
 
@@ -485,7 +553,9 @@ function Startskjerm({
   valgt,
   onEndre,
   kan,
-  temaId,
+  lager,
+  ord,
+  begrep,
   faget,
   onStart,
 }: {
@@ -493,12 +563,14 @@ function Startskjerm({
   valgt: Set<string>;
   onEndre: (ny: Set<string>) => void;
   kan: boolean;
-  temaId: string;
+  lager: string;
+  ord: Ord;
+  begrep: boolean;
   // Hele faget, når dette er et vanlig tema (null i repetisjonstemaet).
   faget: { temaId: string; href: string } | null;
   onStart: () => void;
 }) {
-  const rekord = useSyncExternalStore(ingen, () => lesRekord(temaId), () => null);
+  const rekord = useSyncExternalStore(ingen, () => lesRekord(lager), () => null);
   const [apen, setApen] = useState(false);
   const n = formler.length;
   const m = formler.filter((f) => valgt.has(formelNokkel(f))).length;
@@ -506,26 +578,23 @@ function Startskjerm({
   const omfang =
     m === n
       ? n > MAKS_PER_RUNDE
-        ? `${MAKS_PER_RUNDE} tilfeldige av ${n} formler`
-        : `${n} formler`
-      : `${m} av ${n} formler${m > MAKS_PER_RUNDE ? ` · ${MAKS_PER_RUNDE} tilfeldige per runde` : ""}`;
+        ? `${MAKS_PER_RUNDE} tilfeldige av ${n} ${ord.flere}`
+        : `${n} ${ord.flere}`
+      : `${m} av ${n} ${ord.flere}${m > MAKS_PER_RUNDE ? ` · ${MAKS_PER_RUNDE} tilfeldige per runde` : ""}`;
   return (
     <div className="w-full max-w-xl mx-auto my-auto flex flex-col items-center text-center gap-6 rise">
       <p className="text-sm font-medium text-muted">
         {omfang}
         {rekord !== null && ` · rekord ${sekunder(rekord)}`}
       </p>
-      <h1 className="font-display text-5xl sm:text-6xl font-semibold tracking-[-0.025em]">Formelmatch</h1>
-      <p className="text-lg text-ink-soft leading-relaxed max-w-[38ch]">
-        Trykk på en brikke, så havner den foran likhetstegnet. Trykk så på det som står på den andre siden. Feil koster
-        ett sekund.
-      </p>
+      <h1 className="font-display text-5xl sm:text-6xl font-semibold tracking-[-0.025em]">{ord.navn}</h1>
+      <p className="text-lg text-ink-soft leading-relaxed max-w-[38ch]">{ord.instruks}</p>
       {!apen && (
         <div
           aria-hidden="true"
           className="w-full max-w-xs flex items-center gap-2 rounded-2xl border-[1.5px] border-border bg-surface p-2.5 font-display text-xl"
         >
-          <span className="flex-1 py-2.5 rounded-xl border-[1.5px] border-primary bg-primary-tint">n</span>
+          <span className="flex-1 py-2.5 rounded-xl border-[1.5px] border-primary bg-primary-tint">{ord.eksempel}</span>
           <span className="font-semibold text-muted">=</span>
           <span className="flex-1 self-stretch rounded-xl border-[1.5px] border-dashed border-border-strong" />
         </div>
@@ -537,8 +606,10 @@ function Startskjerm({
         apen={apen}
         onApne={() => setApen(!apen)}
         faget={faget}
+        ord={ord}
+        begrep={begrep}
       />
-      {/* Om runden kommer på topplista: bare med alle formlene. */}
+      {/* Om runden kommer på topplista: bare med alle formlene (begrepene). */}
       {alle ? (
         <p className="inline-flex items-center gap-1.5 text-sm font-medium text-muted">
           <Pokal size={16} className="shrink-0" />
@@ -570,10 +641,20 @@ function Startskjerm({
           Start
           <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
         </button>
-        {!kan && <p className="text-sm text-muted">Velg minst tre formler med ulik venstreside.</p>}
+        {!kan && <p className="text-sm text-muted">{ord.forFa}</p>}
       </div>
       {/* Under knappen, så det ikke dekker den på mobil. */}
-      <Tips tips={faget ? TIPS.formelmatch : TIPS.formelmatchFaget} />
+      <Tips
+        tips={
+          begrep
+            ? faget
+              ? TIPS.begrepmatch
+              : TIPS.begrepmatchFaget
+            : faget
+              ? TIPS.formelmatch
+              : TIPS.formelmatchFaget
+        }
+      />
     </div>
   );
 }
@@ -599,6 +680,8 @@ function Utvalg({
   apen,
   onApne,
   faget,
+  ord,
+  begrep,
 }: {
   formler: Formel[];
   valgt: Set<string>;
@@ -606,6 +689,8 @@ function Utvalg({
   apen: boolean;
   onApne: () => void;
   faget: { temaId: string; href: string } | null;
+  ord: Ord;
+  begrep: boolean;
 }) {
   const grupper: { tema: string | null; formler: Formel[] }[] = [];
   for (const f of formler) {
@@ -635,7 +720,7 @@ function Utvalg({
         aria-controls="formelutvalg"
         className="w-full flex items-center justify-between gap-3 rounded-2xl border-[1.5px] border-border bg-surface px-4 py-3.5 hover:border-border-strong transition-[border-color,scale] duration-200 active:scale-[0.99]"
       >
-        <span className="font-semibold">Velg formler</span>
+        <span className="font-semibold">{ord.velg}</span>
         <span className="flex items-center gap-2 text-sm text-muted tabular-nums">
           {antallValgt === formler.length ? "Alle" : `${antallValgt} av ${formler.length}`}
           <ChevronRight
@@ -698,7 +783,7 @@ function Utvalg({
                           type="button"
                           onClick={() => setUtvidet(vist ? null : g.tema)}
                           aria-expanded={vist}
-                          aria-label={`${vist ? "Skjul" : "Vis"} formlene i ${g.tema}`}
+                          aria-label={`${vist ? "Skjul" : "Vis"} ${ord.de} i ${g.tema}`}
                           className="shrink-0 p-2 rounded-lg text-muted hover:text-foreground hover:bg-sunken transition-colors"
                         >
                           <ChevronRight
@@ -710,7 +795,7 @@ function Utvalg({
                       {vist && (
                         <ul className="rise-rask pl-6 pb-2">
                           {g.formler.map((f) => (
-                            <Formelrad key={formelNokkel(f)} formel={f} pa={valgt.has(formelNokkel(f))} onVeksle={() => veksle([f])} />
+                            <Formelrad key={formelNokkel(f)} formel={f} begrep={begrep} pa={valgt.has(formelNokkel(f))} onVeksle={() => veksle([f])} />
                           ))}
                         </ul>
                       )}
@@ -721,21 +806,21 @@ function Utvalg({
             ) : (
               <ul className="flex flex-col">
                 {formler.map((f) => (
-                  <Formelrad key={formelNokkel(f)} formel={f} pa={valgt.has(formelNokkel(f))} onVeksle={() => veksle([f])} />
+                  <Formelrad key={formelNokkel(f)} formel={f} begrep={begrep} pa={valgt.has(formelNokkel(f))} onVeksle={() => veksle([f])} />
                 ))}
               </ul>
             )}
           </div>
           {faget && (
             <p className="border-t border-border pt-3 text-sm text-ink-soft">
-              Vil du ha formler fra flere temaer?{" "}
+              Vil du ha {ord.flere} fra flere temaer?{" "}
               <Link
                 href={faget.href}
                 className="font-semibold text-foreground underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground"
               >
-                Formelmatch med hele faget
+                {ord.navn} med hele faget
               </Link>{" "}
-              – der velger du hvilke temaer formlene skal komme fra.
+              – der velger du hvilke temaer {ord.de} skal komme fra.
             </p>
           )}
         </div>
@@ -744,7 +829,17 @@ function Utvalg({
   );
 }
 
-function Formelrad({ formel, pa, onVeksle }: { formel: Formel; pa: boolean; onVeksle: () => void }) {
+function Formelrad({
+  formel,
+  begrep,
+  pa,
+  onVeksle,
+}: {
+  formel: Formel;
+  begrep: boolean;
+  pa: boolean;
+  onVeksle: () => void;
+}) {
   return (
     <li>
       <button
@@ -755,12 +850,20 @@ function Formelrad({ formel, pa, onVeksle }: { formel: Formel; pa: boolean; onVe
         className="w-full flex items-center gap-3 rounded-xl px-2 py-2.5 text-left hover:bg-sunken transition-colors"
       >
         <Avkrysning tilstand={pa} />
-        <span className="flex-1 min-w-0 flex flex-col">
-          <span className="font-display text-lg leading-snug">
-            <Formeltekst tekst={formel.venstre} /> = <Formeltekst tekst={formel.hoyre} />
+        {begrep ? (
+          <span className="flex-1 min-w-0 text-[15px] leading-snug">
+            <span className="font-semibold">{formel.venstre}</span>
+            <span className="text-muted"> = </span>
+            {formel.hoyre}
           </span>
-          <span className="text-xs text-muted">{formel.navn}</span>
-        </span>
+        ) : (
+          <span className="flex-1 min-w-0 flex flex-col">
+            <span className="font-display text-lg leading-snug">
+              <Formeltekst tekst={formel.venstre} /> = <Formeltekst tekst={formel.hoyre} />
+            </span>
+            <span className="text-xs text-muted">{formel.navn}</span>
+          </span>
+        )}
       </button>
     </li>
   );
@@ -775,6 +878,8 @@ function Resultat({
   flere,
   standard,
   tilbake,
+  ord,
+  begrep,
   onIgjen,
   onBommet,
   onVelg,
@@ -790,6 +895,8 @@ function Resultat({
   // Standardrunde (alle formlene): bare da teller tiden som rekord.
   standard: boolean;
   tilbake: string;
+  ord: Ord;
+  begrep: boolean;
   onIgjen: () => void;
   onBommet: () => void;
   onVelg: () => void;
@@ -798,7 +905,7 @@ function Resultat({
   toppliste: React.ReactNode;
 }) {
   const melding = !standard
-    ? "Eget utvalg, så tiden teller ikke som rekord eller på topplista. Spill med alle formlene for det."
+    ? `Eget utvalg, så tiden teller ikke som rekord eller på topplista. Spill med alle ${ord.de} for det.`
     : rekord.ny && rekord.forrige !== null
       ? `Ny rekord! ${sekunder(rekord.forrige - tid).replace(" s", "")} sekunder raskere enn sist.`
       : rekord.ny
@@ -813,7 +920,7 @@ function Resultat({
       <div className="flex flex-col items-center text-center gap-5">
         {feiring && <Feiringsmerke type={feiring} />}
         <p className="text-sm font-medium text-muted">
-          Formelmatch fullført{straffer > 0 && ` · ${straffer} feil`}
+          {ord.navn} fullført{straffer > 0 && ` · ${straffer} feil`}
         </p>
         <div className="relative font-display text-7xl sm:text-8xl font-semibold tracking-[-0.03em] tabular-nums">
           <Tall verdi={tid} varighet={telletid} format={(n) => sekunder(n).replace(" s", "")} />
@@ -860,7 +967,7 @@ function Resultat({
             }`}
           >
             {!bommet.length && <Repeat size={16} />}
-            {flere ? "Ny runde med andre formler" : "Spill igjen"}
+            {flere ? `Ny runde med andre ${ord.flere}` : "Spill igjen"}
           </button>
         </div>
         <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm font-semibold text-ink-soft">
@@ -869,7 +976,7 @@ function Resultat({
             onClick={onVelg}
             className="underline decoration-border-strong decoration-2 underline-offset-4 hover:text-foreground hover:decoration-foreground transition-colors"
           >
-            Velg andre formler
+            Velg andre {ord.flere}
           </button>
           <Link
             href={tilbake}
@@ -884,7 +991,7 @@ function Resultat({
 
       <section aria-labelledby="formler-tittel" className="flex flex-col gap-3">
         <h2 id="formler-tittel" className="text-sm font-medium text-muted">
-          Formlene du koblet
+          {ord.De} du koblet
         </h2>
         <ul className="border-t border-border">
           {formler.map((f) => (
@@ -892,16 +999,24 @@ function Resultat({
               key={formelNokkel(f)}
               className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-x-6 gap-y-1 py-3.5 border-b border-border"
             >
-              <span className="font-display text-xl">
-                <Formeltekst tekst={f.venstre} /> = <Formeltekst tekst={f.hoyre} />
-              </span>
+              {begrep ? (
+                <span className="text-[17px] leading-snug">
+                  <span className="font-semibold">{f.venstre}</span>
+                  <span className="text-muted"> = </span>
+                  {f.hoyre}
+                </span>
+              ) : (
+                <span className="font-display text-xl">
+                  <Formeltekst tekst={f.venstre} /> = <Formeltekst tekst={f.hoyre} />
+                </span>
+              )}
               <span className="flex items-center gap-2 text-sm text-muted sm:text-right">
                 {bommet.includes(formelNokkel(f)) && (
                   <span className="rounded-full bg-danger-tint px-2 py-0.5 text-xs font-semibold text-danger-ink">
                     Bommet
                   </span>
                 )}
-                {f.navn}
+                {begrep ? f.tema : f.navn}
               </span>
             </li>
           ))}

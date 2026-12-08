@@ -85,6 +85,15 @@ export const Formel = (p: IconProps) => (
   </Svg>
 );
 
+// Begrepmatch: et begrep (kort brikke) koblet til en forklaring (linjer).
+export const Koble = (p: IconProps) => (
+  <Svg {...p}>
+    <rect x="2.5" y="8" width="7" height="8" rx="2" />
+    <rect x="14.5" y="5" width="7" height="14" rx="2" />
+    <path d="M9.5 12h5M17 9.5h2M17 12h2M17 14.5h1.5" />
+  </Svg>
+);
+
 export const Repeat = (p: IconProps) => (
   <Svg {...p}>
     <path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5" />

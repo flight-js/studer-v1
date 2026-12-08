@@ -103,6 +103,10 @@ export type TemaContent = {
   sammendrag: string; // 300–600 ord. Avsnitt skilles med tom linje, «## » gir mellomtittel, **fet**
   flashcards: Flashcard[]; // 8–25, helst minst 8 kjernebegreper
   quiz: QuizQuestion[]; // 10–15
+  // Formelmatch og begrepmatch (valgfritt, se scripts/lag-formler.mjs og
+  // scripts/lag-begreper.mjs). Repetisjonstemaet får sine ved importen.
+  formler?: { venstre: string; hoyre: string; navn: string }[];
+  begreper?: { begrep: string; kort: string }[]; // begrep fra flashcardene, kort: synonym eller høyst 6 ord
   mindmap: MindmapNode;
   miniprove: Miniprove;
   kvalitet: Kvalitet;

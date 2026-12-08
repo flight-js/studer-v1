@@ -143,6 +143,7 @@ export function egneDetaljer(t: EgetTema): TemaDetaljer {
     nummer: 1,
     antallTemaer: 1,
     antallFormler: antallSpillbare(t.innhold?.formler ?? []),
+    antallBegreper: 0,
   };
 }
 

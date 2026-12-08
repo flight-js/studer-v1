@@ -15,7 +15,7 @@ export const SOSIALE_MEDIER: { navn: string; url: string | null }[] = [
 
 export const TITTEL = "Studer – øv på hele pensum med flashcards, quiz og prøver";
 export const BESKRIVELSE =
-  "Gratis flashcards, quiz og miniprøver for hvert tema i hvert fag etter LK20, fra 8. trinn til Vg3 og påbygg. Med Premium får du AI-hjelp og skriveoppgaver rettet av KI.";
+  "Gratis flashcards, quiz og formelmatch for hvert tema i hvert fag etter LK20, fra 8. trinn til Vg3 og påbygg. Med Premium får du miniprøver rettet av KI og AI-hjelp.";
 
 // Felles for delingskortet (Facebook, Snapchat, iMessage, X …). Bildet ligger i
 // public/ og settes på hver side: Next arver ikke et opengraph-image.png til

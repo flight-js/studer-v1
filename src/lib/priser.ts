@@ -20,18 +20,18 @@ export const PROVEDAGER = 14;
 // Gratisplanen: alt som ikke koster oss noe per bruk.
 export const GRATIS_FORDELER = [
   "Flashcards, quiz og sammendrag i alle fag",
-  "Miniprøver med raske spørsmål",
   "Formelmatch, poeng, rangeringer og skolekonkurransen",
   "Repetisjon som husker hva du kan",
 ];
 
 // Premium: KI-funksjonene og det som gjør deg klar til prøven.
 export const FORDELER = [
-  "Miniprøver med skriveoppgaver rettet av KI",
+  "Miniprøver på tid, med skriveoppgaver rettet av KI",
   "Spør KI og «Forklar med AI» i alle temaer",
   "Øv med egne notater, bilder og dokumenter",
   "Repetisjon av hele faget før prøver og eksamen",
   "Tankekart for hvert tema",
+  "50 % ekstra poeng til belønninger",
 ];
 
 // Teksten på knappene som fører til Premium.

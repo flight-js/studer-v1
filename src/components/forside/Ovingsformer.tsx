@@ -50,7 +50,7 @@ export function Ovingsformer() {
       <Rad
         nr={3}
         tittel="Miniprøver"
-        tekst="Skriv svarene selv, på tid. KI retter mot fasiten, og delvis riktig gir halvt poeng. De raske spørsmålene i miniprøven er gratis."
+        tekst="Skriv svarene selv, på tid. KI retter mot fasiten, og delvis riktig gir halvt poeng."
         premium
       >
         <Miniprove />

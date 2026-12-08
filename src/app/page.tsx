@@ -236,9 +236,9 @@ function Markedsside() {
                 Gratis å øve.
               </Ordtittel>
               <p className="text-lg leading-relaxed text-ink-soft max-w-[44ch]">
-                Flashcards, quiz, sammendrag og miniprøver er gratis i alle fag og alle trinn. Med Premium retter KI
-                skriveoppgavene dine og hjelper deg når du står fast. De første {PROVEDAGER} dagene med Premium er
-                gratis.
+                Flashcards, quiz, sammendrag og formelmatch er gratis i alle fag og alle trinn. Med Premium får du
+                miniprøver der KI retter skriveoppgavene dine, og hjelp når du står fast. De første {PROVEDAGER} dagene
+                med Premium er gratis.
               </p>
             </div>
             <div data-vis-gruppe className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">

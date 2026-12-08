@@ -409,8 +409,7 @@ function Abonnement() {
               ))}
             </ul>
             <p className="text-sm text-muted max-w-[60ch]">
-              Gratis uansett: flashcards, quiz, sammendrag, formelmatch, miniprøver med raske spørsmål, poeng og
-              konkurransene.
+              Gratis uansett: flashcards, quiz, sammendrag, formelmatch, poeng og konkurransene.
             </p>
           </div>
 

@@ -52,9 +52,9 @@ export default function Vilkar() {
 
       <Avsnitt nr={3} tittel="Abonnement og betaling">
         <p>
-          Det er gratis å lage konto og øve med flashcards, quiz, sammendrag, formelmatch og de raske spørsmålene i
-          miniprøvene. AI-hjelpen, retting av skriveoppgaver, egne notater, repetisjon av hele faget og tankekart krever
-          Premium, som er et abonnement. Premium koster {PRIS.maned} kr per måned eller {PRIS.ar} kr per år. Gjeldende
+          Det er gratis å lage konto og øve med flashcards, quiz, sammendrag og formelmatch. Miniprøvene (med retting
+          av skriveoppgaver), AI-hjelpen, egne notater, repetisjon av hele faget og tankekart krever Premium, som er et
+          abonnement. Premium koster {PRIS.maned} kr per måned eller {PRIS.ar} kr per år. Gjeldende
           priser står alltid på studer.no og på betalingssiden.
         </p>
         <ul>
@@ -140,7 +140,9 @@ export default function Vilkar() {
             Du får poeng når du øver i Studer, etter reglene som står på siden Konkurranse. Hver øving gir poeng høyst
             én gang per døgn, og det er et tak på hvor mange poeng du kan få per dag. Ny personlig rekord i formelmatch
             gir bonuspoeng som ikke teller mot taket, høyst tre ganger per dag. På topplistene i formelmatch og for
-            rekorder teller bare runder med alle formlene i temaet eller faget.
+            rekorder teller bare runder med alle formlene i temaet eller faget. Med Premium får du 50 % ekstra poeng
+            for øvingene. Ekstrapoengene kan bare brukes på belønninger og teller ikke på rangeringene, i taket eller i
+            rekka.
           </p>
           <ul>
             <li>Poengene har ingen pengeverdi. De kan ikke kjøpes, selges, overføres til andre eller veksles i penger.</li>

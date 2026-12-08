@@ -5,30 +5,38 @@ import { useEffect, useRef, useState } from "react";
 import { Stjerne } from "@/components/icons";
 import { Merkeikon } from "@/components/konkurranse/Navnemerke";
 import { Tall } from "@/components/Tall";
+import { useTilgang } from "@/lib/auth";
 import { gnister } from "@/lib/feiring";
-import { MERKE_HENDELSE, POENG_HENDELSE } from "@/lib/konkurranse";
+import { MERKE_HENDELSE, POENG_HENDELSE, premiumBonus, type Poenghendelse } from "@/lib/konkurranse";
 import { merkenavn } from "@/lib/merker";
 
 // Lite varsel nederst på skjermen når eleven får poeng («+12 poeng»): stjernen
 // snurrer inn med gnister, og tallet teller opp. Flere poeng rett etter
 // hverandre legges sammen og teller videre derfra. Lenker til konkurransesiden.
+// Med Premium står ekstrapoengene til belønningene ved siden av («+6 Premium»).
 // Tjener eleven et merke (lib/merker.ts), kommer «Nytt merke» over, med lenke
 // til samlingen.
 export function Poengvarsel() {
-  const [varsel, setVarsel] = useState({ poeng: 0, fra: 0, nr: 0 });
+  const { premium } = useTilgang();
+  const [varsel, setVarsel] = useState({ poeng: 0, fra: 0, bonus: 0, nr: 0 });
   const [merker, setMerker] = useState<{ liste: string[]; nr: number }>({ liste: [], nr: 0 });
   const skjul = useRef<number | undefined>(undefined);
   const skjulMerker = useRef<number | undefined>(undefined);
   const stjerne = useRef<HTMLSpanElement>(null);
   const medalje = useRef<HTMLSpanElement>(null);
+  const erPremium = useRef(premium);
+  useEffect(() => {
+    erPremium.current = premium;
+  }, [premium]);
 
   useEffect(() => {
     const onPoeng = (e: Event) => {
-      const n = (e as CustomEvent<number>).detail;
+      const { poeng: n, grunnlag } = (e as CustomEvent<Poenghendelse>).detail ?? {};
       if (!(n > 0)) return;
-      setVarsel((v) => ({ poeng: v.poeng + n, fra: v.poeng, nr: v.nr + 1 }));
+      const bonus = erPremium.current ? premiumBonus(grunnlag ?? n) : 0;
+      setVarsel((v) => ({ poeng: v.poeng + n, fra: v.poeng, bonus: v.bonus + bonus, nr: v.nr + 1 }));
       window.clearTimeout(skjul.current);
-      skjul.current = window.setTimeout(() => setVarsel((v) => ({ ...v, poeng: 0, fra: 0 })), 3600);
+      skjul.current = window.setTimeout(() => setVarsel((v) => ({ ...v, poeng: 0, fra: 0, bonus: 0 })), 3600);
     };
     const onMerke = (e: Event) => {
       const id = (e as CustomEvent<string>).detail;
@@ -100,6 +108,14 @@ export function Poengvarsel() {
             +<Tall verdi={varsel.poeng} fra={varsel.fra} varighet={650} forsinkelse={250} />
           </span>
           poeng
+          {varsel.bonus > 0 && (
+            <span
+              title="Ekstrapoeng med Premium. De teller til belønninger, ikke på rangeringene."
+              className="ikon-pop -mr-2 rounded-full bg-merke px-2 py-0.5 text-xs font-bold text-pa-merke tabular-nums [animation-delay:500ms]"
+            >
+              +{varsel.bonus} Premium
+            </span>
+          )}
         </Link>
       )}
     </div>

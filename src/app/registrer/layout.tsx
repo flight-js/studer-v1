@@ -2,9 +2,9 @@ import { sideMetadata } from "@/lib/seo";
 
 export const metadata = sideMetadata({
   tittel: "Lag konto",
-  googleTittel: "Lag konto på Studer – prøv gratis i 14 dager",
+  googleTittel: "Lag gratis konto på Studer",
   beskrivelse:
-    "Lag en konto på Studer og prøv alt gratis i 14 dager. Flashcards, quiz og miniprøver for hele pensum, fra 8. trinn til Vg3 og påbygg.",
+    "Lag en gratis konto på Studer. Flashcards, quiz og formelmatch for hele pensum, fra 8. trinn til Vg3 og påbygg. Premium kan du prøve gratis i 14 dager.",
   sti: "/registrer",
   indekser: true,
 });

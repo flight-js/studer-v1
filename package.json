@@ -13,6 +13,7 @@
     "content:skriv": "node scripts/lag-skriveoppgaver.mjs",
     "content:repetisjon": "node scripts/lag-repetisjon.mjs",
     "content:formler": "node scripts/lag-formler.mjs",
+    "content:begreper": "node scripts/lag-begreper.mjs",
     "content:alternativer": "node scripts/forbedre-alternativer.mjs",
     "content:niva": "node scripts/nivasjekk.mjs",
     "content:rapporter": "node scripts/rapporter.mjs",
