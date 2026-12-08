@@ -76,7 +76,7 @@ export function vurderingsfeiltekst(e: unknown): string {
         ? "Rettingen har mye pågang akkurat nå. Prøv igjen litt senere."
         : "Du har tatt mange prøver i dag. Prøv igjen i morgen.";
     case "abonnement":
-      return "Rettingen er med i abonnementet.";
+      return "Retting av skriveoppgaver er med i Premium.";
     case "ikke-innlogget":
       return "Du må logge inn på nytt.";
     case "nett":

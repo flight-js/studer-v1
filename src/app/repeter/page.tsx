@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { KreverAbonnement } from "@/components/Las";
 import { ArrowRight } from "@/components/icons";
 import { Repeterrunde } from "@/components/ovinger/Repeterrunde";
 import { Ovingstopp } from "@/components/Ovingsramme";
@@ -11,17 +10,17 @@ import { useAuth, useTilgang } from "@/lib/auth";
 import { hentRepetisjon } from "@/lib/minne";
 import { useHent } from "@/lib/useHent";
 
+// Repetisjonen som husker hva eleven kan, er med i gratisplanen.
 export default function RepeterPage() {
   const { bruker } = useAuth();
-  const { laster, abonnement } = useTilgang();
+  const { laster } = useTilgang();
   // Øker når eleven vil ta en runde til, så det hentes nytt.
   const [runde, setRunde] = useState(0);
-  const innhold = useHent(bruker && abonnement ? `repeter:${bruker.id}:${runde}` : null, hentRepetisjon);
+  const innhold = useHent(bruker ? `repeter:${bruker.id}:${runde}` : null, hentRepetisjon);
 
   let tilstand: React.ReactNode = null;
   if (laster) tilstand = <Laster />;
   else if (!bruker) tilstand = <KreverInnlogging />;
-  else if (!abonnement) tilstand = <KreverAbonnement tilbake="/" />;
   else if (innhold.feil) tilstand = <Feil tekst="Fikk ikke hentet repetisjonen. Sjekk nettet og prøv igjen." href="/" lenketekst="Til startsiden" />;
   else if (innhold.laster) tilstand = <Laster tekst="Henter det du skal repetere" />;
 

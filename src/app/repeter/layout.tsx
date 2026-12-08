@@ -1,6 +1,6 @@
 import { sideMetadata } from "@/lib/seo";
 
-// Krever innlogging og abonnement – holdes utenfor Google.
+// Krever innlogging – holdes utenfor Google.
 export const metadata = sideMetadata({
   tittel: "Repeter",
   sti: "/repeter",

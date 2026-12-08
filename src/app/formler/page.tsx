@@ -22,7 +22,8 @@ export default function FormlerPage() {
 }
 
 function FormlerInnhold() {
-  const { id, data, tilstand, tilbake } = useOvingsinnhold("formler", hentFormler);
+  // Formelmatch er gratis, også med formlene fra hele faget (repetisjonstemaet).
+  const { id, data, tilstand, tilbake } = useOvingsinnhold("formler", hentFormler, { gratisIRepetisjon: true });
   if (tilstand || !data || !kanSpilles(data)) {
     return (
       <>

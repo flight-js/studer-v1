@@ -6,7 +6,7 @@ import { Suspense, useEffect, useRef } from "react";
 import { AppBar } from "@/components/AppBar";
 import { Logo } from "@/components/Logo";
 import { ArrowUp, ChevronRight, Repeat } from "@/components/icons";
-import { Abonnementskort } from "@/components/Las";
+import { Premiumkort } from "@/components/Las";
 import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import { useAuth } from "@/lib/auth";
@@ -102,7 +102,7 @@ function Fagvalg() {
         Hva vil du øve på?
       </h1>
 
-      <Abonnementskort neste={trinn ? `/fag?trinn=${trinn.id}${fag ? `&fag=${fag.id}` : ""}` : "/fag"} />
+      <Premiumkort neste={trinn ? `/fag?trinn=${trinn.id}${fag ? `&fag=${fag.id}` : ""}` : "/fag"} />
 
       <section aria-labelledby="trinn-label" className="flex flex-col gap-3.5">
         <h2 id="trinn-label" className="font-body text-sm font-medium text-muted">

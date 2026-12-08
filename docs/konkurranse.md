@@ -340,7 +340,9 @@ tilfeldige). Derfor:
   hele faget, med lenke til å spille den (`Toppliste`, prop `faget`).
 - Innløsning: kontoen må være minst en uke gammel, én kode per belønning per
   person, og en lås hindrer dobbeltbruk av samme poeng.
-- Poeng krever tilgang (abonnement eller prøveperiode med kortsjekk).
+- Poeng krever innlogging, og gratisplanen gir poeng som Premium (se
+  docs/gratisplan.md). Bare «Repetisjon av hele faget» krever Premium.
+  Formelmatch er gratis også der, så rangeringene ikke kan kjøpes.
 
 Stoppes ikke:
 

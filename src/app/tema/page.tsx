@@ -11,14 +11,13 @@ import {
   Cards,
   Formel,
   ChevronRight,
-  Lock,
   Pen,
   Quiz,
   Soppel,
   Stjerne,
   Timer,
 } from "@/components/icons";
-import { Abonnementskort } from "@/components/Las";
+import { PremiumMerke, Premiumkort } from "@/components/Las";
 import { Feilet, Lager, useEgetTema } from "@/components/notater/Lagestatus";
 import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
@@ -32,6 +31,7 @@ import {
   hentOmfang,
   hentTema,
   prosentGjennomgatt,
+  kreverPremium,
   REPETISJON,
   sistOvd,
   temaHref,
@@ -59,7 +59,7 @@ export default function TemaPage() {
 function Tema() {
   const id = useTemaId();
   const { bruker, laster: authLaster } = useAuth();
-  const { laster: tilgangLaster, abonnement } = useTilgang();
+  const { laster: tilgangLaster, premium } = useTilgang();
   // Temaene kan bare leses av innloggede, så vent på innloggingen før de hentes.
   // Egne temaer (laget av notatene) lages i bakgrunnen: statusen hentes til
   // temaet er klart, og alt annet hentes på nytt når den endrer seg.
@@ -68,8 +68,10 @@ function Tema() {
   const versjon = eget ? `:${egen.tema?.status ?? "–"}:${egen.tema?.navn ?? ""}` : "";
   const tema = useHent(id && bruker ? `${id}:${bruker.id}${versjon}` : null, () => hentTema(id!));
   const brukerNokkel = id && bruker ? `${id}:${bruker.id}${versjon}` : null;
-  // Uten abonnement er innholdet låst, så antall kort og spørsmål hentes ikke.
-  const omfang = useHent(abonnement ? brukerNokkel : null, () => hentOmfang(id!));
+  // Repetisjonen av hele faget og egne temaer er Premium. Uten Premium er
+  // innholdet der låst, så antall kort og spørsmål hentes ikke.
+  const premiumTema = kreverPremium(id);
+  const omfang = useHent(!premiumTema || premium ? brukerNokkel : null, () => hentOmfang(id!));
   const fremdrift = useHent(brukerNokkel, () => hentFremdrift([id!]));
 
   const t = tema.data;
@@ -81,7 +83,7 @@ function Tema() {
         <AppBar back="/" backLabel="Forsiden" />
         <KreverInnlogging
           tittel="Logg inn for å se temaet"
-          tekst="Du trenger en konto for å se temaer, flashcards, quiz og miniprøver."
+          tekst="Med en gratis konto kan du øve med flashcards, quiz, sammendrag og miniprøver i alle fag."
         />
       </div>
     );
@@ -117,7 +119,10 @@ function Tema() {
   const pst = prosentGjennomgatt(f);
   const o = omfang.data;
   const innlogget = !!bruker;
-  const laast = !tilgangLaster && !abonnement;
+  const laast = !tilgangLaster && premiumTema && !premium;
+  // Gratisplanen: alt er åpent, men skriveoppgavene i miniprøven og
+  // tankekartet er Premium.
+  const gratis = !tilgangLaster && !premium;
 
   return (
     <div className="flex flex-col flex-1">
@@ -159,7 +164,11 @@ function Tema() {
 
           <section aria-labelledby="ov-label" className="flex flex-col gap-4">
             <h2 id="ov-label" className="font-body text-sm font-medium text-muted">
-              {laast ? "Øvingene er med i abonnementet" : "Velg hvordan du vil øve"}
+              {laast
+                ? eget
+                  ? "Egne notater er med i Premium"
+                  : "Repetisjonen av hele faget er med i Premium. Formelmatch er gratis."
+                : "Velg hvordan du vil øve"}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <ModeCard
@@ -186,7 +195,13 @@ function Tema() {
                 href={temaHref("/sammendrag", id)}
                 laast={laast}
                 title="Sammendrag"
-                text={<>Hele temaet kort forklart<Dot />med tankekart</>}
+                text={
+                  gratis ? (
+                    <>Hele temaet kort forklart<Dot />tankekart med Premium</>
+                  ) : (
+                    <>Hele temaet kort forklart<Dot />med tankekart</>
+                  )
+                }
                 icon={<Book size={22} />}
               />
               <ModeCard
@@ -195,7 +210,12 @@ function Tema() {
                 laast={laast}
                 title="Miniprøve"
                 text={
-                  o?.skriv ? (
+                  gratis && o ? (
+                    <>
+                      {Math.min(o.miniprove, antallOppgaver(id).raske + antallOppgaver(id).skriv)} raske spørsmål<Dot />
+                      KI-retting med Premium
+                    </>
+                  ) : o?.skriv ? (
                     <>
                       {antallOppgaver(id).raske + antallOppgaver(id).skriv} oppgaver rettet av KI<Dot />
                       {o.minutter} minutter
@@ -219,7 +239,7 @@ function Tema() {
               <ModeCard
                 nr={4}
                 href={temaHref("/formler", id)}
-                laast={laast}
+                laast={laast && eget}
                 title="Formelmatch"
                 text={
                   t.antallFormler >= MINST ? (
@@ -238,7 +258,7 @@ function Tema() {
               )}
 
             </div>
-            <Abonnementskort neste={temaHref("/tema", id)} />
+            <Premiumkort neste={temaHref("/tema", id)} />
             {eget ? (
               <p className="text-sm text-muted">Laget av KI fra notatene dine. Sjekk mot notatene hvis noe ser feil ut.</p>
             ) : (
@@ -402,7 +422,7 @@ function ModeCard({
   featured?: boolean;
   bred?: boolean;
 }) {
-  // Låst: til abonnementet, og derfra rett til øvingen etter kjøpet.
+  // Låst (Premium): til abonnementet, og derfra rett til øvingen etter kjøpet.
   const lenke = laast ? abonnementHref(href) : href;
   return (
     <Link
@@ -430,7 +450,7 @@ function ModeCard({
         )}
       </span>
       {laast ? (
-        <Lock size={18} className="shrink-0 text-faint" />
+        <PremiumMerke className="shrink-0" />
       ) : (
         <ChevronRight
           size={20}

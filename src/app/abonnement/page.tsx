@@ -180,7 +180,7 @@ function Abonnement() {
             {aktivt
               ? profil?.provetid_til
                 ? "Prøveperioden har startet"
-                : "Abonnementet ditt er aktivt"
+                : "Premium er aktivt"
               : avvist
                 ? "Prøveperioden ble ikke startet"
                 : provetidKjop
@@ -189,11 +189,11 @@ function Abonnement() {
           </h1>
           <p className="text-ink-soft max-w-[44ch]">
             {aktivt && profil?.provetid_til
-              ? `Du har tilgang til alt fram til ${datoTekst(profil.provetid_til)}. Da trekkes ${PRIS[p]} kr ${ENHET[p]} automatisk – avslutter du før, betaler du ingenting.`
+              ? `Du har Premium fram til ${datoTekst(profil.provetid_til)}. Da trekkes ${PRIS[p]} kr ${ENHET[p]} automatisk – avslutter du før, betaler du ingenting.`
               : aktivt && profil
                 ? `Takk! Du har ${PLANNAVN[profil.abonnement].toLowerCase()} abonnement${profil.abonnement_til ? ` til ${datoTekst(profil.abonnement_til)}` : ""}. Kvitteringen kommer på e-post.`
                 : avvist
-                  ? "Kortet, e-posten eller kontoen har allerede vært brukt til en prøveperiode, så du fikk ikke en ny. Du er ikke belastet. Du kan fortsatt kjøpe abonnement – da starter det i dag."
+                  ? "Kortet, e-posten eller kontoen har allerede vært brukt til en prøveperiode, så du fikk ikke en ny. Du er ikke belastet. Du kan fortsatt kjøpe Premium – da starter det i dag."
                   : tokLang
                     ? "Det tar litt lengre tid enn vanlig. Abonnementet dukker opp på kontoen din så snart Stripe har bekreftet det – du kan trygt lukke siden."
                     : "Vi aktiverer abonnementet ditt. Det tar bare noen sekunder."}
@@ -206,7 +206,7 @@ function Abonnement() {
               }}
               className="group mt-2 inline-flex items-center gap-2 bg-primary text-white px-5 py-3.5 rounded-xl text-sm font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98]"
             >
-              Velg abonnement
+              Velg plan
               <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
             </button>
           ) : (
@@ -225,7 +225,7 @@ function Abonnement() {
     const p = profil.abonnement === "maned" || profil.abonnement === "ar" ? profil.abonnement : null;
     return (
       <Ramme>
-        <Overskrift over="Abonnement" tittel="Ditt abonnement" />
+        <Overskrift over="Premium" tittel="Ditt Premium" />
         <div className="flex flex-col gap-6 bg-surface border border-border rounded-3xl p-6 sm:p-8 rise">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
             <span className="flex items-center gap-3">
@@ -290,7 +290,7 @@ function Abonnement() {
   return (
     <Ramme bred={steg === "betal"}>
       <Overskrift
-        over="Abonnement"
+        over="Premium"
         tittel={
           steg === "betal"
             ? okt?.provetid
@@ -299,8 +299,8 @@ function Abonnement() {
             : gaveAktiv && visProve
               ? "Fortsett etter gaveuka"
               : visProve
-                ? `Prøv gratis i ${PROVEDAGER} dager`
-                : "Velg abonnement"
+                ? `Prøv Premium gratis i ${PROVEDAGER} dager`
+                : "Få Premium"
         }
         tekst={
           steg === "betal"
@@ -308,8 +308,8 @@ function Abonnement() {
             : gaveAktiv && visProve
               ? `Starter du prøveperioden nå, begynner de ${PROVEDAGER} gratis dagene først når gaveuka er over. Avslutt når som helst.`
               : visProve
-                ? "Du får tilgang til alt med en gang og betaler ingenting før prøveperioden er over. Avslutt når som helst."
-                : "Ett abonnement gir tilgang til alt – alle fag, alle trinn."
+                ? "Du får alt i Premium med en gang og betaler ingenting før prøveperioden er over. Avslutter du, har du fortsatt gratisplanen."
+                : "Premium gir deg KI-funksjonene i alle fag og alle trinn. Avslutter du, har du fortsatt gratisplanen."
         }
       />
 
@@ -317,7 +317,7 @@ function Abonnement() {
         <div className="flex flex-col gap-4 rise">
           <div className="flex items-center justify-between gap-4 bg-surface border border-border rounded-2xl px-5 py-4">
             <span className="flex flex-col gap-0.5">
-              <span className="font-semibold">{PLANNAVN[plan]} abonnement</span>
+              <span className="font-semibold">Premium {PLANNAVN[plan].toLowerCase()}</span>
               <span className="text-sm text-muted tabular-nums">
                 {okt.provetid && provetidSlutt
                   ? `0 kr i dag – deretter ${PRIS[plan]} kr ${ENHET[plan]} fra ${datoTekst(provetidSlutt)}`
@@ -358,7 +358,7 @@ function Abonnement() {
             <div className="flex flex-wrap items-center justify-between gap-4 rounded-2xl bg-success-tint text-success-ink px-5 py-4 rise">
               <p className="flex items-start gap-2.5 text-sm font-medium max-w-[46ch]">
                 <Gave size={18} className="shrink-0 mt-0.5" />
-                <span>Du har tilgang til alt fram til {datoTekst(profil.gave_til)} med gaven fra en venn.</span>
+                <span>Du har Premium fram til {datoTekst(profil.gave_til)} med gaven fra en venn.</span>
               </p>
               <Link
                 href={neste ?? "/"}
@@ -376,8 +376,8 @@ function Abonnement() {
                 <Gave size={20} className="shrink-0 mt-0.5" />
                 <span>
                   {gave.data.fra ?? "En venn"} har gitt deg{" "}
-                  {gave.data.dager === 7 ? "en gratis uke" : `${gave.data.dager} gratis dager`}. Du får tilgang til alt
-                  med en gang – uten å legge inn kort.
+                  {gave.data.dager === 7 ? "en gratis uke" : `${gave.data.dager} gratis dager`}. Du får Premium med
+                  en gang – uten å legge inn kort.
                 </span>
               </p>
               <button
@@ -398,34 +398,51 @@ function Abonnement() {
             ))}
           </div>
 
-          <ul className="flex flex-col gap-2.5 text-sm text-ink-soft">
-            {FORDELER.map((f) => (
-              <li key={f} className="flex items-center gap-2.5">
-                <Check size={16} className="text-primary" />
-                {f}
-              </li>
-            ))}
-          </ul>
+          <div className="flex flex-col gap-3">
+            <p className="text-sm font-semibold">Med Premium får du</p>
+            <ul className="flex flex-col gap-2.5 text-sm text-ink-soft">
+              {FORDELER.map((f) => (
+                <li key={f} className="flex items-start gap-2.5">
+                  <Check size={16} className="shrink-0 mt-0.5 text-primary" />
+                  {f}
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-muted max-w-[60ch]">
+              Gratis uansett: flashcards, quiz, sammendrag, formelmatch, miniprøver med raske spørsmål, poeng og
+              konkurransene.
+            </p>
+          </div>
 
           {feil && <Feilmelding tekst={feil} />}
 
           <div ref={handling} className="scroll-mb-6">
             {bruker ? (
-              <button
-                onClick={tilBetaling}
-                disabled={jobber}
-                className="group inline-flex items-center gap-2 bg-primary text-white px-6 py-4 rounded-xl text-base font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98] disabled:opacity-60"
-              >
-                {jobber ? "Åpner betaling …" : visProve ? "Start gratis prøveperiode" : "Til betaling"}
-                {!jobber && <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />}
-              </button>
+              <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+                <button
+                  onClick={tilBetaling}
+                  disabled={jobber}
+                  className="group inline-flex items-center gap-2 bg-primary text-white px-6 py-4 rounded-xl text-base font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98] disabled:opacity-60"
+                >
+                  {jobber ? "Åpner betaling …" : visProve ? "Start gratis prøveperiode" : "Til betaling"}
+                  {!jobber && <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />}
+                </button>
+                {!gaveAktiv && (
+                  <Link
+                    href={neste ?? "/"}
+                    className="text-sm font-semibold text-ink-soft underline decoration-border-strong decoration-2 underline-offset-4 hover:text-foreground hover:decoration-foreground"
+                  >
+                    Fortsett med gratisplanen
+                  </Link>
+                )}
+              </div>
             ) : (
               <div className="flex flex-wrap items-center gap-3">
                 <Link
                   href={`/registrer?neste=${encodeURIComponent(tilbakeHit)}`}
                   className="group inline-flex items-center gap-2 bg-primary text-white px-6 py-4 rounded-xl text-base font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98]"
                 >
-                  Lag konto og prøv gratis
+                  Lag konto og prøv Premium
                   <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
                 </Link>
                 <Link
@@ -433,6 +450,12 @@ function Abonnement() {
                   className="inline-flex items-center border-[1.5px] border-border-strong px-5 py-3.5 rounded-xl text-sm font-semibold hover:border-foreground transition-[color,background-color,border-color,scale] active:scale-[0.98]"
                 >
                   Jeg har konto
+                </Link>
+                <Link
+                  href="/registrer"
+                  className="basis-full text-sm font-semibold text-ink-soft underline decoration-border-strong decoration-2 underline-offset-4 hover:text-foreground hover:decoration-foreground"
+                >
+                  Vil du bare øve? Lag en gratis konto uten kort
                 </Link>
               </div>
             )}
@@ -442,7 +465,7 @@ function Abonnement() {
             <Lock size={14} className="shrink-0 mt-0.5" />
             <span>
               {visProve &&
-                `Du legger inn kort nå, men betaler ingenting de første ${PROVEDAGER} dagene. Avslutter du før prøveperioden er over, blir du ikke belastet – ellers fortsetter abonnementet automatisk. Prøveperioden gjelder én gang per person og per kort. `}
+                `Du legger inn kort nå, men betaler ingenting de første ${PROVEDAGER} dagene. Avslutter du før prøveperioden er over, blir du ikke belastet – ellers fortsetter Premium automatisk. Prøveperioden gjelder én gang per person og per kort. `}
               {!visProve &&
                 "Abonnementet fornyes automatisk til du avslutter det. Du kan avslutte når som helst og beholder tilgangen ut perioden du har betalt for. "}
               Betalingen håndteres av Stripe – vi ser aldri kortnummeret ditt.

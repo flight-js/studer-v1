@@ -62,13 +62,15 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 export const useAuth = () => useContext(AuthContext);
 
 // Hva eleven har tilgang til. Så lenge laster er true, vet vi det ikke ennå –
-// vis ikke lås før det er avklart.
+// vis ikke lås før det er avklart. Alle innloggede har gratisplanen;
+// premium (abonnement, prøveperiode eller gave) låser opp KI-funksjonene,
+// repetisjonen av hele faget, egne notater og tankekartene.
 export function useTilgang() {
   const { bruker, laster, profil } = useAuth();
   return {
     laster: laster || (!!bruker && profil === undefined),
     innlogget: !!bruker,
-    abonnement: harTilgang(profil),
+    premium: harTilgang(profil),
     kanProve: kanProve(profil),
   };
 }

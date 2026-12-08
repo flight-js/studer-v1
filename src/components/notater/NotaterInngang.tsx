@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { ChevronRight, Plus } from "@/components/icons";
+import { PremiumMerke } from "@/components/Las";
+import { useTilgang } from "@/lib/auth";
 import { hentEgneTemaer } from "@/lib/egne";
 import { temaHref } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
@@ -10,6 +12,9 @@ import { useHent } from "@/lib/useHent";
 // temaene. Vises ikke før funksjonen er slått på (migrasjonen er kjørt).
 export function NotaterInngang({ brukerId }: { brukerId: string }) {
   const egne = useHent(`egne:${brukerId}`, hentEgneTemaer);
+  // Egne notater er Premium. Uten Premium vises inngangen likevel, med merket,
+  // og /notater forklarer hva Premium gir.
+  const { laster, premium } = useTilgang();
   if (egne.laster || egne.feil || egne.data === null) return null;
   const siste = (egne.data ?? []).filter((t) => t.status === "klar").slice(0, 2);
   const antall = egne.data?.length ?? 0;
@@ -17,7 +22,10 @@ export function NotaterInngang({ brukerId }: { brukerId: string }) {
   return (
     <div className="mt-14 lg:mt-20 flex flex-col gap-5">
       <div className="flex items-baseline justify-between gap-4">
-        <h2 className="text-sm font-medium text-background/65">Egne notater</h2>
+        <h2 className="flex items-center gap-2.5 text-sm font-medium text-background/65">
+          Egne notater
+          {!laster && !premium && <PremiumMerke />}
+        </h2>
         {antall > 0 && (
           <Link href="/notater" className="text-sm font-semibold text-background/75 hover:text-background">
             Se alle ({antall})
@@ -26,7 +34,7 @@ export function NotaterInngang({ brukerId }: { brukerId: string }) {
       </div>
       <ul className="border-t border-natt-linje">
         <li className="border-b border-natt-linje">
-          <Link href="/notater/ny" className="trykk-forelder group flex items-center justify-between gap-6 py-6 sm:py-7 rounded-lg">
+          <Link href={!laster && !premium ? "/notater" : "/notater/ny"} className="trykk-forelder group flex items-center justify-between gap-6 py-6 sm:py-7 rounded-lg">
             <span className="flex flex-col gap-2 min-w-0">
               <span className="font-display font-semibold text-[26px] leading-[1.08] sm:text-4xl tracking-[-0.025em]">
                 Øv med dine egne notater

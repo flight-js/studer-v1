@@ -26,8 +26,8 @@ const PREMIER: { scene: Scene; tittel: string; pris: number; fra?: boolean; teks
   { scene: "merke", tittel: "Merke ved navnet", pris: 250, tekst: "Vises ved navnet ditt på rangeringene. Du kan ha opptil tre." },
   { scene: "konfetti", tittel: "Konfetti", pris: 300, tekst: "Stjerner eller fjærpenner i stedet for papirlapper når du får til noe." },
   { scene: "tema", tittel: "Temaer", pris: 500, fra: true, tekst: "Hele Studer i nye farger – Nordlys, Solnedgang, Havdyp, Skog eller Galakse." },
-  { scene: "venn", tittel: "Gi en venn en uke", pris: 800, tekst: "Vennen får en uke gratis, uten å legge inn kort." },
-  { scene: "uke", tittel: "En gratis uke", pris: 1500, tekst: "Abonnementet ditt varer en uke lenger." },
+  { scene: "venn", tittel: "Gi en venn en uke", pris: 800, tekst: "Vennen får en uke med Premium, uten å legge inn kort." },
+  { scene: "uke", tittel: "En gratis uke", pris: 1500, tekst: "Premium-abonnementet ditt varer en uke lenger." },
 ];
 const MAKS = PREMIER[PREMIER.length - 1].pris;
 

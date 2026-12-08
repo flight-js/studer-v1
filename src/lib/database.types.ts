@@ -798,6 +798,8 @@ export type Database = {
         Returns: string
       }
       har_tilgang: { Args: never; Returns: boolean }
+      hent_formler: { Args: { p_tema_id: string }; Returns: Json }
+      hent_tankekart: { Args: { p_tema_id: string }; Returns: Json }
       husk_svar: { Args: { p_svar: Json }; Returns: undefined }
       lagre_eget_resultat: {
         Args: { p_id: string; p_aktivitet: string; p_resultat: number; p_av: number }

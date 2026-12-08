@@ -52,8 +52,10 @@ export default function Vilkar() {
 
       <Avsnitt nr={3} tittel="Abonnement og betaling">
         <p>
-          Øvingene og AI-hjelpen krever abonnement. Abonnementet koster {PRIS.maned} kr per måned eller {PRIS.ar} kr per
-          år. Gjeldende priser står alltid på studer.no og på betalingssiden.
+          Det er gratis å lage konto og øve med flashcards, quiz, sammendrag, formelmatch og de raske spørsmålene i
+          miniprøvene. AI-hjelpen, retting av skriveoppgaver, egne notater, repetisjon av hele faget og tankekart krever
+          Premium, som er et abonnement. Premium koster {PRIS.maned} kr per måned eller {PRIS.ar} kr per år. Gjeldende
+          priser står alltid på studer.no og på betalingssiden.
         </p>
         <ul>
           <li>
@@ -88,7 +90,7 @@ export default function Vilkar() {
       <Avsnitt nr={5} tittel="Avslutte abonnementet">
         <p>
           Du kan avslutte når som helst under <Link href="/konto">Min konto</Link> → Administrer abonnement. Du beholder
-          tilgangen ut perioden du har betalt for, og abonnementet fornyes ikke igjen. Du får ikke penger tilbake for en
+          Premium ut perioden du har betalt for, og abonnementet fornyes ikke igjen. Etter det har du gratisplanen. Du får ikke penger tilbake for en
           periode som har begynt, med mindre du bruker angreretten eller det er feil ved tjenesten.
         </p>
       </Avsnitt>
@@ -152,7 +154,7 @@ export default function Vilkar() {
             </li>
             <li>
               Gir du en venn en gratis uke, skriver du vennens e-postadresse, og vi sender vennen én e-post med
-              fornavnet ditt. Lager vennen konto med den adressen og løser inn gaven, får hen tilgang til alt i en
+              fornavnet ditt. Lager vennen konto med den adressen og løser inn gaven, får hen Premium i en
               uke uten å legge inn betalingsmåte, hvis hen ikke har hatt abonnement eller prøveperiode før. Hver person
               kan bare få én gave. Du kan ha høyst tre ubrukte gaver om gangen, og brukes en gave ikke innen 60 dager,
               får du poengene tilbake. Send bare gaver til folk du kjenner.

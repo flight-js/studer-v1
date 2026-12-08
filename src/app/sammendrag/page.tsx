@@ -4,18 +4,21 @@ import Link from "next/link";
 import { Suspense, useState } from "react";
 import { SporAi } from "@/components/AiHjelp";
 import { AppBar } from "@/components/AppBar";
-import { ArrowRight, Book, Mindmap } from "@/components/icons";
+import { ArrowRight, Book, Lock, Mindmap } from "@/components/icons";
+import { PremiumTilbud } from "@/components/Las";
 import { Sammendragtekst } from "@/components/ovinger/Sammendragtekst";
 import { useOvingsinnhold } from "@/components/Ovingsramme";
 import { Tankekart } from "@/components/Tankekart";
-import { Laster } from "@/components/Tilstand";
+import { Feil, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
-import { hentSammendrag, hentTema, temaHref } from "@/lib/pensum";
+import { useAuth, useTilgang } from "@/lib/auth";
+import { hentSammendrag, hentTankekart, hentTema, temaHref } from "@/lib/pensum";
+import { useHent } from "@/lib/useHent";
 import { TIPS } from "@/lib/tips";
 
 const hent = async (id: string) => {
-  const [innhold, tema] = await Promise.all([hentSammendrag(id), hentTema(id)]);
-  return { ...innhold, tema };
+  const [sammendrag, tema] = await Promise.all([hentSammendrag(id), hentTema(id)]);
+  return { sammendrag, tema };
 };
 
 export default function SammendragPage() {
@@ -31,6 +34,13 @@ export default function SammendragPage() {
 function Sammendrag() {
   const { id, data, tilstand, tilbake } = useOvingsinnhold("sammendrag", hent);
   const [visning, setVisning] = useState<"tekst" | "kart">("tekst");
+  const { bruker } = useAuth();
+  const { laster: tilgangLaster, premium } = useTilgang();
+  // Tankekartet er Premium og hentes først når eleven åpner det.
+  const kart = useHent(
+    visning === "kart" && data && bruker && premium ? `tankekart:${id}:${bruker.id}` : null,
+    () => hentTankekart(id)
+  );
 
   return (
     <>
@@ -70,6 +80,12 @@ function Sammendrag() {
                   >
                     {ikon}
                     {navn}
+                    {verdi === "kart" && !tilgangLaster && !premium && (
+                      <>
+                        <Lock size={13} className="text-faint" />
+                        <span className="sr-only">(Premium)</span>
+                      </>
+                    )}
                   </button>
                 ))}
               </div>
@@ -81,7 +97,20 @@ function Sammendrag() {
               </article>
             ) : (
               <section id="panel-kart" role="tabpanel" aria-label="Tankekart" className="rise-rask">
-                <Tankekart rot={data.tankekart} />
+                {tilgangLaster ? (
+                  <Laster />
+                ) : !premium ? (
+                  <PremiumTilbud
+                    tittel="Tankekartet er med i Premium"
+                    tekst={`Se hele «${data.tema.navn}» på ett blikk: de viktigste begrepene og hvordan de henger sammen. Sammendraget, flashcardsene og quizen er gratis.`}
+                  />
+                ) : kart.feil ? (
+                  <Feil tekst="Fikk ikke hentet tankekartet. Sjekk nettet og prøv igjen." />
+                ) : !kart.data ? (
+                  <Laster />
+                ) : (
+                  <Tankekart rot={kart.data} />
+                )}
               </section>
             )}
 

@@ -299,7 +299,7 @@ export function notatfeiltekst(e: unknown): string {
           return "Mange lager temaer akkurat nå. Prøv igjen litt senere.";
       }
     case "abonnement":
-      return "Egne notater er med i abonnementet.";
+      return "Egne notater er med i Premium.";
     case "ugyldig":
       return "Noe var galt med filene. Prøv færre bilder eller en mindre fil.";
     case "ikke-innlogget":

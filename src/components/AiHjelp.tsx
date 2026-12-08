@@ -5,8 +5,9 @@ import { useEffect, useImperativeHandle, useRef, useState } from "react";
 import { ArrowUp, Chat, Close, Lock } from "@/components/icons";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
+import { PremiumMerke } from "@/components/Las";
 import { temaHref } from "@/lib/pensum";
-import { PROVEDAGER } from "@/lib/priser";
+import { premiumKnapp } from "@/lib/priser";
 import { supabase, supabaseKey, supabaseUrl } from "@/lib/supabase";
 
 // Chat med AI-hjelpen i et tema. Svaret strømmes fra edge-funksjonen «chat»
@@ -46,8 +47,8 @@ export function SporAi({
   const [apen, setApen] = useState(false);
   const [brukt, setBrukt] = useState(false);
   const ai = useRef<AiHandle>(null);
-  const { laster, innlogget, abonnement } = useTilgang();
-  const laast = !laster && innlogget && !abonnement;
+  const { laster, innlogget, premium } = useTilgang();
+  const laast = !laster && innlogget && !premium;
 
   useEffect(() => {
     if (!apen) return;
@@ -100,7 +101,7 @@ function AiHjelp({
   onLukk: () => void;
 }) {
   const { bruker, laster } = useAuth();
-  const { laster: tilgangLaster, abonnement, kanProve } = useTilgang();
+  const { laster: tilgangLaster, premium, kanProve } = useTilgang();
   const [meldinger, setMeldinger] = useState<Melding[]>([]);
   const [utkast, setUtkast] = useState("");
   const [skriver, setSkriver] = useState(false);
@@ -111,12 +112,12 @@ function AiHjelp({
 
   useEffect(() => () => avbryt.current?.abort(), []);
 
-  // sporAi() sender via denne. Uten innlogging eller abonnement åpnes bare
+  // sporAi() sender via denne. Uten innlogging eller Premium åpnes bare
   // panelet, som da forklarer hva som trengs.
   const sendUtenfra = useRef<(tekst: string) => void>(() => {});
   useEffect(() => {
     sendUtenfra.current = (tekst) => {
-      if (bruker && abonnement) send(tekst);
+      if (bruker && premium) send(tekst);
     };
   });
   useImperativeHandle(ref, () => ({ send: (tekst) => sendUtenfra.current(tekst) }), []);
@@ -225,16 +226,20 @@ function AiHjelp({
             </Link>
           )}
         </div>
-      ) : !tilgangLaster && !abonnement ? (
+      ) : !tilgangLaster && !premium ? (
         <div className="px-5 pb-5 flex flex-col gap-4">
-          <p className="bg-sunken rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed text-ink-soft">
-            AI-hjelpen er med i abonnementet. Da kan du spørre om alt i {fagNavn}, få forklaringer og øvingsoppgaver.
-          </p>
+          <div className="bg-sunken rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed text-ink-soft flex flex-col items-start gap-2">
+            <PremiumMerke />
+            <p>
+              AI-hjelpen er med i Premium. Da kan du spørre om alt i {fagNavn}, få forklart det du svarte feil på, og
+              få nye øvingsoppgaver.
+            </p>
+          </div>
           <Link
             href={abonnementHref(temaHref("/tema", temaId))}
             className="text-center px-4 py-3 rounded-xl bg-foreground text-background text-sm font-semibold active:scale-[0.98] transition-transform"
           >
-            {kanProve ? `Prøv gratis i ${PROVEDAGER} dager` : "Se abonnement"}
+            {premiumKnapp(kanProve)}
           </Link>
         </div>
       ) : (
@@ -336,7 +341,7 @@ class Chatfeil extends Error {}
 async function feiltekst(res: Response): Promise<string> {
   const body = (await res.json().catch(() => ({}))) as { feil?: string; grunn?: string };
   if (res.status === 401) return "Du må logge inn på nytt for å bruke AI-hjelpen.";
-  if (body.feil === "abonnement") return "AI-hjelpen er med i abonnementet. Last inn siden på nytt hvis du nettopp har kjøpt det.";
+  if (body.feil === "abonnement") return "AI-hjelpen er med i Premium. Last inn siden på nytt hvis du nettopp har fått Premium.";
   if (res.status === 429) {
     if (body.grunn === "minutt") return "Du sender spørsmål veldig raskt. Vent litt før du spør igjen.";
     if (body.grunn === "global") return "AI-hjelpen har mye pågang akkurat nå. Prøv igjen senere.";

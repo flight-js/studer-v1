@@ -4,7 +4,9 @@ import { useEffect, useRef } from "react";
 import { sporAi } from "@/components/AiHjelp";
 import { Ekstramerke } from "@/components/Ekstramerke";
 import { ArrowRight, Chat, Check, Close } from "@/components/icons";
+import { PremiumMerke } from "@/components/Las";
 import { Rapporter } from "@/components/Rapporter";
+import { useTilgang } from "@/lib/auth";
 import { gnister } from "@/lib/feiring";
 import type { Sporsmal } from "@/lib/pensum";
 
@@ -34,6 +36,9 @@ export function Sporsmalsvisning({
 }) {
   const answered = valgt !== null;
   const isCorrect = answered && valgt === q.riktig;
+  // «Forklar med AI» er Premium; uten Premium åpner knappen AI-panelet, som
+  // forklarer det.
+  const tilgang = useTilgang();
 
   // Riktig svar: gnister fra bokstaven (haken) på alternativet.
   const merker = useRef<(HTMLSpanElement | null)[]>([]);
@@ -139,6 +144,7 @@ export function Sporsmalsvisning({
               >
                 <Chat size={16} />
                 Forklar med AI
+                {!tilgang.laster && !tilgang.premium && <PremiumMerke className="ml-0.5" />}
               </button>
             )}
           </span>

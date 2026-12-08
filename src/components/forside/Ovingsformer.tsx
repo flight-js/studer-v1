@@ -4,6 +4,7 @@ import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useEffect, useRef, useState } from "react";
 import { Check, Close, Repeat } from "@/components/icons";
+import { PremiumMerke } from "@/components/Las";
 import { Formeltekst } from "@/components/ovinger/Formelmatch";
 import { EKSEMPEL } from "@/lib/forsidedata";
 import { stokk } from "@/lib/stokk";
@@ -46,13 +47,18 @@ export function Ovingsformer() {
       <Rad nr={2} tittel="Quiz" tekst="Flervalg med en forklaring på hvert svar, så du skjønner hvorfor – ikke bare hva som var riktig.">
         <Quiz />
       </Rad>
-      <Rad nr={3} tittel="Miniprøver" tekst="Skriv svarene selv, på tid. KI retter mot fasiten, og delvis riktig gir halvt poeng.">
+      <Rad
+        nr={3}
+        tittel="Miniprøver"
+        tekst="Skriv svarene selv, på tid. KI retter mot fasiten, og delvis riktig gir halvt poeng. De raske spørsmålene i miniprøven er gratis."
+        premium
+      >
         <Miniprove />
       </Rad>
       <Rad nr={4} tittel="Formelmatch" tekst="Koble formlene sammen så fort du klarer. Feil par koster ett sekund, og etterpå kan du øve på de du bommet på. Finnes i temaer med formler.">
         <Formelmatch />
       </Rad>
-      <Rad nr={5} tittel="AI-hjelp" tekst="Spør når noe er uklart. Svarene holder seg til pensumet i faget du øver på.">
+      <Rad nr={5} tittel="AI-hjelp" tekst="Spør når noe er uklart. Svarene holder seg til pensumet i faget du øver på." premium>
         <AiHjelp />
       </Rad>
     </div>
@@ -63,17 +69,22 @@ function Rad({
   nr,
   tittel,
   tekst,
+  premium,
   children,
 }: {
   nr: number;
   tittel: string;
   tekst: string;
+  premium?: boolean;
   children: React.ReactNode;
 }) {
   return (
     <article className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 lg:gap-16 py-14 lg:py-20 border-t border-border">
       <div className="flex flex-col gap-4 lg:pt-4">
-        <span className="text-sm font-medium tabular-nums text-muted">0{nr}</span>
+        <span className="flex items-center gap-3 text-sm font-medium tabular-nums text-muted">
+          0{nr}
+          {premium && <PremiumMerke />}
+        </span>
         <h3 className="text-5xl lg:text-6xl font-semibold tracking-[-0.025em] leading-[0.98]">{tittel}</h3>
         <p className="text-lg leading-relaxed text-ink-soft max-w-[36ch]">{tekst}</p>
       </div>

@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 import { AppBar } from "@/components/AppBar";
 import { Bunnlenker } from "@/components/Bunnlenker";
 import { ArrowRight, Bilde, ChevronRight, Dokument, Kamera, Notater } from "@/components/icons";
-import { KreverAbonnement } from "@/components/Las";
+import { KreverPremium } from "@/components/Las";
 import { KreverInnlogging, Laster } from "@/components/Tilstand";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { hentEgneTemaer, type EgetTemaKort } from "@/lib/egne";
@@ -15,7 +15,7 @@ import { prosentGjennomgatt, temaHref } from "@/lib/pensum";
 // lage et nytt. Spør på nytt hvert fjerde sekund mens et tema lages.
 export default function NotaterPage() {
   const { bruker, laster } = useAuth();
-  const { laster: tilgangLaster, abonnement } = useTilgang();
+  const { laster: tilgangLaster, premium } = useTilgang();
   return (
     <div className="flex flex-col flex-1">
       <AppBar back="/" backLabel="Hjem" />
@@ -23,8 +23,13 @@ export default function NotaterPage() {
         <Laster />
       ) : !bruker ? (
         <KreverInnlogging tittel="Logg inn for å øve med notatene dine" tekst="Du trenger en konto for å lage øvinger av egne notater." />
-      ) : !abonnement ? (
-        <KreverAbonnement tilbake="/" />
+      ) : !premium ? (
+        <KreverPremium
+          tittel="Øv med egne notater med Premium"
+          tekst="Ta bilde av notatene, eller last opp PDF, Word eller PowerPoint. Studer lager flashcards, sammendrag, quiz og miniprøve av det."
+          tilbake="/"
+          tilbakeTekst="Til startsiden"
+        />
       ) : (
         <Oversikt />
       )}

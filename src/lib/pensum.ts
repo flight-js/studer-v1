@@ -79,6 +79,12 @@ export const temaId = (fagId: string, slug: string) => `${fagId}:${slug}`;
 // Siste tema i hvert fag samler det viktigste fra hele faget, til tentamen og
 // eksamen (npm run content:repetisjon).
 export const REPETISJON = "repetisjon";
+export const erRepetisjon = (id: string | null | undefined) => id?.split(":")[1] === REPETISJON;
+
+// Repetisjonen av hele faget og egne temaer er Premium. Formelmatch med hele
+// faget er gratis (se Ovingsramme).
+export const kreverPremium = (id: string | null | undefined) => erEgetTema(id ?? "") || erRepetisjon(id);
+
 export const temaHref = (side: string, id: string) => {
   const [fag, tema] = id.split(":");
   return `${side}?fag=${encodeURIComponent(fag)}&tema=${encodeURIComponent(tema)}`;
@@ -210,18 +216,23 @@ export async function hentMiniprove(id: string) {
   };
 }
 
-export async function hentSammendrag(id: string) {
-  if (erEgetTema(id)) return hentEgetSammendrag(id);
-  const r = sjekk(
-    await supabase.from("tema_innhold").select("sammendrag, tankekart").eq("tema_id", id).maybeSingle()
-  );
-  return { sammendrag: r.sammendrag, tankekart: r.tankekart as unknown as Tankekart };
+export async function hentSammendrag(id: string): Promise<string> {
+  if (erEgetTema(id)) return (await hentEgetSammendrag(id)).sammendrag;
+  const r = sjekk(await supabase.from("tema_innhold").select("sammendrag").eq("tema_id", id).maybeSingle());
+  return r.sammendrag;
 }
 
+// Tankekartet er Premium, så det hentes for seg (hent_tankekart sjekker tilgangen).
+export async function hentTankekart(id: string): Promise<Tankekart> {
+  if (erEgetTema(id)) return (await hentEgetSammendrag(id)).tankekart;
+  return sjekk(await supabase.rpc("hent_tankekart", { p_tema_id: id })) as unknown as Tankekart;
+}
+
+// Formelmatch er gratis, også med formlene fra hele faget (repetisjonstemaet),
+// så formlene hentes med hent_formler og ikke fra tabellen.
 export async function hentFormler(id: string): Promise<Formel[]> {
   if (erEgetTema(id)) return hentEgneFormler(id);
-  const r = sjekk(await supabase.from("tema_innhold").select("formler").eq("tema_id", id).maybeSingle());
-  return r.formler as unknown as Formel[];
+  return sjekk(await supabase.rpc("hent_formler", { p_tema_id: id })) as unknown as Formel[];
 }
 
 // Fremdrift ---------------------------------------------------------------------

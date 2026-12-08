@@ -17,8 +17,8 @@ import { VelgSkoleKort } from "@/components/konkurranse/VelgSkoleKort";
 import { Logo } from "@/components/Logo";
 import { ArrowRight } from "@/components/icons";
 import { Tips } from "@/components/Tips";
-import { Abonnementskort } from "@/components/Las";
-import { useAuth, useTilgang } from "@/lib/auth";
+import { Premiumkort } from "@/components/Las";
+import { useAuth } from "@/lib/auth";
 import { hentRepetisjonsstatus } from "@/lib/minne";
 import { hentKatalog, hentSisteTemaer, hentSvakestTema } from "@/lib/pensum";
 import { lagreTrinn } from "@/lib/profil";
@@ -34,9 +34,9 @@ export function Hjem() {
   const profilLaster = profil === undefined;
   const katalog = useHent("katalog", hentKatalog);
   const siste = useHent(`siste:${brukerId}`, () => hentSisteTemaer(4));
-  const { abonnement } = useTilgang();
-  const repetisjon = useHent(abonnement ? `repetisjon:${brukerId}` : null, hentRepetisjonsstatus);
-  const svakest = useHent(abonnement ? `svakest:${brukerId}` : null, hentSvakestTema);
+  // Repetisjonen og «svakeste tema» er med i gratisplanen.
+  const repetisjon = useHent(brukerId ? `repetisjon:${brukerId}` : null, hentRepetisjonsstatus);
+  const svakest = useHent(brukerId ? `svakest:${brukerId}` : null, hentSvakestTema);
   const [valgtTrinn, setValgtTrinn] = useState<string | null>(null);
   const [bytterTrinn, setBytterTrinn] = useState(false);
 
@@ -182,9 +182,9 @@ export function Hjem() {
             aria-labelledby="fag-label"
             className="max-w-6xl mx-auto px-5 sm:px-8 pt-16 lg:pt-24 pb-16"
           >
-            {/* Kortet vises bare uten abonnement; ellers er boksen tom og skjult. */}
+            {/* Kortet vises bare uten Premium; ellers er boksen tom og skjult. */}
             <div className="mb-12 lg:mb-16 empty:hidden">
-              <Abonnementskort />
+              <Premiumkort />
             </div>
 
             {bruker && <VelgSkoleKort brukerId={bruker.id} />}

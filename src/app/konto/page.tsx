@@ -62,7 +62,7 @@ export default function KontoPage() {
               })}
             />
             <Rad
-              navn="Abonnement"
+              navn="Plan"
               verdi={profil ? abonnementTekst(profil) : "…"}
             />
           </dl>
@@ -82,8 +82,8 @@ export default function KontoPage() {
               {harAbonnement(profil)
                 ? "Administrer abonnement"
                 : kanProve(profil)
-                  ? `Prøv gratis i ${PROVEDAGER} dager`
-                  : "Kjøp abonnement"}
+                  ? `Prøv Premium gratis i ${PROVEDAGER} dager`
+                  : "Få Premium"}
             </Link>
             <Link
               href="/nytt-passord"
@@ -125,9 +125,9 @@ export default function KontoPage() {
 }
 
 function abonnementTekst(p: Profil): string {
-  const navn = PLANNAVN[p.abonnement] ?? p.abonnement;
+  const navn = `Premium ${(PLANNAVN[p.abonnement] ?? p.abonnement).toLowerCase()}`;
   if (!harAbonnement(p)) {
-    return harGave(p) ? `Gratis uke fra en venn – til ${datoTekst(p.gave_til!)}` : "Gratis – øvingene er låst";
+    return harGave(p) ? `Premium fra en venn – til ${datoTekst(p.gave_til!)}` : "Gratis";
   }
   if (p.provetid_til) {
     return `Prøveperiode (${navn.toLowerCase()}) – ${p.abonnement_avsluttes ? "avsluttes" : "første trekk"} ${datoTekst(p.provetid_til)}`;

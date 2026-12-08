@@ -20,8 +20,9 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hva er Studer?",
         svar: (
           <p>
-            Studer er et sted å øve til prøver. Hvert tema i hvert fag har flashcards, quiz og en miniprøve, og et
-            sammendrag og et tankekart du kan lese først. Står du fast, kan du spørre AI-hjelpen om temaet.
+            Studer er et sted å øve til prøver. Hvert tema i hvert fag har flashcards, quiz, formelmatch og en
+            miniprøve, og et sammendrag du kan lese først. Det er gratis. Med Premium får du også skriveoppgaver rettet
+            av KI, AI-hjelp når du står fast, tankekart og øvinger laget av dine egne notater.
           </p>
         ),
       },
@@ -92,8 +93,20 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hva koster Studer?",
         svar: (
           <p>
-            {PRIS.maned} kr i måneden eller {PRIS.ar} kr i året. Med årlig betaling sparer du {ARLIG_SPARING} kr. Ett
-            abonnement gir tilgang til alle fag og alle trinn.
+            Studer er gratis å bruke: flashcards, quiz, sammendrag, formelmatch, miniprøver med raske spørsmål, poeng og
+            konkurranser i alle fag og alle trinn. Premium koster {PRIS.maned} kr i måneden eller {PRIS.ar} kr i året
+            (du sparer {ARLIG_SPARING} kr med årlig betaling).
+          </p>
+        ),
+      },
+      {
+        id: "premium",
+        sporsmal: "Hva får jeg med Premium?",
+        svar: (
+          <p>
+            Skriveoppgaver i miniprøvene som KI retter med tilbakemelding og fasit, AI-hjelp i alle temaer («Spør KI» og
+            «Forklar med AI»), øvinger laget av dine egne notater, repetisjon av hele faget før prøver og eksamen, og
+            tankekart. Det er funksjonene som koster oss penger hver gang de brukes, derfor er de i Premium.
           </p>
         ),
       },
@@ -102,9 +115,9 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hvordan funker prøveperioden?",
         svar: (
           <p>
-            Første gang du tegner abonnement, får du {PROVEDAGER} dager gratis. Du legger inn et kort, men blir ikke
-            belastet før prøveperioden er over. Avslutter du før det, betaler du ingenting – ellers fortsetter
-            abonnementet med planen du valgte. Du får prøveperioden én gang per person og per kort.
+            Første gang du tar Premium, får du {PROVEDAGER} dager gratis. Du legger inn et kort, men blir ikke belastet
+            før prøveperioden er over. Avslutter du før det, betaler du ingenting og beholder gratisplanen – ellers
+            fortsetter Premium med planen du valgte. Du får prøveperioden én gang per person og per kort.
           </p>
         ),
       },
@@ -114,7 +127,8 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         svar: (
           <p>
             Gå til <Link href="/konto">Min konto</Link> → Administrer abonnement og trykk «Avslutt abonnementet». Du
-            beholder tilgangen ut perioden du har betalt for, eller ut prøveperioden, og blir ikke belastet igjen.
+            beholder Premium ut perioden du har betalt for, eller ut prøveperioden, og blir ikke belastet igjen. Etter
+            det har du gratisplanen, og poengene og fremdriften din er der fortsatt.
           </p>
         ),
       },
@@ -130,7 +144,7 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
       },
       {
         id: "under-18",
-        sporsmal: "Jeg er under 18. Kan jeg kjøpe abonnement?",
+        sporsmal: "Jeg er under 18. Kan jeg kjøpe Premium?",
         svar: (
           <p>
             Du må være minst {ALDERSGRENSE} år for å lage konto. Er du under 18, må en forelder eller foresatt godkjenne
@@ -171,8 +185,8 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         svar: (
           <p>
             På hvert tema kan du stille spørsmål og få ting forklart på en annen måte. Den svarer bare på spørsmål om
-            faget. Svarene lages av en språkmodell og kan være feil, og det er en grense for hvor mye den kan brukes per
-            dag.
+            faget. AI-hjelpen er med i Premium. Svarene lages av en språkmodell og kan være feil, og det er en grense
+            for hvor mye den kan brukes per dag.
           </p>
         ),
       },
@@ -181,8 +195,8 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
         sporsmal: "Hvordan rettes miniprøven?",
         svar: (
           <p>
-            De raske spørsmålene rettes med en gang. Skriveoppgavene rettes av KI, som gir poeng, en tilbakemelding og
-            et forslag til svar. Poengene er en pekepinn på hvordan du ligger an, ikke en karakter.
+            De raske spørsmålene rettes med en gang. Skriveoppgavene, som er med i Premium, rettes av KI, som gir poeng,
+            en tilbakemelding og et forslag til svar. Poengene er en pekepinn på hvordan du ligger an, ikke en karakter.
           </p>
         ),
       },
@@ -249,6 +263,6 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
 const ALLE = SPORSMAL.flatMap((g) => g.liste);
 
 // Det folk lurer på før de prøver.
-export const FORSIDE_SPORSMAL = ["proveperiode", "avslutte", "laereplan", "ai-hjelp", "under-18", "mobil"].map(
+export const FORSIDE_SPORSMAL = ["pris", "premium", "proveperiode", "laereplan", "under-18", "mobil"].map(
   (id) => ALLE.find((s) => s.id === id)!,
 );

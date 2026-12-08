@@ -17,4 +17,23 @@ export const ENHET: Record<Plan, string> = { maned: "/ mnd", ar: "/ år" };
 // Må stemme med PROVEDAGER i supabase/functions/betaling.
 export const PROVEDAGER = 14;
 
-export const FORDELER = ["Alle fag og trinn", "Ubegrenset quiz og flashcards", "AI-hjelp og miniprøver rettet av KI"];
+// Gratisplanen: alt som ikke koster oss noe per bruk.
+export const GRATIS_FORDELER = [
+  "Flashcards, quiz og sammendrag i alle fag",
+  "Miniprøver med raske spørsmål",
+  "Formelmatch, poeng, rangeringer og skolekonkurransen",
+  "Repetisjon som husker hva du kan",
+];
+
+// Premium: KI-funksjonene og det som gjør deg klar til prøven.
+export const FORDELER = [
+  "Miniprøver med skriveoppgaver rettet av KI",
+  "Spør KI og «Forklar med AI» i alle temaer",
+  "Øv med egne notater, bilder og dokumenter",
+  "Repetisjon av hele faget før prøver og eksamen",
+  "Tankekart for hvert tema",
+];
+
+// Teksten på knappene som fører til Premium.
+export const premiumKnapp = (kanProve: boolean) =>
+  kanProve ? `Prøv Premium gratis i ${PROVEDAGER} dager` : "Få Premium";

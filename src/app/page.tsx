@@ -15,7 +15,7 @@ import { Sporsmalliste } from "@/components/Sporsmal";
 import { ArrowRight, Check } from "@/components/icons";
 import { EKSEMPEL, TELLING } from "@/lib/forsidedata";
 import { DRIVER, SKOLE } from "@/lib/juridisk";
-import { ARLIG_SPARING, FORDELER, PRIS, PROVEDAGER, type Plan as Abonnement } from "@/lib/priser";
+import { ARLIG_SPARING, FORDELER, GRATIS_FORDELER, PRIS, PROVEDAGER, type Plan as Abonnement } from "@/lib/priser";
 import { BESKRIVELSE, DELING, NAVN, NETTSTED, SOSIALE_MEDIER, TITTEL } from "@/lib/seo";
 import { FORSIDE_SPORSMAL } from "@/lib/sporsmal";
 
@@ -129,7 +129,7 @@ function Markedsside() {
               </p>
               <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-2">
                 <Link href="/registrer" className={`${ctaGul} px-6.5 py-4 text-base`}>
-                  Prøv gratis i {PROVEDAGER} dager
+                  Kom i gang gratis
                   <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
                 </Link>
                 <a
@@ -205,7 +205,7 @@ function Markedsside() {
             </div>
             <Ovingsformer />
             <p className="border-t border-border pt-8 text-lg text-ink-soft">
-              Hvert tema har også et sammendrag og et tankekart, så du kan lese deg opp før du øver. Og repetisjonen husker hvert kort og spørsmål, og tar dem fram igjen når det er på tide.
+              Hvert tema har også et sammendrag, så du kan lese deg opp før du øver, og med Premium et tankekart. Og repetisjonen husker hvert kort og spørsmål, og tar dem fram igjen når det er på tide.
             </p>
           </section>
 
@@ -231,29 +231,48 @@ function Markedsside() {
           </section>
 
           <section id="priser" aria-labelledby="pris-tittel" className="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-36 w-full">
-            <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-12 items-start">
-              <div className="flex flex-col gap-5">
-                <Ordtittel id="pris-tittel" className={tittel}>
-                  Én pris for alt.
-                </Ordtittel>
-                <p className="text-lg leading-relaxed text-ink-soft max-w-[36ch]">
-                  Alle fag og alle trinn i ett abonnement. De første {PROVEDAGER} dagene er gratis, og du
-                  kan avslutte når som helst.
-                </p>
-              </div>
-              <div data-vis-gruppe className="grid sm:grid-cols-2 gap-4">
-                <Plan plan="maned" name="Månedlig" price={PRIS.maned} unit="/ mnd" cta="Prøv månedlig" />
-                <Plan
-                  plan="ar"
-                  name="Årlig"
-                  price={PRIS.ar}
-                  unit="/ år"
-                  cta="Prøv årlig"
-                  note={`Spar ${ARLIG_SPARING} kr`}
-                  perManed={Math.round(PRIS.ar / 12)}
-                  featured
-                />
-              </div>
+            <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-6 items-end mb-12 lg:mb-16">
+              <Ordtittel id="pris-tittel" className={tittel}>
+                Gratis å øve.
+              </Ordtittel>
+              <p className="text-lg leading-relaxed text-ink-soft max-w-[44ch]">
+                Flashcards, quiz, sammendrag og miniprøver er gratis i alle fag og alle trinn. Med Premium retter KI
+                skriveoppgavene dine og hjelper deg når du står fast. De første {PROVEDAGER} dagene med Premium er
+                gratis.
+              </p>
+            </div>
+            <div data-vis-gruppe className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <Plan
+                name="Gratis"
+                price={0}
+                sub="For alltid, uten kort"
+                fordeler={GRATIS_FORDELER}
+                cta="Lag gratis konto"
+                href="/registrer"
+                className="sm:col-span-2 lg:col-span-1"
+              />
+              <Plan
+                name="Premium månedlig"
+                price={PRIS.maned}
+                unit="/ mnd"
+                sub="Betal måned for måned"
+                topp={`Første ${PROVEDAGER} dager gratis`}
+                fordeler={FORDELER}
+                cta="Prøv Premium månedlig"
+                href={`/abonnement?plan=${"maned" satisfies Abonnement}`}
+              />
+              <Plan
+                name="Premium årlig"
+                price={PRIS.ar}
+                unit="/ år"
+                sub={`Rundt ${Math.round(PRIS.ar / 12)} kr i måneden`}
+                note={`Spar ${ARLIG_SPARING} kr`}
+                topp={`Første ${PROVEDAGER} dager gratis`}
+                fordeler={FORDELER}
+                cta="Prøv Premium årlig"
+                href={`/abonnement?plan=${"ar" satisfies Abonnement}`}
+                featured
+              />
             </div>
           </section>
 
@@ -294,11 +313,12 @@ function Markedsside() {
               Neste prøve kommer. Vær klar.
             </Ordtittel>
             <p className="text-lg sm:text-xl leading-relaxed text-background/70 max-w-[40ch]">
-              Prøv alt gratis i {PROVEDAGER} dager. Du kan avslutte når som helst.
+              Lag en gratis konto og øv i alle fag. Vil du ha KI-retting og AI-hjelp, kan du prøve Premium gratis i{" "}
+              {PROVEDAGER} dager.
             </p>
             <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-2">
               <Link href="/registrer" className={`${ctaGul} px-6.5 py-4 text-base`}>
-                Prøv gratis i {PROVEDAGER} dager
+                Kom i gang gratis
                 <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
               </Link>
               <Link
@@ -330,29 +350,37 @@ function Markedsside() {
   );
 }
 
+// Ett plankort i prisseksjonen. Premium-kortene har «topp» (prøveperioden) og
+// sier at alt i Gratis er med.
 function Plan({
-  plan,
   name,
   price,
   unit,
-  cta,
+  sub,
   note,
-  perManed,
+  topp,
+  fordeler,
+  cta,
+  href,
   featured,
+  className = "",
 }: {
-  plan: Abonnement;
   name: string;
   price: number;
-  unit: string;
-  cta: string;
+  unit?: string;
+  sub: string;
   note?: string;
-  perManed?: number;
+  topp?: string;
+  fordeler: string[];
+  cta: string;
+  href: string;
   featured?: boolean;
+  className?: string;
 }) {
   return (
     <div
       data-vis
-      className={`rounded-3xl p-7 sm:p-8 flex flex-col gap-6 ${
+      className={`rounded-3xl p-7 sm:p-8 flex flex-col gap-6 ${className} ${
         featured ? "fs-natt bg-natt text-background shadow-lift" : "bg-surface border border-border"
       }`}
     >
@@ -365,26 +393,31 @@ function Plan({
       <div className="flex flex-col gap-1">
         <div className="flex items-baseline gap-1.5">
           <span className="font-display text-5xl font-semibold tabular-nums tracking-[-0.02em]">{price} kr</span>
-          <span className={`text-sm ${featured ? "text-background/60" : "text-muted"}`}>{unit}</span>
+          {unit && <span className={`text-sm ${featured ? "text-background/60" : "text-muted"}`}>{unit}</span>}
         </div>
-        <span className={`text-sm ${featured ? "text-background/60" : "text-muted"}`}>
-          {perManed ? `Rundt ${perManed} kr i måneden` : "Betal måned for måned"}
-        </span>
+        <span className={`text-sm ${featured ? "text-background/60" : "text-muted"}`}>{sub}</span>
       </div>
       <ul className={`flex flex-col gap-3 text-sm ${featured ? "text-background/80" : "text-ink-soft"}`}>
-        <li className={`flex items-center gap-2.5 font-semibold ${featured ? "text-merke" : "text-foreground"}`}>
-          <Check size={16} />
-          Første {PROVEDAGER} dager gratis
-        </li>
-        {FORDELER.map((f) => (
-          <li key={f} className="flex items-center gap-2.5">
-            <Check size={16} className={featured ? "text-background/50" : "text-faint"} />
+        {topp && (
+          <li className={`flex items-start gap-2.5 font-semibold ${featured ? "text-merke" : "text-foreground"}`}>
+            <Check size={16} className="shrink-0 mt-0.5" />
+            {topp}
+          </li>
+        )}
+        {topp && (
+          <li className={`pt-1 text-xs font-semibold ${featured ? "text-background/55" : "text-muted"}`}>
+            Alt i Gratis, og:
+          </li>
+        )}
+        {fordeler.map((f) => (
+          <li key={f} className="flex items-start gap-2.5">
+            <Check size={16} className={`shrink-0 mt-0.5 ${featured ? "text-background/50" : "text-faint"}`} />
             {f}
           </li>
         ))}
       </ul>
       <Link
-        href={`/abonnement?plan=${plan}`}
+        href={href}
         className={`mt-auto text-center px-4 py-3.5 rounded-xl text-sm font-semibold transition-[background-color,translate,scale,border-color] duration-200 active:scale-[0.98] ${
           featured
             ? "bg-merke text-pa-merke hover:bg-merke-dark"
