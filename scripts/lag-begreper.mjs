@@ -117,6 +117,9 @@ Skriv en kort forklaring til hvert begrep i flashcardene under:
 - Så få ord som mulig: helst 1–4 ord, aldri over 6. Ikke hele setninger, ingen punktum.
 - Finnes det et godt synonym eller et kjent ord med samme betydning, bruk det (for eksempel «Demokrati» → «folkestyre», «Erosjon» → «nedbryting og transport av løsmasser»).
 - Ellers et kort sammendrag av forklaringen i flashcardet, med det som skiller begrepet fra de andre i temaet. Bare det som står i forklaringen – ikke legg til nye fakta.
+- Skriv slik en god lærer ville sagt det til eleven: vanlige ord og gjerne verb («formet av elv», «går fra hverandre», «informasjon du har samlet inn selv»). Unngå tunge substantiver og byråkratspråk («egeninnsamlet informasjon», «regelverk for arealdisponering og oppføring», «nedbrytende og flyttende naturkrefter»).
+- Står det et kjent eksempel i flashcardet, kan du ta det med etter «som» når det gjør begrepet lett å kjenne igjen («tar aldri slutt, som sol», «begrenset mengde, som olje»).
+- Konkret og kort slår fullstendig: «formet av isbre» er bedre enn «bred, avrundet fordypning etter isbre».
 - Forklaringen kan ikke inneholde begrepet selv, en del av det eller et ord med samme stamme («Kartprojeksjon» → ikke «projeksjon av jorda»). Da blir det for lett.
 - Hver forklaring må være ulik de andre, så bare ett begrep passer. Pass på begreper som ligner (som «Stor målestokk» og «Liten målestokk»), og bruk ikke de samme ordene i forklaringene til to begreper som lett blandes (som en prosess og kraften bak den).
 - Samme språk som flashcardet (bokmål, nynorsk eller engelsk), liten forbokstav med mindre ordet er et navn eller en forkortelse.
