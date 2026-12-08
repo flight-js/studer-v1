@@ -200,6 +200,68 @@
       "explain": "Både egne valg og samfunnets beslutninger betyr noe."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Naturressurs",
+      "kort": "det mennesker kan utnytte fra jorda"
+    },
+    {
+      "begrep": "Fornybar ressurs",
+      "kort": "tar aldri slutt, som sol"
+    },
+    {
+      "begrep": "Betinget fornybar ressurs",
+      "kort": "varer ved god forvaltning, som fisk"
+    },
+    {
+      "begrep": "Ikke-fornybar ressurs",
+      "kort": "begrenset mengde, som olje"
+    },
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "dagens behov uten å ødelegge framtida"
+    },
+    {
+      "begrep": "Brundtland-rapporten",
+      "kort": "gjorde bærekraft kjent i 1987"
+    },
+    {
+      "begrep": "Økologisk fotavtrykk",
+      "kort": "areal som trengs for forbruket ditt"
+    },
+    {
+      "begrep": "Jordas overforbruksdag",
+      "kort": "datoen årets naturbudsjett er oppbrukt"
+    },
+    {
+      "begrep": "Oljefondet",
+      "kort": "Statens pensjonsfond utland"
+    },
+    {
+      "begrep": "Vannkraft",
+      "kort": "gir nesten all strøm i Norge"
+    },
+    {
+      "begrep": "Lakselus",
+      "kort": "parasitt som plager oppdrettsfisk"
+    },
+    {
+      "begrep": "Overfiske",
+      "kort": "å ta mer enn bestanden tåler"
+    },
+    {
+      "begrep": "Globale verdikjeder",
+      "kort": "produksjon spredt over mange land"
+    },
+    {
+      "begrep": "Tre dimensjoner av bærekraft",
+      "kort": "miljø, økonomi og sosiale forhold"
+    },
+    {
+      "begrep": "Gjenbruk og reparasjon",
+      "kort": "måter å redusere forbruket"
+    }
+  ],
   "mindmap": {
     "label": "Ressursbruk og bærekraft",
     "children": [

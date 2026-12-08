@@ -199,6 +199,64 @@
       "explain": "Flomvern, sikring mot skred og større avløpskapasitet er klimatilpasning, ikke utslippskutt."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Vær",
+      "kort": "atmosfæren her og nå"
+    },
+    {
+      "begrep": "Klima",
+      "kort": "gjennomsnittsvær over 30 år"
+    },
+    {
+      "begrep": "Drivhuseffekten",
+      "kort": "lufta holder på varmen"
+    },
+    {
+      "begrep": "Drivhusgasser",
+      "kort": "CO₂, metan og lystgass"
+    },
+    {
+      "begrep": "Forsterket drivhuseffekt",
+      "kort": "ekstra oppvarming fra menneskeskapte utslipp"
+    },
+    {
+      "begrep": "IPCC",
+      "kort": "FNs klimapanel"
+    },
+    {
+      "begrep": "Havnivåstigning",
+      "kort": "smeltende is og varmere vann"
+    },
+    {
+      "begrep": "Klimarettferdighet",
+      "kort": "minst utslipp, rammes hardest"
+    },
+    {
+      "begrep": "Arktis",
+      "kort": "varmes opp raskest i verden"
+    },
+    {
+      "begrep": "Permafrost",
+      "kort": "bakke som aldri tiner"
+    },
+    {
+      "begrep": "Styrtregn",
+      "kort": "svært kraftig nedbør på kort tid"
+    },
+    {
+      "begrep": "Utslippskutt",
+      "kort": "tiltak som gir mindre drivhusgass"
+    },
+    {
+      "begrep": "Klimatilpasning",
+      "kort": "gjøre samfunnet robust mot endringene"
+    },
+    {
+      "begrep": "Parisavtalen",
+      "kort": "2015: godt under 2 grader"
+    }
+  ],
   "mindmap": {
     "label": "Klimaendringer",
     "children": [

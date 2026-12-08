@@ -200,6 +200,64 @@
       "explain": "Jordskjelv og vulkaner påvirkes ikke av klimaet på samme måte."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Naturfare",
+      "kort": "skred, flom eller storm som truer"
+    },
+    {
+      "begrep": "Naturkatastrofe",
+      "kort": "når samfunnet ikke klarer seg selv"
+    },
+    {
+      "begrep": "Sårbarhet",
+      "kort": "hvor lett samfunnet skades"
+    },
+    {
+      "begrep": "Miljøkatastrofe",
+      "kort": "menneskeskapt skade på naturen"
+    },
+    {
+      "begrep": "Tsunami",
+      "kort": "kjempebølger etter jordskjelv under havet"
+    },
+    {
+      "begrep": "Tsunamien i Indiahavet",
+      "kort": "2004, rundt 230 000 døde"
+    },
+    {
+      "begrep": "Tropisk syklon",
+      "kort": "orkan eller tyfon over varmt hav"
+    },
+    {
+      "begrep": "Stormflo",
+      "kort": "ekstra høy vannstand av vind"
+    },
+    {
+      "begrep": "Kvikkleire",
+      "kort": "marin jord som kan flyte ut"
+    },
+    {
+      "begrep": "Gjerdrum-skredet",
+      "kort": "kvikkleireskred i 2020"
+    },
+    {
+      "begrep": "Tsjernobyl",
+      "kort": "atomulykke i 1986"
+    },
+    {
+      "begrep": "Aralsjøen",
+      "kort": "innsjø tørket inn av bomullsvanning"
+    },
+    {
+      "begrep": "Varsom.no",
+      "kort": "nettsted for skred- og flomfare"
+    },
+    {
+      "begrep": "Beredskap",
+      "kort": "forberedt på katastrofer"
+    }
+  ],
   "mindmap": {
     "label": "Natur- og miljøkatastrofer",
     "children": [

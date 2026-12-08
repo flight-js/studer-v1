@@ -193,6 +193,68 @@
       "explain": "San Andreas-forkastningen er et kjent eksempel."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Indre krefter",
+      "kort": "bygger opp landskapet innenfra"
+    },
+    {
+      "begrep": "Ytre krefter",
+      "kort": "bryter ned landskapet utenfra"
+    },
+    {
+      "begrep": "Platetektonikk",
+      "kort": "jordskorpa består av bevegelige biter"
+    },
+    {
+      "begrep": "Divergerende plategrense",
+      "kort": "går fra hverandre, som ved Island"
+    },
+    {
+      "begrep": "Konvergerende plategrense",
+      "kort": "går mot hverandre"
+    },
+    {
+      "begrep": "Subduksjon",
+      "kort": "havplate dykker under en annen"
+    },
+    {
+      "begrep": "Transformgrense",
+      "kort": "glir sidelengs forbi hverandre"
+    },
+    {
+      "begrep": "Den kaledonske fjellkjeden",
+      "kort": "rundt 400 millioner år gammel"
+    },
+    {
+      "begrep": "Frostsprengning",
+      "kort": "is i sprekker knuser berget"
+    },
+    {
+      "begrep": "Erosjon",
+      "kort": "materiale fraktes bort"
+    },
+    {
+      "begrep": "U-dal",
+      "kort": "formet av isbre"
+    },
+    {
+      "begrep": "V-dal",
+      "kort": "formet av elv"
+    },
+    {
+      "begrep": "Morene",
+      "kort": "rygg av grus fra isbre"
+    },
+    {
+      "begrep": "Landheving",
+      "kort": "terrenget stiger når isen forsvinner"
+    },
+    {
+      "begrep": "Delta",
+      "kort": "avsetning ved elvemunning"
+    }
+  ],
   "mindmap": {
     "label": "Landskapsformer",
     "children": [

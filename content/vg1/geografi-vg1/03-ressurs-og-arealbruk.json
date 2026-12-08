@@ -205,6 +205,68 @@
       "explain": "Deretter vurderer du argumenter, lover og konsekvenser."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Interessekonflikt",
+      "kort": "uenighet om bruk av samme område"
+    },
+    {
+      "begrep": "Arealplan",
+      "kort": "kommunens vedtak om bruk av grunn"
+    },
+    {
+      "begrep": "Plan- og bygningsloven",
+      "kort": "regulerer arealbruk og byggesaker"
+    },
+    {
+      "begrep": "Naturmangfoldloven",
+      "kort": "skal sikre arter og økosystemer"
+    },
+    {
+      "begrep": "Sápmi",
+      "kort": "samenes tradisjonelle område"
+    },
+    {
+      "begrep": "Reindrift",
+      "kort": "samisk næring med store beiteområder"
+    },
+    {
+      "begrep": "Fosen-saken",
+      "kort": "vindkraft krenket reindriftens kulturrett"
+    },
+    {
+      "begrep": "Det grønne skiftet",
+      "kort": "overgang til lavutslippssamfunn"
+    },
+    {
+      "begrep": "Repparfjorden",
+      "kort": "omstridt kobbergruve i Finnmark"
+    },
+    {
+      "begrep": "Sjødeponi",
+      "kort": "gruveavfall på bunnen av fjorden"
+    },
+    {
+      "begrep": "Nordområdene",
+      "kort": "ressursrike hav- og landområder i Arktis"
+    },
+    {
+      "begrep": "Barentshavet",
+      "kort": "rikt på fisk, olje og gass"
+    },
+    {
+      "begrep": "Svalbardtraktaten",
+      "kort": "gir Norge suverenitet over øygruppa"
+    },
+    {
+      "begrep": "Villrein",
+      "kort": "trenger store, uforstyrrede fjellområder"
+    },
+    {
+      "begrep": "Bit for bit-nedbygging",
+      "kort": "mange små inngrep som spiser natur"
+    }
+  ],
   "mindmap": {
     "label": "Ressurs- og arealbruk",
     "children": [

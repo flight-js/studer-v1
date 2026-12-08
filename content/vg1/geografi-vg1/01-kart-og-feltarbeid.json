@@ -193,6 +193,64 @@
       "explain": "Spør hvem som har laget kartet, når og hvorfor."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Kart",
+      "kort": "forenklet bilde av jordoverflaten"
+    },
+    {
+      "begrep": "Stor målestokk",
+      "kort": "lite område, mange detaljer"
+    },
+    {
+      "begrep": "Høydekurver",
+      "kort": "linjer gjennom like høye punkter"
+    },
+    {
+      "begrep": "Ekvidistanse",
+      "kort": "høydeforskjell mellom to kurver"
+    },
+    {
+      "begrep": "Breddegrad",
+      "kort": "avstand nord eller sør for ekvator"
+    },
+    {
+      "begrep": "Lengdegrad",
+      "kort": "avstand øst eller vest"
+    },
+    {
+      "begrep": "Kartprojeksjon",
+      "kort": "rund jord gjengitt på flatt ark"
+    },
+    {
+      "begrep": "Mercatorprojeksjonen",
+      "kort": "riktige vinkler, store områder ved polene"
+    },
+    {
+      "begrep": "Topografisk kart",
+      "kort": "terreng, vann, veier og bebyggelse"
+    },
+    {
+      "begrep": "Tematisk kart",
+      "kort": "viser ett emne, som folketetthet"
+    },
+    {
+      "begrep": "GIS",
+      "kort": "digitale datalag oppå hverandre"
+    },
+    {
+      "begrep": "Feltarbeid",
+      "kort": "undersøkelse ute i virkeligheten"
+    },
+    {
+      "begrep": "Primærdata",
+      "kort": "informasjon du har samlet inn selv"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "noe som gjør dataene unøyaktige"
+    }
+  ],
   "mindmap": {
     "label": "Kart og feltarbeid",
     "children": [

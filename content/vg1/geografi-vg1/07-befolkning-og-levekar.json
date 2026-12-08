@@ -195,6 +195,68 @@
       "explain": "Det kan være store forskjeller mellom grupper og regioner."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "8 milliarder",
+      "kort": "verdens folketall i 2022"
+    },
+    {
+      "begrep": "Fødselsrate",
+      "kort": "nyfødte per 1000 innbyggere årlig"
+    },
+    {
+      "begrep": "Dødsrate",
+      "kort": "dødsfall per 1000 innbyggere årlig"
+    },
+    {
+      "begrep": "Samlet fruktbarhet",
+      "kort": "barn per kvinne i snitt"
+    },
+    {
+      "begrep": "2,1 barn per kvinne",
+      "kort": "nok for stabil befolkning uten innvandring"
+    },
+    {
+      "begrep": "Demografisk overgangsmodell",
+      "kort": "fødsels- og dødsrater når land utvikles"
+    },
+    {
+      "begrep": "Fase 2 i overgangsmodellen",
+      "kort": "fallende dødsrate, rask vekst"
+    },
+    {
+      "begrep": "Befolkningspyramide",
+      "kort": "diagram over alder og kjønn"
+    },
+    {
+      "begrep": "Aldrende befolkning",
+      "kort": "få barn og mange eldre"
+    },
+    {
+      "begrep": "Push-faktorer",
+      "kort": "får folk til å flytte bort"
+    },
+    {
+      "begrep": "Pull-faktorer",
+      "kort": "trekker folk til et sted"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "flere bor i byer"
+    },
+    {
+      "begrep": "HDI",
+      "kort": "FNs indeks for levealder, utdanning, inntekt"
+    },
+    {
+      "begrep": "Gini-koeffisient",
+      "kort": "mål på inntektsulikhet"
+    },
+    {
+      "begrep": "Levekår",
+      "kort": "hvordan folk har det"
+    }
+  ],
   "mindmap": {
     "label": "Befolkning og levekår",
     "children": [
