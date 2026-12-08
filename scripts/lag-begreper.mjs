@@ -4,7 +4,8 @@
 // forklaring. KI skriver for hvert flashcard i temaet et synonym eller et kort
 // sammendrag av forklaringen (så få ord som mulig). Bare begreper som står i
 // temaets flashcards blir med, og forklaringer som røper begrepet, er for
-// lange eller er like en annen, forkastes. Repetisjonstemaet får begrepene fra
+// lange eller er like en annen, forkastes. De forkastede sendes tilbake én gang
+// med grunnen, så KI kan prøve igjen. Repetisjonstemaet får begrepene fra
 // alle temaene i faget ved importen (se scripts/lib/pensum-rader.mjs).
 //
 //   npm run content:begreper -- geografi-vg1           – bare disse fagene
@@ -81,24 +82,26 @@ console.log(`Modell: ${MODELL} · resonnering: ${ER_OPENAI ? RESONNERING : "–"
 
 const enkel = (s) => (s ?? "").replace(/\s+/g, " ").trim().toLowerCase();
 
-function rens(liste, kort) {
+// fra: begreper som allerede er godtatt (fra første runde).
+// forkastet: { begrep, kort, grunn } – begrep er null når det ikke er et flashcard.
+function rens(liste, kort, fra = []) {
   const termer = new Map(kort.map((c) => [enkel(c.term), c.term]));
-  const brukt = new Set();
-  const forklaringer = new Set();
-  const ut = [];
+  const brukt = new Set(fra.map((b) => enkel(b.begrep)));
+  const forklaringer = new Set(fra.map((b) => enkel(b.kort)));
+  const ut = [...fra];
   const forkastet = [];
   for (const b of liste ?? []) {
     const begrep = termer.get(enkel(b.begrep));
     const forklaring = (b.kort ?? "").trim().replace(/[.;:]+$/, "");
     if (!begrep) {
-      if (b.begrep) forkastet.push(`${b.begrep} (ikke et flashcard i temaet)`);
+      if (b.begrep) forkastet.push({ begrep: null, kort: b.begrep, grunn: "ikke et flashcard i temaet" });
       continue;
     }
-    if (!forklaring) continue;
+    if (!forklaring || brukt.has(enkel(begrep))) continue;
     const feil = kortForklaringFeil(begrep, forklaring);
-    if (feil) forkastet.push(`${begrep} = ${forklaring} (${feil})`);
-    else if (brukt.has(enkel(begrep))) continue;
-    else if (forklaringer.has(enkel(forklaring))) forkastet.push(`${begrep} = ${forklaring} (samme som et annet begrep)`);
+    if (feil) forkastet.push({ begrep, kort: forklaring, grunn: feil });
+    else if (forklaringer.has(enkel(forklaring)))
+      forkastet.push({ begrep, kort: forklaring, grunn: "samme som et annet begrep" });
     else {
       brukt.add(enkel(begrep));
       forklaringer.add(enkel(forklaring));
@@ -115,7 +118,7 @@ Skriv en kort forklaring til hvert begrep i flashcardene under:
 - Finnes det et godt synonym eller et kjent ord med samme betydning, bruk det (for eksempel «Demokrati» → «folkestyre», «Erosjon» → «nedbryting og transport av løsmasser»).
 - Ellers et kort sammendrag av forklaringen i flashcardet, med det som skiller begrepet fra de andre i temaet. Bare det som står i forklaringen – ikke legg til nye fakta.
 - Forklaringen kan ikke inneholde begrepet selv, en del av det eller et ord med samme stamme («Kartprojeksjon» → ikke «projeksjon av jorda»). Da blir det for lett.
-- Hver forklaring må være ulik de andre, så bare ett begrep passer. Pass på begreper som ligner (som «Stor målestokk» og «Liten målestokk»).
+- Hver forklaring må være ulik de andre, så bare ett begrep passer. Pass på begreper som ligner (som «Stor målestokk» og «Liten målestokk»), og bruk ikke de samme ordene i forklaringene til to begreper som lett blandes (som en prosess og kraften bak den).
 - Samme språk som flashcardet (bokmål, nynorsk eller engelsk), liten forbokstav med mindre ordet er et navn eller en forkortelse.
 - begrep skrives nøyaktig som i flashcardet.
 - Hopp over begreper der en kort forklaring ville blitt misvisende, eller der begrepet bare er et tall, et eksempel eller en utregning (som «Målestokk 1 : 50 000»).`;
@@ -181,6 +184,10 @@ function medBegreper(t, begreper) {
   return ut;
 }
 
+const pris = (data) =>
+  (((data.usage?.prompt_tokens ?? 0) * PRIS.inn + (data.usage?.completion_tokens ?? 0) * PRIS.ut) / 1e6);
+const svar = (data) => data.choices?.[0]?.message?.content ?? "{}";
+
 async function lag(jobb) {
   const t = lesJson(jobb.sti);
   const kort = t.flashcards ?? [];
@@ -193,13 +200,39 @@ async function lag(jobb) {
   };
   if (ER_OPENAI) Object.assign(body, { response_format: FORMAT, store: false, reasoning_effort: RESONNERING });
   const data = await kall(body);
-  const bruk = data.usage ?? {};
-  const kostnad = ((bruk.prompt_tokens ?? 0) * PRIS.inn + (bruk.completion_tokens ?? 0) * PRIS.ut) / 1e6;
-  const { begreper, forkastet } = rens(JSON.parse(data.choices?.[0]?.message?.content ?? "{}").begreper, kort);
+  let kostnad = pris(data);
+  let { begreper, forkastet } = rens(JSON.parse(svar(data)).begreper, kort);
+
+  // Én runde til for det som ble forkastet, med grunnen.
+  const igjen = forkastet.filter((f) => f.begrep);
+  if (igjen.length) {
+    const data2 = await kall({
+      ...body,
+      messages: [
+        ...body.messages,
+        { role: "assistant", content: svar(data) },
+        {
+          role: "user",
+          content: `Disse forklaringene ble forkastet:\n${igjen
+            .map((f) => `- ${f.begrep}: «${f.kort}» (${f.grunn})`)
+            .join("\n")}\n\nSkriv nye forklaringer bare for disse begrepene. Høyst seks ord, ingen ord fra begrepet (heller ikke en del av et sammensatt ord), og ulik forklaringene til de andre begrepene. Hopp over et begrep hvis det ikke går.`,
+        },
+      ],
+    });
+    kostnad += pris(data2);
+    const andre = rens(JSON.parse(svar(data2)).begreper, kort, begreper);
+    const fikset = new Set(andre.begreper.map((b) => b.begrep));
+    begreper = andre.begreper;
+    forkastet = [...forkastet.filter((f) => !f.begrep || !fikset.has(f.begrep)), ...andre.forkastet];
+  }
+
+  // Samme rekkefølge som flashcardene.
+  const rekkefolge = new Map(kort.map((c, i) => [c.term, i]));
+  begreper.sort((a, b) => rekkefolge.get(a.begrep) - rekkefolge.get(b.begrep));
   skrivJson(jobb.sti, medBegreper(lesJson(jobb.sti), begreper));
   console.log(`✓ ${jobb.navn}: ${begreper.length} av ${kort.length} begreper`);
   for (const b of begreper) console.log(`    ${b.begrep} = ${b.kort}`);
-  for (const f of forkastet) console.log(`    ✗ ${f}`);
+  for (const f of forkastet) console.log(`    ✗ ${f.begrep ?? f.kort}${f.begrep ? ` = ${f.kort}` : ""} (${f.grunn})`);
   return kostnad;
 }
 
