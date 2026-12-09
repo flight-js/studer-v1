@@ -74,6 +74,14 @@ export const METODER: Metode[] = [
 
 export const metode = (id: MetodeId) => METODER.find((m) => m.id === id)!;
 
+// Hver metode har sin egen glød (rgb-tall, så den kan blandes med gjennomsiktighet):
+// tomat for Pomodoro, merkepenn for Blurting og blått for Feynman.
+export const METODE_AKSENT: Record<MetodeId, string> = {
+  pomodoro: "255 116 94",
+  blurting: "246 224 94",
+  feynman: "128 150 255",
+};
+
 // Fagtypene på /metoder: velg hva du skal øve på, så viser Studer hvilke to
 // metoder som passer best og hvorfor.
 export type Fagtype = { id: string; navn: string; eksempler: string; beste: { id: MetodeId; hvorfor: string }[] };

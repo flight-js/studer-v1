@@ -13,6 +13,7 @@ import { reduserBevegelse } from "@/lib/feiring";
 import {
   FAGTYPER,
   METODER,
+  METODE_AKSENT,
   klarIgjen,
   metode,
   nar,
@@ -21,14 +22,6 @@ import {
   type MetodeId,
 } from "@/lib/metoder";
 import { useDagslogg, usePomodoro } from "@/lib/pomodoro";
-
-// Hver metode har sin egen glød (rgb-tall, så den kan blandes med gjennomsiktighet):
-// tomat for Pomodoro, merkepenn for Blurting og blått for Feynman.
-const AKSENT: Record<MetodeId, string> = {
-  pomodoro: "255 116 94",
-  blurting: "246 224 94",
-  feynman: "128 150 255",
-};
 
 const TITTEL = "Tre måter å få stoffet til å sitte".split(" ");
 
@@ -146,7 +139,7 @@ export function Metodeoversikt() {
             <div
               key={id}
               className="relative overflow-hidden rounded-2xl border border-border bg-surface px-4 py-4 sm:px-5 sm:py-5"
-              style={{ "--aksent": AKSENT[id] } as CSSProperties}
+              style={{ "--aksent": METODE_AKSENT[id] } as CSSProperties}
             >
               <span aria-hidden="true" className="absolute -right-6 -top-6 size-20 rounded-full bg-[rgb(var(--aksent)/0.35)] blur-2xl" />
               <dt className="relative text-xs sm:text-sm font-medium text-muted">{navn}</dt>
@@ -201,7 +194,7 @@ export function Metodeoversikt() {
             <li key={m.id} data-kort className="[perspective:1100px]">
               <div
                 className="metodekort relative h-full flex flex-col rounded-[28px] overflow-hidden fs-natt bg-natt text-background border border-natt-linje"
-                style={{ "--aksent": AKSENT[m.id] } as CSSProperties}
+                style={{ "--aksent": METODE_AKSENT[m.id] } as CSSProperties}
                 data-best={best ? "" : undefined}
                 data-dempet={dempet ? "" : undefined}
                 onPointerMove={folg}
