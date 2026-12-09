@@ -2053,7 +2053,8 @@ html:root[data-premium="sakura"] body::after,
     transition: translate 750ms var(--ease-out-soft);
   }
 }
-/* Ordet med merkepenn i overskriften: mørk tekst på gult også i mørk modus. */
+/* Ordet med merkepenn i overskriften: merkingen dekker hele ordet, så teksten
+   står i mørkt blekk på gult også i mørk modus. */
 :root[data-tema="mork"] .tittel-merket {
   color: var(--pa-merke);
 }

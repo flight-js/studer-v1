@@ -106,7 +106,7 @@ export function Metodeoversikt() {
                 <span key={i} className="relative inline-block isolate">
                   <span
                     data-merke
-                    className="absolute -inset-x-[0.06em] bottom-[0.06em] h-[0.42em] -z-10 rounded-[0.12em] bg-merke origin-left -rotate-1"
+                    className="absolute -inset-x-[0.1em] top-[0.08em] bottom-[0.02em] -z-10 rounded-[0.14em] bg-merke origin-left -rotate-1"
                   />
                   <span className="ord-maske">
                     <span className="ord tittel-merket">{o}</span>
