@@ -653,9 +653,9 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Identitet, vennskap og følelser** – utkast (301 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Skole, utdanning og framtid** – utkast (368 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Å fortelle om opplevelser** – utkast (398 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Samfunn i Spania og Latin-Amerika** – utkast (399 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Spansktalende historie: fra 1492 til demokrati** – utkast (360 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Litteratur, kunst, musikk og film** – utkast (373 ord · 15 kort (4 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Samfunn i Spania og Latin-Amerika** – utkast (399 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1358 ord · 19 kort (10 kjerne) · 12 quiz · 18 i miniprøve · 26 noder i tankekart)
 
 ## Tysk (vg1) – 7 av 7 temaer ferdig
@@ -1039,12 +1039,12 @@ Læreplan: [POS04-01](https://www.udir.no/lk20/pos04-01/kompetansemaal-og-vurder
 
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv966)
 
-- 🟡 **Klima, miljø og bærekraft** – utkast (324 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Teknologi og digitalt liv** – utkast (364 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Migrasjon, identitet og mangfold** – utkast (342 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Studier og arbeid i spansktalende land** – utkast (312 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Å lese spanskspråklig litteratur** – utkast (373 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Ungdomskultur, fester og språklæring** – utkast (412 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Klima, miljø og bærekraft** – utkast (324 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Studier og arbeid i spansktalende land** – utkast (312 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1351 ord · 21 kort (15 kjerne) · 12 quiz · 18 i miniprøve · 28 noder i tankekart)
 
 ## Teknologi og forskningslære 1 (vg2) – 10 av 10 temaer ferdig
