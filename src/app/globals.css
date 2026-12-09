@@ -1976,14 +1976,145 @@ html:root[data-premium="sakura"] body::after,
   to { top: 100%; }
 }
 
+/* /metoder: de tre kortene. Kortet vipper litt etter musepekeren (--rx/--ry)
+   og et lys i metodens farge (--aksent) følger den (--mx/--my). Når eleven
+   velger fagtype, lyser de to beste kortene opp og de andre dempes. */
+.metodekort {
+  --rx: 0deg;
+  --ry: 0deg;
+  --mx: 50%;
+  --my: 0%;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  transition:
+    transform 380ms var(--ease-out-soft),
+    opacity 320ms var(--ease-out-soft),
+    scale 320ms var(--ease-out-soft),
+    filter 320ms var(--ease-out-soft),
+    box-shadow 320ms var(--ease-out-soft);
+}
+.metodekort .kort-lys {
+  background: radial-gradient(28rem circle at var(--mx) var(--my), rgb(var(--aksent) / 0.17), transparent 62%);
+  opacity: 0;
+  transition: opacity 300ms var(--ease-out-soft);
+}
+@media (hover: hover) and (pointer: fine) {
+  .metodekort:hover .kort-lys {
+    opacity: 1;
+  }
+  .metodekort:hover {
+    box-shadow: 0 28px 60px -28px rgb(var(--aksent) / 0.55);
+  }
+}
+.metodekort[data-dempet] {
+  opacity: 0.55;
+  scale: 0.97;
+  filter: saturate(0.5);
+}
+.metodekort[data-best] {
+  box-shadow:
+    0 0 0 2px rgb(var(--aksent)),
+    0 30px 70px -30px rgb(var(--aksent) / 0.7);
+}
+.best-ring {
+  animation: best-ring 1s var(--ease-out-soft) both;
+}
+@keyframes best-ring {
+  from { box-shadow: inset 0 0 0 2px rgb(var(--aksent) / 0.9), 0 0 0 0 rgb(var(--aksent) / 0.6); }
+  to { box-shadow: inset 0 0 0 2px rgb(var(--aksent) / 0), 0 0 0 22px rgb(var(--aksent) / 0); }
+}
+.stempel-pop {
+  animation: stempel-pop 520ms var(--ease-out-soft) both;
+}
+@keyframes stempel-pop {
+  0% { opacity: 0; scale: 0.3; rotate: -14deg; }
+  55% { opacity: 1; scale: 1.15; rotate: 4deg; }
+  100% { scale: 1; rotate: 0deg; }
+}
+/* Startknappen i kortets farge, med kant under (som .trykk-*) og et lys som
+   sveiper over når pekeren er på den. */
+.kant-aksent {
+  --kant: color-mix(in oklab, rgb(var(--aksent)) 52%, black);
+}
+.glans {
+  position: relative;
+  overflow: hidden;
+}
+.glans::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(105deg, transparent 30%, rgb(255 255 255 / 0.55) 50%, transparent 70%);
+  translate: -110% 0;
+  pointer-events: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .glans:hover::after {
+    translate: 110% 0;
+    transition: translate 750ms var(--ease-out-soft);
+  }
+}
+/* Ordet med merkepenn i overskriften: mørk tekst på gult også i mørk modus. */
+:root[data-tema="mork"] .tittel-merket {
+  color: var(--pa-merke);
+}
+
+/* Prissiden: flisene med det Premium gir. Ikonet vipper og spretter når
+   pekeren er over flisen. */
+.funksjonsflis {
+  transition: border-color 200ms var(--ease-out-soft), translate 200ms var(--ease-out-soft), box-shadow 200ms var(--ease-out-soft);
+}
+.funksjonsikon {
+  transition: scale 260ms var(--ease-out-soft), rotate 260ms var(--ease-out-soft);
+}
+@media (hover: hover) and (pointer: fine) {
+  .funksjonsflis:hover {
+    border-color: var(--border-strong);
+    translate: 0 -2px;
+    box-shadow: 0 14px 30px -18px rgb(27 26 46 / 0.35);
+  }
+  .funksjonsflis:hover .funksjonsikon {
+    scale: 1.1;
+    rotate: -6deg;
+  }
+}
+
+/* Blurting: resultatringen og stolpen med husket/delvis/glemt. */
+.resultatring circle {
+  transition: stroke 400ms var(--ease-out-soft);
+}
+.pluss-pop {
+  animation: stempel-pop 560ms var(--ease-out-soft) 1.1s both;
+}
+
+/* Feynman: prikkene i «Skjønte»-måleren spretter inn én og én. */
+.prikk-inn {
+  animation: prikk-inn 420ms var(--ease-out-soft) both;
+}
+@keyframes prikk-inn {
+  0% { scale: 0; }
+  60% { scale: 1.45; }
+  100% { scale: 1; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .pomodoro-prikk,
   .pustesirkel,
   .pause-siste,
-  .skanner {
+  .skanner,
+  .best-ring,
+  .stempel-pop,
+  .pluss-pop,
+  .prikk-inn {
     animation: none;
   }
   .skanner {
     top: 40%;
+  }
+  .metodekort {
+    transform: none;
+    transition: none;
+  }
+  .glans::after {
+    display: none;
   }
 }

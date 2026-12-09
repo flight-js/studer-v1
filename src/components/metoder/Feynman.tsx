@@ -6,7 +6,7 @@ import { ArrowRight, Check } from "@/components/icons";
 import { Ovingstopp } from "@/components/Ovingsramme";
 import { Laster } from "@/components/Tilstand";
 import { Skrivefelt } from "@/components/metoder/Skrivefelt";
-import { konfetti, reduserBevegelse } from "@/lib/feiring";
+import { gnister, konfetti, reduserBevegelse } from "@/lib/feiring";
 import {
   feynmanNokkelFor,
   hentFeynmanresultater,
@@ -207,7 +207,7 @@ function Forklaring({ kort, onNytt, onNeste }: { kort: Kort; onNytt: () => void;
       } catch {
         // ignorer
       }
-      if (klarte(r)) window.setTimeout(() => konfetti(null, r.forstod === 5 ? "stor" : "liten"), 350);
+      if (klarte(r)) window.setTimeout(() => konfetti(null, r.forstod === 5 ? "stor" : "liten"), 1500);
     } catch (e) {
       setFeil(metodefeiltekst(e));
     } finally {
@@ -314,6 +314,13 @@ function Forklaring({ kort, onNytt, onNeste }: { kort: Kort; onNytt: () => void;
 function Samtale({ runde, nr }: { runde: Runde; nr: number }) {
   const { retting: r, tekst } = runde;
   const rot = useRef<HTMLDivElement>(null);
+  const stempel = useRef<HTMLSpanElement>(null);
+  const skjonte = klarte(r);
+  useEffect(() => {
+    if (!skjonte) return;
+    const id = window.setTimeout(() => gnister(stempel.current, 18), 1550);
+    return () => window.clearTimeout(id);
+  }, [skjonte]);
   const biter = merkSitater(tekst, [
     ...r.feil.map((f) => ({ sitat: f.sitat, type: "feil" as const, riktig: f.riktig })),
     ...r.fagord.map((o) => ({ sitat: o, type: "fagord" as const })),
@@ -362,7 +369,13 @@ function Samtale({ runde, nr }: { runde: Runde; nr: number }) {
               <span className="text-muted">Skjønte</span>
               <span className="flex gap-1" role="img" aria-label={`${r.forstod} av 5`}>
                 {[1, 2, 3, 4, 5].map((n) => (
-                  <span key={n} className={`size-2.5 rounded-full ${n <= r.forstod ? (r.forstod >= 4 ? "bg-success" : "bg-primary") : "bg-border-strong"}`} />
+                  <span
+                    key={n}
+                    className={`size-2.5 rounded-full ${
+                      n <= r.forstod ? `prikk-inn ${r.forstod >= 4 ? "bg-success" : "bg-primary"}` : "bg-border-strong"
+                    }`}
+                    style={n <= r.forstod ? { animationDelay: `${0.95 + n * 0.11}s` } : undefined}
+                  />
                 ))}
               </span>
             </span>
@@ -373,6 +386,11 @@ function Samtale({ runde, nr }: { runde: Runde; nr: number }) {
             >
               {r.riktig === "riktig" ? "Faglig riktig" : r.riktig === "delvis" ? "Delvis riktig" : "Noe er feil"}
             </span>
+            {skjonte && (
+              <span ref={stempel} className="stempel-pop [animation-delay:1.5s] rounded-full bg-success text-white px-3 py-1 text-xs font-bold">
+                Skjønte det!
+              </span>
+            )}
           </div>
           {(r.fagord.length > 0 || r.feil.length > 0 || r.mangler.length > 0 || r.tips) && (
             <ul className="flex flex-col gap-2 border-t border-border pt-3 text-[15px] leading-snug">

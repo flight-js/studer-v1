@@ -1,7 +1,10 @@
 "use client";
 
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { useEffect } from "react";
 import { ArrowRight, Check } from "@/components/icons";
+import { Laster } from "@/components/Tilstand";
 import { useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
 import { FORDELER, PRIS, PROVEDAGER, premiumKnapp } from "@/lib/priser";
@@ -13,6 +16,14 @@ import { FORDELER, PRIS, PROVEDAGER, premiumKnapp } from "@/lib/priser";
 // og serverfunksjonene (public.har_tilgang) – dette er bare det eleven ser.
 
 const neste = () => (typeof window === "undefined" ? undefined : window.location.pathname + window.location.search);
+
+// Gratisbrukere som trykker på noe som er med i Premium, sendes rett til
+// prissiden (/abonnement, der de velger plan – ikke rett til Stripe). «til»:
+// siden de kommer tilbake til etterpå (standard: der de er nå).
+export function useTilPremium() {
+  const router = useRouter();
+  return (til?: string) => router.push(abonnementHref(til ?? neste()));
+}
 
 export function PremiumMerke({ className = "" }: { className?: string }) {
   return (
@@ -68,7 +79,15 @@ export function KreverPremium({
   tilbake?: string;
   tilbakeTekst?: string;
 }) {
-  const { kanProve } = useTilgang();
+  const { laster, innlogget, premium, kanProve } = useTilgang();
+  const router = useRouter();
+  // Innlogget uten Premium: rett til prissiden. Siden under vises bare et
+  // øyeblikk (og uten JavaScript).
+  const send = !laster && innlogget && !premium;
+  useEffect(() => {
+    if (send) router.replace(abonnementHref(neste()));
+  }, [send, router]);
+  if (laster || send) return <Laster />;
   return (
     <div className="flex-1 flex flex-col items-center justify-center gap-5 px-5 py-20 text-center rise">
       <PremiumMerke />

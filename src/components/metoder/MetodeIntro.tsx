@@ -105,6 +105,12 @@ export function MetodeIntro({
               </p>
             </div>
 
+            <div data-inn className="flex flex-col gap-1.5 rounded-2xl bg-primary-tint/70 px-4 py-3.5">
+              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-primary">Passer best til</p>
+              <p className="text-[15px] leading-snug text-foreground">{metode.passer}</p>
+              <p className="text-sm leading-snug text-muted">{metode.mindre}</p>
+            </div>
+
             <ol className="flex flex-col">
               {metode.steg.map((s, i) => (
                 <li key={s.tittel} data-steg className="grid grid-cols-[2.5rem_1fr] gap-3 py-3.5 border-t border-border first:border-t-0">
@@ -121,7 +127,7 @@ export function MetodeIntro({
           </div>
 
           <div className="fs-natt bg-natt text-background md:rounded-r-3xl p-6 sm:p-9 flex flex-col justify-center gap-6 min-h-[18rem]">
-            <Demo metode={metode.id} />
+            <MetodeDemo metode={metode.id} />
           </div>
         </div>
 
@@ -149,12 +155,13 @@ export function MetodeIntro({
 
 // Demoene ---------------------------------------------------------------------------
 
-function Demo({ metode }: { metode: Metode["id"] }) {
+export function MetodeDemo({ metode }: { metode: Metode["id"] }) {
   const el = useRef<HTMLDivElement>(null);
 
   useLayoutEffect(() => {
     const rot = el.current;
     if (!rot || reduserBevegelse()) return;
+    let tl: gsap.core.Timeline | undefined;
     const ctx = gsap.context(() => {
       if (metode === "pomodoro") {
         const tall = rot.querySelector<HTMLElement>("[data-tall]")!;
@@ -165,7 +172,7 @@ function Demo({ metode }: { metode: Metode["id"] }) {
           tall.textContent = `${Math.floor(klokke.s / 60)}:${String(Math.floor(klokke.s % 60)).padStart(2, "0")}`;
           ring.setAttribute("stroke-dasharray", `${(klokke.s / 300) * c} ${c}`);
         };
-        gsap
+        tl = gsap
           .timeline({ repeat: -1, repeatDelay: 0.6 })
           .set("[data-fokus]", { autoAlpha: 1, scale: 1 })
           .set("[data-pause]", { autoAlpha: 0, scale: 0.9 })
@@ -179,7 +186,7 @@ function Demo({ metode }: { metode: Metode["id"] }) {
           .to("[data-pause]", { autoAlpha: 0, duration: 0.4, delay: 0.5 });
       } else if (metode === "blurting") {
         const linjer = rot.querySelectorAll("[data-linje]");
-        gsap
+        tl = gsap
           .timeline({ repeat: -1, repeatDelay: 1 })
           .set(linjer, { scaleX: 1, autoAlpha: 1, backgroundColor: "rgba(247,244,238,0.22)" })
           .set("[data-ark]", { autoAlpha: 0 })
@@ -194,14 +201,20 @@ function Demo({ metode }: { metode: Metode["id"] }) {
             backgroundColor: (i: number) => ["#2e9e67", "#f6e05e", "#2e9e67", "#d65252", "#f6e05e"][i % 5],
           });
       } else {
-        gsap
+        tl = gsap
           .timeline({ repeat: -1, repeatDelay: 1.4 })
           .set("[data-boble]", { autoAlpha: 0, y: 10 })
           .to("[data-boble]", { autoAlpha: 1, y: 0, duration: 0.5, ease: "back.out(1.6)", stagger: 1.3 })
           .to("[data-boble]", { autoAlpha: 0, duration: 0.4, delay: 2.2 });
       }
     }, rot);
-    return () => ctx.revert();
+    // Demoen står stille når den er utenfor skjermen.
+    const io = new IntersectionObserver(([e]) => (e.isIntersecting ? tl?.play() : tl?.pause()));
+    io.observe(rot);
+    return () => {
+      io.disconnect();
+      ctx.revert();
+    };
   }, [metode]);
 
   if (metode === "pomodoro") {

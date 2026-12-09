@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "@/components/icons";
 import { PremiumMerke } from "@/components/Las";
 import { useTilgang } from "@/lib/auth";
+import { abonnementHref } from "@/lib/betaling";
 import { METODER } from "@/lib/metoder";
 import { usePomodoro } from "@/lib/pomodoro";
 
@@ -12,6 +13,7 @@ import { usePomodoro } from "@/lib/pomodoro";
 export function MetoderInngang() {
   const { laster, premium } = useTilgang();
   const p = usePomodoro();
+  const laast = !laster && !premium;
   return (
     <div className="mt-14 lg:mt-20 flex flex-col gap-5">
       <div className="flex items-baseline justify-between gap-4">
@@ -28,7 +30,7 @@ export function MetoderInngang() {
           const pagar = m.id === "pomodoro" && p;
           return (
             <li key={m.id} className="border-b border-natt-linje sm:border-b-0">
-              <Link href={`/metoder/${m.id}`} className="group flex flex-col gap-2 py-5 sm:py-7 rounded-lg">
+              <Link href={laast ? abonnementHref(`/metoder/${m.id}`) : `/metoder/${m.id}`} className="group flex flex-col gap-2 py-5 sm:py-7 rounded-lg">
                 <span className="flex items-center justify-between gap-3">
                   <span className="text-xs font-semibold tabular-nums text-background/45">{String(i + 1).padStart(2, "0")}</span>
                   <ArrowRight size={16} className="text-background/40 transition-[translate,color] duration-200 group-hover:translate-x-0.5 group-hover:text-background" />

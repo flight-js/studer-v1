@@ -9,7 +9,7 @@ import { Inline, Sammendragtekst } from "@/components/ovinger/Sammendragtekst";
 import { Tall } from "@/components/Tall";
 import { Laster } from "@/components/Tilstand";
 import { Skrivefelt } from "@/components/metoder/Skrivefelt";
-import { konfetti, reduserBevegelse } from "@/lib/feiring";
+import { gnister, konfetti, reduserBevegelse } from "@/lib/feiring";
 import {
   dekning,
   lagreBlurtresultat,
@@ -394,9 +394,17 @@ function Resultat({
   const punkter = retting.deler.filter((d) => d.nr != null);
   const antall = (s: Del["status"]) => punkter.filter((d) => d.status === s).length;
 
+  const forrige = historikk.length > 1 ? historikk[historikk.length - 2] : null;
+  const forbedring = forrige != null ? prosent - forrige : 0;
+  const pluss = useRef<HTMLSpanElement>(null);
+
   useEffect(() => {
-    if (prosent >= BRA_NOK) konfetti(tall.current, prosent >= 95 ? "stor" : "liten");
-  }, [prosent]);
+    // Konfetti når tallet har talt seg opp; gnister fra «+N %» når du ble bedre.
+    const ider: number[] = [];
+    if (prosent >= BRA_NOK) ider.push(window.setTimeout(() => konfetti(tall.current, prosent >= 95 ? "stor" : "liten"), 1100));
+    if (forbedring > 0) ider.push(window.setTimeout(() => gnister(pluss.current, 16), 1350));
+    return () => ider.forEach((id) => window.clearTimeout(id));
+  }, [prosent, forbedring]);
 
   // Merkepennen: fargene trekkes over setningene én etter én.
   useLayoutEffect(() => {
@@ -423,12 +431,19 @@ function Resultat({
   return (
     <div className="flex flex-col gap-10">
       <div className="flex flex-col gap-5 rise">
-        <div className="flex items-end gap-5 flex-wrap">
-          <span ref={tall} className="font-display text-7xl sm:text-8xl font-semibold tracking-[-0.04em] leading-none tabular-nums">
-            <Tall verdi={prosent} format={(n) => `${Math.round(n)} %`} />
-          </span>
-          <span className="pb-2 flex flex-col gap-1">
-            <span className={`text-lg font-semibold ${kan ? "text-success-ink" : ""}`}>{dom}</span>
+        <div className="flex items-center gap-5 sm:gap-7 flex-wrap">
+          <Resultatring prosent={prosent} tallRef={tall} />
+          <span className="flex flex-col gap-2.5 min-w-0 flex-1 basis-60">
+            <span className={`text-xl sm:text-2xl font-semibold tracking-[-0.01em] ${kan ? "text-success-ink" : ""}`}>{dom}</span>
+            {forbedring > 0 && (
+              <span
+                ref={pluss}
+                className="pluss-pop self-start rounded-full bg-success-tint text-success-ink px-3 py-1 text-sm font-bold tabular-nums"
+              >
+                +{forbedring} % fra forrige runde
+              </span>
+            )}
+            <Fordeling husket={antall("husket")} delvis={antall("delvis")} glemt={antall("glemt")} feil={antall("feil")} />
             <span className="text-sm text-muted">
               {antall("husket")} husket · {antall("delvis")} delvis · {antall("glemt")} glemt
               {antall("feil") ? ` · ${antall("feil")} feil` : ""}
@@ -517,6 +532,79 @@ function Resultat({
         </div>
       </div>
     </div>
+  );
+}
+
+// Prosenten i en ring som fyller seg mens tallet teller opp. Grønn fra 85 %,
+// gul fra 60 %, ellers rød.
+function Resultatring({ prosent, tallRef }: { prosent: number; tallRef: React.RefObject<HTMLSpanElement | null> }) {
+  const ring = useRef<SVGCircleElement>(null);
+  const r = 44;
+  const c = 2 * Math.PI * r;
+  const farge = prosent >= BRA_NOK ? "var(--success)" : prosent >= 60 ? "var(--merke-dark)" : "var(--danger)";
+  useLayoutEffect(() => {
+    const el = ring.current;
+    if (!el || reduserBevegelse()) return;
+    const tw = gsap.fromTo(
+      el,
+      { attr: { "stroke-dasharray": `0 ${c}` } },
+      { attr: { "stroke-dasharray": `${(prosent / 100) * c} ${c}` }, duration: 1.1, delay: 0.25, ease: "power2.out" }
+    );
+    return () => {
+      tw.revert();
+    };
+  }, [prosent, c]);
+  return (
+    <span className="relative grid place-items-center size-36 sm:size-44 shrink-0">
+      <svg viewBox="0 0 100 100" className="resultatring absolute inset-0 -rotate-90" aria-hidden="true">
+        <circle cx="50" cy="50" r={r} fill="none" stroke="var(--border)" strokeWidth="7" />
+        <circle
+          ref={ring}
+          cx="50"
+          cy="50"
+          r={r}
+          fill="none"
+          stroke={farge}
+          strokeWidth="7"
+          strokeLinecap="round"
+          strokeDasharray={`${(prosent / 100) * c} ${c}`}
+        />
+      </svg>
+      <span ref={tallRef} className="relative font-display text-4xl sm:text-5xl font-semibold tracking-[-0.04em] leading-none tabular-nums">
+        <Tall verdi={prosent} varighet={1100} format={(n) => `${Math.round(n)} %`} />
+      </span>
+    </span>
+  );
+}
+
+// Stolpen under: hvor mye som ble husket, delvis husket, glemt og feil – i
+// samme farger som merkepennen i teksten. Delene glir inn etter hverandre.
+function Fordeling({ husket, delvis, glemt, feil }: { husket: number; delvis: number; glemt: number; feil: number }) {
+  const el = useRef<HTMLSpanElement>(null);
+  const sum = Math.max(1, husket + delvis + glemt + feil);
+  useLayoutEffect(() => {
+    const rot = el.current;
+    if (!rot || reduserBevegelse()) return;
+    const tw = gsap.from(rot.children, { scaleX: 0, transformOrigin: "left center", duration: 0.5, ease: "power3.out", stagger: 0.18, delay: 0.35 });
+    return () => {
+      tw.revert();
+    };
+  }, []);
+  return (
+    <span ref={el} className="flex h-3 w-full max-w-md gap-1" aria-hidden="true">
+      {(
+        [
+          [husket, "bg-success"],
+          [delvis, "bg-merke/55"],
+          [glemt, "bg-merke"],
+          [feil, "bg-danger"],
+        ] as const
+      )
+        .filter(([n]) => n > 0)
+        .map(([n, farge], i) => (
+          <span key={i} className={`h-full rounded-full ${farge}`} style={{ width: `${(n / sum) * 100}%` }} />
+        ))}
+    </span>
   );
 }
 

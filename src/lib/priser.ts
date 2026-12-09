@@ -28,7 +28,7 @@ export const GRATIS_FORDELER = [
 export const FORDELER = [
   "Miniprøver på tid, med skriveoppgaver rettet av KI",
   "Spør KI og «Forklar med AI» i alle temaer",
-  "Øv med egne notater, bilder og dokumenter",
+  "Øv med egne notater, bilder, dokumenter og lydopptak",
   "Studiemetodene Pomodoro, Blurting og Feynman, med KI-retting",
   "Repetisjon av hele faget før prøver og eksamen",
   "Tankekart for hvert tema",

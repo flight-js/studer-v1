@@ -5,7 +5,7 @@ import { Suspense, useState } from "react";
 import { SporAi } from "@/components/AiHjelp";
 import { AppBar } from "@/components/AppBar";
 import { ArrowRight, Book, Lock, Mindmap } from "@/components/icons";
-import { PremiumTilbud } from "@/components/Las";
+import { PremiumTilbud, useTilPremium } from "@/components/Las";
 import { Sammendragtekst } from "@/components/ovinger/Sammendragtekst";
 import { useOvingsinnhold } from "@/components/Ovingsramme";
 import { Tankekart } from "@/components/Tankekart";
@@ -36,6 +36,7 @@ function Sammendrag() {
   const [visning, setVisning] = useState<"tekst" | "kart">("tekst");
   const { bruker } = useAuth();
   const { laster: tilgangLaster, premium } = useTilgang();
+  const tilPremium = useTilPremium();
   // Tankekartet er Premium og hentes først når eleven åpner det.
   const kart = useHent(
     visning === "kart" && data && bruker && premium ? `tankekart:${id}:${bruker.id}` : null,
@@ -71,7 +72,7 @@ function Sammendrag() {
                     role="tab"
                     aria-selected={visning === verdi}
                     aria-controls={`panel-${verdi}`}
-                    onClick={() => setVisning(verdi)}
+                    onClick={() => (verdi === "kart" && !tilgangLaster && !premium ? tilPremium() : setVisning(verdi))}
                     className={`inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold transition-[background-color,color,box-shadow] duration-200 ${
                       visning === verdi
                         ? "bg-surface text-foreground shadow-[0_1px_3px_rgba(60,48,30,0.12)]"

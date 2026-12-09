@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useTilgang } from "@/lib/auth";
-import { reduserBevegelse } from "@/lib/feiring";
+import { gnister, konfetti, reduserBevegelse } from "@/lib/feiring";
 import * as lyd from "@/lib/lyd";
 import {
   OKTER_PER_RUNDE,
@@ -207,6 +207,34 @@ function Pauseskjerm({ p }: { p: Pomodoro }) {
   const andel = klar ? 0 : Math.max(0, Math.min(1, igjen / lengde));
   const siste = !klar && sekunder <= 10;
 
+  // Hjerteslaget: klokka slår ett «dunk-dunk» hvert sekund, og en bølge går ut
+  // fra ringen. Rolig gjennom pausen, kraftigere de siste ti sekundene.
+  const hjerte = useRef<HTMLDivElement>(null);
+  const bolge = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    if (klar || sekunder <= 0 || reduserBevegelse() || document.hidden) return;
+    const sterk = sekunder <= 10;
+    const [a, b] = sterk ? [1.07, 1.04] : [1.03, 1.015];
+    hjerte.current?.animate(
+      [
+        { scale: 1 },
+        { scale: a, offset: 0.12 },
+        { scale: 1, offset: 0.26 },
+        { scale: b, offset: 0.38 },
+        { scale: 1, offset: 0.62 },
+        { scale: 1 },
+      ],
+      { duration: 900, easing: "ease-out" }
+    );
+    bolge.current?.animate(
+      [
+        { scale: 0.96, opacity: sterk ? 0.85 : 0.4 },
+        { scale: sterk ? 1.28 : 1.14, opacity: 0 },
+      ],
+      { duration: sterk ? 950 : 1200, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+    );
+  }, [sekunder, klar]);
+
   return (
     <div
       ref={rot}
@@ -280,22 +308,34 @@ function Pauseskjerm({ p }: { p: Pomodoro }) {
               {lang ? "Lang pause" : "Pause"}, {mmss(igjen)} igjen
             </h2>
             <div data-inn className="relative grid place-items-center">
-              <Pausering andel={andel} siste={siste} />
-              <span className="pustesirkel absolute size-[56%] rounded-full bg-background/[0.05]" aria-hidden="true" />
-              <span
-                aria-hidden="true"
-                key={siste ? sekunder : "tall"}
-                className={`absolute font-display font-semibold tabular-nums tracking-[-0.04em] text-[clamp(4rem,16vw,8rem)] leading-none ${
-                  siste ? "text-merke pause-siste" : ""
-                }`}
-              >
-                {mmss(igjen)}
-              </span>
+              <div ref={hjerte} className="relative grid place-items-center">
+                <span
+                  ref={bolge}
+                  aria-hidden="true"
+                  className={`absolute inset-[4%] rounded-full border-2 opacity-0 ${siste ? "border-merke" : "border-lampe"}`}
+                />
+                <span
+                  aria-hidden="true"
+                  className={`absolute inset-[12%] rounded-full blur-2xl transition-opacity duration-500 ${
+                    siste ? "opacity-100 bg-merke/15" : "opacity-0"
+                  }`}
+                />
+                <Pausering andel={andel} siste={siste} />
+                <span className="pustesirkel absolute size-[56%] rounded-full bg-background/[0.05]" aria-hidden="true" />
+                <span
+                  aria-hidden="true"
+                  className={`absolute font-display font-semibold tabular-nums tracking-[-0.04em] text-[clamp(4rem,16vw,8rem)] leading-none transition-colors duration-300 ${
+                    siste ? "text-merke" : ""
+                  }`}
+                >
+                  {mmss(igjen)}
+                </span>
+              </div>
             </div>
             <p data-inn className="text-lg sm:text-xl text-background/80 max-w-[36ch] min-h-[3.4em]">
               {rad}
             </p>
-            <Oktprikker fullfort={fullfort} />
+            <Oktprikker fullfort={fullfort} lang={lang} />
             <button
               type="button"
               data-inn
@@ -339,12 +379,28 @@ function Pausering({ andel, siste }: { andel: number; siste: boolean }) {
   );
 }
 
-function Oktprikker({ fullfort }: { fullfort: number }) {
+// Økta som nettopp ble ferdig, spretter inn med gnister. Etter en hel runde
+// (fire økter) kommer det konfetti.
+function Oktprikker({ fullfort, lang }: { fullfort: number; lang: boolean }) {
+  const ny = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    const id = window.setTimeout(() => {
+      gnister(ny.current, 16);
+      if (lang) konfetti(ny.current, "liten");
+    }, 1150);
+    return () => window.clearTimeout(id);
+  }, [lang]);
   return (
     <div data-inn className="flex flex-col items-center gap-2">
       <div className="flex gap-2" aria-hidden="true">
         {Array.from({ length: OKTER_PER_RUNDE }, (_, i) => (
-          <span key={i} className={`size-2.5 rounded-full ${i < fullfort ? "bg-merke" : "bg-background/15"}`} />
+          <span
+            key={i}
+            ref={i === fullfort - 1 ? ny : undefined}
+            className={`size-2.5 rounded-full ${i < fullfort ? "bg-merke" : "bg-background/15"} ${
+              i === fullfort - 1 ? "prikk-inn [animation-delay:1.1s]" : ""
+            }`}
+          />
         ))}
       </div>
       <span className="text-sm text-background/60">

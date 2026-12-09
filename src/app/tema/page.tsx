@@ -431,7 +431,10 @@ function ProgressRing({ value }: { value: number }) {
 // Studiemetodene med dette temaet ferdig valgt (Premium).
 function Studiemetoder({ id, gratis }: { id: string; gratis: boolean }) {
   const [fag, slug] = id.split(":");
-  const lenke = (m: string) => `/metoder/${m}?fag=${encodeURIComponent(fag)}&temaer=${encodeURIComponent(slug)}`;
+  const lenke = (m: string) => {
+    const til = `/metoder/${m}?fag=${encodeURIComponent(fag)}&temaer=${encodeURIComponent(slug)}`;
+    return gratis ? abonnementHref(til) : til;
+  };
   const metoder = [
     { id: "blurting", navn: "Blurting", tekst: "Skriv alt du husker, KI viser hva du glemte" },
     { id: "feynman", navn: "Feynman", tekst: "Forklar et begrep så en 12-åring skjønner det" },

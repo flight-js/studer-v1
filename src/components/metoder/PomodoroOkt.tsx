@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { useLayoutEffect, useRef, useState } from "react";
 import { Book, Cards, ChevronRight, Pen, Quiz } from "@/components/icons";
 import { Oppsett, type Valg } from "@/components/metoder/Oppsett";
+import { metode } from "@/lib/metoder";
 import { reduserBevegelse } from "@/lib/feiring";
 import * as lyd from "@/lib/lyd";
 import { temaHref } from "@/lib/pensum";
@@ -59,6 +60,7 @@ function Start() {
 
   return (
     <Oppsett
+          passerFag={metode("pomodoro").passerFag}
       tittel="Hvilket fag skal du øve på?"
       knapp={(n) => `Start fokus · ${n} ${n === 1 ? "tema" : "temaer"}`}
       onStart={start}

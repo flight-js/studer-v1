@@ -86,7 +86,7 @@ function sikreLerret() {
   if (lerret) return;
   lerret = document.createElement("canvas");
   lerret.setAttribute("aria-hidden", "true");
-  lerret.style.cssText = "position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:70";
+  lerret.style.cssText = "position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:90";
   ctx = lerret.getContext("2d");
   document.body.appendChild(lerret);
   tilpass();

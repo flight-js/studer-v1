@@ -5,7 +5,7 @@ import { useEffect, useImperativeHandle, useRef, useState } from "react";
 import { ArrowUp, Chat, Close, Lock } from "@/components/icons";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
-import { PremiumMerke } from "@/components/Las";
+import { PremiumMerke, useTilPremium } from "@/components/Las";
 import { temaHref } from "@/lib/pensum";
 import { premiumKnapp } from "@/lib/priser";
 import { supabase, supabaseKey, supabaseUrl } from "@/lib/supabase";
@@ -49,6 +49,12 @@ export function SporAi({
   const ai = useRef<AiHandle>(null);
   const { laster, innlogget, premium } = useTilgang();
   const laast = !laster && innlogget && !premium;
+  // Uten Premium går «Spør AI» og «Forklar med AI» rett til prissiden.
+  const tilPremium = useTilPremium();
+  const laastRef = useRef<(() => void) | null>(null);
+  useEffect(() => {
+    laastRef.current = laast ? () => tilPremium() : null;
+  });
 
   useEffect(() => {
     if (!apen) return;
@@ -59,6 +65,7 @@ export function SporAi({
 
   useEffect(() => {
     const onSpor = (e: Event) => {
+      if (laastRef.current) return laastRef.current();
       setApen(true);
       setBrukt(true);
       ai.current?.send((e as CustomEvent<string>).detail);
@@ -72,7 +79,7 @@ export function SporAi({
       <AiHjelp ref={ai} temaId={temaId} temaNavn={temaNavn} fagNavn={fagNavn} apen={apen} onLukk={() => setApen(false)} />
       {(!skjultTilBruk || brukt) && (
         <button
-          onClick={() => setApen((v) => !v)}
+          onClick={() => (laast ? tilPremium() : setApen((v) => !v))}
           aria-expanded={apen}
           aria-controls="ai-panel"
           className="flex items-center gap-2.5 h-13 pl-4 pr-5 rounded-2xl bg-foreground text-background font-semibold text-sm shadow-lift transition-transform duration-200 hover:-translate-y-0.5 active:scale-[0.97]"

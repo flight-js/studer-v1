@@ -16,6 +16,11 @@ export type Metode = {
   kort: string;
   // Hvorfor den virker – én setning, uten tall vi ikke kan stå inne for.
   hvorfor: string;
+  // Hvilke fag metoden passer best til, og hvor den passer dårligere.
+  passer: string;
+  mindre: string;
+  // Fagnavn der metoden passer ekstra godt (merkes «Passer godt» i fagvalget).
+  passerFag: RegExp;
   steg: { tittel: string; tekst: string }[];
 };
 
@@ -25,6 +30,9 @@ export const METODER: Metode[] = [
     navn: "Pomodoro",
     kort: "Korte økter med full konsentrasjon, og pauser som faktisk er pauser.",
     hvorfor: "Faste økter gjør det lettere å komme i gang, og pausene hindrer at du går tom.",
+    passer: "Alle fag, men særlig oppgaveregning i matte og realfag, gloser i språkfag og lange innleveringer.",
+    mindre: "Passer dårligere når du bare har ti minutter – da er en quiz bedre.",
+    passerFag: /matematikk|matte|fysikk|kjemi|engelsk|spansk|tysk|fransk|norsk|språk|r1|r2|s1|s2|1t|1p|2p/i,
     steg: [
       { tittel: "Velg hva du skal øve på", tekst: "Fag og temaer. Studer foreslår hva du kan gjøre i økta." },
       { tittel: "Fokus i 25 minutter", tekst: "Ingen klokke å stirre på. Bare øv – Studer sier fra når tida er ute." },
@@ -37,6 +45,9 @@ export const METODER: Metode[] = [
     navn: "Blurting",
     kort: "Les, lukk teksten og skriv ned alt du husker. KI viser det du glemte i gult.",
     hvorfor: "Å hente fram stoffet selv lærer deg mer enn å lese det én gang til.",
+    passer: "Fag med mye stoff og sammenhenger: historie, samfunnsfag, religion, geografi, naturfag og biologi.",
+    mindre: "Passer dårligere til oppgaveregning i matte – der lærer du mest av å regne oppgaver.",
+    passerFag: /historie|samfunn|geografi|religion|krle|naturfag|biologi|politikk|sosiologi|sosialkunnskap|rettslære|psykologi|helse|kultur|geofag|filosofi|etikk|økonomi/i,
     steg: [
       { tittel: "Les sammendraget", tekst: "Ett tema om gangen. Les aktivt – legg merke til de fete ordene." },
       { tittel: "Teksten forsvinner", tekst: "Skriv alt du husker på et blankt ark. Stikkord, setninger og formler teller." },
@@ -49,6 +60,9 @@ export const METODER: Metode[] = [
     navn: "Feynman",
     kort: "Forklar et begrep så en 12-åring skjønner det. Der du står fast, er hullet.",
     hvorfor: "Kan du forklare noe enkelt, har du forstått det – ikke bare pugget det.",
+    passer: "Fag med begreper du må forstå: naturfag, fysikk, kjemi, biologi, samfunnsfag og økonomi.",
+    mindre: "Passer dårligere til gloser og årstall – der er flashcards raskere.",
+    passerFag: /naturfag|fysikk|kjemi|biologi|samfunn|økonomi|psykologi|geofag|teknologi|politikk|sosiologi|filosofi|markedsføring|entreprenørskap/i,
     steg: [
       { tittel: "Velg et begrep", tekst: "Fra flashcardene i temaene du velger." },
       { tittel: "Forklar det enkelt", tekst: "Skriv eller snakk, som til en 12-åring. Bruk vanlige ord og gjerne et eksempel." },
@@ -59,6 +73,58 @@ export const METODER: Metode[] = [
 ];
 
 export const metode = (id: MetodeId) => METODER.find((m) => m.id === id)!;
+
+// Fagtypene på /metoder: velg hva du skal øve på, så viser Studer hvilke to
+// metoder som passer best og hvorfor.
+export type Fagtype = { id: string; navn: string; eksempler: string; beste: { id: MetodeId; hvorfor: string }[] };
+
+export const FAGTYPER: Fagtype[] = [
+  {
+    id: "realfag",
+    navn: "Matte og realfag",
+    eksempler: "Matematikk, fysikk, kjemi",
+    beste: [
+      { id: "pomodoro", hvorfor: "Oppgaveregning tar tid. Faste økter holder deg i gang uten at du går tom." },
+      { id: "feynman", hvorfor: "Forklar begreper som derivasjon, energi og mol med egne ord – da ser du hva du ikke har skjønt." },
+    ],
+  },
+  {
+    id: "naturfag",
+    navn: "Naturfag og biologi",
+    eksempler: "Naturfag, biologi, geofag",
+    beste: [
+      { id: "blurting", hvorfor: "Prosesser som fotosyntese og celledeling sitter når du skriver dem ned fra hukommelsen." },
+      { id: "feynman", hvorfor: "Kan du forklare evolusjon til en 12-åring, har du forstått det." },
+    ],
+  },
+  {
+    id: "samfunnsfag",
+    navn: "Historie og samfunnsfag",
+    eksempler: "Historie, samfunnskunnskap, geografi, religion",
+    beste: [
+      { id: "blurting", hvorfor: "Mye stoff, årstall og sammenhenger – perfekt for å skrive ned alt du husker." },
+      { id: "feynman", hvorfor: "Begreper som demokrati, inflasjon og kolonialisme blir tydelige når du må forklare dem enkelt." },
+    ],
+  },
+  {
+    id: "sprak",
+    navn: "Språk",
+    eksempler: "Engelsk, spansk, tysk, fransk",
+    beste: [
+      { id: "pomodoro", hvorfor: "Korte, faste økter med gloser og grammatikk. Litt hver dag slår mye på én gang." },
+      { id: "blurting", hvorfor: "Skriv ned bøyningsmønstre og grammatikkregler fra hukommelsen." },
+    ],
+  },
+  {
+    id: "norsk",
+    navn: "Norsk og skriving",
+    eksempler: "Norsk, tekster og innleveringer",
+    beste: [
+      { id: "pomodoro", hvorfor: "Lange tekster er lettere å starte på når du deler dem opp i økter." },
+      { id: "feynman", hvorfor: "Forklar virkemidler, sjangre og epoker med egne ord." },
+    ],
+  },
+];
 
 // Lagring i nettleseren -----------------------------------------------------------
 

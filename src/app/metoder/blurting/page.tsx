@@ -5,7 +5,7 @@ import { Blurting } from "@/components/metoder/Blurting";
 import { Metoderamme } from "@/components/metoder/Metoderamme";
 import { Oppsett, type Valg } from "@/components/metoder/Oppsett";
 import { Laster } from "@/components/Tilstand";
-import { klarIgjen, nar, useBlurtresultater } from "@/lib/metoder";
+import { klarIgjen, metode, nar, useBlurtresultater } from "@/lib/metoder";
 
 export default function BlurtingPage() {
   return (
@@ -24,6 +24,7 @@ function Innhold() {
         <Blurting fagId={valg.fagId} fagNavn={valg.fagNavn} temaer={valg.temaer} />
       ) : (
         <Oppsett
+          passerFag={metode("blurting").passerFag}
           tittel="Hvilket fag vil du blurte?"
           knapp={(n) => `Start blurting · ${n} ${n === 1 ? "tema" : "temaer"}`}
           onStart={(v) => {

@@ -10,7 +10,7 @@ import {
   type StripeExpressCheckoutElement,
 } from "@stripe/stripe-js";
 import { AppBar } from "@/components/AppBar";
-import { ArrowRight, Check, Gave, Lock } from "@/components/icons";
+import { ArrowRight, Chat, Check, Gave, Kamera, Lock, Lyn, Mindmap, Repeat, Stjerne, Timer } from "@/components/icons";
 import { Laster } from "@/components/Tilstand";
 import { useAuth } from "@/lib/auth";
 import { hentMinVennegave, losInnVennegave } from "@/lib/konkurranse";
@@ -398,21 +398,6 @@ function Abonnement() {
             ))}
           </div>
 
-          <div className="flex flex-col gap-3">
-            <p className="text-sm font-semibold">Med Premium får du</p>
-            <ul className="flex flex-col gap-2.5 text-sm text-ink-soft">
-              {FORDELER.map((f) => (
-                <li key={f} className="flex items-start gap-2.5">
-                  <Check size={16} className="shrink-0 mt-0.5 text-primary" />
-                  {f}
-                </li>
-              ))}
-            </ul>
-            <p className="text-sm text-muted max-w-[60ch]">
-              Gratis uansett: flashcards, quiz, sammendrag, formelmatch, poeng og konkurransene.
-            </p>
-          </div>
-
           {feil && <Feilmelding tekst={feil} />}
 
           <div ref={handling} className="scroll-mb-6">
@@ -470,6 +455,38 @@ function Abonnement() {
               Betalingen håndteres av Stripe – vi ser aldri kortnummeret ditt.
             </span>
           </p>
+
+          <Premiumfunksjoner />
+          <Sammenligning />
+
+          {!gaveAktiv && (
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-2xl fs-natt bg-natt text-background px-5 py-5 sm:px-6">
+              <span className="flex flex-col gap-1">
+                <span className="font-display text-xl font-semibold tracking-[-0.01em]">
+                  {visProve ? `${PROVEDAGER} dager gratis, så ${PRIS[plan]} kr ${ENHET[plan]}` : `${PRIS[plan]} kr ${ENHET[plan]}`}
+                </span>
+                <span className="text-sm text-background/65">Avslutt når som helst.</span>
+              </span>
+              {bruker ? (
+                <button
+                  onClick={tilBetaling}
+                  disabled={jobber}
+                  className="glans group trykk trykk-gul inline-flex items-center justify-center gap-2 rounded-xl bg-merke text-pa-merke px-6 py-3.5 text-base font-semibold hover:bg-merke-dark disabled:opacity-60"
+                >
+                  {jobber ? "Åpner betaling …" : visProve ? "Start gratis prøveperiode" : "Til betaling"}
+                  {!jobber && <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />}
+                </button>
+              ) : (
+                <Link
+                  href={`/registrer?neste=${encodeURIComponent(tilbakeHit)}`}
+                  className="glans group trykk trykk-gul inline-flex items-center justify-center gap-2 rounded-xl bg-merke text-pa-merke px-6 py-3.5 text-base font-semibold hover:bg-merke-dark"
+                >
+                  Lag konto og prøv Premium
+                  <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
+                </Link>
+              )}
+            </div>
+          )}
         </>
       )}
     </Ramme>
@@ -681,6 +698,154 @@ function Betalingsskjema({
   );
 }
 
+// Det Premium gir, som fliser med ikon og én linje hver. Samme innhold som
+// FORDELER i lib/priser, bare forklart.
+const FUNKSJONER: { ikon: React.ReactNode; tittel: string; tekst: string; ny?: boolean; farge: string }[] = [
+  {
+    ikon: <Lyn size={20} />,
+    tittel: "Studiemetoder",
+    tekst: "Pomodoro, Blurting og Feynman – KI retter det du skriver og viser hva du glemte.",
+    ny: true,
+    farge: "bg-merke text-pa-merke",
+  },
+  {
+    ikon: <Kamera size={20} />,
+    tittel: "Øv med egne notater",
+    tekst: "Ta bilde, last opp et dokument eller spill inn lyd, så lager Studer flashcards, quiz og sammendrag.",
+    ny: true,
+    farge: "bg-primary text-white",
+  },
+  {
+    ikon: <Timer size={20} />,
+    tittel: "Miniprøver på tid",
+    tekst: "Prøv deg som på en ekte prøve. Skriveoppgavene rettes av KI med tilbakemelding.",
+    farge: "bg-success text-white",
+  },
+  {
+    ikon: <Chat size={20} />,
+    tittel: "Spør KI",
+    tekst: "Still spørsmål i alle temaer, og få forklart hvorfor svaret ditt var feil.",
+    farge: "bg-foreground text-background",
+  },
+  {
+    ikon: <Repeat size={20} />,
+    tittel: "Repetisjon av hele faget",
+    tekst: "Hele pensum samlet før prøver og eksamen.",
+    farge: "bg-danger text-white",
+  },
+  {
+    ikon: <Mindmap size={20} />,
+    tittel: "Tankekart",
+    tekst: "Se hele temaet på ett blikk – begrepene og hvordan de henger sammen.",
+    farge: "bg-primary-tint text-primary-dark",
+  },
+  {
+    ikon: <Stjerne size={20} fylt />,
+    tittel: "50 % ekstra poeng",
+    tekst: "Mer til belønningene i konkurransen for alt du øver på.",
+    farge: "bg-merke-dark text-pa-merke",
+  },
+];
+
+function Premiumfunksjoner() {
+  return (
+    <section aria-labelledby="funksjoner" className="flex flex-col gap-4">
+      <h2 id="funksjoner" className="font-display text-2xl sm:text-3xl font-semibold tracking-[-0.02em]">
+        Dette får du med Premium
+      </h2>
+      <ul className="grid sm:grid-cols-2 gap-3">
+        {FUNKSJONER.map((f, i) => (
+          <li
+            key={f.tittel}
+            className="rise funksjonsflis group relative flex gap-4 rounded-2xl border border-border bg-surface p-4 sm:p-5"
+            style={{ animationDelay: `${120 + i * 60}ms` }}
+          >
+            <span className={`funksjonsikon grid place-items-center size-11 shrink-0 rounded-xl ${f.farge}`}>{f.ikon}</span>
+            <span className="flex flex-col gap-1 min-w-0">
+              <span className="flex items-center gap-2 font-semibold leading-snug">
+                {f.tittel}
+                {f.ny && (
+                  <span className="rounded-md bg-merke text-pa-merke px-1.5 py-0.5 text-[11px] font-bold uppercase tracking-[0.06em]">
+                    Nytt
+                  </span>
+                )}
+              </span>
+              <span className="text-sm text-muted leading-snug">{f.tekst}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+// Gratis mot Premium, rad for rad.
+const SAMMENLIGNING: [string, boolean][] = [
+  ["Flashcards, quiz og sammendrag i alle fag", true],
+  ["Formelmatch, begrepmatch, poeng og konkurranser", true],
+  ["Studiemetodene Pomodoro, Blurting og Feynman", false],
+  ["Øv med egne notater, bilder og lydopptak", false],
+  ["Miniprøver med KI-retting", false],
+  ["Spør KI og «Forklar med AI»", false],
+  ["Repetisjon av hele faget og tankekart", false],
+  ["50 % ekstra poeng", false],
+];
+
+function Sammenligning() {
+  return (
+    <section aria-labelledby="sammenligning" className="flex flex-col gap-3">
+      <h2 id="sammenligning" className="text-sm font-semibold">
+        Gratis eller Premium
+      </h2>
+      <div className="overflow-hidden rounded-2xl border border-border bg-surface">
+        <table className="w-full text-sm">
+          <thead>
+            <tr className="border-b border-border text-left">
+              <th scope="col" className="px-4 py-3 font-medium text-muted">
+                <span className="sr-only">Funksjon</span>
+              </th>
+              <th scope="col" className="px-3 py-3 font-semibold text-muted text-center w-20">
+                Gratis
+              </th>
+              <th scope="col" className="px-3 py-3 font-semibold text-primary text-center w-24 bg-primary-tint/60">
+                Premium
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            {SAMMENLIGNING.map(([navn, gratis]) => (
+              <tr key={navn} className="border-b border-border last:border-b-0">
+                <th scope="row" className="px-4 py-3 text-left font-normal text-ink-soft">
+                  {navn}
+                </th>
+                <td className="px-3 py-3 text-center">
+                  {gratis ? (
+                    <>
+                      <Check size={16} className="inline text-success" />
+                      <span className="sr-only">Med</span>
+                    </>
+                  ) : (
+                    <>
+                      <span className="text-faint" aria-hidden="true">
+                        –
+                      </span>
+                      <span className="sr-only">Ikke med</span>
+                    </>
+                  )}
+                </td>
+                <td className="px-3 py-3 text-center bg-primary-tint/60">
+                  <Check size={16} className="inline text-primary" />
+                  <span className="sr-only">Med</span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  );
+}
+
 function Planvalg({
   plan,
   valgt,
@@ -698,13 +863,20 @@ function Planvalg({
       aria-checked={valgt}
       onClick={onVelg}
       className={`flex flex-col gap-4 text-left rounded-2xl p-5 sm:p-6 border-[1.5px] transition-[border-color,background-color,translate,scale] duration-200 active:scale-[0.99] ${
-        valgt ? "bg-primary-tint border-primary" : "bg-surface border-border hover:border-border-strong"
+        valgt
+          ? "bg-primary-tint border-primary shadow-[0_0_0_4px_color-mix(in_oklab,var(--primary)_14%,transparent)]"
+          : "bg-surface border-border hover:border-border-strong"
       }`}
     >
       <span className="flex items-center justify-between gap-3 h-6">
         <span className={`text-sm font-semibold ${valgt ? "text-primary-dark" : "text-muted"}`}>{PLANNAVN[plan]}</span>
         {plan === "ar" && (
-          <span className="text-xs font-semibold bg-primary text-white px-2.5 py-1 rounded-md">Spar {ARLIG_SPARING} kr</span>
+          <span
+            key={valgt ? "valgt" : "ikke"}
+            className={`text-xs font-semibold bg-primary text-white px-2.5 py-1 rounded-md ${valgt ? "stempel-pop" : ""}`}
+          >
+            Spar {ARLIG_SPARING} kr
+          </span>
         )}
       </span>
       <span className="flex items-baseline gap-1.5">
@@ -718,7 +890,7 @@ function Planvalg({
       )}
       <span className="text-xs text-muted tabular-nums">
         {plan === "ar"
-          ? `Tilsvarer ${(PRIS.ar / 12).toFixed(2).replace(".", ",")} kr i måneden`
+          ? `Under ${Math.ceil(PRIS.ar / 52)} kr i uka – ${(PRIS.ar / 12).toFixed(2).replace(".", ",")} kr i måneden`
           : "Avslutt når som helst"}
       </span>
     </button>

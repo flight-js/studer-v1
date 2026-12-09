@@ -23,6 +23,7 @@ export function Oppsett({
   merknad,
   ekstra,
   maksTemaer,
+  passerFag,
 }: {
   tittel: string;
   // Teksten på knappen som starter (eller går videre til begrepene).
@@ -33,6 +34,8 @@ export function Oppsett({
   // Innstillinger over startknappen (Pomodoro-rytmen).
   ekstra?: React.ReactNode;
   maksTemaer?: number;
+  // Fagnavn der metoden passer ekstra godt (METODER[].passerFag).
+  passerFag?: RegExp;
 }) {
   const params = useSearchParams();
   const router = useRouter();
@@ -60,7 +63,7 @@ export function Oppsett({
       maksTemaer={maksTemaer}
     />
   ) : (
-    <Fagsteg tittel={tittel} onVelg={velgFag} />
+    <Fagsteg tittel={tittel} onVelg={velgFag} passerFag={passerFag} />
   );
 }
 
@@ -77,7 +80,7 @@ function useInn(avhengighet: unknown) {
   return rot;
 }
 
-function Fagsteg({ tittel, onVelg }: { tittel: string; onVelg: (id: string) => void }) {
+function Fagsteg({ tittel, onVelg, passerFag }: { tittel: string; onVelg: (id: string) => void; passerFag?: RegExp }) {
   const { bruker, profil } = useAuth();
   const katalog = useHent("katalog", hentKatalog);
   const siste = useHent(bruker ? `siste:${bruker.id}` : null, () => hentSisteTemaer(8));
@@ -144,8 +147,13 @@ function Fagsteg({ tittel, onVelg }: { tittel: string; onVelg: (id: string) => v
                   onClick={() => onVelg(f.id)}
                   className="group w-full flex items-baseline justify-between gap-4 py-4 text-left rounded-lg"
                 >
-                  <span lang="nb" className="min-w-0 break-words font-display text-xl font-semibold leading-snug hyphens-auto">
-                    {f.navn}
+                  <span className="min-w-0 flex flex-col items-start gap-1">
+                    <span lang="nb" className="break-words font-display text-xl font-semibold leading-snug hyphens-auto">
+                      {f.navn}
+                    </span>
+                    {passerFag?.test(f.navn) && (
+                      <span className="rounded-md bg-success-tint text-success-ink px-1.5 py-0.5 text-xs font-semibold">Passer godt</span>
+                    )}
                   </span>
                   <span className="shrink-0 flex items-center gap-2 text-sm text-muted tabular-nums">
                     {f.antallTemaer} temaer

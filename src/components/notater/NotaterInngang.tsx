@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ChevronRight, Plus } from "@/components/icons";
 import { PremiumMerke } from "@/components/Las";
 import { useTilgang } from "@/lib/auth";
+import { abonnementHref } from "@/lib/betaling";
 import { hentEgneTemaer } from "@/lib/egne";
 import { temaHref } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
@@ -34,7 +35,7 @@ export function NotaterInngang({ brukerId }: { brukerId: string }) {
       </div>
       <ul className="border-t border-natt-linje">
         <li className="border-b border-natt-linje">
-          <Link href={!laster && !premium ? "/notater" : "/notater/ny"} className="trykk-forelder group flex items-center justify-between gap-6 py-6 sm:py-7 rounded-lg">
+          <Link href={!laster && !premium ? abonnementHref("/notater/ny") : "/notater/ny"} className="trykk-forelder group flex items-center justify-between gap-6 py-6 sm:py-7 rounded-lg">
             <span className="flex flex-col gap-2 min-w-0">
               <span className="font-display font-semibold text-[26px] leading-[1.08] sm:text-4xl tracking-[-0.025em]">
                 Øv med dine egne notater
