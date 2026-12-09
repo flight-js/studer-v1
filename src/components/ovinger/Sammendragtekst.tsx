@@ -79,7 +79,8 @@ function erFormel(tekst: string) {
   return tekst.length < 90 && /[=→⇌≈]/.test(tekst) && !/[.:!?]$/.test(tekst.trim());
 }
 
-function Inline({ tekst }: { tekst: string }) {
+// Brukes også av Blurting (components/metoder) i de merkede setningene.
+export function Inline({ tekst }: { tekst: string }) {
   return (
     <>
       {tekst.split(/(\*\*[^*]+\*\*)/g).map((del, i) =>

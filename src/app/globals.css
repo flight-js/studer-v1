@@ -1877,3 +1877,113 @@ html:root[data-premium="sakura"] body::after,
 @media (prefers-reduced-motion: reduce) {
   .notat-puls { animation: none; }
 }
+
+/* Studiemetoder (components/metoder) ------------------------------------------ */
+
+/* Pomodoro: prikken i fokuspillen og hodet (rolig puls), lampeglød i hodet,
+   pustesirkelen i pausen og sekundpulsen de siste ti sekundene. */
+.pomodoro-prikk {
+  animation: pomodoro-prikk 2.4s ease-in-out infinite;
+}
+@keyframes pomodoro-prikk {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.8); }
+}
+.pomodoro-glod {
+  background: radial-gradient(circle, rgb(var(--lampe-rgb) / 0.22), transparent 68%);
+  pointer-events: none;
+}
+/* Pust inn 4 s, ut 4 s. */
+.pustesirkel {
+  animation: pustesirkel 8s ease-in-out infinite;
+}
+@keyframes pustesirkel {
+  0%, 100% { transform: scale(0.82); opacity: 0.55; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+.pause-siste {
+  animation: pause-siste 1s ease-out infinite;
+}
+@keyframes pause-siste {
+  0% { transform: scale(1.04); }
+  35%, 100% { transform: scale(1); }
+}
+
+/* Blurting og Feynman: merkepenn bak teksten. Fargen er et bakgrunnsbilde, så
+   GSAP kan «trekke» den over setningen (background-size 0 % → 100 %). */
+.mk {
+  background-color: transparent;
+  background-repeat: no-repeat;
+  background-position: 0 85%;
+  background-size: 100% 100%;
+  border-radius: 0.3em;
+  padding: 0.05em 0.12em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  color: inherit;
+}
+.mk-husket {
+  background-image: linear-gradient(color-mix(in oklab, var(--success) 22%, transparent), color-mix(in oklab, var(--success) 22%, transparent));
+}
+.mk-delvis {
+  background-image: linear-gradient(color-mix(in oklab, var(--merke) 30%, transparent), color-mix(in oklab, var(--merke) 30%, transparent));
+  text-decoration: underline dashed color-mix(in oklab, var(--merke-dark) 90%, var(--foreground));
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+}
+.mk-glemt {
+  background-image: linear-gradient(color-mix(in oklab, var(--merke) 78%, transparent), color-mix(in oklab, var(--merke) 78%, transparent));
+}
+:root[data-tema="mork"] .mk-glemt,
+:root[data-tema="mork"] .mk-glemt * {
+  color: var(--pa-merke);
+}
+.mk-feil {
+  background-image: linear-gradient(color-mix(in oklab, var(--danger) 24%, transparent), color-mix(in oklab, var(--danger) 24%, transparent));
+  text-decoration: underline wavy var(--danger);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.25em;
+}
+/* Det eleven husket, dempes når hen leser før neste runde. */
+.mk-dempet {
+  background-image: none;
+  opacity: 0.55;
+}
+
+/* Det blanke arket: linjer som følger teksten når feltet ruller. */
+.ark-linjer {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(2rem - 1px),
+    var(--border) calc(2rem - 1px),
+    var(--border) 2rem
+  );
+  background-position: 0 1.25rem;
+  background-attachment: local;
+}
+.ark:focus-within {
+  border-color: color-mix(in oklab, var(--primary) 45%, var(--border));
+}
+
+/* Lysstripen over arket mens KI retter. */
+.skanner {
+  background: linear-gradient(to bottom, transparent, color-mix(in oklab, var(--primary) 16%, transparent), transparent);
+  animation: skanner 1.6s ease-in-out infinite alternate;
+}
+@keyframes skanner {
+  from { top: -6rem; }
+  to { top: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pomodoro-prikk,
+  .pustesirkel,
+  .pause-siste,
+  .skanner {
+    animation: none;
+  }
+  .skanner {
+    top: 40%;
+  }
+}

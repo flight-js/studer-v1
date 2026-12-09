@@ -4,6 +4,7 @@ import "./globals.css";
 import { Statistikk } from "@/components/Statistikk";
 import { PremiumTema } from "@/components/PremiumTema";
 import { Poengvarsel } from "@/components/Poengvarsel";
+import { Pomodorolag } from "@/components/metoder/Pomodorolag";
 import { AuthProvider } from "@/lib/auth";
 import { oktNokkel } from "@/lib/supabase";
 import { premiumskript, temaskript } from "@/lib/temaskript";
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AuthProvider>
           {children}
           <Poengvarsel />
+          <Pomodorolag />
           <PremiumTema />
         </AuthProvider>
         <Statistikk />

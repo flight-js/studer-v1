@@ -29,6 +29,7 @@ export const FORDELER = [
   "Miniprøver på tid, med skriveoppgaver rettet av KI",
   "Spør KI og «Forklar med AI» i alle temaer",
   "Øv med egne notater, bilder og dokumenter",
+  "Studiemetodene Pomodoro, Blurting og Feynman, med KI-retting",
   "Repetisjon av hele faget før prøver og eksamen",
   "Tankekart for hvert tema",
   "50 % ekstra poeng til belønninger",

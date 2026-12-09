@@ -39,7 +39,7 @@ export function PremiumFordeler({ className = "" }: { className?: string }) {
   );
 }
 
-function PremiumLenke({ til, kanProve, lys }: { til?: string; kanProve: boolean; lys?: boolean }) {
+export function PremiumLenke({ til, kanProve, lys }: { til?: string; kanProve: boolean; lys?: boolean }) {
   return (
     <Link
       href={abonnementHref(til ?? neste())}

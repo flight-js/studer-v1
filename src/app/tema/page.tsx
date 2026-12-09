@@ -295,6 +295,8 @@ function Tema() {
             )}
             {eget && <EgneValg id={id} navn={t.navn} />}
           </section>
+
+          {!eget && innlogget && <Studiemetoder id={id} gratis={gratis} />}
         </main>
       )}
 
@@ -423,6 +425,46 @@ function ProgressRing({ value }: { value: number }) {
         className="ring-tegn transition-[stroke-dasharray] duration-700 ease-out-soft"
       />
     </svg>
+  );
+}
+
+// Studiemetodene med dette temaet ferdig valgt (Premium).
+function Studiemetoder({ id, gratis }: { id: string; gratis: boolean }) {
+  const [fag, slug] = id.split(":");
+  const lenke = (m: string) => `/metoder/${m}?fag=${encodeURIComponent(fag)}&temaer=${encodeURIComponent(slug)}`;
+  const metoder = [
+    { id: "blurting", navn: "Blurting", tekst: "Skriv alt du husker, KI viser hva du glemte" },
+    { id: "feynman", navn: "Feynman", tekst: "Forklar et begrep så en 12-åring skjønner det" },
+    { id: "pomodoro", navn: "Pomodoro", tekst: "Fokusøkt med pauser, med dette temaet" },
+  ];
+  return (
+    <section aria-labelledby="metoder-label" className="flex flex-col gap-4">
+      <div className="flex items-baseline justify-between gap-4">
+        <h2 id="metoder-label" className="flex items-center gap-2.5 font-body text-sm font-medium text-muted">
+          Studiemetoder
+          {gratis && <PremiumMerke />}
+        </h2>
+        <Link href="/metoder" className="text-sm font-semibold text-primary hover:text-primary-dark">
+          Om metodene
+        </Link>
+      </div>
+      <ul className="grid sm:grid-cols-3 gap-3">
+        {metoder.map((m) => (
+          <li key={m.id}>
+            <Link
+              href={lenke(m.id)}
+              className="group h-full flex flex-col gap-1 rounded-2xl border border-border bg-surface px-4 py-3.5 hover:border-primary/50 transition-colors"
+            >
+              <span className="flex items-center justify-between gap-2 font-semibold">
+                {m.navn}
+                <ChevronRight size={16} className="text-faint transition-transform group-hover:translate-x-0.5" />
+              </span>
+              <span className="text-sm text-muted leading-snug">{m.tekst}</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }
 

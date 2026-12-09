@@ -8,6 +8,7 @@ import { ProfilKnapp } from "@/components/AppBar";
 import { Bunnlenker } from "@/components/Bunnlenker";
 import { Bevegelse } from "@/components/forside/Bevegelse";
 import { Ordtittel } from "@/components/forside/Ordtittel";
+import { MetoderInngang } from "@/components/metoder/MetoderInngang";
 import { NotaterInngang } from "@/components/notater/NotaterInngang";
 import { Fortsett } from "@/components/hjem/Fortsett";
 import { IDag } from "@/components/hjem/IDag";
@@ -171,6 +172,7 @@ export function Hjem() {
             </div>
 
             {bruker && <NotaterInngang brukerId={bruker.id} />}
+            {bruker && <MetoderInngang />}
           </div>
         </section>
 
