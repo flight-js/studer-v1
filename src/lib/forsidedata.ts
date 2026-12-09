@@ -8,7 +8,7 @@ export type KatalogTrinn = {
   fag: { id: string; navn: string; temaer: string[] }[];
 };
 
-export const TELLING = {"trinn":7,"fag":88,"temaer":887,"flashcards":12190,"quiz":8022,"skriveoppgaver":6343,"formler":526} as const;
+export const TELLING = {"trinn":7,"fag":88,"temaer":887,"flashcards":12201,"quiz":8026,"skriveoppgaver":6347,"formler":526} as const;
 
 export const EKSEMPEL = {
   "trinn": "Vg2",

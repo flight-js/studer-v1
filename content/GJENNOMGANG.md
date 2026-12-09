@@ -544,12 +544,12 @@ Læreplan: [ENG01-06](https://www.udir.no/lk20/eng01-06/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv966)
 
 - 🟡 **Identitet, vennskap og følelser** – utkast (383 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Skole, utdanning og framtid** – utkast (376 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
+- 🟡 **Skole, utdanning og framtid** – utkast (500 ord · 18 kort (18 kjerne) · 11 quiz · 15 i miniprøve · 18 noder i tankekart)
 - 🟡 **Å fortelle om opplevelser** – utkast (369 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Samfunn i Frankrike og den fransktalende verden** – utkast (388 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Fransk historie: revolusjon, imperium og Europa** – utkast (376 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Litteratur, kunst, musikk og film** – utkast (387 ord · 15 kort (4 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1336 ord · 23 kort (18 kjerne) · 12 quiz · 18 i miniprøve · 30 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1394 ord · 24 kort (19 kjerne) · 12 quiz · 18 i miniprøve · 35 noder i tankekart)
 
 ## Geografi (vg1) – 8 av 8 temaer ferdig
 
@@ -661,24 +661,24 @@ Læreplan: [SAK01-01](https://www.udir.no/lk20/sak01-01/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv966)
 
 - 🟡 **Identitet, vennskap og følelser** – utkast (301 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Skole, utdanning og framtid** – utkast (368 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **Skole, utdanning og framtid** – utkast (496 ord · 18 kort (18 kjerne) · 11 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Å fortelle om opplevelser** – utkast (398 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Spansktalende historie: fra 1492 til demokrati** – utkast (360 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Litteratur, kunst, musikk og film** – utkast (373 ord · 15 kort (4 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Samfunn i Spania og Latin-Amerika** – utkast (399 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1358 ord · 19 kort (10 kjerne) · 12 quiz · 18 i miniprøve · 26 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1422 ord · 20 kort (11 kjerne) · 12 quiz · 18 i miniprøve · 31 noder i tankekart)
 
 ## Tysk (vg1) – 7 av 7 temaer ferdig
 
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv966)
 
 - 🟡 **Identitet, vennskap og følelser** – utkast (392 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
-- 🟡 **Skole, utdanning og arbeid** – utkast (366 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **Skole, utdanning og arbeid** – utkast (494 ord · 18 kort (18 kjerne) · 11 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Å fortelle om opplevelser** – utkast (347 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 17 noder i tankekart)
 - 🟡 **Samfunn i Tyskland, Østerrike og Sveits** – utkast (375 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Tysk historie: fra keiserrike til gjenforening** – utkast (362 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Litteratur, musikk og film** – utkast (384 ord · 15 kort (5 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1286 ord · 25 kort (21 kjerne) · 15 quiz · 20 i miniprøve · 30 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1352 ord · 25 kort (21 kjerne) · 15 quiz · 20 i miniprøve · 35 noder i tankekart)
 
 ## Biologi 1 (vg2) – 12 av 12 temaer ferdig
 
@@ -820,12 +820,12 @@ Læreplan: [INF01-03](https://www.udir.no/lk20/inf01-03/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv965)
 
 - 🟡 **Mat og restaurant** – utkast (303 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Skole, fritid og ferdigheter** – utkast (345 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Skole, fritid og ferdigheter** – utkast (407 ord · 17 kort (17 kjerne) · 11 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Reise, transport og veibeskrivelse** – utkast (330 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Handel, klær og sammenligning** – utkast (342 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Å snakke om fortid og framtid** – utkast (330 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Det moderne Kina** – utkast (350 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1085 ord · 23 kort (18 kjerne) · 12 quiz · 18 i miniprøve · 30 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1143 ord · 24 kort (19 kjerne) · 12 quiz · 18 i miniprøve · 35 noder i tankekart)
 
 ## Kjemi 1 (vg2) – 12 av 12 temaer ferdig
 
