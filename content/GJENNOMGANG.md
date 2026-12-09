@@ -252,19 +252,22 @@ Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurder
 - 🟡 **Nynorsk: grunnkurs** – utkast (385 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1074 ord · 25 kort (25 kjerne) · 14 quiz · 20 i miniprøve · 33 noder i tankekart)
 
-## Samfunnsfag (8) – 8 av 8 temaer ferdig
+## Samfunnsfag (8) – 11 av 11 temaer ferdig
 
 Læreplan: [SAF01-05](https://www.udir.no/lk20/saf01-05/kompetansemaal-og-vurdering/kv1151)
 
 - 🟡 **Samfunnsfaglige metoder og kilder** – utkast (385 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Identitet, sosialisering og fellesskap** – utkast (395 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Demokratiske ideer fra antikken til opplysningstiden** – utkast (448 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
+- 🟡 **Revolusjonene i Amerika og Frankrike** – utkast (415 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **1814 – Norge får en grunnlov** – utkast (403 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Demokrati og det politiske systemet** – utkast (340 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Lover, regler og normer** – utkast (391 ord · 15 kort (7 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Arbeid, økonomi og forbruk** – utkast (385 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Befolkning, bosetting og levekår** – utkast (365 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🔴 **Digitale spor, personvern og samfunnsdebatt** – sjekkes (441 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
   - Sjekk: Lov om aldersgrense for sosiale medier (fra 1. januar det året man fyller 16) var foreslått, men ikke vedtatt per september 2026. Oppdater temaet når Stortinget har behandlet loven.
-- 🟡 **Repetisjon av hele faget** – utkast (1376 ord · 18 kort (18 kjerne) · 15 quiz · 20 i miniprøve · 26 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1525 ord · 21 kort (21 kjerne) · 15 quiz · 20 i miniprøve · 30 noder i tankekart)
 
 ## Spansk (8) – 7 av 7 temaer ferdig
 
@@ -387,18 +390,19 @@ Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurder
 - 🟡 **Ungdom i tekster** – utkast (391 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1213 ord · 23 kort (21 kjerne) · 14 quiz · 20 i miniprøve · 31 noder i tankekart)
 
-## Samfunnsfag (9) – 8 av 8 temaer ferdig
+## Samfunnsfag (9) – 9 av 9 temaer ferdig
 
 Læreplan: [SAF01-05](https://www.udir.no/lk20/saf01-05/kompetansemaal-og-vurdering/kv1151)
 
 - 🟡 **Industrialisering og teknologi** – utkast (374 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Kamp for endring** – utkast (373 ord · 15 kort (5 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Imperialisme og kolonialisme** – utkast (417 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Første verdenskrig** – utkast (383 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Mellomkrigstiden og andre verdenskrig** – utkast (391 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Holocaust og andre folkemord** – utkast (375 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Fornorsking, samer og nasjonale minoriteter** – utkast (402 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Menneskerettigheter og internasjonalt samarbeid** – utkast (387 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1189 ord · 21 kort (21 kjerne) · 14 quiz · 20 i miniprøve · 29 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1291 ord · 22 kort (22 kjerne) · 14 quiz · 20 i miniprøve · 33 noder i tankekart)
 
 ## Spansk (9) – 7 av 7 temaer ferdig
 

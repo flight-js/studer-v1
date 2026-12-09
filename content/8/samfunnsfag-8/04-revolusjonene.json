@@ -1,0 +1,402 @@
+{
+  "id": "revolusjonene",
+  "fagId": "samfunnsfag-8",
+  "trinnId": "8",
+  "name": "Revolusjonene i Amerika og Frankrike",
+  "intro": "Hvorfor kolonistene i Nord-Amerika gjorde opprør mot Storbritannia, hvordan franskmennene gjorde slutt på eneveldet i 1789, og hvilke ideer og konflikter revolusjonene førte med seg.",
+  "kompetansemaal": [
+    5,
+    7,
+    3
+  ],
+  "sammendrag": "## Hva er en revolusjon?\n\nEn **revolusjon** er en rask og stor endring av hvordan et samfunn styres, ofte gjennom opprør. På slutten av 1700-tallet skjedde to revolusjoner som forandret verden: den amerikanske og den franske. Begge bygde på ideene fra **opplysningstiden**.\n\n## Den amerikanske revolusjonen\n\nStorbritannia hadde **13 kolonier** på østkysten av Nord-Amerika. Etter en dyr krig mot Frankrike ville britene at kolonistene skulle betale mer **skatt**. Kolonistene hadde ingen representanter i det britiske parlamentet og protesterte med slagordet **«ingen skatt uten representasjon»**. I **1773** kastet kolonister en last med britisk te i havnen i Boston (**Boston Tea Party**), og i 1775 brøt det ut krig.\n\nDen **4. juli 1776** vedtok koloniene **uavhengighetserklæringen**, skrevet hovedsakelig av **Thomas Jefferson**. Den sa at alle mennesker er skapt like og har rett til liv, frihet og jakten på lykke. Med hjelp fra Frankrike vant amerikanerne krigen, og i **1783** godtok Storbritannia at **USA** var selvstendig. I **1787** fikk USA en **grunnlov** med maktfordeling, og **George Washington** ble den første presidenten.\n\nFriheten gjaldt likevel ikke alle. **Slaveriet** fortsatte, kvinner fikk ikke stemmerett, og urfolk mistet stadig mer land.\n\n## Den franske revolusjonen\n\nFrankrike var et **enevelde**, og folket var delt i tre **stender**: **presteskapet**, **adelen** og **tredjestanden**, som var alle andre. Tredjestanden betalte nesten all skatt, mens de to første stendene hadde særrettigheter. Staten var nesten konkurs, og dårlige avlinger gjorde brødet dyrt.\n\nI **1789** kalte kong **Ludvig 16.** inn en forsamling av de tre stendene. Representantene for tredjestanden erklærte seg som **nasjonalforsamling** og krevde en grunnlov. Den **14. juli 1789** stormet folk i Paris fengselet **Bastillen**. Dagen er i dag Frankrikes nasjonaldag. Samme år vedtok nasjonalforsamlingen **Erklæringen om menneskets og borgerens rettigheter**. Slagordet ble **frihet, likhet og brorskap**.\n\n## Terror og Napoleon\n\nRevolusjonen ble stadig mer voldelig. Kongen ble henrettet i **1793**, og under **terrorperioden** i 1793–1794 ble tusenvis av mennesker henrettet som «fiender av revolusjonen». I **1799** tok generalen **Napoleon Bonaparte** makten. Han gjorde seg til keiser og erobret store deler av Europa, men innførte også nye lover om likhet for loven. Napoleon ble endelig slått ved **Waterloo** i **1815**.\n\n## Hvorfor er revolusjonene viktige?\n\nRevolusjonene viste at folk kunne avsette en konge og lage en ny styreform. Ideene om **menneskerettigheter**, **grunnlov** og **maktfordeling** spredte seg og inspirerte også dem som skrev Grunnloven på Eidsvoll i 1814. Samtidig viser revolusjonene hvor vanskelig det er å gjennomføre store endringer uten konflikt og vold.",
+  "flashcards": [
+    {
+      "term": "Revolusjon",
+      "def": "Rask og stor endring av hvordan et samfunn styres, ofte gjennom opprør."
+    },
+    {
+      "term": "De 13 koloniene",
+      "def": "Britiske kolonier på østkysten av Nord-Amerika som ble til USA."
+    },
+    {
+      "term": "«Ingen skatt uten representasjon»",
+      "def": "Slagordet til kolonistene, som ikke ville betale skatt til et parlament de ikke var representert i."
+    },
+    {
+      "term": "Boston Tea Party",
+      "def": "Protest i 1773 der kolonister kastet en last med britisk te i havnen i Boston."
+    },
+    {
+      "term": "Uavhengighetserklæringen",
+      "def": "Erklæringen fra 4. juli 1776 der de 13 koloniene erklærte seg uavhengige av Storbritannia."
+    },
+    {
+      "term": "Thomas Jefferson",
+      "def": "Hovedforfatteren av den amerikanske uavhengighetserklæringen."
+    },
+    {
+      "term": "USAs grunnlov",
+      "def": "Grunnloven fra 1787 med maktfordeling og en valgt president."
+    },
+    {
+      "term": "Stender",
+      "def": "De tre samfunnsgruppene i Frankrike før 1789: presteskapet, adelen og tredjestanden."
+    },
+    {
+      "term": "Tredjestanden",
+      "def": "Alle som ikke var prester eller adel. De betalte nesten all skatt."
+    },
+    {
+      "term": "Stormingen av Bastillen",
+      "def": "Folket i Paris stormet fengselet Bastillen 14. juli 1789. Dagen er Frankrikes nasjonaldag."
+    },
+    {
+      "term": "Erklæringen om menneskets og borgerens rettigheter",
+      "def": "Fransk erklæring fra 1789 om at alle mennesker er født frie og like i rettigheter."
+    },
+    {
+      "term": "Frihet, likhet og brorskap",
+      "def": "Slagordet fra den franske revolusjonen."
+    },
+    {
+      "term": "Terrorperioden",
+      "def": "1793–1794, da revolusjonsregjeringen henrettet tusenvis av antatte fiender."
+    },
+    {
+      "term": "Napoleon Bonaparte",
+      "def": "General som tok makten i Frankrike i 1799, gjorde seg til keiser og erobret store deler av Europa."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvorfor protesterte kolonistene i Nord-Amerika mot de britiske skattene?",
+      "options": [
+        "De ville betale skatt til Frankrike i stedet",
+        "De hadde ingen representanter i det britiske parlamentet",
+        "Skattene gikk til kirken",
+        "De ville ha en egen konge"
+      ],
+      "correct": 1,
+      "explain": "Kolonistene mente det var urettferdig å betale skatt uten å få være med og bestemme."
+    },
+    {
+      "id": "q02",
+      "text": "Hva skjedde under Boston Tea Party i 1773?",
+      "options": [
+        "Kolonistene skrev under uavhengighetserklæringen",
+        "Britene innførte en ny teskatt",
+        "Kolonister kastet en last med britisk te i havnen",
+        "George Washington ble valgt til president"
+      ],
+      "correct": 2,
+      "explain": "Protesten var rettet mot britiske skatter og handelsregler."
+    },
+    {
+      "id": "q03",
+      "text": "Når ble den amerikanske uavhengighetserklæringen vedtatt?",
+      "options": [
+        "4. juli 1776",
+        "14. juli 1789",
+        "17. mai 1814",
+        "4. juli 1787"
+      ],
+      "correct": 0,
+      "explain": "4. juli er i dag USAs nasjonaldag."
+    },
+    {
+      "id": "q04",
+      "text": "Hvilken gruppe fikk IKKE frihet etter den amerikanske revolusjonen?",
+      "options": [
+        "Hvite menn som eide jord",
+        "Kjøpmenn i byene",
+        "Soldatene i den amerikanske hæren",
+        "Slavene"
+      ],
+      "correct": 3,
+      "explain": "Slaveriet fortsatte i USA helt til 1865."
+    },
+    {
+      "id": "q05",
+      "text": "Hvem tilhørte tredjestanden i Frankrike?",
+      "options": [
+        "Presteskapet",
+        "Alle som ikke var prester eller adel",
+        "Adelen",
+        "Kongefamilien"
+      ],
+      "correct": 1,
+      "explain": "Tredjestanden var det store flertallet: bønder, arbeidere og borgere i byene."
+    },
+    {
+      "id": "q06",
+      "text": "Hvilken dag stormet folket Bastillen, og er i dag Frankrikes nasjonaldag?",
+      "options": [
+        "14. juli",
+        "4. juli",
+        "1. mai",
+        "17. mai"
+      ],
+      "correct": 0,
+      "explain": "Stormingen av Bastillen 14. juli 1789 ble et symbol på revolusjonen."
+    },
+    {
+      "id": "q07",
+      "text": "Hva var slagordet til den franske revolusjonen?",
+      "options": [
+        "Gud, konge og fedreland",
+        "Ingen skatt uten representasjon",
+        "Frihet, likhet og brorskap",
+        "Enhet og fred"
+      ],
+      "correct": 2,
+      "explain": "«Ingen skatt uten representasjon» var de amerikanske kolonistenes slagord."
+    },
+    {
+      "id": "q08",
+      "text": "Hva var terrorperioden?",
+      "options": [
+        "Krigen mellom Storbritannia og koloniene",
+        "Napoleons angrep på Russland",
+        "Tiden da kongen hadde all makt",
+        "En periode da revolusjonsregjeringen henrettet tusenvis"
+      ],
+      "correct": 3,
+      "explain": "Under terrorperioden i 1793–1794 ble mange henrettet med giljotinen."
+    },
+    {
+      "id": "q09",
+      "text": "Hva gjorde Napoleon etter at han tok makten i 1799?",
+      "options": [
+        "Han ga kvinner stemmerett",
+        "Han gjorde seg til keiser og erobret store deler av Europa",
+        "Han ga makten tilbake til Ludvig 16.",
+        "Han flyttet til Amerika"
+      ],
+      "correct": 1,
+      "explain": "Napoleon kronet seg selv til keiser i 1804."
+    },
+    {
+      "id": "q10",
+      "text": "Hvordan påvirket revolusjonene Norge?",
+      "options": [
+        "Ideene inspirerte Grunnloven på Eidsvoll i 1814",
+        "Norge ble en fransk koloni",
+        "Norge innførte enevelde",
+        "Norge fikk en president"
+      ],
+      "correct": 0,
+      "explain": "Eidsvollsmennene brukte både den amerikanske og den franske grunnloven som forbilder."
+    }
+  ],
+  "mindmap": {
+    "label": "Revolusjonene",
+    "children": [
+      {
+        "label": "Amerika",
+        "children": [
+          {
+            "label": "13 kolonier"
+          },
+          {
+            "label": "Ingen skatt uten representasjon"
+          },
+          {
+            "label": "Uavhengighetserklæringen 1776"
+          },
+          {
+            "label": "Grunnloven 1787"
+          }
+        ]
+      },
+      {
+        "label": "Frankrike",
+        "children": [
+          {
+            "label": "Tre stender"
+          },
+          {
+            "label": "Bastillen 14. juli 1789"
+          },
+          {
+            "label": "Menneskerettighetserklæringen"
+          },
+          {
+            "label": "Frihet, likhet og brorskap"
+          }
+        ]
+      },
+      {
+        "label": "Etter revolusjonen",
+        "children": [
+          {
+            "label": "Terrorperioden"
+          },
+          {
+            "label": "Napoleon"
+          },
+          {
+            "label": "Waterloo 1815"
+          }
+        ]
+      },
+      {
+        "label": "Betydning",
+        "children": [
+          {
+            "label": "Opplysningstidens ideer i praksis"
+          },
+          {
+            "label": "Inspirerte Grunnloven 1814"
+          },
+          {
+            "label": "Mange ble holdt utenfor"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Den amerikanske uavhengighetserklæringen sa at alle mennesker er skapt like.",
+        "correct": true,
+        "explain": "I praksis gjaldt det likevel ikke slaver, kvinner og urfolk."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Frankrike kjempet på britenes side mot de 13 koloniene.",
+        "correct": false,
+        "explain": "Frankrike hjalp kolonistene mot Storbritannia."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvem ble USAs første president?",
+        "options": [
+          "Thomas Jefferson",
+          "George Washington",
+          "Abraham Lincoln",
+          "Benjamin Franklin"
+        ],
+        "correct": 1,
+        "explain": "George Washington hadde ledet den amerikanske hæren under krigen."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Før revolusjonen betalte adelen og presteskapet det meste av skatten i Frankrike.",
+        "correct": false,
+        "explain": "Det var tredjestanden som betalte nesten all skatt."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva skjedde med kong Ludvig 16.?",
+        "options": [
+          "Han flyktet til England",
+          "Han ble keiser",
+          "Han ble henrettet i 1793",
+          "Han ble president"
+        ],
+        "correct": 2,
+        "explain": "Han ble dømt for forræderi og henrettet med giljotinen."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Napoleon ble endelig slått ved Waterloo i 1815.",
+        "correct": true,
+        "explain": "Etter nederlaget ble han sendt i eksil på øya Saint Helena."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva hadde de to revolusjonene felles?",
+        "options": [
+          "Begge ga kvinner stemmerett",
+          "Begge bygde på opplysningstidens ideer om rettigheter og folkestyre",
+          "Begge endte med enevelde",
+          "Begge skjedde i 1814"
+        ],
+        "correct": 1,
+        "explain": "Begge revolusjonene satte ideene til Locke, Montesquieu og Rousseau ut i livet."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hvorfor de 13 koloniene i Nord-Amerika gjorde opprør mot Storbritannia.",
+        "fasit": "Britene ville at kolonistene skulle betale mer skatt etter en dyr krig, men kolonistene hadde ingen representanter i det britiske parlamentet. De mente det var urettferdig å betale skatt uten å få være med og bestemme («ingen skatt uten representasjon»). Opplysningstidens ideer om rettigheter og folkestyre ga dem argumenter for selvstyre.",
+        "kriterier": [
+          "Nevner skattene og at kolonistene ikke var representert i parlamentet.",
+          "Kobler opprøret til ideer om rettigheter eller folkestyre."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Hvilke grupper fikk ikke del i friheten etter den amerikanske revolusjonen, og hvorfor er det en motsetning?",
+        "fasit": "Slavene var fortsatt ufrie, kvinner fikk ikke stemmerett, og urfolk mistet land. Det er en motsetning fordi uavhengighetserklæringen sa at alle mennesker er skapt like og har rett til frihet.",
+        "kriterier": [
+          "Nevner minst to grupper, for eksempel slaver, kvinner eller urfolk.",
+          "Forklarer motsetningen mellom idealet om likhet og virkeligheten."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Beskriv hvordan samfunnet i Frankrike var delt før 1789, og forklar hvorfor mange var misfornøyde.",
+        "fasit": "Samfunnet var delt i tre stender: presteskapet, adelen og tredjestanden. Tredjestanden var de aller fleste og betalte nesten all skatt, mens adelen og presteskapet hadde særrettigheter. Staten var nesten konkurs, og dyrt brød etter dårlige avlinger gjorde folk sultne og sinte.",
+        "kriterier": [
+          "Beskriver de tre stendene.",
+          "Forklarer minst én årsak til misnøyen, for eksempel urettferdig skatt eller dyrt brød."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hva var Erklæringen om menneskets og borgerens rettigheter, og hvorfor var den viktig?",
+        "fasit": "Erklæringen ble vedtatt i Frankrike i 1789. Den sa at alle mennesker er født frie og like i rettigheter, og at makten kommer fra nasjonen, ikke fra kongen. Den var viktig fordi den brøt med eneveldet og ble et forbilde for senere menneskerettigheter.",
+        "kriterier": [
+          "Forklarer innholdet: frihet, likhet og at makten kommer fra folket.",
+          "Forklarer hvorfor den var viktig, for eksempel at den brøt med eneveldet."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Den franske revolusjonen begynte med krav om frihet, men endte med terror og en keiser. Forklar kort hvordan det skjedde.",
+        "fasit": "Etter 1789 ble konflikten mellom de revolusjonære og motstanderne stadig hardere, og Frankrike kom i krig med andre land. Kongen ble henrettet i 1793, og under terrorperioden ble tusenvis drept. Mange ønsket ro og orden, og i 1799 tok generalen Napoleon makten. Senere gjorde han seg til keiser.",
+        "kriterier": [
+          "Nevner terrorperioden og henrettelsen av kongen.",
+          "Forklarer at Napoleon tok makten i 1799."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Drøft: Var revolusjonene i Amerika og Frankrike en seier for demokratiet?",
+        "fasit": "Ja, fordi de avskaffet kongestyre, ga grunnlover med maktfordeling og spredte ideer om menneskerettigheter som inspirerte andre land, også Norge i 1814. Nei, fordi mange ble holdt utenfor: slaver, kvinner og fattige fikk ikke de samme rettighetene, og i Frankrike endte revolusjonen med terror og et nytt eneherredømme under Napoleon. Revolusjonene var et viktig steg, men demokratiet var langt fra fullført.",
+        "kriterier": [
+          "Gir minst ett argument for at revolusjonene styrket demokratiet.",
+          "Gir minst ett argument mot og kommer fram til en begrunnet konklusjon."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

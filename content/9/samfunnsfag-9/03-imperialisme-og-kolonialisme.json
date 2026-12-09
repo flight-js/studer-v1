@@ -1,0 +1,402 @@
+{
+  "id": "imperialisme-og-kolonialisme",
+  "fagId": "samfunnsfag-9",
+  "trinnId": "9",
+  "name": "Imperialisme og kolonialisme",
+  "intro": "Hvordan europeiske stormakter la under seg store deler av verden på 1800-tallet, hvorfor de gjorde det, hva det betydde for folk i Afrika og Asia, og hvordan rivaliseringen bidro til første verdenskrig.",
+  "kompetansemaal": [
+    3,
+    5,
+    7
+  ],
+  "sammendrag": "## Kolonialisme og imperialisme\n\n**Kolonialisme** betyr at et land tar kontroll over et annet område, en **koloni**, og styrer det fra avstand. Europeiske land hadde kolonier allerede fra 1500-tallet, særlig i Amerika. **Imperialisme** betyr at en stat utvider makten sin over andre land og folk, enten ved erobring eller ved økonomisk og politisk press. Perioden fra omkring **1870 til 1914** kalles ofte **imperialismens tidsalder**. Da delte noen få europeiske stormakter store deler av verden mellom seg.\n\n## Hvorfor ville de ha kolonier?\n\n- **Økonomi**: Industrien i Europa trengte **råvarer** som bomull, gummi og kobber, og nye **markeder** å selge varer til.\n- **Makt**: Kolonier ga stormaktene status, havner og militære baser. **Nasjonalismen** gjorde at landene konkurrerte om å bli størst.\n- **Ideer**: Mange europeere mente at de sto over andre folk. **Rasisme** og en idé om at Europa skulle «sivilisere» verden ble brukt til å forsvare erobringene. Misjonærer ville spre kristendommen.\n- **Teknologi**: Dampskip, jernbaner, telegraf, medisin mot malaria og nye våpen som maskingeværet gjorde det mulig å erobre og kontrollere store områder.\n\n## Kappløpet om Afrika\n\nRundt 1870 kontrollerte europeerne bare kystområder i Afrika. På **Berlinkonferansen** i **1884–1885** ble stormaktene enige om regler for å dele Afrika mellom seg. Ingen afrikanere var med. Grensene ble ofte trukket på kart, på tvers av folkegrupper og språk. I **1914** var bare **Etiopia** og **Liberia** selvstendige. I **Kongostaten**, som var den belgiske kongen **Leopold 2.** sin private koloni, ble befolkningen tvunget til å samle gummi. Millioner døde av vold, sult og sykdom.\n\n## Asia\n\n**Storbritannia** styrte **India**, som ble kalt «juvelen i kronen». **Kina** ble tvunget til å åpne seg for handel etter **opiumskrigene**, og flere stormakter fikk områder og handelsrettigheter der. **Japan** moderniserte landet raskt og ble selv en imperialistisk makt.\n\n## Konsekvenser\n\nFor de koloniserte førte imperialismen til tap av land og selvstyre, tvangsarbeid og utnytting av ressurser. Lokal kultur, religion og språk ble ofte undertrykt. Noen steder ble det bygd jernbaner, skoler og sykehus, men først og fremst for å tjene kolonimakten. Grensene fra kolonitiden er en del av bakgrunnen for mange konflikter i dag.\n\nI Europa økte rivaliseringen mellom stormaktene. Konkurransen om kolonier var, sammen med nasjonalisme, opprustning og allianser, en av årsakene til **første verdenskrig**.\n\n## Motstand og avkolonisering\n\nMange folk gjorde motstand. I **1896** slo Etiopia en italiensk hær ved **Adwa** og beholdt selvstendigheten. Etter andre verdenskrig ble de fleste koloniene selvstendige. Det kalles **avkolonisering**. India ble selvstendig i **1947**, og de fleste afrikanske landene på 1950- og 1960-tallet.",
+  "flashcards": [
+    {
+      "term": "Koloni",
+      "def": "Område som styres av et annet land, ofte langt unna."
+    },
+    {
+      "term": "Kolonialisme",
+      "def": "At et land tar kontroll over og styrer andre områder som kolonier."
+    },
+    {
+      "term": "Imperialisme",
+      "def": "At en stat utvider makten sin over andre land og folk, ved erobring eller press."
+    },
+    {
+      "term": "Imperialismens tidsalder",
+      "def": "Omkring 1870–1914, da europeiske stormakter delte store deler av verden mellom seg."
+    },
+    {
+      "term": "Råvarer",
+      "def": "Varer fra naturen, som bomull, gummi og kobber, som industrien trengte."
+    },
+    {
+      "term": "Nasjonalisme",
+      "def": "Sterk vekt på egen nasjon. Den fikk stormaktene til å konkurrere om kolonier."
+    },
+    {
+      "term": "Rasisme",
+      "def": "Ideen om at noen folkegrupper er mer verdt enn andre. Den ble brukt til å forsvare imperialismen."
+    },
+    {
+      "term": "Berlinkonferansen",
+      "def": "Møte i 1884–1885 der europeiske stormakter ble enige om regler for å dele Afrika."
+    },
+    {
+      "term": "Kappløpet om Afrika",
+      "def": "Europeiske lands kamp om å ta kontroll over Afrika fra omkring 1880."
+    },
+    {
+      "term": "Kongostaten",
+      "def": "Belgiske kong Leopold 2.s private koloni, der folk ble tvunget til å samle gummi og millioner døde."
+    },
+    {
+      "term": "Opiumskrigene",
+      "def": "Kriger der Storbritannia tvang Kina til å åpne seg for handel, også med opium."
+    },
+    {
+      "term": "Slaget ved Adwa",
+      "def": "Etiopias seier over Italia i 1896, som sikret landets selvstendighet."
+    },
+    {
+      "term": "Avkolonisering",
+      "def": "Prosessen der koloniene ble selvstendige, særlig etter andre verdenskrig."
+    },
+    {
+      "term": "«Juvelen i kronen»",
+      "def": "Kallenavn på India, Storbritannias viktigste koloni."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva betyr imperialisme?",
+      "options": [
+        "At et land isolerer seg fra resten av verden",
+        "At en stat utvider makten sin over andre land og folk",
+        "At folket styrer landet",
+        "At kongen har all makt"
+      ],
+      "correct": 1,
+      "explain": "Imperialisme kan skje ved erobring eller ved økonomisk og politisk press."
+    },
+    {
+      "id": "q02",
+      "text": "Hvilken periode kalles imperialismens tidsalder?",
+      "options": [
+        "Omkring 1870–1914",
+        "1500–1600",
+        "1945–1990",
+        "1789–1815"
+      ],
+      "correct": 0,
+      "explain": "I denne perioden delte europeiske stormakter store deler av Afrika og Asia mellom seg."
+    },
+    {
+      "id": "q03",
+      "text": "Hvorfor ville industrilandene i Europa ha kolonier?",
+      "options": [
+        "For å stanse handelen",
+        "For å gi koloniene demokrati",
+        "For å få færre innbyggere",
+        "For å få råvarer og nye markeder"
+      ],
+      "correct": 3,
+      "explain": "Fabrikkene trengte råvarer og noen å selge varene sine til."
+    },
+    {
+      "id": "q04",
+      "text": "Hva skjedde på Berlinkonferansen i 1884–1885?",
+      "options": [
+        "Afrikanske ledere delte kontinentet mellom seg",
+        "Første verdenskrig ble avsluttet",
+        "Europeiske stormakter ble enige om regler for å dele Afrika",
+        "India ble selvstendig"
+      ],
+      "correct": 2,
+      "explain": "Ingen afrikanere var med på konferansen."
+    },
+    {
+      "id": "q05",
+      "text": "Hvilke to afrikanske land var selvstendige i 1914?",
+      "options": [
+        "Etiopia og Liberia",
+        "Egypt og Kongo",
+        "Sør-Afrika og Nigeria",
+        "Algerie og Kenya"
+      ],
+      "correct": 0,
+      "explain": "Resten av Afrika var styrt av europeiske stater."
+    },
+    {
+      "id": "q06",
+      "text": "Hvordan ble rasisme brukt i imperialismen?",
+      "options": [
+        "For å gi alle like rettigheter",
+        "For å forsvare at europeere tok over andre folks land",
+        "For å avskaffe slaveriet",
+        "For å stanse misjonen"
+      ],
+      "correct": 1,
+      "explain": "Ideen om at europeere sto over andre, ble brukt som unnskyldning for erobring."
+    },
+    {
+      "id": "q07",
+      "text": "Hvilken teknologi gjorde det lettere for europeerne å erobre store områder?",
+      "options": [
+        "Datamaskiner og fly",
+        "Satellitter og radar",
+        "Dampskip, telegraf og maskingevær",
+        "Seilskip og pil og bue"
+      ],
+      "correct": 2,
+      "explain": "Ny teknologi ga europeerne stor militær og praktisk fordel."
+    },
+    {
+      "id": "q08",
+      "text": "Hva skjedde i Kongostaten under Leopold 2.?",
+      "options": [
+        "Landet fikk demokrati",
+        "Belgia bygde skoler til alle",
+        "Kongo ble selvstendig",
+        "Folk ble tvunget til å samle gummi, og millioner døde"
+      ],
+      "correct": 3,
+      "explain": "Kongostaten er et av de verste eksemplene på utnytting i kolonitiden."
+    },
+    {
+      "id": "q09",
+      "text": "Hvordan bidro imperialismen til første verdenskrig?",
+      "options": [
+        "Den gjorde stormaktene til gode venner",
+        "Rivaliseringen om kolonier økte spenningen mellom stormaktene",
+        "Den fikk alle land til å ruste ned",
+        "Den gjorde slutt på nasjonalismen"
+      ],
+      "correct": 1,
+      "explain": "Konkurransen om kolonier skapte mistillit mellom stormaktene."
+    },
+    {
+      "id": "q10",
+      "text": "Hva betyr avkolonisering?",
+      "options": [
+        "At koloniene ble selvstendige",
+        "At nye kolonier ble erobret",
+        "At europeere flyttet til koloniene",
+        "At koloniene ble slått sammen"
+      ],
+      "correct": 0,
+      "explain": "De fleste koloniene ble selvstendige etter andre verdenskrig."
+    }
+  ],
+  "mindmap": {
+    "label": "Imperialisme og kolonialisme",
+    "children": [
+      {
+        "label": "Begreper",
+        "children": [
+          {
+            "label": "Koloni"
+          },
+          {
+            "label": "Kolonialisme"
+          },
+          {
+            "label": "Imperialisme 1870–1914"
+          }
+        ]
+      },
+      {
+        "label": "Årsaker",
+        "children": [
+          {
+            "label": "Råvarer og markeder"
+          },
+          {
+            "label": "Makt og nasjonalisme"
+          },
+          {
+            "label": "Rasisme og misjon"
+          },
+          {
+            "label": "Ny teknologi"
+          }
+        ]
+      },
+      {
+        "label": "Erobringene",
+        "children": [
+          {
+            "label": "Berlinkonferansen 1884–1885"
+          },
+          {
+            "label": "Kongostaten"
+          },
+          {
+            "label": "India og Kina"
+          }
+        ]
+      },
+      {
+        "label": "Konsekvenser",
+        "children": [
+          {
+            "label": "Tvangsarbeid og undertrykking"
+          },
+          {
+            "label": "Grenser og konflikter"
+          },
+          {
+            "label": "Rivalisering før første verdenskrig"
+          },
+          {
+            "label": "Avkolonisering"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Afrikanske ledere var med og bestemte grensene på Berlinkonferansen.",
+        "correct": false,
+        "explain": "Ingen afrikanere var med. Grensene ble bestemt av europeiske stormakter."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "India ble kalt «juvelen i kronen» fordi det var Storbritannias viktigste koloni.",
+        "correct": true,
+        "explain": "India var svært viktig for britisk handel og makt."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvilket land slo Italia ved Adwa i 1896?",
+        "options": [
+          "Etiopia",
+          "Egypt",
+          "Kongo",
+          "Sør-Afrika"
+        ],
+        "correct": 0,
+        "explain": "Seieren gjorde at Etiopia beholdt selvstendigheten."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Jernbaner og skoler i koloniene ble først og fremst bygd for å tjene kolonimakten.",
+        "correct": true,
+        "explain": "Jernbanene fraktet for eksempel råvarer fra innlandet til havnene."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilket land tvang Kina til å åpne seg for handel gjennom opiumskrigene?",
+        "options": [
+          "Frankrike",
+          "Storbritannia",
+          "Tyskland",
+          "USA"
+        ],
+        "correct": 1,
+        "explain": "Britene ville selge opium fra India til Kina."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "De fleste afrikanske landene ble selvstendige på 1950- og 1960-tallet.",
+        "correct": true,
+        "explain": "Dette var en del av avkoloniseringen etter andre verdenskrig."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva var et viktig problem med grensene europeerne trakk i Afrika?",
+        "options": [
+          "De fulgte nøye språk og folkegrupper",
+          "De gikk ofte på tvers av folkegrupper og språk",
+          "De ble bestemt av afrikanerne selv",
+          "De ble aldri brukt"
+        ],
+        "correct": 1,
+        "explain": "Mange av grensene ble beholdt da landene ble selvstendige."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar forskjellen mellom kolonialisme og imperialisme.",
+        "fasit": "Kolonialisme er når et land tar kontroll over et område og styrer det som en koloni, ofte med innflyttere fra kolonimakten. Imperialisme er et videre begrep: En stat utvider makten sin over andre land og folk, enten ved erobring og direkte styre eller ved økonomisk og politisk press.",
+        "kriterier": [
+          "Forklarer kolonialisme som styre av kolonier.",
+          "Forklarer imperialisme som utvidelse av makt, også gjennom økonomisk eller politisk press."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Forklar minst tre grunner til at europeiske stater ville ha kolonier på 1800-tallet.",
+        "fasit": "Industrien trengte råvarer som bomull og gummi og nye markeder for varene sine. Kolonier ga makt og status, og nasjonalismen gjorde at stormaktene konkurrerte om å bli størst. Rasistiske ideer om at europeere sto over andre folk og skulle «sivilisere» dem, ble brukt til å forsvare erobringene. Ny teknologi som dampskip og maskingevær gjorde det mulig.",
+        "kriterier": [
+          "Nevner minst tre grunner.",
+          "Forklarer grunnene, ikke bare ramser dem opp."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Hva skjedde på Berlinkonferansen, og hvorfor har grensene i Afrika fått betydning for senere tid?",
+        "fasit": "På Berlinkonferansen i 1884–1885 ble europeiske stormakter enige om regler for å dele Afrika, uten at afrikanere var med. Grensene ble trukket på tvers av folkegrupper og språk. Mange av dem ble beholdt da landene ble selvstendige, og de har bidratt til konflikter mellom grupper i flere land.",
+        "kriterier": [
+          "Forklarer at stormaktene delte Afrika uten afrikanere.",
+          "Forklarer at grensene har skapt problemer, for eksempel konflikter mellom folkegrupper."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Beskriv konsekvensene av imperialismen for folk i koloniene.",
+        "fasit": "Folk mistet land og selvstyre, og mange ble utsatt for tvangsarbeid og vold, som i Kongostaten der millioner døde. Ressursene ble ført ut av landet, og lokale språk, religioner og kultur ble undertrykt. Noen fikk skoler og jernbaner, men de ble først og fremst bygd for å tjene kolonimakten.",
+        "kriterier": [
+          "Nevner minst to negative konsekvenser.",
+          "Gir et konkret eksempel, for eksempel Kongostaten."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar hvordan imperialismen var en av årsakene til første verdenskrig.",
+        "fasit": "Stormaktene konkurrerte om kolonier og makt. Tyskland kom sent med i kappløpet og ville ha mer, mens Storbritannia og Frankrike ville beholde det de hadde. Rivaliseringen økte mistilliten, og sammen med nasjonalisme, opprustning og allianser gjorde den at en lokal konflikt i 1914 kunne bli til en storkrig.",
+        "kriterier": [
+          "Forklarer at rivaliseringen om kolonier økte spenningen.",
+          "Kobler imperialismen til andre årsaker, som nasjonalisme, opprustning eller allianser."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Mange europeere mente på 1800-tallet at de «siviliserte» andre folk. Hvordan ser vi på dette i dag, og hvorfor er det viktig å kjenne til denne historien?",
+        "fasit": "I dag ser vi at ideen bygde på rasisme og ble brukt til å forsvare erobring og utnytting. Historien er viktig fordi den forklarer grenser, konflikter og forskjeller i verden i dag, og fordi den viser hvordan fordommer kan brukes til å rettferdiggjøre urett.",
+        "kriterier": [
+          "Forklarer at ideen bygde på rasisme og ble brukt til å forsvare imperialismen.",
+          "Forklarer hvorfor historien er viktig i dag."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

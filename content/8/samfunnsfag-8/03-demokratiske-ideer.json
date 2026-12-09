@@ -1,0 +1,399 @@
+{
+  "id": "demokratiske-ideer",
+  "fagId": "samfunnsfag-8",
+  "trinnId": "8",
+  "name": "Demokratiske ideer fra antikken til opplysningstiden",
+  "intro": "Hvor ideene om folkestyre, rettigheter og maktfordeling kommer fra: demokratiet i Athen, Magna Carta i middelalderen og opplysningstidens tenkere som Locke, Montesquieu og Rousseau.",
+  "kompetansemaal": [
+    3,
+    5,
+    16
+  ],
+  "sammendrag": "## Ideer har en historie\n\nDemokratiet vi har i Norge i dag, ble ikke funnet opp på én dag. Ideene om at folket skal styre, at alle har **rettigheter** og at makten må deles, har vokst fram over mer enn 2000 år. Mange av dem ble formet i kamp mot konger og andre som hadde mye makt.\n\n## Antikken: folkestyre i Athen\n\nOrdet **demokrati** kommer fra gresk og betyr «folkestyre». I bystaten **Athen** ble det innført et demokrati for omkring 2500 år siden. Borgerne møttes i **folkeforsamlingen** og stemte selv over viktige saker, som krig og fred. Det var et **direkte demokrati**. Men bare frie menn med athenske foreldre var borgere. **Kvinner, slaver og innflyttere** fikk ikke være med og bestemme.\n\nI **Roma** var staten lenge en **republikk**: Valgte ledere og et råd, **senatet**, styrte, ikke en konge. Både Athen og Roma ble forbilder for senere tiders tenkere.\n\n## Middelalderen: kongens makt må begrenses\n\nI middelalderen styrte konger, adel og kirke, og mange mente at kongen hadde fått makten fra Gud. Likevel vokste det fram en idé om at også kongen måtte følge lover. I England tvang adelen kong Johan til å skrive under **Magna Carta** i **1215**. Der sto det blant annet at kongen ikke kunne fengsle frie menn uten lov og dom. I Norge fikk kong **Magnus Lagabøte** vedtatt en felles **landslov** for hele riket i **1274**. Ideen om at alle, også de som styrer, må følge loven, kaller vi i dag **rettsstat**.\n\n## Eneveldet\n\nPå 1600- og 1700-tallet fikk mange konger i Europa enda mer makt. I et **enevelde** har kongen all makt alene. Danmark-Norge fikk enevelde i **1660**, og i Frankrike styrte Ludvig 14. som eneveldig konge.\n\n## Opplysningstiden: fornuft og rettigheter\n\nPå 1700-tallet mente mange tenkere at mennesker skulle bruke **fornuften** og ikke bare godta det konger og kirken sa. Perioden kalles **opplysningstiden**.\n\n- **John Locke** mente at alle er født med **naturlige rettigheter**: retten til liv, frihet og eiendom. Krenker kongen rettighetene, har folket rett til å avsette ham.\n- **Montesquieu** mente at makten måtte deles i en **lovgivende**, en **utøvende** og en **dømmende** makt, så ingen fikk for mye makt. Dette kalles **maktfordeling**.\n- **Jean-Jacques Rousseau** mente at makten kommer fra folket. Det kalles **folkesuverenitet**.\n- **Voltaire** kjempet for **ytringsfrihet** og religionsfrihet.\n\n## Fra ideer til handling\n\nIdeene ble spredt gjennom bøker, aviser og samtaler. De inspirerte revolusjonene i Amerika og Frankrike og Grunnloven på Eidsvoll i 1814, og mange av dem finnes i dag i Grunnloven og i menneskerettighetene. Men det tok lang tid før de gjaldt for alle. Kvinner, fattige og mange minoriteter måtte kjempe i over hundre år for de samme rettighetene.",
+  "flashcards": [
+    {
+      "term": "Demokrati",
+      "def": "Folkestyre: folket bestemmer, direkte eller gjennom valgte representanter."
+    },
+    {
+      "term": "Direkte demokrati",
+      "def": "Borgerne stemmer selv over sakene, slik de gjorde i folkeforsamlingen i Athen."
+    },
+    {
+      "term": "Folkeforsamlingen",
+      "def": "Møtet i Athen der borgerne diskuterte og stemte over viktige saker."
+    },
+    {
+      "term": "Borger i Athen",
+      "def": "Fri mann med athenske foreldre. Bare borgerne kunne delta i folkestyret."
+    },
+    {
+      "term": "Republikk",
+      "def": "Stat uten konge, der valgte ledere styrer. Roma var en republikk før keisertiden."
+    },
+    {
+      "term": "Magna Carta",
+      "def": "Dokument fra 1215 der den engelske kongen måtte godta at også han skulle følge loven."
+    },
+    {
+      "term": "Landsloven",
+      "def": "Felles lov for hele Norge som Magnus Lagabøte fikk vedtatt i 1274."
+    },
+    {
+      "term": "Enevelde",
+      "def": "Styreform der kongen har all makt alene. Danmark-Norge fikk enevelde i 1660."
+    },
+    {
+      "term": "Opplysningstiden",
+      "def": "1700-tallet, da tenkere mente at fornuften skulle styre og at mennesker har rettigheter."
+    },
+    {
+      "term": "Naturlige rettigheter",
+      "def": "Rettigheter alle er født med, som liv, frihet og eiendom (John Locke)."
+    },
+    {
+      "term": "Maktfordeling",
+      "def": "Makten deles i lovgivende, utøvende og dømmende makt, så ingen får for mye makt (Montesquieu)."
+    },
+    {
+      "term": "Folkesuverenitet",
+      "def": "Ideen om at makten kommer fra folket (Rousseau)."
+    },
+    {
+      "term": "Ytringsfrihet",
+      "def": "Retten til å si og skrive det man mener. Voltaire kjempet for den."
+    },
+    {
+      "term": "Rettsstat",
+      "def": "Samfunn der alle, også de som styrer, må følge lovene."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva betyr ordet demokrati?",
+      "options": [
+        "Kongestyre",
+        "Folkestyre",
+        "Fåmannsstyre",
+        "Gudsstyre"
+      ],
+      "correct": 1,
+      "explain": "Ordet kommer fra gresk: demos betyr folk og kratos betyr makt eller styre."
+    },
+    {
+      "id": "q02",
+      "text": "Hvem kunne IKKE delta i folkeforsamlingen i Athen?",
+      "options": [
+        "Frie menn med athenske foreldre",
+        "Fattige bønder med athenske foreldre",
+        "Kvinner og slaver",
+        "Soldater med athenske foreldre"
+      ],
+      "correct": 2,
+      "explain": "Bare frie menn med athenske foreldre var borgere. Kvinner, slaver og innflyttere sto utenfor."
+    },
+    {
+      "id": "q03",
+      "text": "Hva slags demokrati hadde Athen?",
+      "options": [
+        "Direkte demokrati",
+        "Representativt demokrati",
+        "Konstitusjonelt monarki",
+        "Enevelde"
+      ],
+      "correct": 0,
+      "explain": "Borgerne stemte selv over sakene i folkeforsamlingen."
+    },
+    {
+      "id": "q04",
+      "text": "Hva var Magna Carta?",
+      "options": [
+        "En gresk lov om folkeforsamlingen",
+        "Norges første grunnlov",
+        "En fransk erklæring om menneskerettigheter",
+        "Et engelsk dokument fra 1215 som begrenset kongens makt"
+      ],
+      "correct": 3,
+      "explain": "Adelen tvang kong Johan til å godta at også kongen måtte følge loven."
+    },
+    {
+      "id": "q05",
+      "text": "Hva er et enevelde?",
+      "options": [
+        "Kongen deler makten med et parlament",
+        "Kongen har all makt alene",
+        "Folket velger kongen hvert fjerde år",
+        "Kirken styrer landet"
+      ],
+      "correct": 1,
+      "explain": "I et enevelde er det ingen andre som kan begrense kongens makt."
+    },
+    {
+      "id": "q06",
+      "text": "Hvem mente at makten burde deles i lovgivende, utøvende og dømmende makt?",
+      "options": [
+        "John Locke",
+        "Voltaire",
+        "Montesquieu",
+        "Rousseau"
+      ],
+      "correct": 2,
+      "explain": "Montesquieu beskrev maktfordelingsprinsippet i boka «Om lovenes ånd» (1748)."
+    },
+    {
+      "id": "q07",
+      "text": "Hvilke rettigheter mente John Locke at alle er født med?",
+      "options": [
+        "Liv, frihet og eiendom",
+        "Stemmerett og skolegang",
+        "Arbeid og bolig",
+        "Religion og utdanning"
+      ],
+      "correct": 0,
+      "explain": "Locke mente at staten finnes for å beskytte disse naturlige rettighetene."
+    },
+    {
+      "id": "q08",
+      "text": "Hva betyr folkesuverenitet?",
+      "options": [
+        "At kongen eier folket",
+        "At folket bare har plikter",
+        "At kirken bestemmer over folket",
+        "At makten kommer fra folket"
+      ],
+      "correct": 3,
+      "explain": "Rousseau mente at all legitim makt kommer fra folket."
+    },
+    {
+      "id": "q09",
+      "text": "Hvorfor er maktfordeling viktig?",
+      "options": [
+        "Det gjør at kongen kan bestemme raskere",
+        "Det sikrer at kirken får makt",
+        "Det hindrer at én person eller gruppe får for mye makt",
+        "Det gjør valg unødvendige"
+      ],
+      "correct": 2,
+      "explain": "Når makten er delt, kan de ulike maktene kontrollere hverandre."
+    },
+    {
+      "id": "q10",
+      "text": "Hva ble inspirert av opplysningstidens ideer?",
+      "options": [
+        "Vikingenes tokt",
+        "Revolusjonene i Amerika og Frankrike og Grunnloven i 1814",
+        "Korstogene i middelalderen",
+        "Romerrikets fall"
+      ],
+      "correct": 1,
+      "explain": "Ideene om rettigheter, maktfordeling og folkesuverenitet ble satt ut i livet på slutten av 1700-tallet og i 1814."
+    }
+  ],
+  "mindmap": {
+    "label": "Demokratiske ideer",
+    "children": [
+      {
+        "label": "Antikken",
+        "children": [
+          {
+            "label": "Direkte demokrati i Athen"
+          },
+          {
+            "label": "Bare frie menn var borgere"
+          },
+          {
+            "label": "Republikken i Roma"
+          }
+        ]
+      },
+      {
+        "label": "Middelalderen",
+        "children": [
+          {
+            "label": "Magna Carta 1215"
+          },
+          {
+            "label": "Landsloven 1274"
+          },
+          {
+            "label": "Kongen må følge loven"
+          }
+        ]
+      },
+      {
+        "label": "Opplysningstiden",
+        "children": [
+          {
+            "label": "Locke: naturlige rettigheter"
+          },
+          {
+            "label": "Montesquieu: maktfordeling"
+          },
+          {
+            "label": "Rousseau: folkesuverenitet"
+          },
+          {
+            "label": "Voltaire: ytringsfrihet"
+          }
+        ]
+      },
+      {
+        "label": "Arven i dag",
+        "children": [
+          {
+            "label": "Revolusjonene og 1814"
+          },
+          {
+            "label": "Grunnloven"
+          },
+          {
+            "label": "Menneskerettighetene"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Demokratiet i Athen ga alle innbyggerne rett til å stemme.",
+        "correct": false,
+        "explain": "Bare frie menn med athenske foreldre var borgere. Kvinner, slaver og innflyttere sto utenfor."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Magna Carta ble skrevet under i England i 1215.",
+        "correct": true,
+        "explain": "Dokumentet begrenset kongens makt og regnes som et tidlig skritt mot rettsstaten."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvilken norsk konge fikk vedtatt en felles landslov i 1274?",
+        "options": [
+          "Harald Hårfagre",
+          "Olav den hellige",
+          "Magnus Lagabøte",
+          "Håkon den gode"
+        ],
+        "correct": 2,
+        "explain": "Tilnavnet Lagabøte betyr «den som forbedret lovene»."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Danmark-Norge fikk enevelde i 1660.",
+        "correct": true,
+        "explain": "Kongen fikk all makt, og eneveldet varte i Norge til 1814."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilken tenker kjempet særlig for ytringsfrihet og religionsfrihet?",
+        "options": [
+          "Voltaire",
+          "Montesquieu",
+          "Magnus Lagabøte",
+          "Ludvig 14."
+        ],
+        "correct": 0,
+        "explain": "Voltaire kritiserte sensur og religiøs forfølgelse."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Opplysningstidens tenkere mente at mennesket skulle bruke fornuften.",
+        "correct": true,
+        "explain": "De mente at fornuft og kunnskap, ikke tradisjon og autoritet, skulle styre samfunnet."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva kaller vi et samfunn der også de som styrer, må følge lovene?",
+        "options": [
+          "Enevelde",
+          "Rettsstat",
+          "Diktatur",
+          "Republikk"
+        ],
+        "correct": 1,
+        "explain": "I en rettsstat er ingen over loven."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hva som var demokratisk ved styret i Athen, og hva som var udemokratisk sett med dagens øyne.",
+        "fasit": "Borgerne stemte direkte over viktige saker i folkeforsamlingen, så vanlige menn kunne være med og bestemme. Men bare frie menn med athenske foreldre var borgere. Kvinner, slaver og innflyttere hadde ingen politisk makt.",
+        "kriterier": [
+          "Forklarer at borgerne stemte direkte i folkeforsamlingen.",
+          "Peker på at kvinner, slaver og innflyttere var holdt utenfor."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Hva var Magna Carta, og hvorfor regnes dokumentet som viktig for ideen om rettsstaten?",
+        "fasit": "Magna Carta var et dokument fra 1215 der den engelske kongen måtte godta at han ikke kunne fengsle frie menn uten lov og dom. Det viste at også kongen måtte følge loven, og det er grunnideen i en rettsstat.",
+        "kriterier": [
+          "Forklarer hva Magna Carta var (England, 1215, begrenset kongens makt).",
+          "Kobler dokumentet til ideen om at også de som styrer, må følge loven."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Forklar maktfordelingsprinsippet til Montesquieu. Hvorfor mente han at makten burde deles?",
+        "fasit": "Montesquieu mente at makten skulle deles i en lovgivende, en utøvende og en dømmende makt, som holdes av ulike personer eller organer. Da kontrollerer de hverandre, og ingen kan misbruke makten slik en eneveldig konge kunne.",
+        "kriterier": [
+          "Nevner de tre maktene: lovgivende, utøvende og dømmende.",
+          "Forklarer at delingen skal hindre maktmisbruk."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hva mente John Locke med naturlige rettigheter, og hva kunne folket gjøre hvis kongen krenket dem?",
+        "fasit": "Locke mente at alle mennesker er født med rett til liv, frihet og eiendom, og at staten finnes for å beskytte disse rettighetene. Hvis kongen krenket dem, hadde folket rett til å gjøre opprør og avsette ham.",
+        "kriterier": [
+          "Nevner liv, frihet og eiendom.",
+          "Forklarer at folket kunne avsette en konge som krenket rettighetene."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Sammenlign enevelde og demokrati. Hvem har makten, og hva kan innbyggerne gjøre hvis de er misfornøyde?",
+        "fasit": "I et enevelde har kongen all makt alene, og innbyggerne kan ikke velge ham bort. I et demokrati kommer makten fra folket, som velger ledere ved valg og kan bytte dem ut ved neste valg.",
+        "kriterier": [
+          "Forklarer at kongen har all makt i et enevelde.",
+          "Forklarer at folket velger og kan bytte ut lederne i et demokrati."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Gi et eksempel på en idé fra opplysningstiden som fortsatt er viktig i Norge i dag, og forklar hvor vi finner den.",
+        "fasit": "Maktfordelingen fra Montesquieu finnes i Grunnloven: Stortinget gir lover, regjeringen styrer og domstolene dømmer. Ytringsfriheten som Voltaire kjempet for, er også vernet i Grunnloven og i menneskerettighetene.",
+        "kriterier": [
+          "Nevner en konkret idé fra opplysningstiden.",
+          "Viser hvor ideen finnes i dag, for eksempel i Grunnloven eller menneskerettighetene."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

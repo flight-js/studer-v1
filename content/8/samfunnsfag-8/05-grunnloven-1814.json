@@ -1,0 +1,406 @@
+{
+  "id": "grunnloven-1814",
+  "fagId": "samfunnsfag-8",
+  "trinnId": "8",
+  "name": "1814 – Norge får en grunnlov",
+  "intro": "Hvordan Napoleonskrigene og Kieltraktaten førte til at Norge fikk sin egen grunnlov på Eidsvoll i 1814, hva Grunnloven sa, og veien fra unionen med Sverige til et selvstendig Norge i 1905.",
+  "kompetansemaal": [
+    5,
+    19,
+    3,
+    7
+  ],
+  "sammendrag": "## Norge før 1814\n\nI over 400 år var Norge en del av **Danmark-Norge**, og fra **1660** var riket et **enevelde** styrt av kongen i København. Norge hadde ikke egne politiske institusjoner. Landet hadde nesten ingen adel, og mange bønder eide sin egen jord.\n\n## Napoleonskrigene og Kieltraktaten\n\nUnder **Napoleonskrigene** var Danmark-Norge alliert med **Frankrike**. Britene blokkerte kysten, og det ble sult i Norge fordi kornet fra Danmark ikke kom fram. Da Napoleon tapte, måtte den danske kongen gi fra seg Norge. I **Kieltraktaten** i **januar 1814** ble Norge gitt til **kongen av Sverige**, som hadde vært på seierherrenes side.\n\n## Riksforsamlingen på Eidsvoll\n\nDen danske prinsen **Christian Frederik** var stattholder i Norge. Han ville ikke godta Kieltraktaten og kalte inn en **riksforsamling**, som møttes på **Eidsvoll** fra **10. april 1814**. De **112 representantene** var embetsmenn, bønder, kjøpmenn og offiserer. Ingen var kvinner. Forsamlingen var delt i to: **Selvstendighetspartiet** ville ha et helt selvstendig Norge, mens **unionspartiet** mente at en union med Sverige var mer realistisk.\n\nDen **17. mai 1814** vedtok forsamlingen **Grunnloven**, og Christian Frederik ble valgt til konge. Derfor er 17. mai Norges nasjonaldag.\n\n## Hva sa Grunnloven?\n\nGrunnloven bygde på opplysningstidens ideer og på grunnlovene i USA og Frankrike:\n\n- **Folkesuverenitet**: Makten kommer fra folket.\n- **Maktfordeling**: **Stortinget** gir lover og bestemmer skatter, **kongen** og regjeringen styrer, og **domstolene** dømmer.\n- **Rettigheter**: blant annet ytringsfrihet og vern mot å bli fengslet uten lov og dom.\n\nIkke alle var likevel med. Bare menn over 25 år som eide eller leide jord, var embetsmenn eller hadde borgerskap i en by, fikk **stemmerett**. Det var under halvparten av mennene. Grunnloven hadde også en **jødeparagraf** som nektet jøder adgang til riket. Den ble opphevet i 1851.\n\n## Union med Sverige\n\nSverige godtok ikke et selvstendig Norge, og sommeren 1814 ble det en kort krig. I **Mossekonvensjonen** i august ble partene enige om at Norge skulle beholde Grunnloven, men gå inn i en **union** med Sverige med felles konge. Christian Frederik gikk av, og **4. november 1814** ble den svenske kongen også konge i Norge.\n\n## Mot 1905\n\nGjennom 1800-tallet fikk Stortinget mer makt. I **1884** ble **parlamentarismen** innført: Regjeringen må ha Stortingets tillit. Samtidig vokste **nasjonalismen**, og mange ønsket full selvstendighet. Etter strid om Norges rett til egne konsuler i utlandet erklærte Stortinget unionen oppløst **7. juni 1905**. Den danske prinsen Carl ble konge med navnet **Haakon 7.**",
+  "flashcards": [
+    {
+      "term": "Danmark-Norge",
+      "def": "Riket Norge var en del av i over 400 år fram til 1814, styrt fra København."
+    },
+    {
+      "term": "Napoleonskrigene",
+      "def": "Krigene rundt 1800–1815 der Danmark-Norge var alliert med Frankrike og Napoleon."
+    },
+    {
+      "term": "Kieltraktaten",
+      "def": "Fredsavtale fra januar 1814 der den danske kongen ga Norge til kongen av Sverige."
+    },
+    {
+      "term": "Christian Frederik",
+      "def": "Dansk prins og stattholder i Norge som ble valgt til konge 17. mai 1814."
+    },
+    {
+      "term": "Riksforsamlingen",
+      "def": "De 112 representantene som møttes på Eidsvoll våren 1814 og skrev Grunnloven."
+    },
+    {
+      "term": "Selvstendighetspartiet",
+      "def": "Gruppen på Eidsvoll som ville ha et helt selvstendig Norge."
+    },
+    {
+      "term": "Unionspartiet",
+      "def": "Gruppen på Eidsvoll som mente en union med Sverige var det mest realistiske."
+    },
+    {
+      "term": "Grunnloven",
+      "def": "Norges grunnlov, vedtatt 17. mai 1814. Den er landets viktigste lov."
+    },
+    {
+      "term": "Maktfordeling i Grunnloven",
+      "def": "Stortinget gir lover, kongen og regjeringen styrer, og domstolene dømmer."
+    },
+    {
+      "term": "Jødeparagrafen",
+      "def": "Grunnlovens forbud mot at jøder kom inn i riket. Den ble opphevet i 1851."
+    },
+    {
+      "term": "Mossekonvensjonen",
+      "def": "Avtalen etter krigen med Sverige i august 1814: Norge beholdt Grunnloven, men gikk inn i union."
+    },
+    {
+      "term": "Unionen med Sverige",
+      "def": "Norge og Sverige hadde felles konge fra 1814 til 1905, men hver sin grunnlov."
+    },
+    {
+      "term": "Parlamentarisme",
+      "def": "Ordningen der regjeringen må ha Stortingets tillit. Innført i Norge i 1884."
+    },
+    {
+      "term": "7. juni 1905",
+      "def": "Dagen Stortinget erklærte unionen med Sverige oppløst."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvem styrte Norge før 1814?",
+      "options": [
+        "Kongen av Sverige",
+        "Kongen i København",
+        "Et eget norsk storting",
+        "Den britiske kongen"
+      ],
+      "correct": 1,
+      "explain": "Norge var en del av Danmark-Norge, og fra 1660 hadde kongen eneveldig makt."
+    },
+    {
+      "id": "q02",
+      "text": "Hva bestemte Kieltraktaten i januar 1814?",
+      "options": [
+        "At Norge ble selvstendig",
+        "At Norge skulle få en grunnlov",
+        "At Danmark fikk Sverige",
+        "At Norge ble gitt til kongen av Sverige"
+      ],
+      "correct": 3,
+      "explain": "Danmark hadde vært på Napoleons side og måtte gi fra seg Norge."
+    },
+    {
+      "id": "q03",
+      "text": "Hvorfor var det sult i Norge under Napoleonskrigene?",
+      "options": [
+        "Britene blokkerte kysten, så kornet ikke kom fram",
+        "Det var tørke i hele Europa",
+        "Svenskene stjal kornet",
+        "Bøndene nektet å dyrke korn"
+      ],
+      "correct": 0,
+      "explain": "Norge var avhengig av korn fra Danmark."
+    },
+    {
+      "id": "q04",
+      "text": "Hvor mange representanter var med i riksforsamlingen på Eidsvoll?",
+      "options": [
+        "169",
+        "56",
+        "200",
+        "112"
+      ],
+      "correct": 3,
+      "explain": "Stortinget har 169 representanter i dag, men riksforsamlingen i 1814 hadde 112."
+    },
+    {
+      "id": "q05",
+      "text": "Hva ville selvstendighetspartiet?",
+      "options": [
+        "Union med Sverige",
+        "Fortsatt union med Danmark",
+        "Et helt selvstendig Norge",
+        "At Norge skulle bli republikk"
+      ],
+      "correct": 2,
+      "explain": "Unionspartiet mente derimot at en union med Sverige var mer realistisk."
+    },
+    {
+      "id": "q06",
+      "text": "Hvilken idé fra opplysningstiden finnes i Grunnloven?",
+      "options": [
+        "Enevelde",
+        "Maktfordeling",
+        "Stendersamfunn",
+        "Slaveri"
+      ],
+      "correct": 1,
+      "explain": "Makten er delt mellom Stortinget, kongen med regjeringen og domstolene."
+    },
+    {
+      "id": "q07",
+      "text": "Hvem fikk stemmerett etter Grunnloven av 1814?",
+      "options": [
+        "Alle voksne",
+        "Alle menn over 18 år",
+        "Alle kvinner og menn som eide jord",
+        "Menn over 25 år med jord, embete eller borgerskap"
+      ],
+      "correct": 3,
+      "explain": "Det var under halvparten av mennene, og ingen kvinner."
+    },
+    {
+      "id": "q08",
+      "text": "Hva ble resultatet av Mossekonvensjonen?",
+      "options": [
+        "Norge beholdt Grunnloven, men gikk inn i union med Sverige",
+        "Norge ble en del av Sverige uten grunnlov",
+        "Christian Frederik ble konge i Sverige",
+        "Danmark fikk Norge tilbake"
+      ],
+      "correct": 0,
+      "explain": "Norge fikk felles konge med Sverige, men beholdt Stortinget og Grunnloven."
+    },
+    {
+      "id": "q09",
+      "text": "Hva betyr parlamentarisme?",
+      "options": [
+        "At kongen velger regjeringen alene",
+        "At regjeringen må ha Stortingets tillit",
+        "At folket stemmer over alle lover",
+        "At domstolene velger regjeringen"
+      ],
+      "correct": 1,
+      "explain": "Parlamentarismen ble innført i Norge i 1884."
+    },
+    {
+      "id": "q10",
+      "text": "Hva skjedde 7. juni 1905?",
+      "options": [
+        "Grunnloven ble vedtatt",
+        "Kvinner fikk stemmerett",
+        "Stortinget erklærte unionen med Sverige oppløst",
+        "Norge ble med i FN"
+      ],
+      "correct": 2,
+      "explain": "Etter 1905 fikk Norge sin egen konge, Haakon 7."
+    }
+  ],
+  "mindmap": {
+    "label": "1814 og Grunnloven",
+    "children": [
+      {
+        "label": "Bakgrunn",
+        "children": [
+          {
+            "label": "Danmark-Norge og eneveldet"
+          },
+          {
+            "label": "Napoleonskrigene og blokaden"
+          },
+          {
+            "label": "Kieltraktaten"
+          }
+        ]
+      },
+      {
+        "label": "Eidsvoll",
+        "children": [
+          {
+            "label": "Christian Frederik"
+          },
+          {
+            "label": "112 representanter"
+          },
+          {
+            "label": "Selvstendighetspartiet og unionspartiet"
+          },
+          {
+            "label": "17. mai 1814"
+          }
+        ]
+      },
+      {
+        "label": "Grunnloven",
+        "children": [
+          {
+            "label": "Folkesuverenitet"
+          },
+          {
+            "label": "Maktfordeling"
+          },
+          {
+            "label": "Rettigheter"
+          },
+          {
+            "label": "Begrenset stemmerett og jødeparagrafen"
+          }
+        ]
+      },
+      {
+        "label": "Unionen",
+        "children": [
+          {
+            "label": "Mossekonvensjonen"
+          },
+          {
+            "label": "Felles konge med Sverige"
+          },
+          {
+            "label": "Parlamentarisme 1884"
+          },
+          {
+            "label": "Oppløsning 1905"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Grunnloven ble vedtatt 17. mai 1814.",
+        "correct": true,
+        "explain": "Derfor er 17. mai Norges nasjonaldag."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Kvinner var med i riksforsamlingen på Eidsvoll.",
+        "correct": false,
+        "explain": "Alle de 112 representantene var menn."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvem ble valgt til konge i Norge 17. mai 1814?",
+        "options": [
+          "Karl Johan",
+          "Christian Frederik",
+          "Haakon 7.",
+          "Napoleon"
+        ],
+        "correct": 1,
+        "explain": "Christian Frederik måtte gå av samme høst etter krigen med Sverige."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Grunnloven fra 1814 ga alle innbyggere de samme rettighetene.",
+        "correct": false,
+        "explain": "Jødeparagrafen stengte jøder ute, og bare en del av mennene fikk stemmerett."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvem var Norge i union med fra 1814 til 1905?",
+        "options": [
+          "Danmark",
+          "Finland",
+          "Sverige",
+          "Storbritannia"
+        ],
+        "correct": 2,
+        "explain": "Norge og Sverige hadde felles konge, men hver sin grunnlov."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Parlamentarismen ble innført i Norge i 1884.",
+        "correct": true,
+        "explain": "Siden da har regjeringen måttet ha Stortingets tillit."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilken konge fikk Norge etter 1905?",
+        "options": [
+          "Haakon 7.",
+          "Christian Frederik",
+          "Olav 5.",
+          "Karl Johan"
+        ],
+        "correct": 0,
+        "explain": "Den danske prinsen Carl tok navnet Haakon 7."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hvordan Napoleonskrigene førte til at Danmark måtte gi fra seg Norge i 1814.",
+        "fasit": "Danmark-Norge var alliert med Frankrike og Napoleon. Da Napoleon tapte, sto Danmark på taperens side. I Kieltraktaten i januar 1814 måtte den danske kongen gi Norge til kongen av Sverige, som hadde vært på seierherrenes side.",
+        "kriterier": [
+          "Forklarer at Danmark-Norge var alliert med Napoleon og tapte.",
+          "Nevner Kieltraktaten og at Norge ble gitt til Sverige."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Beskriv de to gruppene i riksforsamlingen på Eidsvoll og hva de ville.",
+        "fasit": "Selvstendighetspartiet ville ha et helt selvstendig Norge med egen konge og støttet Christian Frederik. Unionspartiet mente at Sverige var for sterkt, og at en union med Sverige der Norge fikk mest mulig selvstyre, var det mest realistiske.",
+        "kriterier": [
+          "Beskriver selvstendighetspartiet.",
+          "Beskriver unionspartiet og argumentet deres."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Gi to eksempler på opplysningstidens ideer i Grunnloven av 1814.",
+        "fasit": "Grunnloven bygger på folkesuverenitet: Makten kommer fra folket gjennom Stortinget. Den har maktfordeling mellom Stortinget (lovgivende), kongen og regjeringen (utøvende) og domstolene (dømmende). Den sikret også rettigheter som ytringsfrihet.",
+        "kriterier": [
+          "Nevner minst to ideer, for eksempel folkesuverenitet, maktfordeling eller rettigheter.",
+          "Viser hvordan ideene kommer til uttrykk i Grunnloven."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Grunnloven fra 1814 regnes som en av de mest demokratiske i sin tid, men den hadde også begrensninger. Forklar begge sidene.",
+        "fasit": "Den var demokratisk fordi den bygde på folkesuverenitet og maktfordeling, og fordi ganske mange menn fikk stemmerett sammenlignet med andre land. Samtidig fikk ingen kvinner stemmerett, og menn uten jord, embete eller borgerskap sto utenfor. Jødeparagrafen nektet jøder adgang til riket.",
+        "kriterier": [
+          "Forklarer hvorfor Grunnloven var demokratisk for sin tid.",
+          "Nevner minst to begrensninger, for eksempel kvinner, menn uten jord eller jødeparagrafen."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Hva skjedde i 1814 etter 17. mai, og hvorfor endte Norge i union med Sverige?",
+        "fasit": "Sverige godtok ikke et selvstendig Norge, og sommeren 1814 ble det en kort krig. Norge var svakere militært, og i Mossekonvensjonen ble partene enige om at Norge skulle beholde Grunnloven, men gå inn i union med Sverige med felles konge. Christian Frederik gikk av, og 4. november 1814 ble den svenske kongen også konge i Norge.",
+        "kriterier": [
+          "Nevner krigen med Sverige og Mossekonvensjonen.",
+          "Forklarer at Norge beholdt Grunnloven, men fikk felles konge med Sverige."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Hvorfor feirer vi 17. mai, og hva kan feiringen si om hvordan vi bruker historien i dag?",
+        "fasit": "Vi feirer 17. mai fordi Grunnloven ble vedtatt den dagen i 1814. Dagen brukes til å feire demokrati, frihet og fellesskap, og den er med på å skape en felles norsk identitet. Feiringen forteller likevel mest om den positive delen av historien og lite om dem som ble holdt utenfor i 1814, som kvinner, fattige og jøder.",
+        "kriterier": [
+          "Forklarer at Grunnloven ble vedtatt 17. mai 1814.",
+          "Reflekterer over hvordan dagen brukes til å skape identitet eller hvordan fortiden framstilles."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}
