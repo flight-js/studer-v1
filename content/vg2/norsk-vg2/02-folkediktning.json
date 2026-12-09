@@ -1,0 +1,408 @@
+{
+  "id": "folkediktning",
+  "fagId": "norsk-vg2",
+  "trinnId": "vg2",
+  "name": "Folkediktning: folkeviser, eventyr og sagn",
+  "intro": "Den muntlige diktningen som ble sunget og fortalt i Norge i hundrevis av år: folkeviser fra middelalderen, eventyr og sagn, og hvorfor nasjonalromantikerne samlet den inn på 1800-tallet.",
+  "kompetansemaal": [
+    3,
+    1
+  ],
+  "sammendrag": "## Hva er folkediktning?\n\n**Folkediktning** er tekster som er overlevert **muntlig** fra generasjon til generasjon. Vi vet ikke hvem som laget dem, og de finnes ofte i flere **varianter**, fordi hver forteller eller sanger endret litt. For at tekstene skulle være lette å huske, er de bygd opp av **faste formler**, **gjentakelser** og enkle mønstre. Det meste ble ikke skrevet ned før på **1800-tallet**.\n\n## Folkeviser\n\n**Folkevisene** (balladene) kom til Norden fra Europa i **høymiddelalderen** og ble sunget til dans. Typiske trekk er:\n\n- korte **strofer** med **enderim** og et **omkved** (refreng) som gjentas\n- en **upersonlig forteller** og mye **dialog**\n- **sprang** i handlingen: Visa hopper fra scene til scene uten å forklare alt\n\nVisene deles ofte inn etter innhold. **Naturmytiske viser** handler om møter med troll og andre vesener, som **«Margit Hjukse»**, der en jente blir **bergtatt**. **Ridderviser** handler om kjærlighet og ære, som **«Bendik og Årolilja»**. **Legendeviser** har kristent innhold. Den mest kjente er **«Draumkvedet»**, der **Olav Åsteson** sover fra julaften til trettende dag og ser himmel og helvete. **Kjempeviser** handler om sterke helter.\n\n## Eventyr\n\n**Eventyrene** foregår i en uvirkelig verden uten fast tid og sted. Kjennetegn er:\n\n- faste åpninger og avslutninger: **«Det var en gang …»** og **«snipp, snapp, snute»**\n- **tretall**: tre brødre, tre prøver, tre troll\n- **kontraster**: rik og fattig, god og ond, klok og dum\n- **typefigurer** uten indre liv, som kongen, prinsessa og trollet\n- **det gode vinner** til slutt\n\n**Askeladden** er den yngste og minst respekterte broren, men han er nysgjerrig og snill og vinner prinsessa og halve kongeriket.\n\n## Sagn\n\n**Sagn** er knyttet til et bestemt **sted**, en **person** eller en **hendelse**, og ble fortalt som om de var **sanne**. Mange handler om **overnaturlige vesener** som huldra, nøkken og draugen. Andre forklarer et stedsnavn eller minnes en historisk hendelse, som svartedauden.\n\n## Innsamlingen\n\nI **nasjonalromantikken** ble folkediktningen sett på som et uttrykk for **folkesjelen** og et bevis på at Norge hadde en egen kultur. Inspirert av **brødrene Grimm** i Tyskland ga **Asbjørnsen og Moe** ut **Norske Folkeeventyr** fra **1841**. De skrev på dansk, men med **norske ord og uttrykk**, og bidro slik til å fornorske skriftspråket. **M.B. Landstad** ga ut **Norske Folkeviser** i **1853**.\n\n## Folkediktningen i dag\n\nMotiver fra eventyr og sagn lever videre i **fantasy**, film og spill. Når du sammenligner, kan du se etter **tretall**, **kontraster**, **helten som vokser** og **møtet med det overnaturlige**.",
+  "flashcards": [
+    {
+      "term": "Folkediktning",
+      "def": "Muntlig overlevert diktning med ukjent opphav, som folkeviser, eventyr og sagn."
+    },
+    {
+      "term": "Variant",
+      "def": "En av flere versjoner av samme tekst. Oppstår fordi folkediktningen ble overlevert muntlig."
+    },
+    {
+      "term": "Folkevise (ballade)",
+      "def": "Fortellende vise fra middelalderen, opprinnelig sunget til dans."
+    },
+    {
+      "term": "Omkved",
+      "def": "Refreng som gjentas etter hver strofe i en folkevise."
+    },
+    {
+      "term": "Sprang",
+      "def": "At handlingen i en folkevise hopper fra scene til scene uten forklaring."
+    },
+    {
+      "term": "Naturmytisk vise",
+      "def": "Folkevise om møter med troll og andre overnaturlige vesener, for eksempel bergtaking."
+    },
+    {
+      "term": "Draumkvedet",
+      "def": "Legendevise der Olav Åsteson sover fra julaften til trettende dag og ser himmel og helvete."
+    },
+    {
+      "term": "Eventyr",
+      "def": "Fortelling i en uvirkelig verden uten fast tid og sted, der det gode vinner."
+    },
+    {
+      "term": "Tretall",
+      "def": "Eventyrtrekk der ting skjer tre ganger: tre brødre, tre prøver, tre troll."
+    },
+    {
+      "term": "Kontraster",
+      "def": "Motsetninger i eventyret, som rik og fattig eller god og ond."
+    },
+    {
+      "term": "Typefigur",
+      "def": "Flat figur uten indre liv, som kongen, prinsessa eller trollet."
+    },
+    {
+      "term": "Askeladden",
+      "def": "Den yngste og minst respekterte broren i eventyrene, som vinner prinsessa og halve kongeriket."
+    },
+    {
+      "term": "Sagn",
+      "def": "Fortelling knyttet til et bestemt sted, en person eller en hendelse, fortalt som om den var sann."
+    },
+    {
+      "term": "Norske Folkeeventyr",
+      "def": "Asbjørnsen og Moes samling fra 1841, skrevet på dansk med norske ord og uttrykk."
+    },
+    {
+      "term": "M.B. Landstad",
+      "def": "Samlet og ga ut Norske Folkeviser i 1853."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvorfor finnes folkediktning ofte i flere varianter?",
+      "options": [
+        "Fordi forfatterne skrev flere utgaver",
+        "Fordi tekstene ble oversatt fra mange språk",
+        "Fordi kirken sensurerte dem",
+        "Fordi tekstene ble overlevert muntlig og endret seg litt hver gang"
+      ],
+      "correct": 3,
+      "explain": "Hver forteller eller sanger satte sitt preg på teksten."
+    },
+    {
+      "id": "q02",
+      "text": "Hva er et omkved?",
+      "options": [
+        "En type eventyrfigur",
+        "Et refreng som gjentas etter hver strofe",
+        "Et sagn om troll",
+        "Den siste strofen i en vise"
+      ],
+      "correct": 1,
+      "explain": "Omkvedet gjorde det lett for alle å synge med i dansen."
+    },
+    {
+      "id": "q03",
+      "text": "Hva handler «Draumkvedet» om?",
+      "options": [
+        "Olav Åsteson som sover fra julaften til trettende dag og ser himmel og helvete",
+        "Askeladden som vinner prinsessa",
+        "En jente som blir bergtatt",
+        "En ridder som drar i krig"
+      ],
+      "correct": 0,
+      "explain": "«Draumkvedet» er en legendevise med kristent innhold."
+    },
+    {
+      "id": "q04",
+      "text": "Hva kalles det når handlingen i en folkevise hopper fra scene til scene?",
+      "options": [
+        "Omkved",
+        "Tretall",
+        "Sprang",
+        "Variant"
+      ],
+      "correct": 2,
+      "explain": "Tilhøreren må selv fylle inn det som ikke blir fortalt."
+    },
+    {
+      "id": "q05",
+      "text": "Hvilket trekk er typisk for eventyr?",
+      "options": [
+        "Fast tid og sted",
+        "Tretall og kontraster",
+        "Personer med rikt indre liv",
+        "Trist slutt"
+      ],
+      "correct": 1,
+      "explain": "Eventyrene har typefigurer, tretall, kontraster og en lykkelig slutt."
+    },
+    {
+      "id": "q06",
+      "text": "Hva skiller et sagn fra et eventyr?",
+      "options": [
+        "Sagn har alltid lykkelig slutt",
+        "Sagn har ingen overnaturlige vesener",
+        "Sagn er skrevet av kjente forfattere",
+        "Sagn er knyttet til et bestemt sted eller en hendelse og ble fortalt som sant"
+      ],
+      "correct": 3,
+      "explain": "Eventyrene foregår derimot i en uvirkelig verden uten fast tid og sted."
+    },
+    {
+      "id": "q07",
+      "text": "Når kom Norske Folkeeventyr av Asbjørnsen og Moe ut første gang?",
+      "options": [
+        "1841",
+        "1814",
+        "1905",
+        "1770"
+      ],
+      "correct": 0,
+      "explain": "Samlingen kom ut i flere hefter fra 1841."
+    },
+    {
+      "id": "q08",
+      "text": "Hvorfor samlet nasjonalromantikerne inn folkediktning?",
+      "options": [
+        "For å selge bøker til Danmark",
+        "For å bevise at eventyrene var sanne",
+        "For å vise at Norge hadde en egen nasjonal kultur",
+        "For å erstatte Bibelen"
+      ],
+      "correct": 2,
+      "explain": "Etter 1814 ville man bygge en norsk nasjonal identitet."
+    },
+    {
+      "id": "q09",
+      "text": "Hvem er Askeladden?",
+      "options": [
+        "Den yngste og minst respekterte broren som vinner prinsessa",
+        "Kongen i eventyrene",
+        "Et troll med tre hoder",
+        "En helt i kjempevisene"
+      ],
+      "correct": 0,
+      "explain": "Askeladden viser at den som blir undervurdert, kan vinne."
+    },
+    {
+      "id": "q10",
+      "text": "Hvilken type folkevise handler om møter med troll og andre vesener?",
+      "options": [
+        "Legendeviser",
+        "Naturmytiske viser",
+        "Ridderviser",
+        "Skjemteviser"
+      ],
+      "correct": 1,
+      "explain": "Et vanlig motiv er bergtaking, der et menneske blir lokket inn i berget."
+    }
+  ],
+  "mindmap": {
+    "label": "Folkediktning",
+    "children": [
+      {
+        "label": "Kjennetegn",
+        "children": [
+          {
+            "label": "Muntlig overlevering"
+          },
+          {
+            "label": "Ukjent opphav"
+          },
+          {
+            "label": "Varianter"
+          },
+          {
+            "label": "Faste formler og gjentakelser"
+          }
+        ]
+      },
+      {
+        "label": "Folkeviser",
+        "children": [
+          {
+            "label": "Strofer, rim og omkved"
+          },
+          {
+            "label": "Sprang og dialog"
+          },
+          {
+            "label": "Naturmytiske viser og ridderviser"
+          },
+          {
+            "label": "Draumkvedet"
+          }
+        ]
+      },
+      {
+        "label": "Eventyr og sagn",
+        "children": [
+          {
+            "label": "Tretall og kontraster"
+          },
+          {
+            "label": "Typefigurer og Askeladden"
+          },
+          {
+            "label": "Sagn knyttet til sted og hendelse"
+          }
+        ]
+      },
+      {
+        "label": "Innsamling",
+        "children": [
+          {
+            "label": "Nasjonalromantikken"
+          },
+          {
+            "label": "Asbjørnsen og Moe 1841"
+          },
+          {
+            "label": "Landstad 1853"
+          },
+          {
+            "label": "Motiver i dag"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Folkevisene kom til Norden fra Europa i høymiddelalderen.",
+        "correct": true,
+        "explain": "De ble sunget til dans, og omkvedet gjorde det lett å synge med."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Asbjørnsen og Moe skrev eventyrene på nynorsk.",
+        "correct": false,
+        "explain": "De skrev på dansk, men med norske ord og uttrykk."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvem ga ut Norske Folkeviser i 1853?",
+        "options": [
+          "Ivar Aasen",
+          "M.B. Landstad",
+          "Henrik Wergeland",
+          "Jørgen Moe"
+        ],
+        "correct": 1,
+        "explain": "Landstad samlet viser blant annet i Telemark."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Figurene i eventyrene har ofte et rikt indre liv.",
+        "correct": false,
+        "explain": "De er typefigurer uten indre liv, som kongen, prinsessa og trollet."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilken folkevise handler om en jente som blir bergtatt?",
+        "options": [
+          "Draumkvedet",
+          "Bendik og Årolilja",
+          "Margit Hjukse",
+          "Snipp, snapp, snute"
+        ],
+        "correct": 2,
+        "explain": "Bergtaking er et typisk motiv i de naturmytiske visene."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Sagn ble ofte fortalt som om de var sanne.",
+        "correct": true,
+        "explain": "De var knyttet til kjente steder, personer eller hendelser."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvem i Tyskland inspirerte Asbjørnsen og Moe?",
+        "options": [
+          "Brødrene Grimm",
+          "Brødrene Lumière",
+          "Brødrene Wright",
+          "Brødrene Mann"
+        ],
+        "correct": 0,
+        "explain": "Brødrene Grimm samlet tyske eventyr fra 1812."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hva folkediktning er, og hvorfor muntlig overlevering preger formen på tekstene.",
+        "fasit": "Folkediktning er tekster med ukjent opphav som er overlevert muntlig, som folkeviser, eventyr og sagn. Fordi de skulle huskes og gjenfortelles, er de bygd opp av faste formler, gjentakelser, tretall og enkle mønstre. Hver forteller endret litt, så tekstene finnes i flere varianter.",
+        "kriterier": [
+          "Forklarer hva folkediktning er og gir eksempler på sjangre.",
+          "Kobler formtrekk som gjentakelser og formler til muntlig overlevering."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Gjør rede for typiske trekk ved folkeviser. Bruk gjerne «Draumkvedet» eller en annen vise som eksempel.",
+        "fasit": "Folkevisene har korte strofer med enderim og et omkved som gjentas. Fortelleren er upersonlig, det er mye dialog, og handlingen hopper fra scene til scene (sprang). I «Draumkvedet» forteller Olav Åsteson om det han så da han sov fra julaften til trettende dag, og visa har et kristent innhold med himmel og helvete.",
+        "kriterier": [
+          "Nevner minst tre formtrekk ved folkeviser.",
+          "Bruker et konkret eksempel."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Velg et eventyr du kjenner, og vis hvordan det har typiske eventyrtrekk.",
+        "fasit": "I «Askeladden som kappåt med trollet» er Askeladden den yngste broren som de eldre undervurderer. Det er tretall, fordi de tre brødrene drar ut etter tur. Det er kontrast mellom den lille, kloke gutten og det store, dumme trollet. Figurene er typefigurer, eventyret begynner med en fast åpning, og det gode vinner til slutt.",
+        "kriterier": [
+          "Bruker et konkret eventyr.",
+          "Viser minst tre eventyrtrekk med eksempler fra teksten."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hva er forskjellen på eventyr og sagn? Gi eksempler.",
+        "fasit": "Eventyrene foregår i en uvirkelig verden uten fast tid og sted, har typefigurer og en lykkelig slutt, som eventyrene om Askeladden. Sagn er knyttet til et bestemt sted, en person eller en hendelse og ble fortalt som sanne, for eksempel sagn om huldra på en bestemt seter eller sagn fra svartedauden.",
+        "kriterier": [
+          "Forklarer minst to forskjeller.",
+          "Gir eksempel på både eventyr og sagn."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar hvorfor folkediktningen fikk så stor betydning i nasjonalromantikken.",
+        "fasit": "Etter 1814 ville man vise at Norge var en egen nasjon med egen kultur. Nasjonalromantikerne mente at det ekte norske fantes hos bøndene og i folkediktningen, som et uttrykk for folkesjelen. Inspirert av brødrene Grimm samlet Asbjørnsen og Moe eventyr og Landstad folkeviser. Eventyrene ble skrevet med norske ord og uttrykk og bidro til å fornorske skriftspråket.",
+        "kriterier": [
+          "Kobler innsamlingen til nasjonsbyggingen etter 1814.",
+          "Nevner minst én innsamler og hva de bidro med."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Sammenlign et eventyr med en film, serie eller bok fra nyere tid. Hvilke eventyrtrekk finner du igjen?",
+        "fasit": "Harry Potter ligner på Askeladden: Han er den oversette gutten som blir helten. Fortellingen har tydelige kontraster mellom godt og ondt, magiske hjelpere og gjenstander, og det gode vinner til slutt. Forskjellen er at personene har mer indre liv, og at handlingen er mer sammensatt enn i et eventyr.",
+        "kriterier": [
+          "Sammenligner et konkret eventyr med et konkret nyere verk.",
+          "Viser både likheter og forskjeller."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

@@ -1,0 +1,408 @@
+{
+  "id": "hms-og-sikkerhetsdatablad",
+  "fagId": "kjemi-1",
+  "trinnId": "vg2",
+  "name": "HMS, faremerking og sikkerhetsdatablad",
+  "intro": "Hvordan du arbeider trygt på kjemilaboratoriet: farepiktogrammer, H- og P-setninger, sikkerhetsdatablad, risikovurdering og håndtering av kjemikalieavfall.",
+  "kompetansemaal": [
+    3,
+    2
+  ],
+  "sammendrag": "## HMS på laboratoriet\n\n**HMS** står for **helse, miljø og sikkerhet**. På kjemilaboratoriet arbeider du med stoffer som kan være brannfarlige, etsende eller giftige. Før et forsøk må du derfor vite hvilke stoffer du skal bruke, hvilke farer de har, og hvordan du beskytter deg selv, andre og miljøet.\n\n## Faremerking\n\nFarlige kjemikalier merkes etter **CLP-forordningen**, EUs versjon av FNs globale system for klassifisering og merking (**GHS**). Merkingen består av:\n\n- **Farepiktogrammer**: svarte symboler på hvit bakgrunn i en rød, ruteformet ramme. Det finnes ni, blant annet **flamme** (brannfarlig), **etsende**, **hodeskalle** (akutt giftig), **utropstegn** (helseskadelig eller irriterende), **helsefare** (for eksempel kreftfremkallende) og **miljø** (giftig for liv i vann).\n- **Signalord**: **«Fare»** for de alvorligste farene og **«Advarsel»** for de mindre alvorlige.\n- **H-setninger** (faresetninger) som beskriver faren, for eksempel H225 «Meget brannfarlig væske og damp».\n- **P-setninger** (sikkerhetssetninger) som sier hvordan du forebygger og håndterer faren, for eksempel P280 om vernehansker og øyevern.\n\n## Sikkerhetsdatablad\n\nEt **sikkerhetsdatablad** gir utfyllende informasjon om et kjemikalie og har alltid **16 punkter**. Viktige punkter for deg er **2 Fareidentifikasjon**, **4 Førstehjelpstiltak**, **7 Håndtering og lagring**, **8 Eksponeringskontroll og personlig verneutstyr** og **13 Disponering**, som forteller hvordan avfallet skal behandles. Skoler og bedrifter skal ha et **stoffkartotek** med sikkerhetsdatablad for de farlige kjemikaliene de bruker.\n\n## Risikovurdering\n\nFør forsøket gjør du en **risikovurdering**: Hva kan gå galt, hvor sannsynlig er det, og hvor alvorlig blir konsekvensen? Deretter velger du tiltak i denne rekkefølgen:\n\n1. **Bytt ut** stoffet med et mindre farlig, eller bruk lavere konsentrasjon og mindre mengde (**substitusjon**).\n2. Bruk **tekniske tiltak**, for eksempel **avtrekkskap** for gasser og damp.\n3. Bruk **personlig verneutstyr**: vernebriller, labfrakk og eventuelt hansker.\n\n## Gode vaner\n\n- Ha alltid på **vernebriller**, og vit hvor **øyeskylleflaske**, nøddusj, brannteppe og brannslukker er.\n- Ved fortynning: **Hell syre i vann, ikke vann i syre.** Blandingen blir varm, og vann i konsentrert syre kan koke og sprute.\n- Avfall med **tungmetaller**, som kobbersulfat, eller **organiske løsemidler** skal ikke i vasken, men samles som **farlig avfall**.\n\n## Eksempel: konsentrert saltsyre\n\nKonsentrert saltsyre er merket med piktogrammene for **etsende** og **utropstegn** og signalordet **«Fare»**. Sikkerhetsdatabladet sier at du skal bruke vernebriller og hansker og arbeide i avtrekkskap, og at du skal skylle øynene med vann i flere minutter hvis du får sprut i dem.",
+  "flashcards": [
+    {
+      "term": "HMS",
+      "def": "Helse, miljø og sikkerhet."
+    },
+    {
+      "term": "CLP-forordningen",
+      "def": "EU-regelverket for klassifisering, merking og emballering av kjemikalier, bygd på FNs GHS."
+    },
+    {
+      "term": "Farepiktogram",
+      "def": "Svart symbol på hvit bakgrunn i en rød rute som viser hvilken type fare et kjemikalie har."
+    },
+    {
+      "term": "Signalord",
+      "def": "«Fare» for de alvorligste farene og «Advarsel» for de mindre alvorlige."
+    },
+    {
+      "term": "H-setning",
+      "def": "Faresetning som beskriver faren, for eksempel H225 «Meget brannfarlig væske og damp»."
+    },
+    {
+      "term": "P-setning",
+      "def": "Sikkerhetssetning om hvordan du forebygger og håndterer faren, for eksempel å bruke øyevern."
+    },
+    {
+      "term": "Sikkerhetsdatablad",
+      "def": "Dokument med 16 faste punkter om et kjemikalies farer, førstehjelp, håndtering, verneutstyr og avfall."
+    },
+    {
+      "term": "Stoffkartotek",
+      "def": "Samling av sikkerhetsdatablad for de farlige kjemikaliene en skole eller bedrift bruker."
+    },
+    {
+      "term": "Risikovurdering",
+      "def": "Vurdering av hva som kan gå galt, hvor sannsynlig det er og hvor alvorlig konsekvensen blir."
+    },
+    {
+      "term": "Substitusjon",
+      "def": "Å bytte ut et farlig stoff med et mindre farlig, eller bruke lavere konsentrasjon."
+    },
+    {
+      "term": "Avtrekkskap",
+      "def": "Skap med vifte som trekker ut gasser og damp, så du ikke puster dem inn."
+    },
+    {
+      "term": "Personlig verneutstyr",
+      "def": "Vernebriller, labfrakk og hansker. Det siste tiltaket i en risikovurdering."
+    },
+    {
+      "term": "«Syre i vann»",
+      "def": "Ved fortynning heller du syre i vann, ikke omvendt, fordi blandingen blir varm og kan sprute."
+    },
+    {
+      "term": "Farlig avfall",
+      "def": "Avfall som tungmetaller og organiske løsemidler, som samles og leveres separat i stedet for i vasken."
+    },
+    {
+      "term": "Etsende (piktogram)",
+      "def": "Viser at stoffet kan gi alvorlige skader på hud og øyne og angripe metaller."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva står HMS for?",
+      "options": [
+        "Hygiene, merking og sikkerhet",
+        "Helse, miljø og sikkerhet",
+        "Helse, materialer og stoffer",
+        "Håndtering, merking og sortering"
+      ],
+      "correct": 1,
+      "explain": "HMS handler om å ta vare på helsen din, miljøet og sikkerheten til alle på laboratoriet."
+    },
+    {
+      "id": "q02",
+      "text": "Hvordan ser et farepiktogram etter CLP ut?",
+      "options": [
+        "Gult trekantskilt med svart symbol",
+        "Blått sirkelskilt med hvitt symbol",
+        "Grønt firkantskilt med hvitt symbol",
+        "Svart symbol på hvit bakgrunn i en rød, ruteformet ramme"
+      ],
+      "correct": 3,
+      "explain": "De gamle oransje fareskiltene er erstattet av CLP-piktogrammene."
+    },
+    {
+      "id": "q03",
+      "text": "Hvilket signalord brukes for de alvorligste farene?",
+      "options": [
+        "Fare",
+        "Advarsel",
+        "Forsiktig",
+        "Obs"
+      ],
+      "correct": 0,
+      "explain": "«Advarsel» brukes for mindre alvorlige farer."
+    },
+    {
+      "id": "q04",
+      "text": "Hva forteller en P-setning?",
+      "options": [
+        "Hvilken farge stoffet har",
+        "Hvor stoffet er produsert",
+        "Hvordan du skal forebygge og håndtere faren",
+        "Hvor mye stoffet koster"
+      ],
+      "correct": 2,
+      "explain": "H-setningen beskriver faren, og P-setningen sier hva du skal gjøre."
+    },
+    {
+      "id": "q05",
+      "text": "Hvor mange punkter har et sikkerhetsdatablad?",
+      "options": [
+        "10",
+        "16",
+        "12",
+        "20"
+      ],
+      "correct": 1,
+      "explain": "Rekkefølgen på de 16 punktene er lik i alle sikkerhetsdatablad."
+    },
+    {
+      "id": "q06",
+      "text": "Hvilket punkt i sikkerhetsdatabladet leser du for å finne ut hva du gjør ved sprut i øynene?",
+      "options": [
+        "Førstehjelpstiltak",
+        "Transportopplysninger",
+        "Fysiske og kjemiske egenskaper",
+        "Økologiske opplysninger"
+      ],
+      "correct": 0,
+      "explain": "Førstehjelpstiltak er punkt 4."
+    },
+    {
+      "id": "q07",
+      "text": "Hva er det første tiltaket du bør vurdere i en risikovurdering?",
+      "options": [
+        "Å bruke hansker",
+        "Å ha brannslukker i nærheten",
+        "Å jobbe raskere",
+        "Å bytte ut stoffet med et mindre farlig eller bruke lavere konsentrasjon"
+      ],
+      "correct": 3,
+      "explain": "Det beste er å fjerne eller redusere faren. Personlig verneutstyr kommer sist."
+    },
+    {
+      "id": "q08",
+      "text": "Hvorfor skal du helle syre i vann og ikke vann i syre?",
+      "options": [
+        "Fordi syre er tyngre enn vann",
+        "Fordi vann nøytraliserer syren",
+        "Fordi blandingen blir varm, og vann i konsentrert syre kan koke og sprute",
+        "Fordi det gir mer nøyaktig konsentrasjon"
+      ],
+      "correct": 2,
+      "explain": "Fortynning av sterke syrer er eksoterm."
+    },
+    {
+      "id": "q09",
+      "text": "Hva gjør du med en løsning som inneholder kobbersulfat etter forsøket?",
+      "options": [
+        "Samler den som farlig avfall",
+        "Heller den i vasken med mye vann",
+        "Heller den i restavfallet",
+        "Lar den fordampe i klasserommet"
+      ],
+      "correct": 0,
+      "explain": "Kobbersulfat er giftig for liv i vann og skal ikke i avløpet."
+    },
+    {
+      "id": "q10",
+      "text": "Hva viser miljøpiktogrammet med død fisk og tre?",
+      "options": [
+        "At stoffet er brannfarlig",
+        "At stoffet er giftig for liv i vann",
+        "At stoffet er under trykk",
+        "At stoffet er eksplosivt"
+      ],
+      "correct": 1,
+      "explain": "Stoffer med dette piktogrammet skal ikke slippes ut i naturen eller avløpet."
+    }
+  ],
+  "mindmap": {
+    "label": "HMS og sikkerhetsdatablad",
+    "children": [
+      {
+        "label": "Faremerking",
+        "children": [
+          {
+            "label": "Farepiktogrammer"
+          },
+          {
+            "label": "Signalord: Fare og Advarsel"
+          },
+          {
+            "label": "H-setninger"
+          },
+          {
+            "label": "P-setninger"
+          }
+        ]
+      },
+      {
+        "label": "Sikkerhetsdatablad",
+        "children": [
+          {
+            "label": "16 punkter"
+          },
+          {
+            "label": "Fareidentifikasjon"
+          },
+          {
+            "label": "Førstehjelp"
+          },
+          {
+            "label": "Verneutstyr og disponering"
+          }
+        ]
+      },
+      {
+        "label": "Risikovurdering",
+        "children": [
+          {
+            "label": "Sannsynlighet og konsekvens"
+          },
+          {
+            "label": "Substitusjon"
+          },
+          {
+            "label": "Avtrekkskap"
+          },
+          {
+            "label": "Personlig verneutstyr"
+          }
+        ]
+      },
+      {
+        "label": "Gode vaner",
+        "children": [
+          {
+            "label": "Vernebriller"
+          },
+          {
+            "label": "Syre i vann"
+          },
+          {
+            "label": "Farlig avfall"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Et avtrekkskap er et eksempel på et teknisk tiltak.",
+        "correct": true,
+        "explain": "Avtrekket fjerner gasser og damp før du puster dem inn."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Personlig verneutstyr er det første tiltaket du skal velge i en risikovurdering.",
+        "correct": false,
+        "explain": "Det er det siste tiltaket. Først bytter du ut eller reduserer faren, så bruker du tekniske tiltak."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvilke piktogrammer har konsentrert saltsyre?",
+        "options": [
+          "Flamme og gassflaske",
+          "Etsende og utropstegn",
+          "Eksploderende bombe",
+          "Miljø og helsefare"
+        ],
+        "correct": 1,
+        "explain": "Saltsyren er etsende og irriterer luftveiene."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Skoler skal ha et stoffkartotek med sikkerhetsdatablad for de farlige kjemikaliene de bruker.",
+        "correct": true,
+        "explain": "Da finner du raskt informasjon om farer og førstehjelp."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva beskriver en H-setning?",
+        "options": [
+          "Faren ved stoffet",
+          "Hvordan stoffet skal lagres",
+          "Hvem som har laget stoffet",
+          "Hvordan stoffet transporteres"
+        ],
+        "correct": 0,
+        "explain": "H står for «hazard», som betyr fare."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Etanol er merket med flamme fordi det er brannfarlig.",
+        "correct": true,
+        "explain": "Etanol er en meget brannfarlig væske."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilket punkt i sikkerhetsdatabladet forteller hvordan avfallet skal behandles?",
+        "options": [
+          "Punkt 2 Fareidentifikasjon",
+          "Punkt 9 Fysiske og kjemiske egenskaper",
+          "Punkt 13 Disponering",
+          "Punkt 16 Andre opplysninger"
+        ],
+        "correct": 2,
+        "explain": "Punkt 13 sier hvordan stoffet og emballasjen skal tas hånd om som avfall."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hva farepiktogrammer, signalord, H-setninger og P-setninger er, og hvordan de virker sammen på en etikett.",
+        "fasit": "Farepiktogrammet viser med et symbol hvilken type fare stoffet har, for eksempel etsende eller brannfarlig. Signalordet «Fare» eller «Advarsel» viser hvor alvorlig faren er. H-setningene beskriver faren med ord, og P-setningene sier hvordan du skal forebygge og håndtere den. Sammen gir de et raskt bilde av hva som er farlig og hva du skal gjøre.",
+        "kriterier": [
+          "Forklarer alle fire delene av merkingen.",
+          "Viser hvordan de utfyller hverandre."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Du skal bruke konsentrert saltsyre i et forsøk. Forklar hvordan du bruker sikkerhetsdatabladet til å planlegge forsøket trygt.",
+        "fasit": "I punkt 2 ser jeg at saltsyren er etsende og irriterer luftveiene, med signalordet «Fare». Punkt 8 sier at jeg skal bruke vernebriller og hansker og arbeide i avtrekkskap. Punkt 4 forteller at jeg skal skylle øynene med vann i flere minutter ved sprut. Punkt 7 og 13 sier hvordan syren skal håndteres og hvordan avfallet skal behandles.",
+        "kriterier": [
+          "Nevner minst tre relevante punkter i sikkerhetsdatabladet.",
+          "Kobler informasjonen til konkrete tiltak i forsøket."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Gjør en enkel risikovurdering av et forsøk der du fortynner en sterk syre. Hva kan gå galt, og hvilke tiltak velger du?",
+        "fasit": "Syren kan sprute på hud og i øyne, og blandingen blir varm. Konsekvensen kan bli alvorlige etseskader. Jeg bruker lavest mulig konsentrasjon og små mengder, heller syren langsomt i vannet under omrøring og bruker avtrekkskap hvis det dannes damp. Jeg har på vernebriller, labfrakk og hansker og vet hvor øyeskylleflasken er.",
+        "kriterier": [
+          "Beskriver minst to farer og vurderer konsekvensen.",
+          "Foreslår tiltak i riktig rekkefølge, med verneutstyr sist."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Forklar rekkefølgen av tiltak i en risikovurdering, og hvorfor personlig verneutstyr kommer sist.",
+        "fasit": "Først prøver man å fjerne eller bytte ut faren, for eksempel med et mindre farlig stoff eller lavere konsentrasjon. Deretter bruker man tekniske tiltak som avtrekkskap. Til slutt bruker man personlig verneutstyr. Verneutstyret beskytter bare den som bruker det, og bare hvis det brukes riktig, mens de første tiltakene reduserer selve faren for alle.",
+        "kriterier": [
+          "Beskriver de tre nivåene av tiltak i riktig rekkefølge.",
+          "Forklarer hvorfor verneutstyr er det svakeste tiltaket."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Hvorfor skal løsninger med tungmetaller eller organiske løsemidler ikke helles i vasken? Bruk et eksempel.",
+        "fasit": "Kobbersulfat er merket med miljøpiktogrammet fordi det er svært giftig for liv i vann. Renseanleggene fjerner ikke alle slike stoffer, så de kan skade økosystemer. Organiske løsemidler kan også være brannfarlige og giftige. Derfor samles slikt avfall i egne beholdere og leveres som farlig avfall.",
+        "kriterier": [
+          "Gir et konkret eksempel på et stoff.",
+          "Forklarer konsekvensene for miljøet og hvordan avfallet skal behandles."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Hva er et stoffkartotek, og hvorfor er det viktig på en skole?",
+        "fasit": "Et stoffkartotek er en oversikt over de farlige kjemikaliene skolen har, med sikkerhetsdatablad for hvert av dem. Det gjør at lærere og elever raskt finner informasjon om farer, førstehjelp, lagring og avfall. Det er viktig både når man planlegger forsøk og hvis en ulykke skjer.",
+        "kriterier": [
+          "Forklarer hva et stoffkartotek inneholder.",
+          "Gir minst én grunn til at det er viktig."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

@@ -680,13 +680,14 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Litteratur, musikk og film** – utkast (384 ord · 15 kort (5 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1352 ord · 25 kort (21 kjerne) · 15 quiz · 20 i miniprøve · 35 noder i tankekart)
 
-## Biologi 1 (vg2) – 12 av 12 temaer ferdig
+## Biologi 1 (vg2) – 13 av 13 temaer ferdig
 
 Læreplan: [BIO01-02](https://www.udir.no/lk20/bio01-02/kompetansemaal-og-vurdering/kv538)
 
 - 🟡 **Biologisk metode og undersøkelser** – utkast (376 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Systematikk og klassifisering** – utkast (380 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Anatomi, fysiologi og livsprosesser** – utkast (380 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Utskilling, nervesystem og formering** – utkast (436 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Homeostase og regulering** – utkast (398 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Cellen, membraner og cellekommunikasjon** – utkast (417 ord · 16 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Celledeling og cellesyklus** – utkast (412 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
@@ -695,7 +696,7 @@ Læreplan: [BIO01-02](https://www.udir.no/lk20/bio01-02/kompetansemaal-og-vurder
 - 🟡 **Antibiotika og antibiotikaresistens** – utkast (450 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Økosystemer og biologisk mangfold** – utkast (430 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Klima, arealbruk og truet mangfold** – utkast (448 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1444 ord · 22 kort (22 kjerne) · 11 quiz · 19 i miniprøve · 34 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1521 ord · 24 kort (24 kjerne) · 11 quiz · 19 i miniprøve · 39 noder i tankekart)
 
 ## Entreprenørskap og bedriftsutvikling 1 (vg2) – 13 av 13 temaer ferdig
 
@@ -827,10 +828,11 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Det moderne Kina** – utkast (350 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1143 ord · 24 kort (19 kjerne) · 12 quiz · 18 i miniprøve · 35 noder i tankekart)
 
-## Kjemi 1 (vg2) – 12 av 12 temaer ferdig
+## Kjemi 1 (vg2) – 13 av 13 temaer ferdig
 
 Læreplan: [KJE01-02](https://www.udir.no/lk20/kje01-02/kompetansemaal-og-vurdering/kv532)
 
+- 🟡 **HMS, faremerking og sikkerhetsdatablad** – utkast (391 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Atomet og periodesystemet** – utkast (441 ord · 23 kort (22 kjerne) · 12 quiz · 18 i miniprøve · 37 noder i tankekart)
 - 🟡 **Kjemisk binding og molekylgeometri** – utkast (453 ord · 24 kort (24 kjerne) · 12 quiz · 18 i miniprøve · 32 noder i tankekart)
   - Sjekk: Læreverk bruker litt ulike navn på molekylformene (for eksempel «plan trigonal» eller «plan trekantet»). Sjekk at navnene stemmer med læreboka elevene bruker.
@@ -854,7 +856,7 @@ Læreplan: [KJE01-02](https://www.udir.no/lk20/kje01-02/kompetansemaal-og-vurder
 - 🟡 **Titrering og spektroskopi** – utkast (458 ord · 22 kort (19 kjerne) · 12 quiz · 18 i miniprøve · 27 noder i tankekart)
 - 🟡 **Grønn kjemi** – utkast (427 ord · 19 kort (17 kjerne) · 12 quiz · 18 i miniprøve · 24 noder i tankekart)
   - Sjekk: Prinsippene er gjengitt fritt og gruppert i hovedtanker, ikke som Anastas og Warners nummererte liste. Sjekk om læreboka forventer at elevene kan alle tolv med nummer.
-- 🟡 **Repetisjon av hele faget** – utkast (1292 ord · 22 kort (21 kjerne) · 11 quiz · 18 i miniprøve · 34 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1368 ord · 24 kort (23 kjerne) · 11 quiz · 18 i miniprøve · 39 noder i tankekart)
 
 ## Markedsføring og ledelse 1 (vg2) – 15 av 15 temaer ferdig
 
@@ -923,11 +925,12 @@ Læreplan: [MAT04-02](https://www.udir.no/lk20/mat04-02/kompetansemaal-og-vurder
 - 🟡 **Hypergeometrisk fordeling** – utkast (438 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 17 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1222 ord · 16 kort (16 kjerne) · 11 quiz · 18 i miniprøve · 28 noder i tankekart)
 
-## Norsk (vg2) – 9 av 9 temaer ferdig
+## Norsk (vg2) – 10 av 10 temaer ferdig
 
 Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurdering/kv1112)
 
 - 🟡 **Norrøn litteratur** – utkast (393 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Folkediktning: folkeviser, eventyr og sagn** – utkast (406 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Fra reformasjon til opplysningstid (1500–1800)** – utkast (422 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Romantikken og nasjonalromantikken** – utkast (387 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Den retoriske situasjonen og sakprosa** – utkast (408 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
@@ -935,7 +938,7 @@ Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurder
 - 🟡 **Retoriske ferdigheter i presentasjoner og diskusjoner** – utkast (382 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Norsk, svensk, dansk og norrønt** – utkast (442 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Språksituasjonen i Norge og språkstriden** – utkast (430 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1085 ord · 18 kort (16 kjerne) · 13 quiz · 20 i miniprøve · 27 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1156 ord · 20 kort (18 kjerne) · 13 quiz · 20 i miniprøve · 32 noder i tankekart)
 
 ## Økonomistyring (vg2) – 12 av 12 temaer ferdig
 

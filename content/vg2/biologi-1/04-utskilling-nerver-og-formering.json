@@ -1,0 +1,404 @@
+{
+  "id": "utskilling-nerver-og-formering",
+  "fagId": "biologi-1",
+  "trinnId": "vg2",
+  "name": "Utskilling, nervesystem og formering",
+  "intro": "Hvordan organismer kvitter seg med avfallsstoffer, hvordan nerver og sanser gjør at de reagerer på omgivelsene, og hvordan de formerer seg kjønnet og ukjønnet.",
+  "kompetansemaal": [
+    3
+  ],
+  "sammendrag": "## Flere livsprosesser\n\nAlle organismer må skille ut **avfall**, **reagere** på omgivelsene og **formere seg**. Også her henger **anatomi** og **fysiologi** sammen: Hvordan et organ er bygd, forteller mye om hva det gjør.\n\n## Utskilling\n\nNår celler bryter ned **proteiner**, dannes giftig **ammoniakk**. Dyr skiller ut nitrogenet på ulike måter, tilpasset hvor mye vann de har tilgang til:\n\n- **Fisk** skiller ut ammoniakk direkte i vannet gjennom gjellene.\n- **Pattedyr** gjør ammoniakk om til **urea** i leveren. Urea er mindre giftig og skilles ut med urinen.\n- **Fugler**, **krypdyr** og **insekter** skiller ut **urinsyre**, som nesten ikke løses i vann. Slik sparer de vann.\n\nHos mennesket er **nyrene** viktigst. Hver nyre har rundt en million **nefroner**. I **nyrenøstet** filtreres blodet, og det dannes rundt **180 liter primærurin** i døgnet. I **nyrekanalene** suges vann, glukose og salter tilbake, så det bare blir 1–2 liter urin.\n\n**Ferskvannsfisk** tar opp vann ved osmose og lager mye tynn urin, mens **saltvannsfisk** mister vann, drikker sjøvann og skiller ut salt gjennom gjellene. **Planter** avgir oksygen og vanndamp gjennom spalteåpningene og lagrer en del avfall i **vakuolene**.\n\n## Å reagere: nerver og sanser\n\n**Sanseceller** fanger opp **stimuli** som lys, lyd, trykk og kjemiske stoffer og gjør dem om til **nerveimpulser**. En **nervecelle** har **dendritter** som tar imot signaler, en **cellekropp** og et **akson** som leder impulsen videre. Mellom nervecellene bringer **signalstoffer** beskjeden over **synapsen**.\n\n**Sentralnervesystemet** består av **hjernen** og **ryggmargen**, og resten er det **perifere nervesystemet**. Ved en **refleks**, som når du trekker hånden bort fra en varm plate, går signalet gjennom ryggmargen og tilbake til musklene før hjernen har registrert smerten. Derfor er reflekser så raske.\n\n**Planter** har ikke nerver, men vokser likevel mot lyset (**fototropisme**), styrt av plantehormonet **auksin**.\n\n## Formering\n\nVed **ukjønnet formering** får ett individ avkom som er genetisk likt seg selv. Bakterier deler seg i to, gjær formerer seg ved **knoppskyting**, og mange planter formerer seg **vegetativt** med utløpere eller knoller. Det går raskt og krever ingen partner, men gir lite **variasjon**.\n\nVed **kjønnet formering** smelter to **kjønnsceller** sammen ved **befruktning**. Kjønnscellene har halvt sett kromosomer og dannes ved **meiose**. Avkommet får en ny kombinasjon av gener, og **genetisk variasjon** øker sjansen for at noen overlever når miljøet endrer seg.\n\n- **Ytre befruktning** skjer i vann, hos mange fisk og amfibier.\n- **Indre befruktning** skjer inne i hunnen, hos blant annet pattedyr, fugler og insekter.\n- Hos **blomsterplanter** fører **pollinering** med vind eller insekter til befruktning, og det dannes **frø**.\n\nHos mennesket skjer befruktningen i **egglederen**, og fosteret får næring og oksygen gjennom **morkaken**.",
+  "flashcards": [
+    {
+      "term": "Ammoniakk",
+      "def": "Giftig nitrogenholdig avfallsstoff fra nedbrytning av proteiner. Fisk skiller det ut direkte i vannet."
+    },
+    {
+      "term": "Urea",
+      "def": "Mindre giftig nitrogenavfall som lages i leveren hos pattedyr og skilles ut med urinen."
+    },
+    {
+      "term": "Urinsyre",
+      "def": "Lite løselig nitrogenavfall hos fugler, krypdyr og insekter. Sparer vann."
+    },
+    {
+      "term": "Nefron",
+      "def": "Nyrenes funksjonelle enhet, der blodet filtreres og urinen dannes."
+    },
+    {
+      "term": "Primærurin",
+      "def": "Væsken som filtreres ut av blodet i nyrenøstet, rundt 180 liter i døgnet."
+    },
+    {
+      "term": "Tilbakesuging",
+      "def": "Vann, glukose og salter tas tilbake til blodet fra nyrekanalene."
+    },
+    {
+      "term": "Sansecelle",
+      "def": "Celle som fanger opp stimuli og gjør dem om til nerveimpulser."
+    },
+    {
+      "term": "Akson",
+      "def": "Den lange utløperen på nervecellen som leder impulsen videre."
+    },
+    {
+      "term": "Synapse",
+      "def": "Koblingen mellom to nerveceller, der signalstoffer bringer beskjeden videre."
+    },
+    {
+      "term": "Sentralnervesystemet",
+      "def": "Hjernen og ryggmargen."
+    },
+    {
+      "term": "Refleks",
+      "def": "Rask, automatisk reaksjon der signalet går via ryggmargen før hjernen registrerer det."
+    },
+    {
+      "term": "Fototropisme",
+      "def": "At planter vokser mot lyset, styrt av plantehormonet auksin."
+    },
+    {
+      "term": "Ukjønnet formering",
+      "def": "Formering med ett individ, der avkommet er genetisk likt forelderen."
+    },
+    {
+      "term": "Kjønnet formering",
+      "def": "Formering der to kjønnsceller smelter sammen og gir avkom med en ny kombinasjon av gener."
+    },
+    {
+      "term": "Ytre og indre befruktning",
+      "def": "Befruktning utenfor kroppen i vann (mange fisk) eller inne i hunnen (pattedyr, fugler, insekter)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvorfor skiller fugler ut urinsyre i stedet for urea?",
+      "options": [
+        "Urinsyre er mer giftig",
+        "Fugler har ikke lever",
+        "Urinsyre løses nesten ikke i vann, så de sparer vann",
+        "Urinsyre gir mer energi"
+      ],
+      "correct": 2,
+      "explain": "Å spare vann er en fordel for dyr som flyr og for fosteret inne i egget."
+    },
+    {
+      "id": "q02",
+      "text": "Hvilket nitrogenavfall skiller fisk ut direkte gjennom gjellene?",
+      "options": [
+        "Ammoniakk",
+        "Urea",
+        "Urinsyre",
+        "Glukose"
+      ],
+      "correct": 0,
+      "explain": "Ammoniakk er giftig, men fortynnes raskt i vannet rundt fisken."
+    },
+    {
+      "id": "q03",
+      "text": "Hva skjer i nyrenøstet?",
+      "options": [
+        "Urinen lagres",
+        "Blodet filtreres, og det dannes primærurin",
+        "Urea lages",
+        "Urinen føres ut av kroppen"
+      ],
+      "correct": 1,
+      "explain": "Urea lages i leveren, og urinen lagres i urinblæra."
+    },
+    {
+      "id": "q04",
+      "text": "Hvorfor blir det bare 1–2 liter urin av rundt 180 liter primærurin?",
+      "options": [
+        "Det meste fordamper",
+        "Leveren bryter ned resten",
+        "Urinblæra tar opp vannet",
+        "Vann, glukose og salter suges tilbake i nyrekanalene"
+      ],
+      "correct": 3,
+      "explain": "Tilbakesugingen gjør at kroppen beholder det den trenger."
+    },
+    {
+      "id": "q05",
+      "text": "Hvordan holder saltvannsfisk vannbalansen?",
+      "options": [
+        "De drikker sjøvann og skiller ut salt gjennom gjellene",
+        "De tar opp vann ved osmose og lager mye urin",
+        "De slutter å skille ut urin",
+        "De lagrer salt i skjellene"
+      ],
+      "correct": 0,
+      "explain": "Saltvannsfisk mister vann ved osmose fordi sjøvannet er saltere enn kroppsvæskene."
+    },
+    {
+      "id": "q06",
+      "text": "Hvilken del av nervecellen leder impulsen videre til neste celle?",
+      "options": [
+        "Dendritten",
+        "Cellekjernen",
+        "Aksonet",
+        "Mitokondriet"
+      ],
+      "correct": 2,
+      "explain": "Dendrittene tar imot signaler, og aksonet sender dem videre."
+    },
+    {
+      "id": "q07",
+      "text": "Hvorfor er en refleks så rask?",
+      "options": [
+        "Den går gjennom hjernen to ganger",
+        "Signalet går via ryggmargen uten å vente på hjernen",
+        "Den styres av hormoner",
+        "Den bruker ikke nerveceller"
+      ],
+      "correct": 1,
+      "explain": "Hjernen registrerer smerten litt etter at du har trukket hånden til deg."
+    },
+    {
+      "id": "q08",
+      "text": "Hva styrer at en plante vokser mot lyset?",
+      "options": [
+        "Nerveimpulser",
+        "Insulin",
+        "Klorofyll alene",
+        "Plantehormonet auksin"
+      ],
+      "correct": 3,
+      "explain": "Auksin får cellene på skyggesiden til å strekke seg mer, så stilken bøyer seg mot lyset."
+    },
+    {
+      "id": "q09",
+      "text": "Hva er en fordel med kjønnet formering?",
+      "options": [
+        "Det går raskere",
+        "Det gir genetisk variasjon",
+        "Det krever ingen partner",
+        "Avkommet blir likt forelderen"
+      ],
+      "correct": 1,
+      "explain": "Variasjon øker sjansen for at noen individer overlever når miljøet endrer seg."
+    },
+    {
+      "id": "q10",
+      "text": "Hva er et eksempel på ukjønnet formering?",
+      "options": [
+        "Jordbærplanter som lager utløpere",
+        "Pollinering med bier",
+        "Befruktning i egglederen",
+        "Gyting hos laks"
+      ],
+      "correct": 0,
+      "explain": "Utløperne blir nye planter som er genetisk like morplanten."
+    }
+  ],
+  "mindmap": {
+    "label": "Utskilling, nerver og formering",
+    "children": [
+      {
+        "label": "Utskilling",
+        "children": [
+          {
+            "label": "Ammoniakk, urea og urinsyre"
+          },
+          {
+            "label": "Nyrer og nefroner"
+          },
+          {
+            "label": "Fisk i ferskvann og saltvann"
+          }
+        ]
+      },
+      {
+        "label": "Nerver og sanser",
+        "children": [
+          {
+            "label": "Sanseceller"
+          },
+          {
+            "label": "Nervecelle og synapse"
+          },
+          {
+            "label": "Refleks via ryggmargen"
+          },
+          {
+            "label": "Fototropisme hos planter"
+          }
+        ]
+      },
+      {
+        "label": "Ukjønnet formering",
+        "children": [
+          {
+            "label": "Todeling og knoppskyting"
+          },
+          {
+            "label": "Vegetativ formering"
+          },
+          {
+            "label": "Lite variasjon"
+          }
+        ]
+      },
+      {
+        "label": "Kjønnet formering",
+        "children": [
+          {
+            "label": "Meiose og befruktning"
+          },
+          {
+            "label": "Ytre og indre befruktning"
+          },
+          {
+            "label": "Pollinering og frø"
+          },
+          {
+            "label": "Genetisk variasjon"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Pattedyr gjør ammoniakk om til urea i leveren.",
+        "correct": true,
+        "explain": "Urea er mindre giftig og kan skilles ut med urinen."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Sentralnervesystemet består av hjernen og nervene i armer og bein.",
+        "correct": false,
+        "explain": "Sentralnervesystemet er hjernen og ryggmargen. Nervene i armer og bein hører til det perifere nervesystemet."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvor mange nefroner har en nyre omtrent?",
+        "options": [
+          "Tusen",
+          "En million",
+          "Hundre",
+          "En milliard"
+        ],
+        "correct": 1,
+        "explain": "De mange nefronene gir stor overflate for filtrering."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Kjønnsceller dannes ved meiose og har halvt sett kromosomer.",
+        "correct": true,
+        "explain": "Ved befruktningen får zygoten et helt sett igjen."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilke dyr har vanligvis ytre befruktning?",
+        "options": [
+          "Pattedyr",
+          "Fugler",
+          "Mange fisk og amfibier",
+          "Insekter"
+        ],
+        "correct": 2,
+        "explain": "Ytre befruktning krever vann, så kjønnscellene ikke tørker ut."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Ferskvannsfisk lager lite og konsentrert urin.",
+        "correct": false,
+        "explain": "De tar opp vann ved osmose og må kvitte seg med det, så de lager mye tynn urin."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvor får fosteret hos mennesket næring og oksygen fra?",
+        "options": [
+          "Morkaken",
+          "Eggstokken",
+          "Egglederen",
+          "Fostervannet"
+        ],
+        "correct": 0,
+        "explain": "I morkaken er blodårene til mor og foster tett inntil hverandre."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Sammenlign hvordan fisk, pattedyr og fugler skiller ut nitrogenholdig avfall, og forklar sammenhengen med tilgangen på vann.",
+        "fasit": "Fisk skiller ut ammoniakk direkte i vannet. Ammoniakk er giftig, men fortynnes raskt fordi fisken har mye vann rundt seg. Pattedyr gjør ammoniakk om til urea i leveren. Urea er mindre giftig og skilles ut med urinen, men det krever en del vann. Fugler skiller ut urinsyre, som nesten ikke løses i vann, og sparer dermed vann. Jo mindre vann dyret har tilgang til, desto mindre giftig og mer konsentrert er avfallet.",
+        "kriterier": [
+          "Kobler ammoniakk, urea og urinsyre til riktig dyregruppe.",
+          "Forklarer sammenhengen mellom avfallsstoff og vanntilgang."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Forklar hvordan nefronet lager urin. Bruk begrepene filtrering og tilbakesuging.",
+        "fasit": "I nyrenøstet presses vann og små molekyler som salter, glukose og urea ut av blodet. Det kalles filtrering og gir rundt 180 liter primærurin i døgnet. Når primærurinen renner gjennom nyrekanalene, suges vann, glukose og salter tilbake til blodet. Det som blir igjen, er 1–2 liter urin med avfallsstoffer som urea.",
+        "kriterier": [
+          "Forklarer filtrering i nyrenøstet.",
+          "Forklarer tilbakesuging i nyrekanalene og hva urinen inneholder."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Forklar hva som skjer i kroppen når du trekker hånden bort fra en varm kokeplate.",
+        "fasit": "Sanseceller i huden registrerer varmen og sender nerveimpulser langs nerveceller til ryggmargen. I ryggmargen går signalet over synapser direkte til nerveceller som får musklene i armen til å trekke seg sammen. Dette er en refleks. Signalet når hjernen litt etterpå, og først da kjenner du smerten.",
+        "kriterier": [
+          "Beskriver veien fra sansecelle via ryggmargen til muskel.",
+          "Forklarer hvorfor reflekser er raske."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Sammenlign kjønnet og ukjønnet formering. Gi fordeler og ulemper med begge.",
+        "fasit": "Ved ukjønnet formering får ett individ avkom som er genetisk likt seg selv, for eksempel ved todeling eller utløpere. Det går raskt og krever ingen partner, men gir lite variasjon, så hele bestanden kan bli rammet hvis miljøet endrer seg. Kjønnet formering krever to kjønnsceller og ofte en partner, og det tar lengre tid. Til gjengjeld gir det genetisk variasjon, som øker sjansen for at noen overlever.",
+        "kriterier": [
+          "Forklarer forskjellen på de to formene.",
+          "Gir minst én fordel og én ulempe for hver."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar hvordan ferskvannsfisk og saltvannsfisk holder vann- og saltbalansen.",
+        "fasit": "Ferskvannsfisk har saltere kroppsvæsker enn vannet rundt, så de tar opp vann ved osmose. De drikker nesten ikke, lager mye tynn urin og tar opp salt gjennom gjellene. Saltvannsfisk har mindre salt i kroppen enn sjøvannet, så de mister vann ved osmose. De drikker sjøvann, skiller ut salt gjennom gjellene og lager lite urin.",
+        "kriterier": [
+          "Bruker osmose til å forklare vannbevegelsen.",
+          "Beskriver tiltakene hos både ferskvannsfisk og saltvannsfisk."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Gi eksempler på hvordan anatomi og fysiologi henger sammen i utskilling, nervesystemet eller formering.",
+        "fasit": "Nyrene har rundt en million nefroner hver, og det gir stor overflate for filtrering og tilbakesuging. Nerveceller har lange aksoner som kan lede signaler over lange avstander, for eksempel fra ryggmargen til foten. I morkaken ligger blodårene til mor og foster tett inntil hverandre over en stor flate, så næring og oksygen kan gå over til fosteret.",
+        "kriterier": [
+          "Gir minst to konkrete eksempler.",
+          "Forklarer hvordan oppbygningen henger sammen med funksjonen."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}
