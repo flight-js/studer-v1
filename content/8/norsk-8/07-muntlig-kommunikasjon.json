@@ -1,0 +1,423 @@
+{
+  "id": "muntlig-kommunikasjon",
+  "fagId": "norsk-8",
+  "trinnId": "8",
+  "name": "Muntlig kommunikasjon og presentasjon",
+  "intro": "Hvordan du lytter aktivt, deltar i samtaler og diskusjoner og holder en god muntlig presentasjon: forberedelse, struktur, stemme, kroppsspråk og lysbilder.",
+  "kompetansemaal": [
+    9,
+    10
+  ],
+  "sammendrag": "## Muntlighet i norskfaget\n\nVi bruker muntlig språk hele tiden når vi forteller, forklarer, diskuterer og presenterer. I norskfaget lærer du å tilpasse det du sier til **formål**, **mottaker** og **situasjon**. En samtale med venner er uformell, mens en presentasjon for klassen eller en muntlig eksamen krever et mer formelt språk og bruk av **fagbegreper**.\n\n## Å lytte aktivt\n\nGod muntlig kommunikasjon starter med å lytte. **Aktiv lytting** betyr å se på den som snakker, la den andre snakke ferdig og vise at du har forstått, for eksempel ved å stille **oppfølgingsspørsmål** eller gjenta med egne ord det den andre sa.\n\n## Samtale og diskusjon\n\nI en **faglig samtale** bygger dere videre på hverandres innspill. I en **diskusjon** prøver deltakerne å overbevise hverandre. Gode regler er å\n\n- **begrunne** påstandene dine med argumenter og eksempler,\n- svare på det den andre faktisk sa,\n- være uenig i saken uten å angripe personen,\n- slippe andre til.\n\nEn **ordstyrer** passer på at alle får ordet og at diskusjonen holder seg til temaet.\n\n## Å forberede en presentasjon\n\n1. Finn ut hva oppgaven ber om, og hvem som er publikum.\n2. Samle informasjon fra pålitelige **kilder**.\n3. Lag en **disposisjon** med innledning, hoveddel og avslutning.\n4. Skriv **stikkord**, ikke et manus du leser opp.\n5. **Øv** høyt, gjerne med klokke, og få tilbakemelding.\n\n## Struktur\n\nI **innledningen** fanger du interessen, for eksempel med et spørsmål, et bilde eller en overraskende opplysning, og sier hva du skal snakke om. I **hoveddelen** presenterer du stoffet i en logisk rekkefølge med eksempler. I **avslutningen** oppsummerer du de viktigste punktene og runder av, gjerne ved å knytte tilbake til innledningen.\n\n## Stemme og kroppsspråk\n\nSnakk **tydelig** og ikke for fort, og varier **tempo** og **tonefall**. Små **pauser** gir publikum tid til å tenke. Ha **blikkontakt** med publikum, stå stødig og bruk hendene naturlig. Kroppsspråket ditt sender også et budskap.\n\n## Lysbilder\n\nLysbilder skal **støtte** det du sier, ikke erstatte det. Bruk få ord, store bilder og tydelige overskrifter. Leser du opp hele setninger fra lysbildene, slutter publikum å lytte til deg. Husk å oppgi **kildene** til bildene og opplysningene du bruker.\n\n## Nerver er normalt\n\nNesten alle blir nervøse før de skal snakke foran andre. God forberedelse er det beste rådet. Pust rolig, start med en innledning du kan godt, og tenk på at publikum vil at det skal gå bra.",
+  "flashcards": [
+    {
+      "term": "Aktiv lytting",
+      "def": "Å vise at du følger med: se på den som snakker, la den snakke ferdig og still oppfølgingsspørsmål."
+    },
+    {
+      "term": "Oppfølgingsspørsmål",
+      "def": "Spørsmål som bygger videre på det den andre nettopp sa."
+    },
+    {
+      "term": "Faglig samtale",
+      "def": "Samtale der deltakerne bygger videre på hverandres innspill og bruker fagbegreper."
+    },
+    {
+      "term": "Diskusjon",
+      "def": "Samtale der deltakerne har ulike meninger og prøver å overbevise hverandre med argumenter."
+    },
+    {
+      "term": "Saklig argumentasjon",
+      "def": "Å begrunne meningene sine med fakta og eksempler uten å angripe personer."
+    },
+    {
+      "term": "Ordstyrer",
+      "def": "Person som fordeler ordet og passer på at diskusjonen holder seg til temaet."
+    },
+    {
+      "term": "Disposisjon",
+      "def": "Plan for innholdet: innledning, hoveddel og avslutning."
+    },
+    {
+      "term": "Stikkord",
+      "def": "Korte ord som minner deg på hva du skal si, i stedet for et manus."
+    },
+    {
+      "term": "Innledning",
+      "def": "Første del av presentasjonen. Fanger interessen og forteller hva du skal snakke om."
+    },
+    {
+      "term": "Avslutning",
+      "def": "Siste del av presentasjonen. Oppsummerer og runder av."
+    },
+    {
+      "term": "Blikkontakt",
+      "def": "Å se på publikum mens du snakker."
+    },
+    {
+      "term": "Kroppsspråk",
+      "def": "Det du kommuniserer med holdning, ansiktsuttrykk og bevegelser."
+    },
+    {
+      "term": "Tonefall",
+      "def": "Hvordan stemmen går opp og ned. Variasjon gjør det lettere å lytte."
+    },
+    {
+      "term": "Formål, mottaker og situasjon",
+      "def": "Det du må tilpasse språket ditt etter når du snakker og skriver."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva betyr aktiv lytting?",
+      "options": [
+        "Å tenke på hva du selv skal si mens den andre snakker",
+        "Å vise at du følger med og forstår, for eksempel med oppfølgingsspørsmål",
+        "Å avbryte når du er uenig",
+        "Å notere alt som blir sagt"
+      ],
+      "correct": 1,
+      "explain": "Aktiv lytting gjør at du kan svare på det den andre faktisk sa."
+    },
+    {
+      "id": "q02",
+      "text": "Hva bør du ha med deg når du holder en presentasjon?",
+      "options": [
+        "Et ferdig manus du leser opp ord for ord",
+        "Ingenting",
+        "Stikkord som minner deg på hva du skal si",
+        "Lysbilder med all teksten"
+      ],
+      "correct": 2,
+      "explain": "Stikkord gjør at du snakker fritt og har kontakt med publikum."
+    },
+    {
+      "id": "q03",
+      "text": "Hva er en disposisjon?",
+      "options": [
+        "En plan for innledning, hoveddel og avslutning",
+        "En liste over kilder",
+        "En type lysbilde",
+        "Et spørsmål til publikum"
+      ],
+      "correct": 0,
+      "explain": "Disposisjonen gir presentasjonen en tydelig struktur."
+    },
+    {
+      "id": "q04",
+      "text": "Hvilken innledning fanger best interessen?",
+      "options": [
+        "«Jeg skal snakke om hai.»",
+        "«Jeg fant ikke så mye om dette.»",
+        "«Dette er kjedelig, men vi må.»",
+        "«Visste dere at håkjerringa kan bli flere hundre år gammel?»"
+      ],
+      "correct": 3,
+      "explain": "Et overraskende faktum eller et spørsmål vekker nysgjerrigheten."
+    },
+    {
+      "id": "q05",
+      "text": "Hva gjør en ordstyrer?",
+      "options": [
+        "Bestemmer hvem som har rett",
+        "Fordeler ordet og passer på at diskusjonen holder seg til temaet",
+        "Skriver referat",
+        "Holder innlegg for den ene siden"
+      ],
+      "correct": 1,
+      "explain": "Ordstyreren skal være nøytral."
+    },
+    {
+      "id": "q06",
+      "text": "Hvorfor bør lysbilder ha lite tekst?",
+      "options": [
+        "Fordi publikum ellers leser i stedet for å lytte",
+        "Fordi det er en regel i norskfaget",
+        "Fordi tekst ikke vises på skjermen",
+        "Fordi bilder alltid er sanne"
+      ],
+      "correct": 0,
+      "explain": "Lysbildene skal støtte det du sier."
+    },
+    {
+      "id": "q07",
+      "text": "Hvilket råd er godt i en diskusjon?",
+      "options": [
+        "Snakk høyest mulig",
+        "Angrip personen hvis argumentet er svakt",
+        "Begrunn påstandene dine med argumenter og eksempler",
+        "Gi aldri etter"
+      ],
+      "correct": 2,
+      "explain": "Du kan være uenig i saken uten å angripe personen."
+    },
+    {
+      "id": "q08",
+      "text": "Hva bør skje i avslutningen av en presentasjon?",
+      "options": [
+        "Du presenterer et helt nytt tema",
+        "Du oppsummerer de viktigste punktene og runder av",
+        "Du beklager at det var kort",
+        "Du leser opp hele kildelista"
+      ],
+      "correct": 1,
+      "explain": "Gjerne ved å knytte tilbake til innledningen."
+    },
+    {
+      "id": "q09",
+      "text": "Hvordan bør du bruke stemmen?",
+      "options": [
+        "Snakke så fort som mulig",
+        "Holde samme tonefall hele tiden",
+        "Hviske for å skape spenning",
+        "Snakke tydelig og variere tempo og tonefall"
+      ],
+      "correct": 3,
+      "explain": "Små pauser gjør det også lettere å følge med."
+    },
+    {
+      "id": "q10",
+      "text": "Hva er det beste rådet mot nerver før en presentasjon?",
+      "options": [
+        "God forberedelse og øving",
+        "Å improvisere alt",
+        "Å unngå blikkontakt",
+        "Å snakke raskere"
+      ],
+      "correct": 0,
+      "explain": "Når du kan stoffet godt, blir det lettere å slappe av."
+    }
+  ],
+  "mindmap": {
+    "label": "Muntlig kommunikasjon",
+    "children": [
+      {
+        "label": "Lytte",
+        "children": [
+          {
+            "label": "Aktiv lytting"
+          },
+          {
+            "label": "Oppfølgingsspørsmål"
+          }
+        ]
+      },
+      {
+        "label": "Samtale og diskusjon",
+        "children": [
+          {
+            "label": "Begrunne påstander"
+          },
+          {
+            "label": "Saklig uenighet"
+          },
+          {
+            "label": "Ordstyrer"
+          }
+        ]
+      },
+      {
+        "label": "Forberedelse",
+        "children": [
+          {
+            "label": "Formål og mottaker"
+          },
+          {
+            "label": "Kilder"
+          },
+          {
+            "label": "Disposisjon"
+          },
+          {
+            "label": "Stikkord"
+          },
+          {
+            "label": "Øving"
+          }
+        ]
+      },
+      {
+        "label": "Struktur",
+        "children": [
+          {
+            "label": "Innledning"
+          },
+          {
+            "label": "Hoveddel"
+          },
+          {
+            "label": "Avslutning"
+          }
+        ]
+      },
+      {
+        "label": "Framføring",
+        "children": [
+          {
+            "label": "Stemme og tempo"
+          },
+          {
+            "label": "Blikkontakt"
+          },
+          {
+            "label": "Kroppsspråk"
+          }
+        ]
+      },
+      {
+        "label": "Lysbilder",
+        "children": [
+          {
+            "label": "Lite tekst"
+          },
+          {
+            "label": "Kildehenvisning"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "En presentasjon for klassen krever ofte et mer formelt språk enn en samtale med venner.",
+        "correct": true,
+        "explain": "Du tilpasser språket etter formål, mottaker og situasjon."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Det er lurt å lese opp all teksten fra lysbildene.",
+        "correct": false,
+        "explain": "Lysbildene skal støtte det du sier. Leser du opp, slutter publikum å lytte."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hva kalles et spørsmål som bygger videre på det den andre nettopp sa?",
+        "options": [
+          "Retorisk spørsmål",
+          "Oppfølgingsspørsmål",
+          "Ja/nei-spørsmål",
+          "Kontrollspørsmål"
+        ],
+        "correct": 1,
+        "explain": "Oppfølgingsspørsmål viser at du har lyttet."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Små pauser kan gjøre en presentasjon lettere å følge.",
+        "correct": true,
+        "explain": "Publikum får tid til å tenke over det du sa."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva betyr det å være saklig i en diskusjon?",
+        "options": [
+          "Å være enig med alle",
+          "Å snakke lengst",
+          "Å begrunne meningene med fakta og eksempler uten å angripe personer",
+          "Å bruke mange fremmedord"
+        ],
+        "correct": 2,
+        "explain": "Saklighet handler om argumentene, ikke om personene."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Du trenger ikke oppgi kilder til bilder du bruker i en presentasjon.",
+        "correct": false,
+        "explain": "Bilder og opplysninger fra andre skal ha kildehenvisning."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilken rekkefølge er best når du forbereder en presentasjon?",
+        "options": [
+          "Øve, lage lysbilder, finne kilder",
+          "Lage lysbilder, finne tema, øve",
+          "Holde presentasjonen, så lage disposisjon",
+          "Forstå oppgaven, samle informasjon, lage disposisjon, øve"
+        ],
+        "correct": 3,
+        "explain": "Øvingen kommer til slutt, når innholdet er klart."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hva aktiv lytting er, og hvorfor det er viktig i samtaler og diskusjoner.",
+        "fasit": "Aktiv lytting betyr at du følger med på den som snakker, lar den snakke ferdig og viser at du har forstått, for eksempel med oppfølgingsspørsmål eller ved å gjenta med egne ord. Det er viktig fordi du da svarer på det den andre faktisk sa, det blir færre misforståelser, og samtalen kommer videre.",
+        "kriterier": [
+          "Forklarer hva aktiv lytting innebærer.",
+          "Begrunner hvorfor det er viktig."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Lag en disposisjon for en presentasjon på fem minutter om et tema du velger selv. Forklar hva du vil gjøre i innledningen, hoveddelen og avslutningen.",
+        "fasit": "Eksempel om håkjerringa. Innledning: Jeg starter med spørsmålet «Hvilket dyr kan bli flere hundre år gammelt?» og sier hva jeg skal snakke om. Hoveddel: utseende og levested, hvordan den kan bli så gammel, og hvorfor den er sårbar. Avslutning: Jeg oppsummerer de tre punktene og knytter tilbake til spørsmålet i starten.",
+        "kriterier": [
+          "Har innledning, hoveddel og avslutning med konkret innhold.",
+          "Forklarer hensikten med hver del."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Gi tre råd til en medelev som skal bruke lysbilder i en presentasjon, og begrunn rådene.",
+        "fasit": "1) Bruk lite tekst og store bilder, fordi publikum ellers leser i stedet for å lytte. 2) Ha tydelige overskrifter, så publikum vet hvor dere er i presentasjonen. 3) Oppgi kilder til bilder og fakta, fordi det er etterrettelig og viser hvor opplysningene kommer fra.",
+        "kriterier": [
+          "Gir tre konkrete råd.",
+          "Begrunner hvert råd."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hva kjennetegner en god diskusjon? Forklar med eksempler på hva deltakerne bør og ikke bør gjøre.",
+        "fasit": "I en god diskusjon begrunner deltakerne meningene sine med argumenter og eksempler, svarer på det den andre faktisk sa og slipper andre til. De er uenige i saken uten å angripe personen. De bør ikke avbryte, overdøve andre eller latterliggjøre motparten. En ordstyrer kan hjelpe med å fordele ordet.",
+        "kriterier": [
+          "Beskriver minst tre kjennetegn.",
+          "Gir eksempler på både god og dårlig praksis."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar hvordan du tilpasser språket ditt til formål, mottaker og situasjon. Sammenlign en samtale med venner og en muntlig presentasjon i et fag.",
+        "fasit": "Med venner snakker jeg uformelt med dialekt, slang og korte setninger, og vi avbryter hverandre. I en faglig presentasjon har jeg et tydelig formål, publikum er klassen og læreren, og jeg bruker fagbegreper, hele setninger og en fast struktur. Jeg tilpasser også tempoet og forklarer ord publikum kanskje ikke kjenner.",
+        "kriterier": [
+          "Forklarer begrepene formål, mottaker og situasjon.",
+          "Sammenligner de to situasjonene med konkrete forskjeller."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Hvorfor blir mange nervøse før en presentasjon, og hva kan man gjøre for å takle det?",
+        "fasit": "Det er vanlig å bli nervøs fordi man er redd for å gjøre feil foran andre, og kroppen reagerer med hjertebank og svette. Det hjelper å forberede seg godt, øve høyt flere ganger, ha stikkord, puste rolig og starte med en innledning man kan godt. Det hjelper også å huske at publikum vil at det skal gå bra.",
+        "kriterier": [
+          "Forklarer hvorfor nerver er vanlig.",
+          "Gir minst tre konkrete råd."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "id": "liv-og-dod",
+  "fagId": "krle-10",
+  "trinnId": "10",
+  "name": "Liv og død: etiske spørsmål og døden i religionene",
+  "intro": "Etiske spørsmål ved livets begynnelse og slutt – abort, fosterdiagnostikk og aktiv dødshjelp – og hvordan religioner og livssyn ser på døden, sorgen og det som kommer etterpå.",
+  "kompetansemaal": [
+    11,
+    13,
+    1
+  ],
+  "sammendrag": "## Livets begynnelse og slutt\n\nMedisinsk teknologi gjør at vi kan undersøke fosteret før det blir født, og holde mennesker i live lenger enn før. Det gir nye etiske dilemmaer, og religioner og livssyn gir ulike svar.\n\n## Abort\n\n**Abort** betyr at et svangerskap avbrytes. Siden 2025 kan en kvinne i Norge selv bestemme om hun vil ta abort fram til utgangen av **18. svangerskapsuke**. Etter det må en **abortnemnd** behandle saken. Debatten handler ofte om to verdier som kan stå mot hverandre: **kvinnens selvbestemmelse** over egen kropp og eget liv, og **fosterets verdi og rett til liv**. Den katolske kirke mener at menneskelivet er ukrenkelig fra unnfangelsen. Mange andre kristne, muslimer og humanister mener at abort kan forsvares i noen situasjoner, men de trekker grensene ulikt.\n\n## Fosterdiagnostikk\n\nMed **fosterdiagnostikk**, som ultralyd og blodprøver, kan man oppdage sykdommer og avvik hos fosteret. Noen mener det gir foreldre viktig kunnskap og valgfrihet. Andre frykter et **sorteringssamfunn** der foster med for eksempel Downs syndrom blir valgt bort, og spør hva det sier om synet på **menneskeverd**.\n\n## Dødshjelp\n\n**Aktiv dødshjelp** betyr at en lege avslutter livet til en pasient som ber om det. Det er forbudt i Norge, men tillatt i blant annet Nederland, Belgia og Canada. Derimot kan en pasient si nei til **livsforlengende behandling**, og da skal pasienten få **lindrende behandling** som gjør den siste tiden så god som mulig. Tilhengere av aktiv dødshjelp viser til den enkeltes rett til å bestemme selv og til å slippe uutholdelig lidelse. Motstandere frykter at syke og eldre kan føle seg presset, og bruker ofte et **glidebaneargument**: Én endring kan føre til flere og større endringer.\n\n## Etiske teorier som verktøy\n\nEn **konsekvensetiker** spør hvilket valg som gir minst lidelse og mest velvære. En **pliktetiker** legger vekt på regler som «du skal ikke drepe» og på at mennesket har verdi i seg selv. En **dydsetiker** spør hva et godt og omsorgsfullt menneske ville gjort.\n\n## Døden i religioner og livssyn\n\n- **Kristendommen**: Jesu oppstandelse gir håp om evig liv. Gravferden holdes ofte i kirken.\n- **Islam**: Mennesket skal stå til ansvar på **dommens dag**. Den døde vaskes og begraves helst innen et døgn, med ansiktet mot Mekka.\n- **Jødedommen**: Den døde begraves raskt, de nærmeste sørger i sju dager (**shiva**) og ber **kaddish**.\n- **Hinduismen** og **buddhismen**: **Karma** påvirker gjenfødselen, og målet er å bli fri fra kretsløpet (moksha og nirvana). Kremasjon er vanlig.\n- **Livssynshumanismen**: Livet slutter ved døden, og meningen må finnes her og nå.\n\n## Overgangsritualer\n\nEn **gravferd** er et **overgangsritual**, slik dåp, navnefest, konfirmasjon og bryllup også er. Ritualene hjelper de etterlatte å ta farvel, dele sorgen og gå videre.",
+  "flashcards": [
+    {
+      "term": "Abort",
+      "def": "At et svangerskap avbrytes, slik at fosteret ikke blir født."
+    },
+    {
+      "term": "Selvbestemt abort",
+      "def": "I Norge kan kvinnen selv bestemme abort fram til utgangen av 18. svangerskapsuke (fra 2025)."
+    },
+    {
+      "term": "Fosterdiagnostikk",
+      "def": "Undersøkelser som ultralyd og blodprøver som kan avdekke sykdommer og avvik hos fosteret."
+    },
+    {
+      "term": "Sorteringssamfunn",
+      "def": "Bekymring for at foster med sykdom eller funksjonsnedsettelse blir valgt bort."
+    },
+    {
+      "term": "Aktiv dødshjelp",
+      "def": "At en lege avslutter livet til en pasient som ber om det. Forbudt i Norge."
+    },
+    {
+      "term": "Livsforlengende behandling",
+      "def": "Behandling som holder pasienten i live, for eksempel respirator. Pasienten kan si nei til den."
+    },
+    {
+      "term": "Lindrende behandling",
+      "def": "Behandling som lindrer smerte og plager når sykdommen ikke kan kureres."
+    },
+    {
+      "term": "Glidebaneargument",
+      "def": "Argument om at én endring kan føre til flere og større endringer man ikke ønsker."
+    },
+    {
+      "term": "Menneskeverd",
+      "def": "Tanken om at alle mennesker har lik og ukrenkelig verdi."
+    },
+    {
+      "term": "Dommens dag",
+      "def": "I islam, kristendom og jødedom dagen da Gud dømmer menneskene."
+    },
+    {
+      "term": "Shiva",
+      "def": "Den jødiske sorgperioden på sju dager etter en begravelse."
+    },
+    {
+      "term": "Kaddish",
+      "def": "Jødisk bønn som de sørgende ber etter et dødsfall."
+    },
+    {
+      "term": "Karma",
+      "def": "I hinduisme og buddhisme: handlingene dine får følger for gjenfødselen."
+    },
+    {
+      "term": "Overgangsritual",
+      "def": "Ritual som markerer en overgang i livet, som dåp, konfirmasjon, bryllup og gravferd."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvor lenge kan en kvinne i Norge selv bestemme om hun vil ta abort?",
+      "options": [
+        "Til utgangen av 12. uke",
+        "Til utgangen av 18. svangerskapsuke",
+        "Hele svangerskapet",
+        "Hun kan aldri bestemme selv"
+      ],
+      "correct": 1,
+      "explain": "Grensen ble flyttet fra uke 12 til uke 18 i 2025."
+    },
+    {
+      "id": "q02",
+      "text": "Hvilke to verdier står ofte mot hverandre i abortdebatten?",
+      "options": [
+        "Kvinnens selvbestemmelse og fosterets rett til liv",
+        "Frihet og likhet",
+        "Rikdom og fattigdom",
+        "Tradisjon og teknologi"
+      ],
+      "correct": 0,
+      "explain": "Synet på abort avhenger av hvor mye vekt man legger på hver av dem."
+    },
+    {
+      "id": "q03",
+      "text": "Hva er aktiv dødshjelp?",
+      "options": [
+        "At pasienten får smertestillende",
+        "At pasienten sier nei til behandling",
+        "At en lege avslutter livet til en pasient som ber om det",
+        "At pårørende sitter hos den døende"
+      ],
+      "correct": 2,
+      "explain": "Aktiv dødshjelp er forbudt i Norge."
+    },
+    {
+      "id": "q04",
+      "text": "Hva har en pasient i Norge rett til?",
+      "options": [
+        "Aktiv dødshjelp",
+        "En dødelig sprøyte hvis legen er enig",
+        "Hjelp til selvmord",
+        "Å si nei til livsforlengende behandling"
+      ],
+      "correct": 3,
+      "explain": "Pasienten skal da få lindrende behandling."
+    },
+    {
+      "id": "q05",
+      "text": "Hva er et glidebaneargument?",
+      "options": [
+        "Et argument om at én endring kan føre til flere og større endringer",
+        "Et argument fra en hellig tekst",
+        "Et argument som bygger på statistikk",
+        "Et argument for raskere behandling"
+      ],
+      "correct": 0,
+      "explain": "Brukes ofte mot aktiv dødshjelp."
+    },
+    {
+      "id": "q06",
+      "text": "Hvordan vil en konsekvensetiker vurdere aktiv dødshjelp?",
+      "options": [
+        "Ut fra hva loven sier",
+        "Ut fra hvilket valg som gir minst lidelse og mest velvære",
+        "Ut fra hva et godt menneske ville gjort",
+        "Ut fra hva flertallet stemmer"
+      ],
+      "correct": 1,
+      "explain": "Den som vurderer ut fra et godt menneske, er dydsetikeren."
+    },
+    {
+      "id": "q07",
+      "text": "Hva skjer vanligvis ved en muslimsk gravferd?",
+      "options": [
+        "Den døde kremeres",
+        "Asken spres i en elv",
+        "Den døde vaskes og begraves raskt med ansiktet mot Mekka",
+        "Gravferden venter i en måned"
+      ],
+      "correct": 2,
+      "explain": "Muslimer kremerer vanligvis ikke de døde."
+    },
+    {
+      "id": "q08",
+      "text": "Hva kalles den jødiske sorgperioden på sju dager etter en begravelse?",
+      "options": [
+        "Shiva",
+        "Sabbat",
+        "Bar mitsva",
+        "Pesach"
+      ],
+      "correct": 0,
+      "explain": "De sørgende ber også bønnen kaddish."
+    },
+    {
+      "id": "q09",
+      "text": "Hva mener hinduer og buddhister påvirker hvordan man blir gjenfødt?",
+      "options": [
+        "Dåpen",
+        "Karma",
+        "Dommens dag",
+        "Kremasjonen"
+      ],
+      "correct": 1,
+      "explain": "Målet er å bli fri fra kretsløpet av gjenfødsler."
+    },
+    {
+      "id": "q10",
+      "text": "Hva er et overgangsritual?",
+      "options": [
+        "En daglig bønn",
+        "En høytid om våren",
+        "En regel om mat",
+        "Et ritual som markerer en overgang i livet, som gravferd eller konfirmasjon"
+      ],
+      "correct": 3,
+      "explain": "Overgangsritualer finnes i alle religioner og livssyn."
+    }
+  ],
+  "mindmap": {
+    "label": "Liv og død",
+    "children": [
+      {
+        "label": "Abort",
+        "children": [
+          {
+            "label": "Selvbestemt til uke 18"
+          },
+          {
+            "label": "Selvbestemmelse"
+          },
+          {
+            "label": "Fosterets verdi"
+          }
+        ]
+      },
+      {
+        "label": "Fosterdiagnostikk",
+        "children": [
+          {
+            "label": "Ultralyd og blodprøver"
+          },
+          {
+            "label": "Sorteringssamfunn"
+          }
+        ]
+      },
+      {
+        "label": "Dødshjelp",
+        "children": [
+          {
+            "label": "Aktiv: forbudt i Norge"
+          },
+          {
+            "label": "Si nei til behandling: lov"
+          },
+          {
+            "label": "Lindrende behandling"
+          },
+          {
+            "label": "Glidebaneargument"
+          }
+        ]
+      },
+      {
+        "label": "Etiske teorier",
+        "children": [
+          {
+            "label": "Konsekvensetikk"
+          },
+          {
+            "label": "Pliktetikk"
+          },
+          {
+            "label": "Dydsetikk"
+          }
+        ]
+      },
+      {
+        "label": "Døden i religioner og livssyn",
+        "children": [
+          {
+            "label": "Oppstandelse og evig liv"
+          },
+          {
+            "label": "Dommens dag"
+          },
+          {
+            "label": "Shiva og kaddish"
+          },
+          {
+            "label": "Karma og gjenfødsel"
+          },
+          {
+            "label": "Livet her og nå"
+          }
+        ]
+      },
+      {
+        "label": "Overgangsritualer",
+        "children": [
+          {
+            "label": "Gravferd"
+          },
+          {
+            "label": "Dåp, konfirmasjon, bryllup"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Aktiv dødshjelp er tillatt i Norge.",
+        "correct": false,
+        "explain": "Det er forbudt i Norge, men tillatt i blant annet Nederland, Belgia og Canada."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Den katolske kirke mener at menneskelivet er ukrenkelig fra unnfangelsen.",
+        "correct": true,
+        "explain": "Derfor er den imot abort."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hva er lindrende behandling?",
+        "options": [
+          "Behandling som kurerer sykdommen",
+          "Behandling som lindrer smerte og plager når sykdommen ikke kan kureres",
+          "Et annet ord for aktiv dødshjelp",
+          "En religiøs seremoni"
+        ],
+        "correct": 1,
+        "explain": "Målet er at den siste tiden blir så god som mulig."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Livssynshumanister mener at livet fortsetter etter døden.",
+        "correct": false,
+        "explain": "Humanister mener at livet slutter ved døden og at meningen må finnes her og nå."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilken bekymring uttrykkes med ordet «sorteringssamfunn»?",
+        "options": [
+          "At søppel ikke blir sortert",
+          "At skoler deler elever i nivåer",
+          "At foster med sykdom eller funksjonsnedsettelse blir valgt bort",
+          "At eldre flytter på sykehjem"
+        ],
+        "correct": 2,
+        "explain": "Debatten handler om synet på menneskeverd."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "En pliktetiker kan mene at aktiv dødshjelp er galt fordi det bryter med regelen om ikke å drepe.",
+        "correct": true,
+        "explain": "Pliktetikken legger vekt på selve handlingen, ikke bare følgene."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilken bønn ber jødiske sørgende etter et dødsfall?",
+        "options": [
+          "Kaddish",
+          "Fadervår",
+          "Shahada",
+          "Et mantra"
+        ],
+        "correct": 0,
+        "explain": "Fadervår er kristent, shahada er den islamske trosbekjennelsen."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Drøft spørsmålet om abort. Få fram minst to ulike syn og hvilke verdier de bygger på.",
+        "fasit": "Noen legger vekt på kvinnens selvbestemmelse: Det er hun som bærer barnet og må leve med valget, og derfor bør hun bestemme. Andre legger vekt på fosterets verdi og mener at livet bør vernes fra unnfangelsen, slik Den katolske kirke gjør. Mange mener at abort kan forsvares tidlig i svangerskapet eller når mors liv er i fare. Norsk lov gir selvbestemt abort til utgangen av uke 18.",
+        "kriterier": [
+          "Presenterer minst to syn med begrunnelser.",
+          "Viser hvilke verdier synene bygger på.",
+          "Drøfter og kommer fram til en begrunnet konklusjon."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Hva er forskjellen på aktiv dødshjelp og å avslutte livsforlengende behandling? Hva sier norsk lov?",
+        "fasit": "Ved aktiv dødshjelp gjør legen noe for å avslutte livet, for eksempel gir en dødelig sprøyte. Det er forbudt i Norge. Å avslutte livsforlengende behandling betyr at man slutter med eller ikke starter behandling, for eksempel respirator, når pasienten ikke ønsker den. Da dør pasienten av sykdommen. Det er tillatt, og pasienten skal få lindrende behandling.",
+        "kriterier": [
+          "Forklarer forskjellen med eksempler.",
+          "Gjør rede for hva som er lov i Norge."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Bruk konsekvensetikk og pliktetikk til å drøfte aktiv dødshjelp.",
+        "fasit": "En konsekvensetiker kan mene at aktiv dødshjelp er riktig hvis det gir minst lidelse for pasienten, men vil også vurdere følgene for samfunnet, for eksempel om syke kan føle seg presset. En pliktetiker vil ofte si at det er galt å drepe uansett, og at mennesket har verdi i seg selv, men kan også legge vekt på respekten for pasientens frie valg. Teoriene kan altså gi ulike svar.",
+        "kriterier": [
+          "Bruker begge teoriene riktig.",
+          "Viser at teoriene kan gi ulike svar."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Sammenlign hvordan to religioner eller livssyn ser på døden og det som kommer etterpå.",
+        "fasit": "I kristendommen gir Jesu oppstandelse håp om evig liv hos Gud, og gravferden holdes ofte i kirken. I hinduismen påvirker karma hvordan sjelen gjenfødes, og målet er moksha, frihet fra kretsløpet. Kremasjon er vanlig. Begge har ritualer som hjelper de etterlatte, men synet på hva som skjer etter døden er svært ulikt.",
+        "kriterier": [
+          "Beskriver synet på døden i to tradisjoner.",
+          "Sammenligner likheter og forskjeller."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Hva betyr ordet «sorteringssamfunn»? Drøft fordeler og utfordringer ved fosterdiagnostikk.",
+        "fasit": "Fosterdiagnostikk kan avdekke sykdommer tidlig, slik at foreldre kan forberede seg eller barnet kan få behandling. Det gir mer kunnskap og valgfrihet. «Sorteringssamfunn» er en bekymring for at foster med for eksempel Downs syndrom blir valgt bort, og at det kan påvirke synet på menneskeverd og på mennesker som lever med funksjonsnedsettelser.",
+        "kriterier": [
+          "Forklarer begrepet sorteringssamfunn.",
+          "Drøfter både fordeler og utfordringer."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Hvorfor har mennesker ritualer når noen dør? Bruk begrepet overgangsritual.",
+        "fasit": "En gravferd er et overgangsritual som markerer at et menneske er gått bort. Ritualet hjelper de etterlatte å ta farvel, vise respekt og dele sorgen med andre. Faste handlinger, salmer, bønner eller taler gir trygghet i en vanskelig tid. Ritualene viser også hva religionen eller livssynet mener om døden.",
+        "kriterier": [
+          "Forklarer begrepet overgangsritual.",
+          "Gir minst to grunner til at ritualer er viktige."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

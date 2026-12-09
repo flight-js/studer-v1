@@ -1,0 +1,420 @@
+{
+  "id": "globalisering-og-internasjonalt-samarbeid",
+  "fagId": "samfunnsfag-10",
+  "trinnId": "10",
+  "name": "Globalisering og internasjonalt samarbeid",
+  "intro": "Hva globalisering er, hvordan handel, teknologi og migrasjon knytter verden sammen, forskjeller mellom rike og fattige land, og hvordan FN, NATO, EU/EØS og internasjonale avtaler påvirker Norge.",
+  "kompetansemaal": [
+    6,
+    9
+  ],
+  "sammendrag": "## Hva er globalisering?\n\n**Globalisering** betyr at land, mennesker og økonomier blir stadig tettere knyttet sammen. Varer, penger, informasjon og mennesker krysser grensene raskere og i større mengder enn før. Mobiltelefonen din er kanskje designet i USA, satt sammen i Asia av deler og mineraler fra mange land og solgt over hele verden.\n\n## Drivkrefter\n\n- **Teknologi**: Internett, containerskip og fly gjør kommunikasjon og transport rask og billig.\n- **Handel**: Regler gjennom **Verdens handelsorganisasjon (WTO)** og frihandelsavtaler har senket **tollen**.\n- **Multinasjonale selskaper** produserer der det lønner seg og selger overalt.\n- **Migrasjon**: Mennesker flytter for å jobbe og studere, eller fordi de flykter fra krig og forfølgelse.\n\n## Fordeler og ulemper\n\nGlobaliseringen har gitt billigere varer og økonomisk vekst og har hjulpet hundrevis av millioner mennesker ut av ekstrem fattigdom, særlig i Asia. Kunnskap og kultur spres raskt. Samtidig kan arbeidsplasser flyttes til land med lave lønninger og dårlige arbeidsforhold, transport gir utslipp, og store selskaper kan få mye makt. Mange er også bekymret for at lokale kulturer og språk blir presset.\n\n## Rike og fattige land\n\nLevekårene er svært ulike i verden. Vi måler dem blant annet med **BNP per innbygger**, **forventet levealder** og FNs **indeks for menneskelig utvikling (HDI)**, der Norge ligger helt i toppen. Forskjellene skyldes blant annet historie og kolonitid, krig og konflikt, klima og naturressurser, korrupsjon og hvor godt staten fungerer. **Bistand** er overføring av penger og kunnskap fra rike til fattigere land. Norge har som mål å gi rundt **1 prosent av bruttonasjonalinntekten** i bistand.\n\n## Internasjonalt samarbeid\n\nKlima, krig, pandemier og flyktningstrømmer kan ingen land løse alene.\n\n- **FN** ble opprettet i **1945** for å sikre fred og fremme menneskerettighetene. Alle **193 medlemsland** sitter i **Generalforsamlingen**. **Sikkerhetsrådet** kan vedta sanksjoner og fredsoperasjoner, og de fem faste medlemmene USA, Russland, Kina, Storbritannia og Frankrike har **vetorett**. Under FN finnes blant annet **UNICEF**, **WHO** og flyktningorganisasjonen **UNHCR**.\n- **NATO** er en forsvarsallianse fra **1949**, og Norge var med fra starten. Et angrep på ett medlem regnes som et angrep på alle.\n- **EU** er et økonomisk og politisk samarbeid mellom 27 land. Norge sa nei til medlemskap i folkeavstemningene i **1972** og **1994**, men er med i EUs indre marked gjennom **EØS-avtalen** fra 1994. Den gir fri flyt av varer, tjenester, kapital og personer, men Norge må innføre mange EU-regler uten å stemme over dem.\n\n## Avtaler påvirker Norge\n\nInternasjonale **konvensjoner**, som menneskerettighetskonvensjonene, **barnekonvensjonen** og **Parisavtalen** om klima, binder Norge. Norske lover må være i tråd med dem, og domstolene tar hensyn til dem. Slik påvirker internasjonalt samarbeid både politikken og hverdagen vår.",
+  "flashcards": [
+    {
+      "term": "Globalisering",
+      "def": "At land, mennesker og økonomier blir tettere knyttet sammen gjennom handel, teknologi, kommunikasjon og migrasjon."
+    },
+    {
+      "term": "Multinasjonalt selskap",
+      "def": "Selskap som produserer og selger i mange land."
+    },
+    {
+      "term": "WTO",
+      "def": "Verdens handelsorganisasjon. Lager regler for handel mellom land og arbeider for lavere toll."
+    },
+    {
+      "term": "Toll",
+      "def": "Avgift på varer som importeres."
+    },
+    {
+      "term": "Migrasjon",
+      "def": "At mennesker flytter fra ett sted til et annet, innenfor eller mellom land."
+    },
+    {
+      "term": "BNP per innbygger",
+      "def": "Verdien av alt som produseres i et land på ett år, delt på antall innbyggere."
+    },
+    {
+      "term": "HDI",
+      "def": "FNs indeks for menneskelig utvikling. Kombinerer levealder, utdanning og inntekt."
+    },
+    {
+      "term": "Bistand",
+      "def": "Overføring av penger, varer eller kunnskap fra rike til fattigere land."
+    },
+    {
+      "term": "FN",
+      "def": "De forente nasjoner, opprettet i 1945 for å sikre fred og fremme menneskerettighetene. 193 medlemsland."
+    },
+    {
+      "term": "Sikkerhetsrådet",
+      "def": "FN-organet som kan vedta sanksjoner og fredsoperasjoner. Fem faste medlemmer har vetorett."
+    },
+    {
+      "term": "Vetorett",
+      "def": "Retten til å stoppe et vedtak alene."
+    },
+    {
+      "term": "NATO",
+      "def": "Forsvarsallianse fra 1949. Et angrep på ett medlem regnes som et angrep på alle."
+    },
+    {
+      "term": "EU",
+      "def": "Økonomisk og politisk samarbeid mellom 27 europeiske land."
+    },
+    {
+      "term": "EØS-avtalen",
+      "def": "Avtale fra 1994 som gir Norge adgang til EUs indre marked med fri flyt av varer, tjenester, kapital og personer."
+    },
+    {
+      "term": "Konvensjon",
+      "def": "Bindende avtale mellom stater, for eksempel barnekonvensjonen."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva er globalisering?",
+      "options": [
+        "At alle land får samme regjering",
+        "At land, mennesker og økonomier blir tettere knyttet sammen",
+        "At handel mellom land blir forbudt",
+        "At alle snakker engelsk"
+      ],
+      "correct": 1,
+      "explain": "Handel, teknologi og migrasjon er viktige drivkrefter."
+    },
+    {
+      "id": "q02",
+      "text": "Hvilket eksempel viser hvordan teknologi driver globaliseringen?",
+      "options": [
+        "Containerskip og internett",
+        "Høyere toll",
+        "Strengere grensekontroll",
+        "Færre fly"
+      ],
+      "correct": 0,
+      "explain": "Transport og kommunikasjon er blitt raskt og billig."
+    },
+    {
+      "id": "q03",
+      "text": "Hva er en fordel med globalisering?",
+      "options": [
+        "Alle arbeidsplasser blir i Norge",
+        "Utslippene fra transport forsvinner",
+        "Billigere varer, og mange har kommet seg ut av ekstrem fattigdom",
+        "Alle kulturer blir like"
+      ],
+      "correct": 2,
+      "explain": "Ulempene er blant annet lavlønnsarbeid og utslipp."
+    },
+    {
+      "id": "q04",
+      "text": "Hvilket mål kombinerer levealder, utdanning og inntekt?",
+      "options": [
+        "BNP",
+        "Inflasjon",
+        "Bistand",
+        "HDI"
+      ],
+      "correct": 3,
+      "explain": "HDI er FNs indeks for menneskelig utvikling."
+    },
+    {
+      "id": "q05",
+      "text": "Når ble FN opprettet?",
+      "options": [
+        "1914",
+        "1945",
+        "1949",
+        "1994"
+      ],
+      "correct": 1,
+      "explain": "FN ble opprettet etter andre verdenskrig."
+    },
+    {
+      "id": "q06",
+      "text": "Hvilke land har vetorett i FNs sikkerhetsråd?",
+      "options": [
+        "USA, Russland, Kina, Storbritannia og Frankrike",
+        "Alle 193 medlemsland",
+        "Norge, Sverige og Danmark",
+        "De ti største landene i Afrika"
+      ],
+      "correct": 0,
+      "explain": "Bare de fem faste medlemmene har vetorett."
+    },
+    {
+      "id": "q07",
+      "text": "Hva betyr det at NATO er en forsvarsallianse?",
+      "options": [
+        "At medlemmene har felles valuta",
+        "At medlemmene ikke har egne forsvar",
+        "At et angrep på ett medlem regnes som et angrep på alle",
+        "At NATO styrer EU"
+      ],
+      "correct": 2,
+      "explain": "Norge har vært med i NATO siden 1949."
+    },
+    {
+      "id": "q08",
+      "text": "Hvordan er Norge knyttet til EU?",
+      "options": [
+        "Norge er fullt medlem",
+        "Gjennom EØS-avtalen og det indre markedet",
+        "Norge har ingen avtaler med EU",
+        "Gjennom NATO"
+      ],
+      "correct": 1,
+      "explain": "Norge sa nei til medlemskap i 1972 og 1994."
+    },
+    {
+      "id": "q09",
+      "text": "Hvilken ulempe med EØS-avtalen peker mange på?",
+      "options": [
+        "Norge kan ikke handle med EU",
+        "Nordmenn kan ikke jobbe i EU",
+        "Norge må bruke euro",
+        "Norge må innføre mange EU-regler uten å stemme over dem"
+      ],
+      "correct": 3,
+      "explain": "Norge er med på å utforme reglene, men har ikke stemmerett i EU."
+    },
+    {
+      "id": "q10",
+      "text": "Hvorfor er internasjonalt samarbeid nødvendig?",
+      "options": [
+        "Fordi utfordringer som klima, krig og pandemier krysser landegrensene",
+        "Fordi land ikke har egne lover",
+        "Fordi FN bestemmer alt i Norge",
+        "Fordi handel er forbudt uten FN"
+      ],
+      "correct": 0,
+      "explain": "Ingen land kan løse slike utfordringer alene."
+    }
+  ],
+  "mindmap": {
+    "label": "Globalisering og samarbeid",
+    "children": [
+      {
+        "label": "Globalisering",
+        "children": [
+          {
+            "label": "Handel og WTO"
+          },
+          {
+            "label": "Teknologi og transport"
+          },
+          {
+            "label": "Multinasjonale selskaper"
+          },
+          {
+            "label": "Migrasjon"
+          }
+        ]
+      },
+      {
+        "label": "Fordeler og ulemper",
+        "children": [
+          {
+            "label": "Billigere varer og vekst"
+          },
+          {
+            "label": "Mindre ekstrem fattigdom"
+          },
+          {
+            "label": "Lavlønnsarbeid og utslipp"
+          }
+        ]
+      },
+      {
+        "label": "Rike og fattige land",
+        "children": [
+          {
+            "label": "BNP per innbygger"
+          },
+          {
+            "label": "HDI og levealder"
+          },
+          {
+            "label": "Årsaker"
+          },
+          {
+            "label": "Bistand"
+          }
+        ]
+      },
+      {
+        "label": "FN",
+        "children": [
+          {
+            "label": "Generalforsamlingen"
+          },
+          {
+            "label": "Sikkerhetsrådet og veto"
+          },
+          {
+            "label": "UNICEF, WHO, UNHCR"
+          }
+        ]
+      },
+      {
+        "label": "Norge i verden",
+        "children": [
+          {
+            "label": "NATO 1949"
+          },
+          {
+            "label": "EØS 1994"
+          },
+          {
+            "label": "Konvensjoner"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Norge sa nei til EU-medlemskap i folkeavstemninger i 1972 og 1994.",
+        "correct": true,
+        "explain": "Begge gangene stemte et flertall nei."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Alle FNs medlemsland har vetorett i Sikkerhetsrådet.",
+        "correct": false,
+        "explain": "Bare de fem faste medlemmene har vetorett."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvilken FN-organisasjon arbeider for barns rettigheter?",
+        "options": [
+          "WHO",
+          "UNICEF",
+          "WTO",
+          "UNHCR"
+        ],
+        "correct": 1,
+        "explain": "WHO arbeider med helse og UNHCR med flyktninger."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Globalisering kan føre til at arbeidsplasser flyttes til land med lavere lønninger.",
+        "correct": true,
+        "explain": "Det er en av ulempene mange peker på."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvor stor andel av bruttonasjonalinntekten har Norge som mål å gi i bistand?",
+        "options": [
+          "0,1 prosent",
+          "10 prosent",
+          "Rundt 1 prosent",
+          "25 prosent"
+        ],
+        "correct": 2,
+        "explain": "Norge er blant landene som gir mest bistand i forhold til størrelsen på økonomien."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Internasjonale konvensjoner Norge har sluttet seg til, har ingen betydning for norske lover.",
+        "correct": false,
+        "explain": "Norske lover må være i tråd med avtalene, og domstolene tar hensyn til dem."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva kalles en avgift på varer som importeres?",
+        "options": [
+          "Toll",
+          "Moms",
+          "Bistand",
+          "Sanksjon"
+        ],
+        "correct": 0,
+        "explain": "Lavere toll gjør handel mellom land billigere."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Bruk et produkt du eier, for eksempel en mobiltelefon eller en t-skjorte, til å forklare hva globalisering er.",
+        "fasit": "En t-skjorte kan være laget av bomull fra India, sydd i Bangladesh for et multinasjonalt selskap og fraktet med containerskip til Europa, der den selges i en butikkjede. Mange land og mennesker er involvert. Det viser at produksjon, handel og transport knytter verden sammen, og at det jeg kjøper i Norge, påvirker arbeidsforhold og miljø andre steder.",
+        "kriterier": [
+          "Følger produktet gjennom flere land.",
+          "Kobler eksemplet til begrepet globalisering."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Drøft fordeler og ulemper ved globalisering. Ta med både økonomiske, sosiale og miljømessige sider.",
+        "fasit": "Fordeler: billigere varer, økonomisk vekst, mange har kommet ut av ekstrem fattigdom, og kunnskap og kultur spres. Ulemper: arbeidsplasser flyttes til lavlønnsland med dårlige arbeidsforhold, transport gir utslipp, store selskaper får mye makt, og lokale kulturer kan bli presset. Hvordan man vurderer det, avhenger av hvem man er og hvor man bor.",
+        "kriterier": [
+          "Drøfter både fordeler og ulemper.",
+          "Tar med minst to ulike sider (økonomi, sosialt, miljø).",
+          "Kommer fram til en begrunnet vurdering."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Forklar hvordan FN er organisert, og vurder hvorfor det kan være vanskelig for FN å stoppe kriger.",
+        "fasit": "Alle 193 medlemsland er med i Generalforsamlingen. Sikkerhetsrådet kan vedta sanksjoner og fredsoperasjoner, men de fem faste medlemmene USA, Russland, Kina, Storbritannia og Frankrike har vetorett. Er ett av dem eller en alliert part i en konflikt, kan de stoppe vedtak. FN har heller ingen egen hær og er avhengig av at medlemslandene bidrar.",
+        "kriterier": [
+          "Beskriver Generalforsamlingen og Sikkerhetsrådet.",
+          "Forklarer vetoretten og hvorfor den kan hindre FN."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hva er EØS-avtalen? Drøft fordeler og ulemper for Norge.",
+        "fasit": "EØS-avtalen fra 1994 gir Norge adgang til EUs indre marked med fri flyt av varer, tjenester, kapital og personer. Fordelen er at norske bedrifter kan selge til EU på like vilkår, og at nordmenn kan jobbe og studere i EU. Ulempen er at Norge må innføre mange EU-regler uten å stemme over dem. Noen mener Norge heller burde bli medlem, andre at avtalen gir EU for mye makt.",
+        "kriterier": [
+          "Forklarer hva EØS-avtalen er.",
+          "Drøfter minst én fordel og én ulempe."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Hvorfor er levekårene så ulike i verden? Forklar med minst tre årsaker.",
+        "fasit": "Historie og kolonitid har gitt noen land et dårligere utgangspunkt. Krig og konflikt ødelegger veier, skoler og sykehus. Korrupsjon og en stat som ikke fungerer, gjør at ressursene ikke kommer folk flest til gode. Klima, naturressurser og tilgang til handel spiller også inn. Forskjellene kan måles med BNP per innbygger, levealder og HDI.",
+        "kriterier": [
+          "Forklarer minst tre årsaker.",
+          "Bruker begreper som BNP, levealder eller HDI."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Gi eksempler på hvordan internasjonale avtaler påvirker Norge og livet ditt.",
+        "fasit": "Barnekonvensjonen gir barn rett til å bli hørt, og den gjelder som norsk lov. Gjennom EØS-avtalen gjelder mange av de samme reglene som i EU, for eksempel om produktsikkerhet og bruk av mobilen i andre EU-land. Parisavtalen forplikter Norge til å kutte klimagassutslipp, noe som påvirker politikken for transport og energi.",
+        "kriterier": [
+          "Gir minst to konkrete avtaler.",
+          "Forklarer hvordan de påvirker Norge eller hverdagen."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

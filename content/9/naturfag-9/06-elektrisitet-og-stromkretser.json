@@ -1,0 +1,428 @@
+{
+  "id": "elektrisitet-og-stromkretser",
+  "fagId": "naturfag-9",
+  "trinnId": "9",
+  "name": "Elektrisitet og strømkretser",
+  "intro": "Elektrisk ladning, strøm, spenning og resistans, Ohms lov, serie- og parallellkobling, effekt og energi, og hvordan elektromagneter, motorer og generatorer virker.",
+  "kompetansemaal": [
+    11,
+    6
+  ],
+  "sammendrag": "## Ladning og elektrisk strøm\n\nAlt stoff er bygd opp av atomer med positivt ladde **protoner** og negativt ladde **elektroner**. Like ladninger frastøter hverandre, og ulike ladninger tiltrekker hverandre. I metaller kan noen av elektronene bevege seg fritt. **Elektrisk strøm** er ladning som beveger seg, og i en ledning er det elektronene som flytter seg. Stoffer som leder strøm godt, kalles **ledere** (kobber, aluminium), mens **isolatorer** (plast, gummi, glass) nesten ikke leder strøm.\n\n## En enkel strømkrets\n\nEn strømkrets trenger en **spenningskilde**, for eksempel et batteri, **ledninger** og en **komponent** som bruker energien, for eksempel en lyspære. Kretsen må være **lukket** for at strømmen skal gå, og en **bryter** åpner og lukker den. Vi tegner kretser med faste **kretssymboler**.\n\n## Spenning, strøm og resistans\n\n- **Spenning** (U) måles i **volt (V)** og forteller hvor mye energi spenningskilden gir hver ladning. Et vanlig batteri har 1,5 V, og stikkontakten hjemme har 230 V.\n- **Strømstyrke** (I) måles i **ampere (A)** og forteller hvor mye ladning som passerer per sekund.\n- **Resistans** (R) måles i **ohm (Ω)** og forteller hvor mye en komponent hindrer strømmen.\n\n**Ohms lov** knytter dem sammen: **U = R · I**. En komponent med resistans 10 Ω koblet til 6 V får strømmen I = U / R = 0,6 A. Spenning måles med et **voltmeter** koblet **parallelt** over komponenten, og strøm med et **amperemeter** koblet **i serie**.\n\n## Serie- og parallellkobling\n\nI en **seriekobling** går strømmen gjennom alle komponentene etter hverandre. Strømmen er lik overalt, og spenningen deles mellom komponentene. Ryker én pære, slukner alle. I en **parallellkobling** har hver komponent sin egen grein. Alle får full spenning, og strømmen deles mellom greinene. Det elektriske anlegget i et hus er parallellkoblet, så du kan slå av én lampe uten at alt annet slukner.\n\n## Effekt og energi\n\n**Effekt** (P) er hvor fort energi omdannes, og måles i **watt (W)**: **P = U · I**. Energien er effekt ganget med tid, **E = P · t**. På strømregningen brukes **kilowattimer (kWh)**: En ovn på 1000 W som står på i én time, bruker 1 kWh.\n\n## Elektromagnetisme\n\nStrøm i en ledning lager et **magnetfelt** rundt ledningen. Vikler vi ledningen til en spole rundt en jernkjerne, får vi en **elektromagnet** som kan slås av og på. I en **elektrisk motor** får magnetiske krefter en spole til å rotere, så elektrisk energi blir til bevegelsesenergi. En **generator** gjør det motsatte: Når en magnet og en spole beveger seg i forhold til hverandre, **induseres** det spenning. Slik lager vannkraftverkene strøm.\n\n## Sikkerhet\n\nStrøm gjennom kroppen kan være livsfarlig. **Sikringer** bryter kretsen hvis strømmen blir for stor, for eksempel ved **kortslutning**, og **jordfeilbryteren** bryter strømmen hvis strøm lekker ut av kretsen.",
+  "flashcards": [
+    {
+      "term": "Elektrisk ladning",
+      "def": "Egenskap ved protoner (positiv) og elektroner (negativ). Like ladninger frastøter, ulike tiltrekker hverandre."
+    },
+    {
+      "term": "Elektrisk strøm",
+      "def": "Ladning som beveger seg. I en metalledning er det elektronene som beveger seg."
+    },
+    {
+      "term": "Leder",
+      "def": "Stoff som leder strøm godt, for eksempel kobber."
+    },
+    {
+      "term": "Isolator",
+      "def": "Stoff som nesten ikke leder strøm, for eksempel plast og gummi."
+    },
+    {
+      "term": "Lukket krets",
+      "def": "Strømkrets uten brudd, slik at strømmen kan gå hele veien rundt."
+    },
+    {
+      "term": "Spenning (U)",
+      "def": "Hvor mye energi spenningskilden gir hver ladning. Måles i volt (V)."
+    },
+    {
+      "term": "Strømstyrke (I)",
+      "def": "Hvor mye ladning som passerer per sekund. Måles i ampere (A)."
+    },
+    {
+      "term": "Resistans (R)",
+      "def": "Hvor mye en komponent hindrer strømmen. Måles i ohm (Ω)."
+    },
+    {
+      "term": "Ohms lov",
+      "def": "U = R · I. Spenningen er lik resistansen ganget med strømstyrken."
+    },
+    {
+      "term": "Seriekobling",
+      "def": "Komponentene etter hverandre i samme krets. Lik strøm overalt, og spenningen deles."
+    },
+    {
+      "term": "Parallellkobling",
+      "def": "Komponentene i hver sin grein. Lik spenning over alle, og strømmen deles."
+    },
+    {
+      "term": "Effekt (P)",
+      "def": "Hvor fort energi omdannes. Måles i watt (W). P = U · I."
+    },
+    {
+      "term": "Kilowattime (kWh)",
+      "def": "Energienhet på strømregningen. 1 kWh er 1000 W i én time."
+    },
+    {
+      "term": "Elektromagnet",
+      "def": "Spole med strøm rundt en jernkjerne. Er magnetisk bare når strømmen er på."
+    },
+    {
+      "term": "Generator",
+      "def": "Maskin som induserer spenning når en magnet og en spole beveger seg i forhold til hverandre."
+    },
+    {
+      "term": "Jordfeilbryter",
+      "def": "Bryter strømmen hvis strøm lekker ut av kretsen, for eksempel gjennom en person."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva er elektrisk strøm i en metalledning?",
+      "options": [
+        "Protoner som beveger seg",
+        "Elektroner som beveger seg",
+        "Atomkjerner som vibrerer",
+        "Varme som sprer seg"
+      ],
+      "correct": 1,
+      "explain": "Protonene sitter fast i atomkjernene. Det er elektronene som flytter seg."
+    },
+    {
+      "id": "q02",
+      "text": "Hvilken enhet måles spenning i?",
+      "options": [
+        "Ampere",
+        "Ohm",
+        "Volt",
+        "Watt"
+      ],
+      "correct": 2,
+      "explain": "Strøm måles i ampere, resistans i ohm og effekt i watt."
+    },
+    {
+      "id": "q03",
+      "text": "En komponent har resistans 20 Ω og er koblet til 10 V. Hvor stor er strømmen?",
+      "options": [
+        "0,5 A",
+        "2 A",
+        "200 A",
+        "30 A"
+      ],
+      "correct": 0,
+      "explain": "I = U / R = 10 V / 20 Ω = 0,5 A."
+    },
+    {
+      "id": "q04",
+      "text": "Hvordan kobler du et amperemeter for å måle strømmen gjennom en lyspære?",
+      "options": [
+        "Parallelt over pæra",
+        "I serie med pæra",
+        "Rett mellom polene på batteriet",
+        "Det spiller ingen rolle"
+      ],
+      "correct": 1,
+      "explain": "All strømmen må gå gjennom amperemeteret. Kobler du det rett over batteriet, blir det kortslutning."
+    },
+    {
+      "id": "q05",
+      "text": "Tre pærer er seriekoblet, og én ryker. Hva skjer?",
+      "options": [
+        "De to andre lyser sterkere",
+        "Ingenting skjer med de andre",
+        "De andre slukner også fordi kretsen brytes",
+        "Batteriet lades opp"
+      ],
+      "correct": 2,
+      "explain": "I en seriekobling finnes det bare én vei for strømmen."
+    },
+    {
+      "id": "q06",
+      "text": "Hvorfor er lampene i et hus parallellkoblet?",
+      "options": [
+        "Så hver lampe får full spenning og kan slås av og på for seg",
+        "Så strømmen blir lik overalt",
+        "Fordi det bruker mindre ledning",
+        "Fordi seriekobling er forbudt"
+      ],
+      "correct": 0,
+      "explain": "Hver lampe har sin egen grein."
+    },
+    {
+      "id": "q07",
+      "text": "En vannkoker på 2000 W står på i et kvarter. Hvor mye energi bruker den?",
+      "options": [
+        "2 kWh",
+        "8 kWh",
+        "0,25 kWh",
+        "0,5 kWh"
+      ],
+      "correct": 3,
+      "explain": "E = P · t = 2 kW · 0,25 h = 0,5 kWh."
+    },
+    {
+      "id": "q08",
+      "text": "Hva skjer rundt en ledning det går strøm gjennom?",
+      "options": [
+        "Det dannes et magnetfelt",
+        "Ledningen blir radioaktiv",
+        "Det dannes lyd",
+        "Ledningen mister elektronene for alltid"
+      ],
+      "correct": 0,
+      "explain": "Dette utnyttes i elektromagneter og motorer."
+    },
+    {
+      "id": "q09",
+      "text": "Hvilken energiomforming skjer i en elektrisk motor?",
+      "options": [
+        "Bevegelsesenergi til elektrisk energi",
+        "Elektrisk energi til bevegelsesenergi",
+        "Kjemisk energi til lys",
+        "Varme til elektrisk energi"
+      ],
+      "correct": 1,
+      "explain": "En generator gjør det motsatte: bevegelse til elektrisk energi."
+    },
+    {
+      "id": "q10",
+      "text": "Hva gjør en sikring?",
+      "options": [
+        "Øker spenningen i kretsen",
+        "Lagrer elektrisk energi",
+        "Gjør om vekselstrøm til likestrøm",
+        "Bryter kretsen hvis strømmen blir for stor"
+      ],
+      "correct": 3,
+      "explain": "Slik hindrer den at ledningene blir overopphetet og tar fyr."
+    }
+  ],
+  "mindmap": {
+    "label": "Elektrisitet og strømkretser",
+    "children": [
+      {
+        "label": "Ladning og strøm",
+        "children": [
+          {
+            "label": "Protoner og elektroner"
+          },
+          {
+            "label": "Ledere og isolatorer"
+          },
+          {
+            "label": "Lukket krets"
+          }
+        ]
+      },
+      {
+        "label": "Størrelser",
+        "children": [
+          {
+            "label": "Spenning U (V)"
+          },
+          {
+            "label": "Strøm I (A)"
+          },
+          {
+            "label": "Resistans R (Ω)"
+          },
+          {
+            "label": "Ohms lov U = R · I"
+          }
+        ]
+      },
+      {
+        "label": "Koblinger",
+        "children": [
+          {
+            "label": "Seriekobling: lik strøm"
+          },
+          {
+            "label": "Parallellkobling: lik spenning"
+          }
+        ]
+      },
+      {
+        "label": "Effekt og energi",
+        "children": [
+          {
+            "label": "P = U · I"
+          },
+          {
+            "label": "E = P · t"
+          },
+          {
+            "label": "kWh"
+          }
+        ]
+      },
+      {
+        "label": "Elektromagnetisme",
+        "children": [
+          {
+            "label": "Elektromagnet"
+          },
+          {
+            "label": "Motor"
+          },
+          {
+            "label": "Generator"
+          }
+        ]
+      },
+      {
+        "label": "Sikkerhet",
+        "children": [
+          {
+            "label": "Sikring"
+          },
+          {
+            "label": "Jordfeilbryter"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Plast er en god elektrisk leder.",
+        "correct": false,
+        "explain": "Plast er en isolator. Derfor er ledninger dekket av plast."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "I en seriekobling er strømmen like stor gjennom alle komponentene.",
+        "correct": true,
+        "explain": "Det finnes bare én vei for strømmen."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvor stor spenning har en vanlig stikkontakt i Norge?",
+        "options": [
+          "1,5 V",
+          "12 V",
+          "230 V",
+          "1000 V"
+        ],
+        "correct": 2,
+        "explain": "Et vanlig AA-batteri har 1,5 V."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Effekt måles i watt og forteller hvor fort energi omdannes.",
+        "correct": true,
+        "explain": "P = U · I."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva er resistansen i en pære som får 0,5 A når spenningen er 6 V?",
+        "options": [
+          "3 Ω",
+          "12 Ω",
+          "6,5 Ω",
+          "0,08 Ω"
+        ],
+        "correct": 1,
+        "explain": "R = U / I = 6 V / 0,5 A = 12 Ω."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "En generator gjør bevegelsesenergi om til elektrisk energi.",
+        "correct": true,
+        "explain": "I et vannkraftverk driver vannet en turbin som roterer generatoren."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva gjør en jordfeilbryter?",
+        "options": [
+          "Bryter strømmen hvis strøm lekker ut av kretsen",
+          "Måler strømforbruket",
+          "Senker spenningen om natten",
+          "Gjør strømmen billigere"
+        ],
+        "correct": 0,
+        "explain": "Den kan redde liv hvis strøm går gjennom en person."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar forskjellen på spenning, strømstyrke og resistans, og hvordan de henger sammen i Ohms lov.",
+        "fasit": "Spenning (volt) er hvor mye energi spenningskilden gir hver ladning, strømstyrke (ampere) er hvor mye ladning som passerer per sekund, og resistans (ohm) er hvor mye komponenten hindrer strømmen. Ohms lov sier at U = R · I. Med større spenning blir strømmen større, og med større resistans blir strømmen mindre.",
+        "kriterier": [
+          "Forklarer de tre størrelsene med riktige enheter.",
+          "Bruker Ohms lov til å vise sammenhengen."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Sammenlign en seriekobling og en parallellkobling av to lyspærer. Tegn gjerne kretsene med symboler.",
+        "fasit": "I seriekobling går strømmen gjennom begge pærene etter hverandre. Strømmen er lik, spenningen deles, og pærene lyser svakere. Ryker én, slukner begge. I parallellkobling har hver pære sin egen grein og får full spenning, så de lyser sterkere og uavhengig av hverandre, men batteriet tømmes raskere.",
+        "kriterier": [
+          "Beskriver strøm og spenning i begge koblingene.",
+          "Forklarer hva som skjer når én pære ryker."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "En mobillader har effekt 20 W og står i stikkontakten i 3 timer hver dag. Regn ut energiforbruket på ett år i kWh, og vis framgangsmåten.",
+        "fasit": "Energi per dag: E = P · t = 20 W · 3 h = 60 Wh = 0,06 kWh. På ett år: 0,06 kWh · 365 ≈ 21,9 kWh, altså omtrent 22 kWh.",
+        "kriterier": [
+          "Bruker E = P · t med riktige enheter.",
+          "Kommer fram til omtrent 22 kWh og viser utregningen."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Forklar hvordan en elektromagnet er bygd opp, og gi to eksempler på hva elektromagneter brukes til.",
+        "fasit": "En elektromagnet er en spole av isolert ledning viklet rundt en jernkjerne. Når det går strøm i spolen, dannes det et magnetfelt som jernkjernen forsterker, og magneten kan slås av og på. Elektromagneter brukes i elektriske motorer, høyttalere, ringeklokker og kraner som løfter skrapjern.",
+        "kriterier": [
+          "Beskriver spole, jernkjerne og strøm.",
+          "Gir to relevante eksempler."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar hvordan et vannkraftverk lager elektrisk strøm. Bruk begrepene energiomforming og generator.",
+        "fasit": "Vann i et magasin høyt oppe har potensiell energi. Når vannet renner ned i rør, blir den til bevegelsesenergi som driver en turbin. Turbinen roterer generatoren, der magneter og spoler beveger seg i forhold til hverandre, slik at det induseres spenning. Bevegelsesenergi blir til elektrisk energi som sendes ut på strømnettet.",
+        "kriterier": [
+          "Beskriver energikjeden fra potensiell energi til elektrisk energi.",
+          "Forklarer at generatoren induserer spenning med magneter og spoler."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Hvorfor er strøm farlig for kroppen, og hvilke sikkerhetstiltak finnes i et hus?",
+        "fasit": "Strøm gjennom kroppen kan forstyrre hjerterytmen og gi brannskader. Huset har sikringer som bryter kretsen ved for stor strøm eller kortslutning, og jordfeilbryter som bryter strømmen når den lekker ut, for eksempel gjennom en person. Isolerte ledninger og jordede stikkontakter hindrer at vi kommer borti strømførende deler.",
+        "kriterier": [
+          "Forklarer hvorfor strøm er farlig.",
+          "Beskriver minst to sikkerhetstiltak."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

@@ -6,9 +6,10 @@
   "intro": "Hvordan du kjenner igjen en kjemisk reaksjon, loven om massebevaring, reaksjonslikninger og hva som skjer når noe brenner.",
   "kompetansemaal": [
     8,
-    4
+    4,
+    9
   ],
-  "sammendrag": "## Fysisk eller kjemisk endring?\n\nNår is smelter til vann, er det fortsatt det samme stoffet, bare i en annen form. Det er en **fysisk endring**. I en **kjemisk reaksjon** dannes derimot **nye stoffer** med nye egenskaper. Atomene i utgangsstoffene bytter partnere og settes sammen på nye måter.\n\n## Tegn på en kjemisk reaksjon\n\n- Det dannes **gass** (bobler).\n- **Fargen** endres.\n- Det blir **varmere** eller **kaldere**.\n- Det avgis **lys**.\n- Det dannes et **bunnfall**, et fast stoff i en væske.\n\n## Reaktanter og produkter\n\nStoffene vi starter med, kalles **reaktanter** (utgangsstoffer), og stoffene som dannes, kalles **produkter**. Vi viser reaksjonen med en **reaksjonslikning**, der pilen betyr «reagerer til»:\n\n2H₂ + O₂ → 2H₂O\n\nTallene foran formlene kalles **koeffisienter** og viser hvor mange molekyler som reagerer.\n\n## Loven om massebevaring\n\nI en kjemisk reaksjon forsvinner ingen atomer, og ingen nye oppstår. De bare omorganiseres. Derfor er den samlede **massen** av produktene lik massen av reaktantene. Den franske kjemikeren **Antoine Lavoisier** viste dette på 1700-tallet. En reaksjonslikning må derfor være **balansert**: Det skal være like mange atomer av hvert grunnstoff på begge sider. I eksempelet over er det fire hydrogenatomer og to oksygenatomer på hver side.\n\nNår en fyrstikk brenner, ser det ut som om noe forsvinner. Men atomene går over i gasser som slipper ut i lufta. Veier du alt i et lukket system, er massen den samme før og etter.\n\n## Forbrenning\n\n**Forbrenning** er en reaksjon der et stoff reagerer med **oksygen** og avgir varme og lys. For at noe skal brenne, trengs tre ting, som vises i **branntrekanten**: **brensel**, **oksygen** og **høy nok temperatur**. Fjerner du én av dem, slokner brannen. Derfor kveler vi en brann med et brannteppe (fjerner oksygen) eller kjøler den med vann (senker temperaturen).\n\nNår stoffer med karbon og hydrogen brenner fullstendig, dannes **karbondioksid** og **vann**. Er det for lite oksygen, blir forbrenningen **ufullstendig**, og det kan dannes sot og den giftige gassen **karbonmonoksid** (CO).\n\n## Betydning\n\nForbrenning gir oss varme, strøm og drivstoff til transport. Men forbrenning av fossile brensler slipper ut CO₂, som bidrar til global oppvarming, og kan gi luftforurensning. Kroppens celleånding er også en slags langsom forbrenning.",
+  "sammendrag": "## Fysisk eller kjemisk endring?\n\nNår is smelter til vann, er det fortsatt det samme stoffet, bare i en annen form. Det er en **fysisk endring**. I en **kjemisk reaksjon** dannes derimot **nye stoffer** med nye egenskaper. Atomene i utgangsstoffene bytter partnere og settes sammen på nye måter.\n\n## Tegn på en kjemisk reaksjon\n\n- Det dannes **gass** (bobler).\n- **Fargen** endres.\n- Det blir **varmere** eller **kaldere**.\n- Det avgis **lys**.\n- Det dannes et **bunnfall**, et fast stoff i en væske.\n\n## Reaktanter og produkter\n\nStoffene vi starter med, kalles **reaktanter** (utgangsstoffer), og stoffene som dannes, kalles **produkter**. Vi viser reaksjonen med en **reaksjonslikning**, der pilen betyr «reagerer til»:\n\n2H₂ + O₂ → 2H₂O\n\nTallene foran formlene kalles **koeffisienter** og viser hvor mange molekyler som reagerer.\n\n## Loven om massebevaring\n\nI en kjemisk reaksjon forsvinner ingen atomer, og ingen nye oppstår. De bare omorganiseres. Derfor er den samlede **massen** av produktene lik massen av reaktantene. Den franske kjemikeren **Antoine Lavoisier** viste dette på 1700-tallet. En reaksjonslikning må derfor være **balansert**: Det skal være like mange atomer av hvert grunnstoff på begge sider. I eksempelet over er det fire hydrogenatomer og to oksygenatomer på hver side.\n\nNår en fyrstikk brenner, ser det ut som om noe forsvinner. Men atomene går over i gasser som slipper ut i lufta. Veier du alt i et lukket system, er massen den samme før og etter.\n\n## Forbrenning\n\n**Forbrenning** er en reaksjon der et stoff reagerer med **oksygen** og avgir varme og lys. For at noe skal brenne, trengs tre ting, som vises i **branntrekanten**: **brensel**, **oksygen** og **høy nok temperatur**. Fjerner du én av dem, slokner brannen. Derfor kveler vi en brann med et brannteppe (fjerner oksygen) eller kjøler den med vann (senker temperaturen).\n\nNår stoffer med karbon og hydrogen brenner fullstendig, dannes **karbondioksid** og **vann**. Er det for lite oksygen, blir forbrenningen **ufullstendig**, og det kan dannes sot og den giftige gassen **karbonmonoksid** (CO).\n\n## Betydning\n\nForbrenning gir oss varme, strøm og drivstoff til transport. Men forbrenning av fossile brensler slipper ut CO₂, som bidrar til global oppvarming, og kan gi luftforurensning. Kroppens celleånding er også en slags langsom forbrenning.\n\n## Syrer, baser og pH\n\nMange stoffer i hverdagen er **syrer** eller **baser**. Syrer smaker surt og finnes i sitron, eddik og brus. Baser finnes i såpe, oppvaskmiddel og avløpsåpner. **pH-skalaen** går fra 0 til 14: Under 7 er **surt**, 7 er **nøytralt**, som rent vann, og over 7 er **basisk**. Jo lavere pH, desto surere. Vi måler pH med **indikatorer** som skifter farge, for eksempel rødkålsaft eller pH-papir. Når en syre og en base blandes, kan de **nøytralisere** hverandre, og det dannes vann og et salt. Sterke syrer og sterke baser er **etsende**, så bruk alltid vernebriller.",
   "flashcards": [
     {
       "term": "Fysisk endring",
@@ -70,6 +71,26 @@
     {
       "term": "Bunnfall",
       "def": "Et fast stoff som dannes i en væske ved en reaksjon."
+    },
+    {
+      "term": "Syre",
+      "def": "Stoff som gir pH under 7. Smaker surt, for eksempel sitronsyre og eddiksyre."
+    },
+    {
+      "term": "Base",
+      "def": "Stoff som gir pH over 7, for eksempel såpe og natronlut."
+    },
+    {
+      "term": "pH-skalaen",
+      "def": "Skala fra 0 til 14 som viser hvor surt eller basisk noe er. 7 er nøytralt."
+    },
+    {
+      "term": "Indikator",
+      "def": "Stoff som skifter farge etter pH, for eksempel rødkålsaft eller pH-papir."
+    },
+    {
+      "term": "Nøytralisering",
+      "def": "Reaksjon der en syre og en base reagerer og danner vann og et salt."
     }
   ],
   "quiz": [
@@ -192,6 +213,42 @@
       ],
       "correct": 1,
       "explain": "Atomene finnes fortsatt, men i gasser som CO₂ og vanndamp."
+    },
+    {
+      "id": "q11",
+      "text": "Hvilken pH har en nøytral løsning som rent vann?",
+      "options": [
+        "0",
+        "7",
+        "10",
+        "14"
+      ],
+      "correct": 1,
+      "explain": "Under 7 er surt og over 7 er basisk."
+    },
+    {
+      "id": "q12",
+      "text": "Hvilket av disse stoffene er basisk?",
+      "options": [
+        "Sitronsaft",
+        "Eddik",
+        "Såpevann",
+        "Cola"
+      ],
+      "correct": 2,
+      "explain": "Såpe og oppvaskmiddel er basiske. Sitron, eddik og cola er sure."
+    },
+    {
+      "id": "q13",
+      "text": "Hva skjer når en syre og en base nøytraliserer hverandre?",
+      "options": [
+        "Det dannes vann og et salt",
+        "Det dannes alltid en eksplosjon",
+        "Begge stoffene forsvinner sporløst",
+        "pH blir alltid 0"
+      ],
+      "correct": 0,
+      "explain": "Nøytralisering er en kjemisk reaksjon."
     }
   ],
   "formler": [],
@@ -419,6 +476,15 @@
         "kriterier": [
           "Nevner en nytte, for eksempel varme, strøm eller drivstoff til transport.",
           "Nevner en ulempe, som CO₂-utslipp som bidrar til global oppvarming eller luftforurensning."
+        ]
+      },
+      {
+        "id": "s09",
+        "text": "Forklar hva pH-skalaen viser, og gi eksempler på et surt, et nøytralt og et basisk stoff fra hverdagen. Hvordan kan du måle pH?",
+        "fasit": "pH-skalaen går fra 0 til 14 og viser hvor surt eller basisk noe er. Under 7 er surt, 7 er nøytralt og over 7 er basisk. Sitronsaft er surt, rent vann er nøytralt, og såpevann er basisk. Jeg kan måle pH med pH-papir eller en indikator som rødkålsaft, som skifter farge.",
+        "kriterier": [
+          "Forklarer skalaen med 7 som nøytralt.",
+          "Gir riktige eksempler og en måte å måle pH på."
         ]
       }
     ]
