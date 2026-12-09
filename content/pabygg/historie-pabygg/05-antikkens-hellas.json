@@ -1,0 +1,428 @@
+{
+  "id": "antikkens-hellas",
+  "fagId": "historie-pabygg",
+  "trinnId": "pabygg",
+  "name": "Antikkens Hellas",
+  "intro": "Bystatene i Hellas, Athen og Sparta, krigene mot perserne og mellom grekerne selv, Aleksander den store og hellenismen – og hva den greske arven betyr for Europa i dag.",
+  "kompetansemaal": [
+    10
+  ],
+  "sammendrag": "## Antikken som periode\n\n**Antikken** er tiden da gresk og romersk kultur preget Middelhavsområdet, fra omkring **800 f.Kr.** til **Vestromerrikets fall i 476 e.Kr.** Gresk historie deles ofte inn i **arkaisk tid** (ca. 800–500 f.Kr.), **klassisk tid** (ca. 500–323 f.Kr.) og **hellenistisk tid** (323–30 f.Kr.). Grensene er satt i ettertid og bygger på politiske hendelser, som Aleksander den stores død i 323 f.Kr.\n\n## Bystatene\n\nHellas var aldri ett land. Fjell og øyer delte landskapet, og grekerne levde i hundrevis av selvstendige **bystater** (*polis*) med egne lover, styre og hærer. De hadde likevel felles **språk**, felles **religion** med Zevs og de andre olympiske gudene og felles feiringer som **De olympiske leker**. Fra ca. 750 f.Kr. grunnla bystatene **kolonier** rundt Middelhavet og Svartehavet, blant annet for å skaffe jord og drive handel.\n\n## Athen og Sparta\n\n**Athen** var en handels- og sjømakt som innførte **demokrati** etter 508/507 f.Kr. Byen ble et sentrum for filosofi, teater og kunst. Bare frie menn med athenske foreldre var borgere.\n\n**Sparta** var en **militærstat** med to konger og et råd av eldre menn. Guttene ble tatt fra familien som sjuåringer og trent til soldater. Jorda ble dyrket av **heloter**, en ufri befolkning som spartanerne fryktet opprør fra. Spartanske kvinner hadde likevel mer frihet enn kvinnene i Athen og kunne eie jord.\n\n## Kriger\n\nI **persekrigene** slo grekerne tilbake angrep fra Perserriket, blant annet ved **Maraton** i **490 f.Kr.** og i sjøslaget ved **Salamis** i **480 f.Kr.** Etterpå ledet Athen **Det deliske sjøforbund** og ble rik og mektig. Rivaliseringen med Sparta førte til **Peloponneskrigen** (**431–404 f.Kr.**), som Sparta vant. Krigen svekket bystatene.\n\n## Aleksander og hellenismen\n\nKongeriket **Makedonia** i nord tok kontroll over Hellas. Kong **Aleksander den store** (356–323 f.Kr.) erobret Perserriket og Egypt og nådde helt til India. Etter hans død ble riket delt, men gresk **språk og kultur** spredte seg i det østlige Middelhavet og Midtøsten. Dette kalles **hellenismen**. Byen **Alexandria** i Egypt, med sitt store bibliotek, ble et sentrum for vitenskap.\n\n## Den greske arven\n\n- **Filosofi**: **Sokrates**, **Platon** og **Aristoteles** stilte spørsmål om kunnskap, etikk og det gode samfunn.\n- **Historieskriving**: **Herodot** kalles historiens far, og **Thukydid** skrev om Peloponneskrigen og vurderte kildene kritisk.\n- **Vitenskap og medisin**: Pytagoras, Euklid og Hippokrates.\n- **Teater**, **arkitektur** med søyler og templer som **Parthenon**, og politiske begreper som demokrati.\n\nMye av denne kunnskapen ble tatt vare på av romerne, i Østromerriket og av arabiske lærde, og den ble gjenoppdaget i Europa i **renessansen**.",
+  "flashcards": [
+    {
+      "term": "Antikken",
+      "def": "Tiden fra ca. 800 f.Kr. til 476 e.Kr. da gresk og romersk kultur preget Middelhavsområdet."
+    },
+    {
+      "term": "Polis",
+      "def": "Gresk bystat: en by med omland og egne lover, eget styre og egen hær."
+    },
+    {
+      "term": "Kolonier",
+      "def": "Nye byer som greske bystater grunnla rundt Middelhavet og Svartehavet fra ca. 750 f.Kr."
+    },
+    {
+      "term": "Sparta",
+      "def": "Gresk militærstat med to konger der guttene ble trent til soldater fra sjuårsalderen."
+    },
+    {
+      "term": "Heloter",
+      "def": "Ufri befolkning som dyrket jorda for spartanerne."
+    },
+    {
+      "term": "Persekrigene",
+      "def": "Krigene der greske bystater slo tilbake Perserriket, blant annet ved Maraton (490 f.Kr.) og Salamis (480 f.Kr.)."
+    },
+    {
+      "term": "Det deliske sjøforbund",
+      "def": "Forbund av greske bystater som Athen ledet etter persekrigene."
+    },
+    {
+      "term": "Peloponneskrigen",
+      "def": "Krigen mellom Athen og Sparta 431–404 f.Kr., som Sparta vant."
+    },
+    {
+      "term": "Aleksander den store",
+      "def": "Konge av Makedonia (356–323 f.Kr.) som erobret Perserriket og spredte gresk kultur."
+    },
+    {
+      "term": "Hellenismen",
+      "def": "Tiden etter Aleksander (323–30 f.Kr.) da gresk språk og kultur spredte seg i Midtøsten."
+    },
+    {
+      "term": "Sokrates",
+      "def": "Athensk filosof som stilte spørsmål for å finne ut hva folk egentlig visste; dømt til døden i 399 f.Kr."
+    },
+    {
+      "term": "Aristoteles",
+      "def": "Gresk filosof og vitenskapsmann, elev av Platon og lærer for Aleksander den store.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Herodot",
+      "def": "Gresk historieskriver som kalles historiens far.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Thukydid",
+      "def": "Skrev om Peloponneskrigen og vurderte kildene sine kritisk.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Parthenon",
+      "def": "Tempel for gudinnen Athene på Akropolis i Athen.",
+      "niva": "eksempel"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva var en polis?",
+      "options": [
+        "En gresk festival til ære for gudene",
+        "En selvstendig gresk bystat",
+        "Et gresk sjøforbund ledet av Athen",
+        "En gresk hær av frie bønder"
+      ],
+      "correct": 1,
+      "explain": "Hellas besto av hundrevis av selvstendige bystater."
+    },
+    {
+      "id": "q02",
+      "text": "Hvem dyrket jorda i Sparta?",
+      "options": [
+        "Heloter, en ufri befolkning",
+        "Metøker, fremmede som bodde der",
+        "Spartanske borgere og familiene deres",
+        "Leiesoldater fra andre bystater"
+      ],
+      "correct": 0,
+      "explain": "Heloter dyrket jorda, og spartanerne fryktet opprør fra dem."
+    },
+    {
+      "id": "q03",
+      "text": "Hvilket slag vant grekerne over perserne i 480 f.Kr.?",
+      "options": [
+        "Slaget ved Maraton",
+        "Slaget ved Actium",
+        "Sjøslaget ved Salamis",
+        "Slaget ved Gaugamela"
+      ],
+      "correct": 2,
+      "explain": "Maraton var i 490 f.Kr. Salamis var et sjøslag i 480 f.Kr."
+    },
+    {
+      "id": "q04",
+      "text": "Hvem vant Peloponneskrigen (431–404 f.Kr.)?",
+      "options": [
+        "Athen",
+        "Perserriket",
+        "Makedonia",
+        "Sparta"
+      ],
+      "correct": 3,
+      "explain": "Sparta vant, men krigen svekket alle bystatene."
+    },
+    {
+      "id": "q05",
+      "text": "Hva kjennetegner hellenismen?",
+      "options": [
+        "Gresk demokrati innføres i Perserriket",
+        "Gresk språk og kultur sprer seg i Midtøsten",
+        "Romersk rett erstatter greske lover i Hellas",
+        "Bystatene samles i én gresk nasjonalstat"
+      ],
+      "correct": 1,
+      "explain": "Etter Aleksanders erobringer spredte gresk kultur seg over et stort område."
+    },
+    {
+      "id": "q06",
+      "text": "Hvorfor var Hellas delt i mange bystater?",
+      "options": [
+        "Kongen i Athen delte landet mellom sønnene",
+        "Perserne tvang grekerne til å bo hver for seg",
+        "Fjell og øyer delte landskapet i små områder",
+        "Grekerne snakket mange ulike språk"
+      ],
+      "correct": 2,
+      "explain": "Landskapet gjorde det naturlig med små, selvstendige samfunn."
+    },
+    {
+      "id": "q07",
+      "text": "Hvem kalles historiens far?",
+      "options": [
+        "Herodot",
+        "Sokrates",
+        "Perikles",
+        "Homer"
+      ],
+      "correct": 0,
+      "explain": "Herodot skrev blant annet om persekrigene."
+    },
+    {
+      "id": "q08",
+      "text": "Hvordan ble mye av den greske kunnskapen tatt vare på etter antikken?",
+      "options": [
+        "Den ble gjemt i Sparta til renessansen",
+        "Den ble først funnet igjen på 1900-tallet",
+        "Den ble bevart av kirken i Skandinavia",
+        "Den ble bevart i Bysants og av arabiske lærde"
+      ],
+      "correct": 3,
+      "explain": "Tekstene ble kopiert og studert i Østromerriket og av arabiske lærde."
+    },
+    {
+      "id": "q09",
+      "text": "Hva kunne spartanske kvinner, som kvinner i Athen ikke kunne?",
+      "options": [
+        "Stemme i folkeforsamlingen",
+        "Bli valgt til konge",
+        "Eie jord",
+        "Tjenestegjøre som soldater"
+      ],
+      "correct": 2,
+      "explain": "Spartanske kvinner kunne eie jord og hadde mer frihet enn kvinnene i Athen."
+    },
+    {
+      "id": "q10",
+      "text": "Hvorfor deler historikere gresk historie inn i arkaisk, klassisk og hellenistisk tid?",
+      "options": [
+        "Grekerne selv brukte disse navnene om sin tid",
+        "For å få oversikt ut fra viktige politiske endringer",
+        "Fordi hver periode varte nøyaktig 300 år",
+        "For å skille mellom ulike greske språk"
+      ],
+      "correct": 1,
+      "explain": "Periodene er satt i ettertid, for eksempel ved Aleksanders død i 323 f.Kr."
+    }
+  ],
+  "mindmap": {
+    "label": "Antikkens Hellas",
+    "children": [
+      {
+        "label": "Perioder",
+        "children": [
+          {
+            "label": "Arkaisk tid ca. 800–500 f.Kr."
+          },
+          {
+            "label": "Klassisk tid ca. 500–323 f.Kr."
+          },
+          {
+            "label": "Hellenistisk tid 323–30 f.Kr."
+          }
+        ]
+      },
+      {
+        "label": "Bystater",
+        "children": [
+          {
+            "label": "Polis"
+          },
+          {
+            "label": "Felles språk og religion"
+          },
+          {
+            "label": "Kolonier"
+          }
+        ]
+      },
+      {
+        "label": "Athen og Sparta",
+        "children": [
+          {
+            "label": "Athen: sjømakt og demokrati"
+          },
+          {
+            "label": "Sparta: militærstat"
+          },
+          {
+            "label": "Heloter"
+          }
+        ]
+      },
+      {
+        "label": "Kriger",
+        "children": [
+          {
+            "label": "Persekrigene"
+          },
+          {
+            "label": "Det deliske sjøforbund"
+          },
+          {
+            "label": "Peloponneskrigen 431–404 f.Kr."
+          }
+        ]
+      },
+      {
+        "label": "Aleksander og hellenismen",
+        "children": [
+          {
+            "label": "Erobret Perserriket"
+          },
+          {
+            "label": "Alexandria"
+          }
+        ]
+      },
+      {
+        "label": "Arven",
+        "children": [
+          {
+            "label": "Filosofi"
+          },
+          {
+            "label": "Historieskriving"
+          },
+          {
+            "label": "Teater og arkitektur"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Hellas var samlet i én stat under en felles konge i klassisk tid.",
+        "correct": false,
+        "explain": "Hellas besto av mange selvstendige bystater."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Spartanske gutter ble trent til soldater fra de var rundt sju år.",
+        "correct": true,
+        "explain": "De ble tatt fra familien og oppdratt til soldater."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "Athen ledet Det deliske sjøforbund etter persekrigene.",
+        "correct": true,
+        "explain": "Forbundet gjorde Athen rik og mektig."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Aleksander den store var konge av Athen.",
+        "correct": false,
+        "explain": "Han var konge av Makedonia."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilket år døde Aleksander den store?",
+        "options": [
+          "323 f.Kr.",
+          "480 f.Kr.",
+          "146 f.Kr.",
+          "404 f.Kr."
+        ],
+        "correct": 0,
+        "explain": "Dødsåret brukes ofte som starten på hellenistisk tid."
+      },
+      {
+        "id": "m06",
+        "type": "flervalg",
+        "text": "Hvilken filosof var lærer for Aleksander den store?",
+        "options": [
+          "Sokrates",
+          "Platon",
+          "Aristoteles",
+          "Pytagoras"
+        ],
+        "correct": 2,
+        "explain": "Aristoteles var elev av Platon."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva var Parthenon?",
+        "options": [
+          "Et teater for tragedier i Sparta",
+          "Et tempel for Athene på Akropolis",
+          "Biblioteket i Alexandria",
+          "Folkeforsamlingens møteplass"
+        ],
+        "correct": 1,
+        "explain": "Tempelet står fortsatt på Akropolis i Athen.",
+        "niva": "eksempel"
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hva en polis var, og hvorfor Hellas besto av mange slike bystater i stedet for ett land.",
+        "fasit": "En polis var en selvstendig bystat med egne lover, eget styre og egen hær. Fjell og øyer delte landskapet i små områder, og det gjorde det naturlig at samfunnene utviklet seg hver for seg.",
+        "kriterier": [
+          "Forklarer at en polis var en selvstendig bystat med eget styre eller egne lover.",
+          "Gir en årsak til oppdelingen, for eksempel at fjell og øyer delte landskapet."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Sammenlign Athen og Sparta. Nevn minst én forskjell i hvordan bystatene var styrt eller organisert.",
+        "fasit": "Athen var en handels- og sjømakt med demokrati, der frie menn med athenske foreldre kunne delta. Sparta var en militærstat med to konger, der guttene ble trent til soldater og heloter dyrket jorda.",
+        "kriterier": [
+          "Beskriver Athen som demokrati eller handels- og sjømakt.",
+          "Beskriver Sparta som militærstat, for eksempel med to konger, soldatoppdragelse eller heloter."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Forklar hvorfor Peloponneskrigen brøt ut, og hvilke følger den fikk for de greske bystatene.",
+        "fasit": "Athen ble rik og mektig som leder av Det deliske sjøforbund, og rivaliseringen med Sparta førte til krig i 431 f.Kr. Sparta vant i 404 f.Kr., men krigen svekket bystatene, slik at Makedonia senere kunne ta kontroll.",
+        "kriterier": [
+          "Nevner rivaliseringen mellom Athen og Sparta eller Athens makt som årsak.",
+          "Nevner at Sparta vant eller at bystatene ble svekket."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hva menes med hellenismen? Forklar hvordan Aleksander den store bidro til den.",
+        "fasit": "Hellenismen er tiden etter Aleksanders død i 323 f.Kr., da gresk språk og kultur spredte seg i det østlige Middelhavet og Midtøsten. Aleksander erobret Perserriket og Egypt og grunnla byer som Alexandria, og slik ble gresk kultur spredt over et stort område.",
+        "kriterier": [
+          "Forklarer at hellenismen handler om spredning av gresk språk og kultur.",
+          "Knytter spredningen til Aleksanders erobringer."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Gi to eksempler på gresk arv som fortsatt preger Europa, og forklar kort hvorfor de er viktige.",
+        "fasit": "Demokratiet fra Athen er et forbilde for folkestyre. Filosofene Sokrates, Platon og Aristoteles la grunnlaget for vestlig tenkning om kunnskap og etikk. Andre eksempler er teater, arkitektur med søyler og vitenskap.",
+        "kriterier": [
+          "Nevner minst to eksempler på gresk arv.",
+          "Forklarer kort hvorfor minst ett av eksemplene er viktig i dag."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Historikere deler gresk historie inn i arkaisk, klassisk og hellenistisk tid. Forklar hva som skiller periodene, og drøft én svakhet ved en slik inndeling.",
+        "fasit": "Arkaisk tid (ca. 800–500 f.Kr.) var tiden da bystatene og koloniene vokste fram. Klassisk tid (ca. 500–323 f.Kr.) var bystatenes storhetstid med demokrati og filosofi, og hellenistisk tid (323–30 f.Kr.) startet med Aleksanders død. Inndelingen er laget i ettertid, og grensene er satt ved politiske hendelser, selv om livet for folk flest endret seg langsomt.",
+        "kriterier": [
+          "Beskriver minst to av periodene med kjennetegn eller årstall.",
+          "Peker på en svakhet, for eksempel at periodene er satt i ettertid eller at endringer skjedde gradvis."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

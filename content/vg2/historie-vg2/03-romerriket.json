@@ -1,0 +1,433 @@
+{
+  "id": "romerriket",
+  "fagId": "historie-vg2",
+  "trinnId": "vg2",
+  "name": "Romerriket",
+  "intro": "Fra republikk til keiserdømme: hvordan Roma ble styrt, hvordan riket vokste rundt Middelhavet, hva romerne etterlot seg – og hvorfor Vestromerriket gikk i oppløsning i 476.",
+  "kompetansemaal": [
+    3,
+    7,
+    9
+  ],
+  "sammendrag": "## Fra by til verdensrike\n\nEtter sagnet ble **Roma** grunnlagt i **753 f.Kr.** Byen ble først styrt av konger, men i **509 f.Kr.** ble den siste kongen jaget og **republikken** innført. Gjennom kriger og allianser tok Roma kontroll over Italia. I de **puniske krigene** (**264–146 f.Kr.**) beseiret romerne **Kartago** i Nord-Afrika, selv om **Hannibal** gikk over Alpene med hær og elefanter. Etter hvert omfattet riket hele Middelhavsområdet, og på det største, rundt **117 e.Kr.**, strakte det seg fra Britannia til Mesopotamia.\n\n## Republikken\n\nSamfunnet var delt mellom **patrisiere**, de gamle adelsslektene, og **plebeiere**, vanlige frie borgere. Makten skulle deles slik at ingen fikk for mye:\n- **Senatet** besto av rike og mektige menn fra de ledende slektene og hadde stor innflytelse.\n- To **konsuler** ble valgt for **ett år** av gangen og ledet staten og hæren.\n- **Folkeforsamlinger** valgte embetsmenn og vedtok lover.\n- Plebeierne kjempet seg til egne **folketribuner**, som kunne stanse vedtak.\n\nRepublikken var ikke et demokrati slik vi forstår det i dag. De rike hadde mest makt, og kvinner og slaver var utestengt.\n\n## Fra republikk til keiserdømme\n\nPå 100-tallet f.Kr. førte store forskjeller mellom rike og fattige og mektige hærførere til **borgerkriger**. **Julius Cæsar** gjorde seg til diktator og ble drept i **44 f.Kr.** Adoptivsønnen **Augustus** ble Romas første **keiser** i **27 f.Kr.** Senatet fantes fortsatt, men keiseren hadde den reelle makten. De neste rundt 200 årene kalles **Pax Romana**, «den romerske freden», en tid med stabilitet og omfattende handel.\n\n## Romersk hverdag og arv\n\nRomerne bygde **veier**, **akvedukter** og byer med bad, torg og amfiteatre. **Latin** ble felles språk i vest og er grunnlaget for de romanske språkene, som italiensk, fransk og spansk. **Romersk rett** har preget lovene i mange europeiske land. Økonomien bygde i stor grad på **slaver**, ofte krigsfanger. I **212 e.Kr.** fikk alle frie innbyggere i riket romersk borgerrett.\n\n## Kristendommen\n\nKristendommen spredte seg langs handelsveiene, og de kristne ble i perioder forfulgt. Keiser **Konstantin** ga de kristne religionsfrihet i **313**, og under keiser **Theodosius** ble kristendommen **statsreligion** i **380**.\n\n## Krise og fall\n\nFra 200-tallet slet riket med borgerkriger, økonomiske problemer og angrep ved grensene. I **395** ble det varig delt i **Vestromerriket** og **Østromerriket**. I **folkevandringstiden** trengte germanske folk inn i riket, og i **476** avsatte den germanske hærføreren **Odoaker** den siste keiseren i vest. Året brukes ofte som slutten på antikken. **Østromerriket**, eller **Bysants**, med hovedstad **Konstantinopel**, besto til **1453**.\n\nRomerne kom aldri til Norden, men i **romersk jernalder** havnet romerske varer som glass og bronsekar i nordiske graver gjennom handel.",
+  "flashcards": [
+    {
+      "term": "Republikk",
+      "def": "Styreform uten konge der makten ligger hos valgte embetsmenn; i Roma fra 509 f.Kr."
+    },
+    {
+      "term": "Senatet",
+      "def": "Rådsforsamling av rike og mektige menn som hadde stor makt i Roma."
+    },
+    {
+      "term": "Konsul",
+      "def": "En av to ledere av den romerske republikken, valgt for ett år av gangen."
+    },
+    {
+      "term": "Patrisiere",
+      "def": "De gamle adelsslektene i Roma."
+    },
+    {
+      "term": "Plebeiere",
+      "def": "Vanlige frie borgere i Roma."
+    },
+    {
+      "term": "Folketribun",
+      "def": "Embetsmann som skulle verne plebeierne og kunne stanse vedtak."
+    },
+    {
+      "term": "De puniske krigene",
+      "def": "Krigene mellom Roma og Kartago 264–146 f.Kr., som Roma vant."
+    },
+    {
+      "term": "Julius Cæsar",
+      "def": "Romersk hærfører og diktator som ble drept i 44 f.Kr."
+    },
+    {
+      "term": "Augustus",
+      "def": "Romas første keiser fra 27 f.Kr."
+    },
+    {
+      "term": "Pax Romana",
+      "def": "«Den romerske freden»: rundt 200 år med stabilitet i keisertiden."
+    },
+    {
+      "term": "Romersk rett",
+      "def": "Romernes lovverk, som har preget lovene i mange europeiske land."
+    },
+    {
+      "term": "Akvedukt",
+      "def": "Romersk vannledning som førte vann inn til byene.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Folkevandringstiden",
+      "def": "Tiden på 300- og 400-tallet da germanske folk trengte inn i Romerriket."
+    },
+    {
+      "term": "Vestromerrikets fall",
+      "def": "Den siste keiseren i vest ble avsatt i 476; året brukes ofte som slutten på antikken."
+    },
+    {
+      "term": "Bysants",
+      "def": "Østromerriket med hovedstad Konstantinopel, som besto til 1453."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvilken styreform innførte Roma i 509 f.Kr.?",
+      "options": [
+        "Keiserdømme",
+        "Demokrati",
+        "Republikk",
+        "Enevelde"
+      ],
+      "correct": 2,
+      "explain": "Den siste kongen ble jaget, og republikken ble innført."
+    },
+    {
+      "id": "q02",
+      "text": "Hvor lenge satt en konsul i den romerske republikken?",
+      "options": [
+        "Ett år",
+        "Fire år",
+        "Ti år",
+        "Livet ut"
+      ],
+      "correct": 0,
+      "explain": "Det var to konsuler, valgt for ett år av gangen."
+    },
+    {
+      "id": "q03",
+      "text": "Hvem kjempet Roma mot i de puniske krigene?",
+      "options": [
+        "Perserriket",
+        "Kartago",
+        "Egypt",
+        "Makedonia"
+      ],
+      "correct": 1,
+      "explain": "Kartago lå i Nord-Afrika og ble ødelagt i 146 f.Kr."
+    },
+    {
+      "id": "q04",
+      "text": "Hvem ble Romas første keiser?",
+      "options": [
+        "Julius Cæsar",
+        "Konstantin",
+        "Hannibal",
+        "Augustus"
+      ],
+      "correct": 3,
+      "explain": "Augustus ble keiser i 27 f.Kr."
+    },
+    {
+      "id": "q05",
+      "text": "Hva var oppgaven til folketribunene?",
+      "options": [
+        "Å verne plebeierne og stanse vedtak",
+        "Å lede hæren sammen med konsulene",
+        "Å drive templene og ofre til gudene",
+        "Å kreve inn skatt fra provinsene"
+      ],
+      "correct": 0,
+      "explain": "Folketribunene var plebeiernes vern mot de mektige."
+    },
+    {
+      "id": "q06",
+      "text": "Hva menes med Pax Romana?",
+      "options": [
+        "Fredsavtalen mellom Roma og Kartago",
+        "Kristendommens seier i Romerriket",
+        "En lang periode med stabilitet i keisertiden",
+        "Forbundet mellom Roma og germanerne"
+      ],
+      "correct": 2,
+      "explain": "Pax Romana betyr «den romerske freden»."
+    },
+    {
+      "id": "q07",
+      "text": "Hva skjedde med kristendommen under keiser Theodosius?",
+      "options": [
+        "Den ble forbudt i hele riket",
+        "Den ble statsreligion",
+        "Den ble delt i to kirker",
+        "Den spredte seg til Norden"
+      ],
+      "correct": 1,
+      "explain": "Kristendommen ble statsreligion i 380."
+    },
+    {
+      "id": "q08",
+      "text": "Hva skjedde i 476?",
+      "options": [
+        "Roma ble grunnlagt etter sagnet",
+        "Riket ble delt i øst og vest",
+        "Konstantinopel ble erobret",
+        "Den siste keiseren i vest ble avsatt"
+      ],
+      "correct": 3,
+      "explain": "Den germanske hærføreren Odoaker avsatte keiseren."
+    },
+    {
+      "id": "q09",
+      "text": "Hvilket språk bygger fransk, spansk og italiensk på?",
+      "options": [
+        "Latin",
+        "Gresk",
+        "Germansk",
+        "Hebraisk"
+      ],
+      "correct": 0,
+      "explain": "De romanske språkene utviklet seg fra latin."
+    },
+    {
+      "id": "q10",
+      "text": "Hvorfor var republikken i Roma ikke et demokrati slik vi forstår det i dag?",
+      "options": [
+        "Det fantes ingen valg i republikken",
+        "Folket kunne ikke vedta noen lover",
+        "De rike hadde mest makt, og mange var utestengt",
+        "Keiseren tok alle beslutningene alene"
+      ],
+      "correct": 2,
+      "explain": "Kvinner og slaver var utestengt, og de rike slektene dominerte."
+    }
+  ],
+  "mindmap": {
+    "label": "Romerriket",
+    "children": [
+      {
+        "label": "Republikken 509–27 f.Kr.",
+        "children": [
+          {
+            "label": "Senatet"
+          },
+          {
+            "label": "To konsuler"
+          },
+          {
+            "label": "Folketribuner"
+          },
+          {
+            "label": "Patrisiere og plebeiere"
+          }
+        ]
+      },
+      {
+        "label": "Utvidelse",
+        "children": [
+          {
+            "label": "De puniske krigene"
+          },
+          {
+            "label": "Hele Middelhavet"
+          },
+          {
+            "label": "Størst ca. 117 e.Kr."
+          }
+        ]
+      },
+      {
+        "label": "Keisertiden",
+        "children": [
+          {
+            "label": "Cæsar drept 44 f.Kr."
+          },
+          {
+            "label": "Augustus 27 f.Kr."
+          },
+          {
+            "label": "Pax Romana"
+          }
+        ]
+      },
+      {
+        "label": "Arven",
+        "children": [
+          {
+            "label": "Latin"
+          },
+          {
+            "label": "Romersk rett"
+          },
+          {
+            "label": "Veier og akvedukter"
+          }
+        ]
+      },
+      {
+        "label": "Kristendommen",
+        "children": [
+          {
+            "label": "Religionsfrihet 313"
+          },
+          {
+            "label": "Statsreligion 380"
+          }
+        ]
+      },
+      {
+        "label": "Fall",
+        "children": [
+          {
+            "label": "Delt 395"
+          },
+          {
+            "label": "Folkevandringstiden"
+          },
+          {
+            "label": "Vestromerriket faller 476"
+          },
+          {
+            "label": "Bysants til 1453"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "I den romerske republikken styrte én konsul alene i fem år av gangen.",
+        "correct": false,
+        "explain": "Det var to konsuler, og de ble valgt for ett år."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Hannibal gikk over Alpene med hær og elefanter under de puniske krigene.",
+        "correct": true,
+        "explain": "Han angrep Roma fra nord, men Kartago tapte til slutt."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "Romerriket ble varig delt i en vestlig og en østlig del i 395.",
+        "correct": true,
+        "explain": "Østromerriket besto til 1453."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Romerske soldater erobret store deler av Norden.",
+        "correct": false,
+        "explain": "Romerne kom aldri til Norden, men romerske varer kom hit gjennom handel."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilket år ble Julius Cæsar drept?",
+        "options": [
+          "44 f.Kr.",
+          "27 f.Kr.",
+          "146 f.Kr.",
+          "79 e.Kr."
+        ],
+        "correct": 0,
+        "explain": "Etter drapet fulgte nye borgerkriger."
+      },
+      {
+        "id": "m06",
+        "type": "flervalg",
+        "text": "Hvilken by var hovedstad i Østromerriket?",
+        "options": [
+          "Alexandria",
+          "Konstantinopel",
+          "Kartago",
+          "Athen"
+        ],
+        "correct": 1,
+        "explain": "Konstantinopel er dagens Istanbul."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvem fikk romersk borgerrett i 212 e.Kr.?",
+        "options": [
+          "Bare senatorene og familiene deres",
+          "Alle frie innbyggere i riket",
+          "Alle slaver som hadde tjent i hæren",
+          "Bare innbyggerne i byen Roma"
+        ],
+        "correct": 1,
+        "explain": "Borgerretten ble utvidet til alle frie innbyggere.",
+        "niva": "eksempel"
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Beskriv hvordan makten var fordelt i den romerske republikken. Nevn minst to institusjoner.",
+        "fasit": "Senatet, med rike og mektige menn, hadde stor innflytelse. To konsuler ble valgt for ett år og ledet staten og hæren. Folkeforsamlinger valgte embetsmenn og vedtok lover, og folketribuner skulle verne plebeierne.",
+        "kriterier": [
+          "Nevner minst to institusjoner, for eksempel senatet, konsulene, folkeforsamlingene eller folketribunene.",
+          "Forklarer oppgaven til minst én av dem."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Forklar hvorfor Roma gikk fra republikk til keiserdømme.",
+        "fasit": "Store forskjeller mellom rike og fattige og mektige hærførere med lojale hærer førte til borgerkriger på 100-tallet f.Kr. Julius Cæsar gjorde seg til diktator, og etter drapet på ham ble Augustus første keiser i 27 f.Kr.",
+        "kriterier": [
+          "Nevner borgerkriger, sosiale konflikter eller mektige hærførere som årsak.",
+          "Nevner Cæsar eller Augustus og overgangen til keiserdømme."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Gi to eksempler på romersk arv i dagens Europa, og forklar kort betydningen.",
+        "fasit": "Latin er grunnlaget for de romanske språkene og for mange ord i andre språk. Romersk rett har preget lovene i mange land. Romerne bygde også veier og byer som ble brukt lenge etter.",
+        "kriterier": [
+          "Nevner minst to eksempler, som latin, romersk rett, veier eller byer.",
+          "Forklarer kort betydningen av minst ett eksempel."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Forklar hvordan kristendommen gikk fra å være forfulgt til å bli statsreligion i Romerriket.",
+        "fasit": "De kristne ble i perioder forfulgt, blant annet fordi de ikke ville ofre til keiseren og de romerske gudene. Keiser Konstantin ga dem religionsfrihet i 313, og under Theodosius ble kristendommen statsreligion i 380.",
+        "kriterier": [
+          "Nevner at de kristne ble forfulgt.",
+          "Nevner religionsfriheten under Konstantin eller statsreligionen under Theodosius."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Gjør rede for to årsaker til at Vestromerriket gikk i oppløsning.",
+        "fasit": "Riket slet med borgerkriger og ustabil ledelse, økonomiske problemer og et stort og dyrt forsvar. I folkevandringstiden trengte germanske folk inn i riket, og i 476 avsatte hærføreren Odoaker den siste keiseren i vest.",
+        "kriterier": [
+          "Nevner minst to årsaker, for eksempel indre konflikter, økonomi eller germanske folk.",
+          "Nevner 476 eller Odoaker som slutten på Vestromerriket."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "476 brukes ofte som slutten på antikken. Drøft om det er rimelig å la en epoke slutte i et bestemt år.",
+        "fasit": "Året markerer at den siste keiseren i vest ble avsatt, så det er et tydelig politisk skille. Samtidig gikk oppløsningen over lang tid, og for folk flest endret hverdagen seg lite akkurat da. Østromerriket fortsatte dessuten til 1453. Et årstall er derfor et praktisk merke, ikke et skarpt brudd.",
+        "kriterier": [
+          "Forklarer hva som skjedde i 476.",
+          "Drøfter at endringer skjer gradvis eller at Østromerriket besto, og at årstallet er et valg historikere gjør."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

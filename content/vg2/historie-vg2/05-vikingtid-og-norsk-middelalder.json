@@ -1,0 +1,414 @@
+{
+  "id": "vikingtid-og-norsk-middelalder",
+  "fagId": "historie-vg2",
+  "trinnId": "vg2",
+  "name": "Vikingtid og norsk middelalder",
+  "intro": "Vikingtoktene og samfunnet i vikingtiden, rikssamlingen og kristningen av Norge, borgerkrigene og storhetstiden – og hvordan svartedauden og unionene endret riket.",
+  "kompetansemaal": [
+    9,
+    10,
+    11
+  ],
+  "sammendrag": "## Vikingtiden (ca. 793–1066)\n\nVikingtiden regnes ofte fra angrepet på klosteret **Lindisfarne** i England i **793** til slaget ved **Stamford Bridge** i **1066**, der den norske kongen Harald Hardråde falt. **Langskipene** gjorde det mulig å seile langt og raskt. Nordmenn og dansker dro særlig vestover, til De britiske øyer og Frankrike, mens svenske vikinger reiste østover langs elvene i Russland helt til **Konstantinopel**. Vikingene drev **plyndring**, men også **handel** og **bosetting**. Nordmenn bosatte seg på **Færøyene**, **Island** (fra ca. 870) og **Grønland**, og rundt år **1000** nådde **Leiv Eiriksson** Nord-Amerika.\n\nÅrsakene til vikingtoktene var trolig flere: befolkningsvekst og mangel på jord, ønske om rikdom og ære, handel og strid mellom høvdinger hjemme.\n\n## Samfunnet\n\nVikingsamfunnet var delt i **høvdinger**, **frie bønder** og **treller**, som var ufrie. **Ætta** var viktig, og tvister ble løst på **tinget**, der frie menn møttes for å avgjøre saker og vedta lover. Folk trodde på de norrøne gudene, som **Odin**, **Tor** og **Frøy**.\n\n## Rikssamling og kristning\n\nIfølge sagaene samlet **Harald Hårfagre** store deler av kysten under seg etter **slaget i Hafrsfjord**, trolig rundt 870–900. Rikssamlingen tok likevel lang tid. **Olav Tryggvason** og **Olav Haraldsson** kristnet landet med både overtalelse og tvang. Olav Haraldsson falt i **slaget på Stiklestad** i **1030**, men ble raskt dyrket som helgen, **Olav den hellige**. Kristendommen ga kongen en ny begrunnelse for makten: Han styrte med Guds hjelp. I **1152/1153** fikk Norge eget **erkebispesete i Nidaros**.\n\n## Borgerkrig og storhetstid\n\nI **borgerkrigstiden** (ca. 1130–1240) kjempet ulike kongsemner om makten, fordi alle kongssønner hadde rett til tronen. Etter krigene fulgte **storhetstiden** under **Håkon Håkonsson**, da **Grønland** og **Island** kom under norsk konge på **1260-tallet**. Sønnen **Magnus Lagabøte** innførte **Landsloven** i **1274**, en felles lov for hele riket. **Bergen** var landets viktigste by, og tyske kjøpmenn fra **Hansaforbundet** fikk etter hvert stor makt over handelen der.\n\n## Svartedauden og unionene\n\n**Svartedauden** kom til Bergen med et skip i **1349**. Trolig døde rundt halvparten av befolkningen, og mange gårder ble liggende øde. Inntektene til kongen, kirken og adelen sank, og riket ble svekket. Fra **1380** hadde Norge og Danmark felles konge, og i **1397** ble **Kalmarunionen** opprettet, med Danmark, Norge og Sverige under én konge.",
+  "flashcards": [
+    {
+      "term": "Vikingtiden",
+      "def": "Tiden fra ca. 793 til 1066 da nordboere drev plyndring, handel og bosetting i store deler av Europa."
+    },
+    {
+      "term": "Lindisfarne",
+      "def": "Kloster i England som vikinger angrep i 793; brukes ofte som starten på vikingtiden.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Langskip",
+      "def": "Raskt og grunt vikingskip som kunne seile både på havet og opp elver."
+    },
+    {
+      "term": "Treller",
+      "def": "Ufrie mennesker i vikingtiden som kunne kjøpes og selges."
+    },
+    {
+      "term": "Ting",
+      "def": "Møte der frie menn avgjorde tvister og vedtok lover."
+    },
+    {
+      "term": "Ætt",
+      "def": "Slekta, som ga vern og hadde stor betydning for ære og rettigheter."
+    },
+    {
+      "term": "Harald Hårfagre",
+      "def": "Konge som ifølge sagaene samlet store deler av Norge etter slaget i Hafrsfjord."
+    },
+    {
+      "term": "Rikssamlingen",
+      "def": "Prosessen der Norge ble samlet til ett kongerike i vikingtiden og tidlig middelalder."
+    },
+    {
+      "term": "Slaget på Stiklestad",
+      "def": "Slaget i 1030 der Olav Haraldsson falt; han ble senere dyrket som Olav den hellige."
+    },
+    {
+      "term": "Kristningen",
+      "def": "Overgangen fra norrøn religion til kristendom, gjennomført av kongene med overtalelse og tvang."
+    },
+    {
+      "term": "Nidaros",
+      "def": "Erkebispesete fra 1152/1153 i dagens Trondheim."
+    },
+    {
+      "term": "Borgerkrigstiden",
+      "def": "Ca. 1130–1240, da ulike kongsemner kjempet om tronen i Norge."
+    },
+    {
+      "term": "Landsloven",
+      "def": "Felles lov for hele Norge, innført av Magnus Lagabøte i 1274."
+    },
+    {
+      "term": "Ødegårder",
+      "def": "Gårder som ble forlatt etter svartedauden fordi det ikke var folk til å drive dem."
+    },
+    {
+      "term": "Kalmarunionen",
+      "def": "Union fra 1397 mellom Danmark, Norge og Sverige under én konge."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvilken hendelse brukes ofte som starten på vikingtiden?",
+      "options": [
+        "Slaget ved Stamford Bridge",
+        "Slaget på Stiklestad",
+        "Bosettingen på Island",
+        "Angrepet på Lindisfarne i 793"
+      ],
+      "correct": 3,
+      "explain": "Angrepet på klosteret i England regnes ofte som starten."
+    },
+    {
+      "id": "q02",
+      "text": "Hva gjorde langskipene viktige for vikingene?",
+      "options": [
+        "De kunne frakte store mengder korn",
+        "De var raske og kunne seile både på hav og elver",
+        "De kunne seile uten både vind og årer",
+        "De var bygd for å ligge stille som festninger"
+      ],
+      "correct": 1,
+      "explain": "Langskipene var raske og grunne."
+    },
+    {
+      "id": "q03",
+      "text": "Hvor kom Leiv Eiriksson rundt år 1000?",
+      "options": [
+        "Til Nord-Amerika",
+        "Til Grønland",
+        "Til Island",
+        "Til Russland"
+      ],
+      "correct": 0,
+      "explain": "Spor etter norrøn bosetting er funnet på Newfoundland."
+    },
+    {
+      "id": "q04",
+      "text": "Hva var et ting i vikingtiden?",
+      "options": [
+        "Et tempel for de norrøne gudene",
+        "En gård der høvdingen bodde",
+        "Et møte der frie menn avgjorde saker og lover",
+        "En handelsplass ved kysten"
+      ],
+      "correct": 2,
+      "explain": "Tinget var stedet for rettssaker og lovgivning."
+    },
+    {
+      "id": "q05",
+      "text": "Hva skjedde i slaget på Stiklestad i 1030?",
+      "options": [
+        "Harald Hårfagre samlet Norge",
+        "Olav Haraldsson falt",
+        "Norge ble kristnet på én dag",
+        "Vikingtiden tok slutt"
+      ],
+      "correct": 1,
+      "explain": "Olav ble etter døden dyrket som helgen."
+    },
+    {
+      "id": "q06",
+      "text": "Hvorfor styrket kristendommen kongemakten?",
+      "options": [
+        "Kirken betalte all skatt til kongen",
+        "Kongen ble valgt av paven",
+        "Bøndene fikk ikke lenger komme på tinget",
+        "Kongen kunne si at han styrte med Guds hjelp"
+      ],
+      "correct": 3,
+      "explain": "Kristendommen ga kongen en ny begrunnelse for makten."
+    },
+    {
+      "id": "q07",
+      "text": "Hva var årsaken til borgerkrigene i Norge?",
+      "options": [
+        "Alle kongssønner hadde rett til tronen",
+        "Bøndene gjorde opprør mot kirken",
+        "Danskekongen ville erobre Norge",
+        "Hanseatene ville ta over makten"
+      ],
+      "correct": 0,
+      "explain": "Når mange hadde arverett, ble det strid om tronen."
+    },
+    {
+      "id": "q08",
+      "text": "Hva var Landsloven fra 1274?",
+      "options": [
+        "En lov som forbød handel med hanseatene",
+        "En lov som ga kirken all jord",
+        "En felles lov for hele riket",
+        "En fredsavtale med Sverige"
+      ],
+      "correct": 2,
+      "explain": "Magnus Lagabøte fikk tilnavnet sitt fordi han forbedret lovene."
+    },
+    {
+      "id": "q09",
+      "text": "Hvor kom svartedauden til Norge i 1349?",
+      "options": [
+        "Trondheim",
+        "Bergen",
+        "Oslo",
+        "Tønsberg"
+      ],
+      "correct": 1,
+      "explain": "Pesten kom med et skip fra England."
+    },
+    {
+      "id": "q10",
+      "text": "Hvilke land var med i Kalmarunionen fra 1397?",
+      "options": [
+        "Danmark, Norge og Sverige",
+        "Norge, Island og Grønland",
+        "Danmark, Norge og England",
+        "Norge, Sverige og Finland"
+      ],
+      "correct": 0,
+      "explain": "Unionen samlet de tre nordiske kongerikene under én konge."
+    }
+  ],
+  "mindmap": {
+    "label": "Vikingtid og norsk middelalder",
+    "children": [
+      {
+        "label": "Vikingtiden ca. 793–1066",
+        "children": [
+          {
+            "label": "Langskip"
+          },
+          {
+            "label": "Plyndring, handel, bosetting"
+          },
+          {
+            "label": "Island, Grønland, Vinland"
+          }
+        ]
+      },
+      {
+        "label": "Samfunnet",
+        "children": [
+          {
+            "label": "Høvdinger, bønder, treller"
+          },
+          {
+            "label": "Ting"
+          },
+          {
+            "label": "Norrøn religion"
+          }
+        ]
+      },
+      {
+        "label": "Rikssamling og kristning",
+        "children": [
+          {
+            "label": "Harald Hårfagre"
+          },
+          {
+            "label": "Stiklestad 1030"
+          },
+          {
+            "label": "Nidaros 1152/1153"
+          }
+        ]
+      },
+      {
+        "label": "Borgerkrig og storhetstid",
+        "children": [
+          {
+            "label": "Borgerkrigstiden ca. 1130–1240"
+          },
+          {
+            "label": "Håkon Håkonsson"
+          },
+          {
+            "label": "Landsloven 1274"
+          }
+        ]
+      },
+      {
+        "label": "Krise og union",
+        "children": [
+          {
+            "label": "Svartedauden 1349"
+          },
+          {
+            "label": "Felles konge med Danmark 1380"
+          },
+          {
+            "label": "Kalmarunionen 1397"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Vikingene drev bare med plyndring.",
+        "correct": false,
+        "explain": "De drev også handel og bosatte seg i nye områder."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Olav Haraldsson ble dyrket som helgen etter at han falt på Stiklestad.",
+        "correct": true,
+        "explain": "Han ble kjent som Olav den hellige."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "Landsloven fra 1274 gjaldt bare for Vestlandet.",
+        "correct": false,
+        "explain": "Den var felles for hele riket."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Island og Grønland kom under norsk konge på 1260-tallet.",
+        "correct": true,
+        "explain": "Det skjedde under Håkon Håkonsson."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilken konge falt ved Stamford Bridge i 1066?",
+        "options": [
+          "Olav Tryggvason",
+          "Harald Hardråde",
+          "Håkon Håkonsson",
+          "Magnus Lagabøte"
+        ],
+        "correct": 1,
+        "explain": "Slaget regnes ofte som slutten på vikingtiden."
+      },
+      {
+        "id": "m06",
+        "type": "flervalg",
+        "text": "Hvilke av disse var norrøne guder?",
+        "options": [
+          "Zevs, Hera og Apollon",
+          "Jupiter, Mars og Venus",
+          "Odin, Tor og Frøy",
+          "Ra, Isis og Osiris"
+        ],
+        "correct": 2,
+        "explain": "De andre er greske, romerske og egyptiske guder."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilken by var Norges viktigste handelsby i høymiddelalderen?",
+        "options": [
+          "Bergen",
+          "Stavanger",
+          "Hamar",
+          "Tromsø"
+        ],
+        "correct": 0,
+        "explain": "Hanseatene fikk stor makt over handelen i Bergen."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Gjør rede for to mulige årsaker til vikingtoktene.",
+        "fasit": "Befolkningsvekst og mangel på jord kan ha fått folk til å dra ut. Andre årsaker var ønsket om rikdom og ære, handel, god skipsteknologi med langskipene og strid mellom høvdinger hjemme.",
+        "kriterier": [
+          "Nevner minst to årsaker.",
+          "Forklarer kort hvordan minst én av dem kunne føre til tokt."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Beskriv hvordan vikingsamfunnet var organisert.",
+        "fasit": "Samfunnet var delt i høvdinger, frie bønder og ufrie treller. Ætta ga vern og var viktig for ære og rettigheter. På tinget møttes frie menn for å løse tvister og vedta lover.",
+        "kriterier": [
+          "Nevner minst to grupper i samfunnet, for eksempel høvdinger, bønder og treller.",
+          "Nevner tinget eller ættas betydning."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Forklar hvordan kristningen av Norge styrket kongemakten.",
+        "fasit": "Kongene innførte kristendommen med overtalelse og tvang. Den nye troen ga kongen en ny begrunnelse for makten: Han styrte med Guds hjelp. Kirken ble også en organisasjon som kunne hjelpe kongen med å styre landet, og Olav den hellige ble et samlende symbol.",
+        "kriterier": [
+          "Forklarer at kongen kunne begrunne makten med Gud.",
+          "Nevner kirkeorganisasjonen eller Olav den hellige som samlende symbol."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Hvorfor kalles tiden under Håkon Håkonsson og Magnus Lagabøte for storhetstiden? Gi to eksempler.",
+        "fasit": "Etter borgerkrigene fikk riket ro og en sterk kongemakt. Grønland og Island kom under norsk konge på 1260-tallet, og Magnus Lagabøte innførte Landsloven i 1274, en felles lov for hele riket.",
+        "kriterier": [
+          "Gir minst to eksempler, for eksempel Island og Grønland, Landsloven eller sterk kongemakt etter borgerkrigene."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Beskriv hvilke følger svartedauden fikk for Norge.",
+        "fasit": "Pesten kom til Bergen i 1349, og trolig døde rundt halvparten av befolkningen. Mange gårder ble liggende øde, og kongen, kirken og adelen fikk mindre inntekter. Riket ble svekket, noe som bidro til at Norge kom i union med Danmark.",
+        "kriterier": [
+          "Nevner at en stor del av befolkningen døde.",
+          "Nevner minst én følge, for eksempel ødegårder, mindre inntekter eller et svekket rike."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Sagaene, skrevet ned på 1200-tallet, er en viktig kilde til vikingtiden. Drøft hvor pålitelige de er som kilde.",
+        "fasit": "Sagaene ble skrevet ned flere hundre år etter hendelsene, ofte på Island, og bygde på muntlige fortellinger. De kan være farget av forfatterens syn og av tiden de ble skrevet i, og noen ganger av ønsket om å hylle en konge. De gir likevel verdifull kunnskap, særlig når de kan sammenlignes med arkeologiske funn og andre kilder.",
+        "kriterier": [
+          "Peker på at sagaene ble skrevet ned lenge etter hendelsene eller bygde på muntlig tradisjon.",
+          "Drøfter både svakheter og verdi, for eksempel ved å sammenligne med arkeologi."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

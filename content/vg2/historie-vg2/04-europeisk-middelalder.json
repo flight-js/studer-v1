@@ -1,0 +1,433 @@
+{
+  "id": "europeisk-middelalder",
+  "fagId": "historie-vg2",
+  "trinnId": "vg2",
+  "name": "Europeisk middelalder",
+  "intro": "Middelalderen i Europa fra ca. 500 til 1500: føydalsamfunnet og stendene, kirkens makt, korstogene, byer og handel – og krisen som fulgte svartedauden.",
+  "kompetansemaal": [
+    3,
+    10,
+    11
+  ],
+  "sammendrag": "## En periode på tusen år\n\n**Middelalderen** er tiden mellom antikken og nytiden, fra omkring **500** til **1500**. Navnet kommer fra **humanistene** i renessansen, som så på perioden som en mørk «mellomtid» mellom antikken og sin egen tid. I dag mener historikere at det bildet er for enkelt. Perioden deles ofte i **tidlig middelalder** (ca. 500–1000), **høymiddelalder** (ca. 1000–1300) og **senmiddelalder** (ca. 1300–1500).\n\n## Føydalsamfunnet\n\nEtter Vestromerrikets fall oppsto nye germanske kongeriker. Det største var **Frankerriket**, og **Karl den store** ble kronet til keiser av paven i år **800**. Kongene manglet penger og embetsverk til å styre store områder, og et system med **len** vokste fram: Kongen ga jord til adelsmenn, **vasaller**, som lovet **troskap** og **militærtjeneste** til gjengjeld. Dette kalles **føydalisme**. De fleste var **bønder**, og mange var **livegne** som var bundet til jorda og måtte arbeide for godseieren.\n\nSamfunnet ble beskrevet som tre **stender**: **presteskapet** skulle be, **adelen** skulle kjempe og **bøndene** skulle arbeide. Ordningen ble sett på som skapt av Gud, og det ga makten **legitimitet**.\n\n## Kirkens makt\n\nDen **katolske kirken** var den største og rikeste institusjonen i Vest-Europa. Den eide mye jord og krevde **tiende**, en tidel av avlingen. **Paven** i Roma ledet kirken. I **klostrene** kopierte munker bøker og drev skoler. Kirken og kongene kjempet om makt, blant annet om hvem som skulle utnevne biskoper. I **1054** ble kirken delt i den **katolske** kirken i vest og den **ortodokse** kirken i øst.\n\n## Korstogene\n\nI **1095** oppfordret pave **Urban 2.** kristne riddere til å erobre **Jerusalem** fra muslimene. Korsfarerne inntok byen i **1099**, men korsfarerstatene gikk tapt igjen, og det siste korsfarerfestet, Akko, falt i **1291**. Korstogene førte til vold mot muslimer og jøder, men også til økt **handel** og **kontakt** med den arabiske verden, der vitenskap og filosofi sto sterkt.\n\n## Byer, handel og universiteter\n\nI høymiddelalderen vokste befolkningen, og nye **byer** ble grunnlagt. Håndverkere organiserte seg i **laug**, og nordtyske handelsbyer dannet **Hansaforbundet**, som kontrollerte handelen i Østersjøen og Nordsjøen. De første **universitetene** kom, blant annet i **Bologna** og **Paris**, og store **katedraler** ble bygd.\n\n## Svartedauden og krise\n\n**Svartedauden**, en pestepidemi, rammet Europa fra **1347**. På få år døde trolig mellom en tredjedel og halvparten av befolkningen, og mange gårder ble liggende øde. Mangelen på arbeidskraft ga ofte overlevende bønder i Vest-Europa bedre vilkår, og livegenskapen ble svekket. Senmiddelalderen var også preget av kriger, som **hundreårskrigen** mellom England og Frankrike.",
+  "flashcards": [
+    {
+      "term": "Middelalderen",
+      "def": "Tiden mellom antikken og nytiden, fra ca. 500 til 1500."
+    },
+    {
+      "term": "Føydalisme",
+      "def": "System der kongen ga jord (len) til adelsmenn mot troskap og militærtjeneste."
+    },
+    {
+      "term": "Len",
+      "def": "Jord eller rettigheter som en vasall fikk av kongen eller en annen herre."
+    },
+    {
+      "term": "Vasall",
+      "def": "En som fikk len av en herre og lovet troskap og militærtjeneste til gjengjeld."
+    },
+    {
+      "term": "Livegne",
+      "def": "Bønder som var bundet til jorda og måtte arbeide for godseieren."
+    },
+    {
+      "term": "Stendersamfunnet",
+      "def": "Samfunn delt i tre stender: presteskapet som ba, adelen som kjempet, og bøndene som arbeidet."
+    },
+    {
+      "term": "Tiende",
+      "def": "Avgift til kirken på en tidel av avlingen."
+    },
+    {
+      "term": "Paven",
+      "def": "Lederen av den katolske kirken, med sete i Roma."
+    },
+    {
+      "term": "Kloster",
+      "def": "Samfunn av munker eller nonner som levde etter faste regler, og som kopierte bøker og drev skoler."
+    },
+    {
+      "term": "Det store skisma",
+      "def": "Delingen av kirken i en katolsk og en ortodoks del i 1054."
+    },
+    {
+      "term": "Korstogene",
+      "def": "Kristne krigstog for å erobre Jerusalem og Det hellige land, fra 1096 til 1291."
+    },
+    {
+      "term": "Hansaforbundet",
+      "def": "Forbund av nordtyske handelsbyer som kontrollerte handelen i Østersjøen og Nordsjøen."
+    },
+    {
+      "term": "Laug",
+      "def": "Sammenslutning av håndverkere i samme fag i en by.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Karl den store",
+      "def": "Konge av Frankerriket som ble kronet til keiser av paven i år 800.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Svartedauden",
+      "def": "Pestepidemi fra 1347 som drepte mellom en tredjedel og halvparten av Europas befolkning."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Omtrent når regner vi middelalderen i Europa?",
+      "options": [
+        "Ca. 500–1500",
+        "Ca. 800 f.Kr.–500 e.Kr.",
+        "Ca. 1500–1800",
+        "Ca. 300–1100"
+      ],
+      "correct": 0,
+      "explain": "Middelalderen ligger mellom antikken og nytiden."
+    },
+    {
+      "id": "q02",
+      "text": "Hva fikk en vasall av kongen i føydalsamfunnet?",
+      "options": [
+        "Lønn i sølv for hvert år i tjeneste",
+        "En plass i kirkens råd i Roma",
+        "Jord, et len, mot troskap og krigstjeneste",
+        "Rett til å velge den neste kongen"
+      ],
+      "correct": 2,
+      "explain": "Lenet var jord eller rettigheter mot troskap og militærtjeneste."
+    },
+    {
+      "id": "q03",
+      "text": "Hvilken stand skulle be, ifølge middelalderens samfunnslære?",
+      "options": [
+        "Adelen",
+        "Presteskapet",
+        "Bøndene",
+        "Kjøpmennene"
+      ],
+      "correct": 1,
+      "explain": "Presteskapet ba, adelen kjempet og bøndene arbeidet."
+    },
+    {
+      "id": "q04",
+      "text": "Hva var tiende?",
+      "options": [
+        "En skatt til kongen på en tidel av jorda",
+        "Ti dagers arbeid for godseieren hvert år",
+        "En bot for å bryte kirkens regler",
+        "En avgift til kirken på en tidel av avlingen"
+      ],
+      "correct": 3,
+      "explain": "Tienden ga kirken store inntekter."
+    },
+    {
+      "id": "q05",
+      "text": "Hva skjedde med kirken i 1054?",
+      "options": [
+        "Den flyttet hovedsetet fra Roma til Avignon",
+        "Den ble underlagt keiseren i Konstantinopel",
+        "Den ble delt i en katolsk og en ortodoks kirke",
+        "Den forbød alle klostre i Vest-Europa"
+      ],
+      "correct": 2,
+      "explain": "Delingen kalles det store skisma."
+    },
+    {
+      "id": "q06",
+      "text": "Hvem oppfordret til det første korstoget i 1095?",
+      "options": [
+        "Pave Urban 2.",
+        "Karl den store",
+        "Keiser Konstantin",
+        "Martin Luther"
+      ],
+      "correct": 0,
+      "explain": "Paven ba kristne riddere erobre Jerusalem."
+    },
+    {
+      "id": "q07",
+      "text": "Hvilken følge fikk korstogene i tillegg til krig og vold?",
+      "options": [
+        "Kristendommen ble statsreligion i Romerriket",
+        "Jerusalem ble varig kristent fram til i dag",
+        "Paven mistet all makt i Europa",
+        "Økt handel og kontakt med den arabiske verden"
+      ],
+      "correct": 3,
+      "explain": "Kontakten førte varer og kunnskap til Europa."
+    },
+    {
+      "id": "q08",
+      "text": "Hva var Hansaforbundet?",
+      "options": [
+        "Et forbund av riddere som dro på korstog",
+        "Et forbund av nordtyske handelsbyer",
+        "En gruppe munker som kopierte bøker",
+        "Et forbund av konger mot paven"
+      ],
+      "correct": 1,
+      "explain": "Hanseatene kontrollerte handelen i Østersjøen og Nordsjøen."
+    },
+    {
+      "id": "q09",
+      "text": "Hvorfor fikk mange overlevende bønder bedre vilkår etter svartedauden?",
+      "options": [
+        "Kirken avskaffet tienden etter pesten",
+        "Kongene ga alle bønder adelstitler",
+        "Det ble mangel på arbeidskraft",
+        "Byene tok imot alle bønder gratis"
+      ],
+      "correct": 2,
+      "explain": "Når det var få til å arbeide, kunne bøndene stille krav."
+    },
+    {
+      "id": "q10",
+      "text": "Hvorfor kalte humanistene i renessansen perioden for middelalder?",
+      "options": [
+        "De så den som en mørk mellomtid mellom antikken og sin egen tid",
+        "Den lå midt mellom to store pestepidemier i Europa",
+        "Den lå midt i kirkens tusenårige historie",
+        "Folk som levde da, kalte selv tiden for det"
+      ],
+      "correct": 0,
+      "explain": "Betegnelsen er gitt i ettertid av humanistene."
+    }
+  ],
+  "mindmap": {
+    "label": "Europeisk middelalder",
+    "children": [
+      {
+        "label": "Perioder",
+        "children": [
+          {
+            "label": "Tidlig ca. 500–1000"
+          },
+          {
+            "label": "Høy ca. 1000–1300"
+          },
+          {
+            "label": "Sen ca. 1300–1500"
+          }
+        ]
+      },
+      {
+        "label": "Føydalsamfunnet",
+        "children": [
+          {
+            "label": "Len og vasaller"
+          },
+          {
+            "label": "Livegne bønder"
+          },
+          {
+            "label": "Tre stender"
+          }
+        ]
+      },
+      {
+        "label": "Kirken",
+        "children": [
+          {
+            "label": "Paven"
+          },
+          {
+            "label": "Klostre"
+          },
+          {
+            "label": "Tiende"
+          },
+          {
+            "label": "Skisma 1054"
+          }
+        ]
+      },
+      {
+        "label": "Korstogene",
+        "children": [
+          {
+            "label": "Urban 2. 1095"
+          },
+          {
+            "label": "Jerusalem 1099"
+          },
+          {
+            "label": "Akko 1291"
+          }
+        ]
+      },
+      {
+        "label": "Byer og handel",
+        "children": [
+          {
+            "label": "Laug"
+          },
+          {
+            "label": "Hansaforbundet"
+          },
+          {
+            "label": "Universiteter"
+          }
+        ]
+      },
+      {
+        "label": "Krise",
+        "children": [
+          {
+            "label": "Svartedauden 1347"
+          },
+          {
+            "label": "Ødegårder"
+          },
+          {
+            "label": "Hundreårskrigen"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Karl den store ble kronet til keiser av paven i år 800.",
+        "correct": true,
+        "explain": "Kroningen viste samarbeidet mellom kongemakt og kirke."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Livegne bønder kunne fritt flytte dit de ville.",
+        "correct": false,
+        "explain": "De var bundet til jorda og godseieren."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "Korsfarerne erobret Jerusalem i 1099.",
+        "correct": true,
+        "explain": "Byen gikk senere tapt igjen."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Svartedauden rammet bare byene, ikke landsbygda.",
+        "correct": false,
+        "explain": "Pesten rammet både byer og landsbygd, og mange gårder ble liggende øde."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva gjorde munkene i klostrene blant annet?",
+        "options": [
+          "Kopierte bøker og drev skoler",
+          "Krevde inn skatt for kongen",
+          "Ledet hæren i krig",
+          "Dømte i kongens domstoler"
+        ],
+        "correct": 0,
+        "explain": "Klostrene tok vare på skriftkulturen."
+      },
+      {
+        "id": "m06",
+        "type": "flervalg",
+        "text": "Hvilken by fikk et av de første universitetene i Europa?",
+        "options": [
+          "Lübeck",
+          "Bergen",
+          "Bologna",
+          "Jerusalem"
+        ],
+        "correct": 2,
+        "explain": "Universitetet i Bologna regnes som det eldste i Europa."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilke land kjempet i hundreårskrigen?",
+        "options": [
+          "Spania og Portugal",
+          "England og Frankrike",
+          "Danmark og Sverige",
+          "Frankrike og Det tysk-romerske riket"
+        ],
+        "correct": 1,
+        "explain": "Krigen varte fra 1337 til 1453.",
+        "niva": "eksempel"
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hvordan føydalismen fungerte. Bruk begrepene len og vasall.",
+        "fasit": "Kongen ga jord, et len, til adelsmenn. Adelsmennene ble kongens vasaller og lovet troskap og militærtjeneste til gjengjeld. På jorda bodde bønder, ofte livegne, som arbeidet for godseieren.",
+        "kriterier": [
+          "Forklarer len som jord eller rettigheter gitt av en herre.",
+          "Forklarer at vasallen lovet troskap eller militærtjeneste til gjengjeld."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Beskriv stendersamfunnet, og forklar hvordan det ga makten legitimitet.",
+        "fasit": "Samfunnet ble delt i tre stender: presteskapet som ba, adelen som kjempet og bøndene som arbeidet. Ordningen ble sett på som skapt av Gud, og derfor var det vanskelig å stille spørsmål ved at noen hadde makt og andre ikke.",
+        "kriterier": [
+          "Nevner de tre stendene og oppgavene deres.",
+          "Forklarer at ordningen ble sett på som gudgitt, og at det ga makten legitimitet."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Gjør rede for hvorfor kirken hadde så stor makt i middelalderen.",
+        "fasit": "Kirken var den største jordeieren og krevde tiende. Gjennom klostrene hadde den mye av utdanningen og skriftkulturen, og den bestemte hva som var rett tro. Paven kunne også true konger med å utestenge dem fra kirken.",
+        "kriterier": [
+          "Nevner minst to grunner, for eksempel jord, tiende, utdanning eller troens betydning."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Forklar hvorfor korstogene startet, og nevn to følger de fikk.",
+        "fasit": "Pave Urban 2. oppfordret i 1095 kristne riddere til å erobre Jerusalem fra muslimene. Mange dro av religiøse grunner, men også for jord og rikdom. Følger var vold mot muslimer og jøder, økt handel og kontakt med den arabiske verden og nye ideer til Europa.",
+        "kriterier": [
+          "Nevner pavens oppfordring eller målet om å erobre Jerusalem.",
+          "Nevner minst to følger."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Beskriv hvordan svartedauden påvirket samfunnet i Europa.",
+        "fasit": "Pesten drepte trolig mellom en tredjedel og halvparten av befolkningen fra 1347. Mange gårder ble liggende øde. Mangelen på arbeidskraft ga mange overlevende bønder i Vest-Europa bedre vilkår, og livegenskapen ble svekket.",
+        "kriterier": [
+          "Nevner at en stor del av befolkningen døde.",
+          "Nevner minst én følge, for eksempel ødegårder, mangel på arbeidskraft eller bedre vilkår for bønder."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Humanistene i renessansen så på middelalderen som en mørk tid. Drøft om dette er et rimelig bilde av perioden.",
+        "fasit": "Det var mye krig, sykdom og fattigdom, og kirken bestemte hva folk skulle tro. Samtidig ble kunnskap tatt vare på i klostrene, det ble grunnlagt byer og universiteter, og handel og arkitektur blomstret i høymiddelalderen. Bildet av en mørk tid sier også mye om hvordan humanistene ville framstille sin egen tid som ny.",
+        "kriterier": [
+          "Gir minst ett argument for og ett mot bildet av en mørk tid.",
+          "Viser forståelse for at betegnelsen er gitt i ettertid av en bestemt gruppe."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

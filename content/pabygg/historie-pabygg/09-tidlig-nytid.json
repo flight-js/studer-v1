@@ -1,0 +1,418 @@
+{
+  "id": "tidlig-nytid",
+  "fagId": "historie-pabygg",
+  "trinnId": "pabygg",
+  "name": "Tidlig nytid: renessanse, reformasjon og oppdagelser",
+  "intro": "Hvordan renessansen, boktrykkerkunsten, oppdagelsesreisene, reformasjonen og den vitenskapelige revolusjonen endret Europa fra ca. 1500 – og hvordan kongene samlet makten i eneveldet.",
+  "kompetansemaal": [
+    10,
+    11
+  ],
+  "sammendrag": "## En ny tid\n\n**Tidlig nytid** er tiden fra omkring **1500** til slutten av **1700-tallet**. Overgangen fra middelalderen markeres ofte med flere hendelser: **boktrykkerkunsten** rundt **1450**, osmanernes erobring av **Konstantinopel** i **1453**, **Columbus'** reise til Amerika i **1492** og **reformasjonen** fra **1517**. Ingen av dem endret alt på én gang, og historikere velger ulike skiller.\n\n## Renessansen\n\n**Renessansen** betyr «gjenfødelse» og startet i Italia på 1300- og 1400-tallet. Rike byer som **Firenze** hadde handel og penger til kunst. **Humanistene** studerte greske og romerske tekster og satte **mennesket** og evnene dets i sentrum. Kunstnere som **Leonardo da Vinci** og **Michelangelo** ble berømte. Rundt **1450** tok **Johann Gutenberg** i bruk trykking med løse typer. Bøker ble billigere, og nye ideer spredte seg raskt.\n\n## Oppdagelsesreisene\n\nPortugal og Spania søkte sjøveien til Asias krydder og rikdommer. **Kristoffer Columbus** kom til Amerika i **1492**, og **Vasco da Gama** seilte rundt Afrika til India i **1498**. Europeerne grunnla **kolonier**. Krig, tvangsarbeid og sykdommer som kopper tok livet av millioner av urfolk i Amerika, og den **atlantiske slavehandelen** førte millioner av afrikanere over havet.\n\n## Reformasjonen\n\nI **1517** kritiserte munken **Martin Luther** kirkens **avlatshandel** i de **95 tesene**. Han mente mennesket blir frelst ved **troen alene**, og at **Bibelen**, ikke paven, er den høyeste autoriteten. Med boktrykkerkunsten spredte ideene seg raskt, og den vestlige kirken ble delt i **katolikker** og **protestanter**. I mange land, også **Danmark-Norge** fra **1536/1537**, ble kongen leder av kirken og overtok kirkens jord. Den katolske kirken svarte med **motreformasjonen**, og strid mellom katolikker og protestanter førte til kriger, som **trettiårskrigen** (**1618–1648**).\n\n## Den vitenskapelige revolusjonen\n\n**Nikolaus Kopernikus** hevdet i **1543** at jorda går rundt sola. **Galileo Galilei** støttet synet med observasjoner og kom i konflikt med kirken. **Isaac Newton** forklarte tyngdekraften i **1687**. Kunnskap skulle bygge på observasjon, eksperimenter og matematikk, ikke bare på gamle autoriteter.\n\n## Eneveldet\n\nMange konger samlet makten i et **enevelde**. De mente makten var gitt av Gud (**gudsnåde**), og de bygde opp hærer, skatter og embetsverk. Den franske kongen **Ludvig 14.** ble selve bildet på en enevoldskonge. I **England** gikk det annerledes: Etter **revolusjonen** i **1688** måtte kongen dele makten med **parlamentet**.",
+  "flashcards": [
+    {
+      "term": "Tidlig nytid",
+      "def": "Tiden fra ca. 1500 til slutten av 1700-tallet."
+    },
+    {
+      "term": "Renessansen",
+      "def": "«Gjenfødelse»: kulturell bevegelse fra Italia som tok opp igjen idealer fra antikken."
+    },
+    {
+      "term": "Humanisme",
+      "def": "Retning i renessansen som studerte antikke tekster og satte mennesket i sentrum."
+    },
+    {
+      "term": "Boktrykkerkunsten",
+      "def": "Trykking med løse typer, tatt i bruk av Johann Gutenberg rundt 1450."
+    },
+    {
+      "term": "Oppdagelsesreisene",
+      "def": "Europeiske sjøreiser fra 1400-tallet som førte til kontakt med og kolonisering av andre verdensdeler."
+    },
+    {
+      "term": "Kolonisering",
+      "def": "Når en stat tar kontroll over og bosetter et område utenfor sitt eget land."
+    },
+    {
+      "term": "Atlantisk slavehandel",
+      "def": "Handelen der millioner av afrikanere ble ført som slaver til Amerika."
+    },
+    {
+      "term": "Reformasjonen",
+      "def": "Bruddet med den katolske kirken som startet med Martin Luther i 1517."
+    },
+    {
+      "term": "Martin Luther",
+      "def": "Tysk munk som i 1517 kritiserte avlatshandelen og la grunnlaget for den protestantiske kirken."
+    },
+    {
+      "term": "Avlat",
+      "def": "Brev fra kirken som skulle gi tilgivelse for synder, ofte mot betaling."
+    },
+    {
+      "term": "Motreformasjonen",
+      "def": "Den katolske kirkens svar på reformasjonen."
+    },
+    {
+      "term": "Den vitenskapelige revolusjonen",
+      "def": "Overgangen på 1500- og 1600-tallet til kunnskap bygd på observasjon, eksperiment og matematikk."
+    },
+    {
+      "term": "Enevelde",
+      "def": "Styreform der kongen har all makt og ikke er bundet av andre institusjoner."
+    },
+    {
+      "term": "Gudsnåde",
+      "def": "Tanken om at kongens makt er gitt av Gud."
+    },
+    {
+      "term": "Trettiårskrigen",
+      "def": "Krig i Europa 1618–1648, delvis mellom katolikker og protestanter.",
+      "niva": "eksempel"
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva betyr ordet renessanse?",
+      "options": [
+        "Fornyelse av kirken",
+        "Gjenfødelse",
+        "Oppdagelse",
+        "Opplysning"
+      ],
+      "correct": 1,
+      "explain": "Renessansen tok opp igjen idealer fra antikken."
+    },
+    {
+      "id": "q02",
+      "text": "Hvorfor var boktrykkerkunsten så viktig?",
+      "options": [
+        "Den gjorde at bare kirken kunne lage bøker",
+        "Den gjorde latin til et forbudt språk",
+        "Den gjorde at alle lærte å lese med en gang",
+        "Den gjorde bøker billigere og spredte ideer raskt"
+      ],
+      "correct": 3,
+      "explain": "Trykte bøker kunne lages i mange eksemplarer."
+    },
+    {
+      "id": "q03",
+      "text": "Hva kritiserte Martin Luther i de 95 tesene?",
+      "options": [
+        "Avlatshandelen",
+        "Korstogene",
+        "Kongens skatter",
+        "Klosterlivet i Spania"
+      ],
+      "correct": 0,
+      "explain": "Luther mente man ikke kunne kjøpe seg tilgivelse."
+    },
+    {
+      "id": "q04",
+      "text": "Hva var Luthers syn på frelse?",
+      "options": [
+        "Mennesket blir frelst ved gode gjerninger",
+        "Mennesket blir frelst ved å kjøpe avlat",
+        "Mennesket blir frelst ved troen alene",
+        "Mennesket blir frelst ved å adlyde paven"
+      ],
+      "correct": 2,
+      "explain": "Troen alene var et kjernepunkt i reformasjonen."
+    },
+    {
+      "id": "q05",
+      "text": "Hva skjedde med kirken i Danmark-Norge i 1536/1537?",
+      "options": [
+        "Kongen ble leder av kirken og tok kirkens jord",
+        "Paven fikk mer makt over biskopene",
+        "Klostrene fikk eie all jord i Norge",
+        "Den ortodokse kirken ble statskirke"
+      ],
+      "correct": 0,
+      "explain": "Reformasjonen styrket kongemakten."
+    },
+    {
+      "id": "q06",
+      "text": "Hvem seilte rundt Afrika til India i 1498?",
+      "options": [
+        "Kristoffer Columbus",
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "Leiv Eiriksson"
+      ],
+      "correct": 1,
+      "explain": "Han var portugisisk."
+    },
+    {
+      "id": "q07",
+      "text": "Hva var en viktig følge av oppdagelsesreisene for urfolk i Amerika?",
+      "options": [
+        "De fikk stemmerett i Spania",
+        "De overtok handelen med Asia",
+        "De ble kristnet uten motstand",
+        "Millioner døde av krig, tvangsarbeid og sykdom"
+      ],
+      "correct": 3,
+      "explain": "Sykdommer som kopper var særlig dødelige."
+    },
+    {
+      "id": "q08",
+      "text": "Hva hevdet Kopernikus i 1543?",
+      "options": [
+        "At jorda er flat",
+        "At sola går rundt jorda",
+        "At jorda går rundt sola",
+        "At månen lyser av seg selv"
+      ],
+      "correct": 2,
+      "explain": "Synet kalles det heliosentriske verdensbildet."
+    },
+    {
+      "id": "q09",
+      "text": "Hva menes med enevelde?",
+      "options": [
+        "At kongen har all makt",
+        "At folket velger kongen",
+        "At kirken styrer staten",
+        "At adelen deler makten med kongen"
+      ],
+      "correct": 0,
+      "explain": "Kongen var ikke bundet av andre institusjoner."
+    },
+    {
+      "id": "q10",
+      "text": "Hvordan skilte England seg fra Frankrike etter 1688?",
+      "options": [
+        "Kongen fikk enda mer makt enn før",
+        "Kongen måtte dele makten med parlamentet",
+        "England ble en republikk uten konge",
+        "Paven fikk styre den engelske kirken"
+      ],
+      "correct": 1,
+      "explain": "England fikk et konstitusjonelt monarki."
+    }
+  ],
+  "mindmap": {
+    "label": "Tidlig nytid",
+    "children": [
+      {
+        "label": "Renessansen",
+        "children": [
+          {
+            "label": "Italia og Firenze"
+          },
+          {
+            "label": "Humanisme"
+          },
+          {
+            "label": "Boktrykkerkunsten ca. 1450"
+          }
+        ]
+      },
+      {
+        "label": "Oppdagelsesreisene",
+        "children": [
+          {
+            "label": "Columbus 1492"
+          },
+          {
+            "label": "Vasco da Gama 1498"
+          },
+          {
+            "label": "Kolonier og slavehandel"
+          }
+        ]
+      },
+      {
+        "label": "Reformasjonen",
+        "children": [
+          {
+            "label": "Luther 1517"
+          },
+          {
+            "label": "Troen alene"
+          },
+          {
+            "label": "Danmark-Norge 1536/1537"
+          },
+          {
+            "label": "Motreformasjonen"
+          }
+        ]
+      },
+      {
+        "label": "Vitenskap",
+        "children": [
+          {
+            "label": "Kopernikus"
+          },
+          {
+            "label": "Galilei"
+          },
+          {
+            "label": "Newton"
+          }
+        ]
+      },
+      {
+        "label": "Makt",
+        "children": [
+          {
+            "label": "Enevelde og gudsnåde"
+          },
+          {
+            "label": "Ludvig 14."
+          },
+          {
+            "label": "England: parlamentet"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Renessansen startet i Italia.",
+        "correct": true,
+        "explain": "Rike byer som Firenze hadde penger til kunst og lærdom."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Columbus kom til Amerika i 1492.",
+        "correct": true,
+        "explain": "Reisen ble støttet av den spanske kongemakten."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "Reformasjonen førte til at hele den vestlige kirken ble protestantisk.",
+        "correct": false,
+        "explain": "Kirken ble delt i katolikker og protestanter."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Galileo Galilei støttet kirkens syn om at sola går rundt jorda.",
+        "correct": false,
+        "explain": "Han støttet Kopernikus og kom i konflikt med kirken."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvem tok i bruk trykking med løse typer i Europa rundt 1450?",
+        "options": [
+          "Leonardo da Vinci",
+          "Martin Luther",
+          "Johann Gutenberg",
+          "Isaac Newton"
+        ],
+        "correct": 2,
+        "explain": "Gutenberg arbeidet i Mainz."
+      },
+      {
+        "id": "m06",
+        "type": "flervalg",
+        "text": "Hvilken krig varte fra 1618 til 1648?",
+        "options": [
+          "Hundreårskrigen",
+          "Trettiårskrigen",
+          "Sjuårskrigen",
+          "Peloponneskrigen"
+        ],
+        "correct": 1,
+        "explain": "Krigen herjet særlig i de tyske statene."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilken konge regnes som selve bildet på en enevoldskonge?",
+        "options": [
+          "Henrik 8. av England",
+          "Christian 4. av Danmark-Norge",
+          "Ludvig 14. av Frankrike",
+          "Karl den store"
+        ],
+        "correct": 2,
+        "explain": "Ludvig 14. ble kalt Solkongen.",
+        "niva": "eksempel"
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hva renessansen var, og hvorfor den startet i Italia.",
+        "fasit": "Renessansen var en kulturell bevegelse der man tok opp igjen idealer fra antikken og satte mennesket i sentrum. Den startet i Italia fordi rike handelsbyer som Firenze hadde penger til kunst og lærdom, og fordi minnene fra Romerriket var nær.",
+        "kriterier": [
+          "Forklarer at renessansen tok opp igjen antikke idealer eller satte mennesket i sentrum.",
+          "Gir minst én grunn til at den startet i Italia."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Gjør rede for hvorfor Martin Luther brøt med den katolske kirken, og forklar hvorfor ideene hans spredte seg raskt.",
+        "fasit": "Luther kritiserte avlatshandelen og mente mennesket blir frelst ved troen alene, og at Bibelen, ikke paven, er den høyeste autoriteten. Boktrykkerkunsten gjorde at skriftene hans ble spredt raskt, og mange fyrster støttet ham fordi de kunne få makt over kirken og jorda dens.",
+        "kriterier": [
+          "Nevner kritikken av avlat eller læren om troen alene eller Bibelens autoritet.",
+          "Forklarer spredningen, for eksempel med boktrykkerkunsten eller fyrstenes støtte."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Beskriv to følger av de europeiske oppdagelsesreisene.",
+        "fasit": "Europeerne grunnla kolonier og hentet rikdommer fra Amerika og Asia. Millioner av urfolk døde av krig, tvangsarbeid og sykdommer, og den atlantiske slavehandelen førte millioner av afrikanere til Amerika. Planter, dyr og sykdommer ble også spredt mellom kontinentene.",
+        "kriterier": [
+          "Nevner minst to følger.",
+          "Viser at følgene var ulike for europeere og for urfolk eller afrikanere."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Forklar hvordan reformasjonen styrket kongemakten i Danmark-Norge.",
+        "fasit": "Da reformasjonen ble innført i 1536/1537, ble kongen leder av kirken. Han overtok kirkens jord og inntekter, og den katolske erkebiskopen, som hadde vært en mektig motstander, måtte flykte. Prestene ble kongens embetsmenn.",
+        "kriterier": [
+          "Nevner at kongen ble kirkens leder eller overtok kirkens jord.",
+          "Forklarer hvorfor dette ga kongen mer makt."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Hva var den vitenskapelige revolusjonen? Gi ett eksempel.",
+        "fasit": "Den vitenskapelige revolusjonen var overgangen på 1500- og 1600-tallet til kunnskap bygd på observasjon, eksperimenter og matematikk i stedet for gamle autoriteter. Eksempler er Kopernikus, som hevdet at jorda går rundt sola, og Newton, som forklarte tyngdekraften.",
+        "kriterier": [
+          "Forklarer at kunnskap skulle bygge på observasjon, eksperimenter eller matematikk.",
+          "Gir ett eksempel på en forsker eller oppdagelse."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Forklar hva enevelde er, og hvordan kongene begrunnet makten sin. Sammenlign med utviklingen i England etter 1688.",
+        "fasit": "I et enevelde har kongen all makt og er ikke bundet av andre institusjoner. Kongene mente makten var gitt av Gud, og bygde opp hær, skatter og embetsverk. I England måtte kongen etter revolusjonen i 1688 dele makten med parlamentet.",
+        "kriterier": [
+          "Forklarer enevelde og gudsnåde som begrunnelse.",
+          "Sammenligner med England, der parlamentet fikk makt."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

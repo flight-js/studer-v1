@@ -434,7 +434,7 @@ Læreplan: [UTV01-03](https://www.udir.no/lk20/utv01-03/kompetansemaal-og-vurder
 - 🟡 **Kjønn og karrierevalg** – utkast (370 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (909 ord · 22 kort (21 kjerne) · 12 quiz · 19 i miniprøve · 25 noder i tankekart)
 
-## Historie (pabygg) – 21 av 21 temaer ferdig
+## Historie (pabygg) – 27 av 27 temaer ferdig
 
 Læreplan: [HIS01-03](https://www.udir.no/lk20/his01-03/kompetansemaal-og-vurdering/kv86)
 
@@ -442,6 +442,12 @@ Læreplan: [HIS01-03](https://www.udir.no/lk20/his01-03/kompetansemaal-og-vurder
 - 🟡 **Historisk metode og ulike framstillinger** – utkast (441 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Historiske personer og handlingsrom** – utkast (445 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Brudd, kontinuitet og historisk betydning** – utkast (434 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **Antikkens Hellas** – utkast (412 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Romerriket** – utkast (432 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 26 noder i tankekart)
+- 🟡 **Europeisk middelalder** – utkast (411 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 26 noder i tankekart)
+- 🟡 **Vikingtid og norsk middelalder** – utkast (377 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Tidlig nytid: renessanse, reformasjon og oppdagelser** – utkast (372 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
+- 🟡 **Dansketiden: Norge under Danmark** – utkast (413 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Minnekultur – hvordan fortiden minnes** – utkast (417 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Mat og naturressurser gjennom historien** – utkast (417 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Demografiske endringer** – utkast (404 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
@@ -458,7 +464,7 @@ Læreplan: [HIS01-03](https://www.udir.no/lk20/his01-03/kompetansemaal-og-vurder
 - 🟡 **Historiebruk og nasjonal identitet i Norge** – utkast (481 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Myndiggjøring og frigjøring i norsk og samisk historie** – utkast (426 ord · 15 kort (5 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Velferdsutviklingen i Norge på 1900-tallet** – utkast (369 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1581 ord · 25 kort (25 kjerne) · 15 quiz · 20 i miniprøve · 46 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1704 ord · 25 kort (25 kjerne) · 15 quiz · 20 i miniprøve · 49 noder i tankekart)
 
 ## Matematikk 2P-Y (pabygg) – 9 av 9 temaer ferdig
 
@@ -767,11 +773,17 @@ Læreplan: [HIF01-04](https://www.udir.no/lk20/hif01-04/kompetansemaal-og-vurder
 - 🟡 **Natur, miljø og virkelighetsoppfatninger** – utkast (501 ord · 15 kort (3 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1269 ord · 22 kort (22 kjerne) · 12 quiz · 19 i miniprøve · 35 noder i tankekart)
 
-## Historie (vg2) – 10 av 10 temaer ferdig
+## Historie (vg2) – 16 av 16 temaer ferdig
 
 Læreplan: [HIS01-03](https://www.udir.no/lk20/his01-03/kompetansemaal-og-vurdering/kv84)
 
 - 🟡 **Historie som fag: kilder og periodisering** – utkast (368 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Antikkens Hellas** – utkast (412 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Romerriket** – utkast (432 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 26 noder i tankekart)
+- 🟡 **Europeisk middelalder** – utkast (411 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 26 noder i tankekart)
+- 🟡 **Vikingtid og norsk middelalder** – utkast (377 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Tidlig nytid: renessanse, reformasjon og oppdagelser** – utkast (372 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
+- 🟡 **Dansketiden: Norge under Danmark** – utkast (413 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Minnekultur – hvordan fortiden minnes** – utkast (417 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Mat og naturressurser gjennom historien** – utkast (417 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Demografiske endringer** – utkast (404 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
@@ -780,7 +792,7 @@ Læreplan: [HIS01-03](https://www.udir.no/lk20/his01-03/kompetansemaal-og-vurder
 - 🟡 **Kommunikasjon og kulturmøter** – utkast (397 ord · 15 kort (6 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Makt og legitimitet fra middelalder til tidlig nytid** – utkast (420 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Religion, makt og identitet** – utkast (435 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1276 ord · 18 kort (16 kjerne) · 13 quiz · 20 i miniprøve · 28 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1472 ord · 22 kort (20 kjerne) · 15 quiz · 20 i miniprøve · 31 noder i tankekart)
 
 ## Informasjonsteknologi 1 (vg2) – 12 av 12 temaer ferdig
 

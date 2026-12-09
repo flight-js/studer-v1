@@ -16,7 +16,7 @@ const filter = process.argv[2] ?? "";
 
 const LIMITS = {
   sammendragOrd: [300, 600],
-  sammendragOrdRepetisjon: [450, 1600], // repetisjonstemaet samler hele faget (npm run content:repetisjon)
+  sammendragOrdRepetisjon: [450, 1800], // repetisjonstemaet samler hele faget (npm run content:repetisjon); påbygg samler to års pensum
   flashcards: [8, 25],
   kjernebegreper: 8, // advarsel under dette (se nivåsjekken)
   quiz: [10, 15],

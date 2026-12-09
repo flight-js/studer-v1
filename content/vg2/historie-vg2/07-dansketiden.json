@@ -1,0 +1,425 @@
+{
+  "id": "dansketiden",
+  "fagId": "historie-vg2",
+  "trinnId": "vg2",
+  "name": "Dansketiden: Norge under Danmark",
+  "intro": "Norge i union med Danmark fra 1380 til 1814: reformasjonen og tapet av riksrådet, eneveldet og embetsmennene, økonomien med trelast, fisk og bergverk – og veien mot 1814.",
+  "kompetansemaal": [
+    7,
+    10,
+    11
+  ],
+  "sammendrag": "## Fra union til lydrike\n\nFra **1380** hadde Norge og Danmark felles konge, og fra **1397** var begge med i **Kalmarunionen** sammen med Sverige, som brøt ut i **1523**. Danmark var den sterkeste parten, og kongen bodde i København. Da **Christian 3.** innførte **reformasjonen** i **1536/1537**, ble det norske **riksrådet** avskaffet, og den siste katolske erkebiskopen, **Olav Engelbrektsson**, flyktet. I kongens håndfestning sto det at Norge ikke lenger skulle være et eget kongerike. I praksis beholdt Norge egne lover og ble fortsatt kalt et kongerike, men landet ble styrt fra København.\n\n## Christian 4. og krigene\n\n**Christian 4.** (konge **1588–1648**) besøkte Norge ofte. Han grunnla **Christiania** etter en bybrann i Oslo i **1624**, satte i gang **sølvverket på Kongsberg** og grunnla **Kristiansand**. Kriger mot Sverige førte til at Norge mistet **Jämtland**, **Härjedalen** og **Båhuslen** på midten av 1600-tallet.\n\n## Eneveldet\n\nI **1660** ble Danmark-Norge et **arvekongedømme**, og **eneveldet** ble innført. **Kongeloven** av **1665** ga kongen all makt, bare bundet av den lutherske troen og av at riket ikke skulle deles. Landet ble styrt av **embetsmenn**, som prester, fogder, sorenskrivere og amtmenn. De fleste var utdannet i København, og de skulle sørge for at kongens vilje ble fulgt. **Christian 5.s Norske Lov** fra **1687** ga landet en ny felles lov.\n\n## Økonomi og samfunn\n\nNorge var et bondesamfunn, men eksporten vokste:\n- **Trelast** ble solgt til Nederland og England, særlig etter at vanndrevne **oppgangssager** kom på 1500-tallet.\n- **Fisk**, som **tørrfisk** og **klippfisk**, ble eksportert fra kysten.\n- **Bergverk** som Kongsberg (sølv) og **Røros** (kobber) ga kongen inntekter.\n- På 1700-tallet vokste **skipsfarten**.\n\nNorske bønder var aldri livegne. Etter at kongen solgte mye av krongodset fra 1660-tallet, kjøpte mange **leilendinger** gården sin og ble **selveiere**. **Pietismen** preget kirken på 1700-tallet: **Konfirmasjonen** ble obligatorisk i **1736**, og fra **1739** skulle alle barn få undervisning i **allmueskolen**.\n\n## Veien mot 1814\n\nUnder **Napoleonskrigene** var Danmark-Norge alliert med Frankrike, og britisk blokade ga hungersnød i Norge. Etter nederlaget måtte kongen i **Kieltraktaten** **14. januar 1814** gi Norge til Sveriges konge. Nordmennene samlet seg på **Eidsvoll**, og **Grunnloven** ble vedtatt **17. mai 1814**. Høsten 1814 gikk Norge i **union med Sverige**, men med egen grunnlov og eget storting.\n\n## Firehundreårsnatten?\n\nPå 1800-tallet beskrev mange nasjonalromantikere dansketiden som «**firehundreårsnatten**». I dag mener historikere at bildet er for mørkt: Norge hadde vekst på 1700-tallet, og embetsmennene ble selv ledere i 1814.",
+  "flashcards": [
+    {
+      "term": "Dansketiden",
+      "def": "Tiden da Norge var i union med Danmark, fra 1380 til 1814."
+    },
+    {
+      "term": "Riksrådet",
+      "def": "Det norske rådet av stormenn og biskoper som ble avskaffet i 1536."
+    },
+    {
+      "term": "Reformasjonen i Danmark-Norge",
+      "def": "Overgangen til luthersk kristendom i 1536/1537, da kongen ble leder av kirken."
+    },
+    {
+      "term": "Christian 4.",
+      "def": "Konge 1588–1648 som grunnla Christiania, Kristiansand og sølvverket på Kongsberg.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Eneveldet",
+      "def": "Styreformen fra 1660 der kongen hadde all makt."
+    },
+    {
+      "term": "Kongeloven",
+      "def": "Loven fra 1665 som ga kongen all makt, bare bundet av troen og rikets enhet."
+    },
+    {
+      "term": "Embetsmenn",
+      "def": "Kongens tjenestemenn, som prester, fogder og amtmenn, som styrte landet."
+    },
+    {
+      "term": "Christian 5.s Norske Lov",
+      "def": "Felles lov for Norge fra 1687.",
+      "niva": "eksempel"
+    },
+    {
+      "term": "Trelast",
+      "def": "Tømmer og bord, en av Norges viktigste eksportvarer i dansketiden."
+    },
+    {
+      "term": "Oppgangssag",
+      "def": "Vanndrevet sag som skar tømmer til bord for eksport."
+    },
+    {
+      "term": "Leilending",
+      "def": "Bonde som leide gården og betalte avgift til jordeieren."
+    },
+    {
+      "term": "Selveier",
+      "def": "Bonde som eier gården sin selv."
+    },
+    {
+      "term": "Pietismen",
+      "def": "Religiøs retning på 1700-tallet som la vekt på personlig tro; ga konfirmasjon i 1736."
+    },
+    {
+      "term": "Kieltraktaten",
+      "def": "Fredsavtalen 14. januar 1814 der Danmarks konge måtte gi Norge til Sveriges konge."
+    },
+    {
+      "term": "Firehundreårsnatten",
+      "def": "Nasjonalromantisk betegnelse på dansketiden som en mørk tid for Norge."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hva skjedde med det norske riksrådet i 1536?",
+      "options": [
+        "Det fikk makt til å velge konge",
+        "Det flyttet til København",
+        "Det ble avskaffet",
+        "Det ble erstattet av Stortinget"
+      ],
+      "correct": 2,
+      "explain": "Uten riksrådet ble Norge styrt fra København."
+    },
+    {
+      "id": "q02",
+      "text": "Hvilken by grunnla Christian 4. etter bybrannen i Oslo i 1624?",
+      "options": [
+        "Christiania",
+        "Kristiansand",
+        "Kongsberg",
+        "Fredrikstad"
+      ],
+      "correct": 0,
+      "explain": "Christiania ble bygd ved Akershus festning."
+    },
+    {
+      "id": "q03",
+      "text": "Hva ga Kongeloven fra 1665 kongen?",
+      "options": [
+        "Rett til å velge biskoper i Roma",
+        "Makt til å styre sammen med adelen",
+        "Plikt til å kalle inn riksrådet hvert år",
+        "All makt, bare bundet av troen og rikets enhet"
+      ],
+      "correct": 3,
+      "explain": "Kongeloven var grunnlaget for eneveldet."
+    },
+    {
+      "id": "q04",
+      "text": "Hvem styrte landet på vegne av kongen under eneveldet?",
+      "options": [
+        "Riksrådet",
+        "Embetsmenn som prester, fogder og amtmenn",
+        "Lagtingene i hver landsdel",
+        "Hanseatene i Bergen"
+      ],
+      "correct": 1,
+      "explain": "Embetsmennene skulle sørge for at kongens vilje ble fulgt."
+    },
+    {
+      "id": "q05",
+      "text": "Hvilken vare ble viktig for norsk eksport etter at oppgangssagene kom?",
+      "options": [
+        "Kobber",
+        "Korn",
+        "Trelast",
+        "Sølv"
+      ],
+      "correct": 2,
+      "explain": "Trelasten ble solgt til Nederland og England."
+    },
+    {
+      "id": "q06",
+      "text": "Hva skjedde med mange bønder etter at kongen solgte krongods fra 1660-tallet?",
+      "options": [
+        "De kjøpte gården og ble selveiere",
+        "De ble livegne under adelen",
+        "De måtte flytte til byene",
+        "De ble soldater i kongens hær"
+      ],
+      "correct": 0,
+      "explain": "Mange leilendinger ble selveiere."
+    },
+    {
+      "id": "q07",
+      "text": "Hva ble obligatorisk i 1736?",
+      "options": [
+        "Allmueskolen",
+        "Konfirmasjonen",
+        "Militærtjeneste for alle menn",
+        "Dåp i kirken"
+      ],
+      "correct": 1,
+      "explain": "Konfirmasjonen kom med pietismen."
+    },
+    {
+      "id": "q08",
+      "text": "Hva bestemte Kieltraktaten 14. januar 1814?",
+      "options": [
+        "At Norge fikk egen grunnlov",
+        "At Norge ble en republikk",
+        "At Norge kom under britisk styre",
+        "At Danmarks konge måtte gi Norge til Sveriges konge"
+      ],
+      "correct": 3,
+      "explain": "Traktaten kom etter Napoleons nederlag."
+    },
+    {
+      "id": "q09",
+      "text": "Hvorfor var det hungersnød i Norge under Napoleonskrigene?",
+      "options": [
+        "Britisk blokade stanset kornimporten",
+        "Svenskene brente kornlagrene",
+        "Pesten tok livet av bøndene",
+        "Kongen forbød fiske langs kysten"
+      ],
+      "correct": 0,
+      "explain": "Norge var avhengig av korn fra Danmark."
+    },
+    {
+      "id": "q10",
+      "text": "Hvorfor mener mange historikere at «firehundreårsnatten» gir et for mørkt bilde?",
+      "options": [
+        "Fordi Norge hadde egen konge hele tiden",
+        "Fordi danskene aldri styrte Norge",
+        "Fordi Norge hadde vekst og embetsmennene ledet an i 1814",
+        "Fordi uttrykket ble brukt av de danske kongene"
+      ],
+      "correct": 2,
+      "explain": "Bildet ble skapt av nasjonalromantikerne på 1800-tallet."
+    }
+  ],
+  "mindmap": {
+    "label": "Dansketiden",
+    "children": [
+      {
+        "label": "Union",
+        "children": [
+          {
+            "label": "Felles konge fra 1380"
+          },
+          {
+            "label": "Kalmarunionen 1397"
+          },
+          {
+            "label": "Riksrådet avskaffet 1536"
+          }
+        ]
+      },
+      {
+        "label": "Eneveldet",
+        "children": [
+          {
+            "label": "Arvekongedømme 1660"
+          },
+          {
+            "label": "Kongeloven 1665"
+          },
+          {
+            "label": "Embetsmenn"
+          },
+          {
+            "label": "Norske Lov 1687"
+          }
+        ]
+      },
+      {
+        "label": "Økonomi",
+        "children": [
+          {
+            "label": "Trelast"
+          },
+          {
+            "label": "Fisk"
+          },
+          {
+            "label": "Bergverk: Kongsberg og Røros"
+          },
+          {
+            "label": "Skipsfart"
+          }
+        ]
+      },
+      {
+        "label": "Samfunn og tro",
+        "children": [
+          {
+            "label": "Leilendinger og selveiere"
+          },
+          {
+            "label": "Pietisme og konfirmasjon 1736"
+          },
+          {
+            "label": "Allmueskolen 1739"
+          }
+        ]
+      },
+      {
+        "label": "1814",
+        "children": [
+          {
+            "label": "Napoleonskrigene"
+          },
+          {
+            "label": "Kieltraktaten"
+          },
+          {
+            "label": "Grunnloven 17. mai"
+          },
+          {
+            "label": "Union med Sverige"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Sverige brøt ut av Kalmarunionen i 1523.",
+        "correct": true,
+        "explain": "Danmark og Norge fortsatte under felles konge."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Norske bønder var livegne i dansketiden.",
+        "correct": false,
+        "explain": "Norske bønder var aldri livegne."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "Under eneveldet var de fleste embetsmennene utdannet i København.",
+        "correct": true,
+        "explain": "Norge fikk ikke eget universitet før i 1811."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Christian 4. flyttet hovedstaden fra København til Christiania.",
+        "correct": false,
+        "explain": "Kongen bodde i København. Christiania ble bygd etter bybrannen i Oslo."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hvilket metall ble utvunnet på Røros?",
+        "options": [
+          "Sølv",
+          "Kobber",
+          "Jern",
+          "Gull"
+        ],
+        "correct": 1,
+        "explain": "Røros kobberverk ble startet i 1644."
+      },
+      {
+        "id": "m06",
+        "type": "flervalg",
+        "text": "Hvilke landskap mistet Norge til Sverige på 1600-tallet?",
+        "options": [
+          "Skåne, Halland og Blekinge",
+          "Finnmark, Troms og Nordland",
+          "Jämtland, Härjedalen og Båhuslen",
+          "Island, Færøyene og Grønland"
+        ],
+        "correct": 2,
+        "explain": "Skåne, Halland og Blekinge var danske landskap."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hvilken retning preget kirken i Danmark-Norge på 1700-tallet?",
+        "options": [
+          "Pietismen",
+          "Humanismen",
+          "Katolisismen",
+          "Opplysningsfilosofien"
+        ],
+        "correct": 0,
+        "explain": "Pietismen la vekt på personlig tro og kristendomskunnskap."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar hvordan reformasjonen i 1536/1537 endret Norges stilling i unionen med Danmark.",
+        "fasit": "Christian 3. innførte reformasjonen og avskaffet det norske riksrådet. Den katolske erkebiskopen Olav Engelbrektsson, som hadde ledet motstanden, flyktet. Kongen overtok kirkens jord, og Norge ble styrt fra København, selv om landet beholdt egne lover.",
+        "kriterier": [
+          "Nevner at riksrådet ble avskaffet eller at erkebiskopen flyktet.",
+          "Forklarer at Norge i større grad ble styrt fra København."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Gjør rede for hva eneveldet innebar, og hvordan kongen styrte Norge.",
+        "fasit": "Fra 1660 ble Danmark-Norge et arvekongedømme, og Kongeloven av 1665 ga kongen all makt, bare bundet av den lutherske troen og av at riket ikke skulle deles. Kongen styrte gjennom embetsmenn som prester, fogder og amtmenn, som skulle sørge for at lover ble fulgt og skatter betalt.",
+        "kriterier": [
+          "Forklarer at kongen hadde all makt, gjerne med Kongeloven.",
+          "Forklarer embetsmennenes rolle."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Beskriv tre viktige næringer i Norge i dansketiden.",
+        "fasit": "Trelast ble eksportert til Nederland og England etter at oppgangssagene kom. Fisk som tørrfisk og klippfisk ble solgt fra kysten. Bergverk som Kongsberg sølvverk og Røros kobberverk ga inntekter, og på 1700-tallet vokste skipsfarten.",
+        "kriterier": [
+          "Nevner minst tre næringer.",
+          "Forklarer kort betydningen av minst én av dem."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Forklar hvorfor mange norske bønder ble selveiere i dansketiden, og hvorfor det var viktig.",
+        "fasit": "Kongen trengte penger etter krigene og solgte mye krongods fra 1660-tallet. Mange leilendinger kjøpte gården sin og ble selveiere. Det ga bøndene mer selvstendighet og økonomisk makt, og selveierbøndene ble senere en viktig politisk gruppe.",
+        "kriterier": [
+          "Nevner salget av krongods.",
+          "Forklarer hvorfor det å eie egen gård ga bøndene mer selvstendighet eller makt."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar hvordan Napoleonskrigene førte til at unionen med Danmark tok slutt i 1814.",
+        "fasit": "Danmark-Norge var alliert med Frankrike, og britisk blokade ga hungersnød i Norge. Etter Napoleons nederlag måtte kongen i Kieltraktaten 14. januar 1814 gi Norge til Sveriges konge. Nordmennene vedtok en egen grunnlov 17. mai, men gikk høsten 1814 i union med Sverige.",
+        "kriterier": [
+          "Nevner alliansen med Frankrike eller blokaden.",
+          "Nevner Kieltraktaten og hva den bestemte."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "På 1800-tallet ble dansketiden kalt «firehundreårsnatten». Drøft hvorfor dette bildet oppsto, og om det gir et riktig inntrykk av perioden.",
+        "fasit": "Nasjonalromantikerne ville bygge en norsk identitet og framstilte middelalderen som storhetstid og dansketiden som en mørk tid under fremmed styre. Det stemmer at Norge mistet riksrådet og ble styrt fra København. Samtidig hadde Norge vekst i eksport og skipsfart på 1700-tallet, og embetsmennene fra dansketiden var ledende i 1814. Bildet sier derfor mye om historiebruk på 1800-tallet.",
+        "kriterier": [
+          "Forklarer hvorfor nasjonalromantikerne brukte et slikt bilde.",
+          "Drøfter argumenter både for og mot bildet."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}
