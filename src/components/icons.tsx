@@ -292,6 +292,19 @@ export const Kamera = (p: IconProps) => (
   </Svg>
 );
 
+export const Mikrofon = (p: IconProps) => (
+  <Svg {...p}>
+    <rect x="9" y="3.5" width="6" height="11" rx="3" />
+    <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5M8.5 20.5h7" />
+  </Svg>
+);
+
+export const Stopp = (p: IconProps) => (
+  <Svg {...p}>
+    <rect x="6.5" y="6.5" width="11" height="11" rx="2" />
+  </Svg>
+);
+
 export const Bilde = (p: IconProps) => (
   <Svg {...p}>
     <rect x="3.5" y="4.5" width="17" height="15" rx="2" />

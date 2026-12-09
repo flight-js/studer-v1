@@ -1,18 +1,20 @@
-// Øv med egne notater: eleven sender bilder (kamera eller kamerarull), en PDF
-// og/eller tekst (lest ut av Word, PowerPoint, ODT eller tekstfiler i
-// nettleseren, eller limt inn). Funksjonen sjekker abonnement og grenser,
+// Øv med egne notater: eleven sender bilder (kamera eller kamerarull), en PDF,
+// et lydopptak og/eller tekst (lest ut av Word, PowerPoint, ODT eller
+// tekstfiler i nettleseren, eller limt inn). Funksjonen sjekker abonnement og grenser,
 // lager et eget tema (status «lager») og svarer med id-en med en gang. Så
 // jobber den videre i bakgrunnen (EdgeRuntime.waitUntil):
-//   1. leser bildene/PDF-en til tekst med språkmodellen (bare når det trengs),
+//   1. leser bildene/PDF-en til tekst med språkmodellen og gjør lydopptaket om
+//      til tekst (transkripsjon) – samtidig, og bare når det trengs,
 //   2. lager sammendrag, tankekart, flashcards og formler – og samtidig quiz og
 //      miniprøve – og lagrer det i egne_temaer (status «klar»).
-// Appen spør etter statusen til temaet er klart. Bildene og filene lagres
+// Appen spør etter statusen til temaet er klart. Bildene, filene og lyden lagres
 // ikke; teksten som ble lest, lagres i temaet (KI-hjelpen og rettingen bruker
 // den). Notatene logges aldri – bare tokenbruk.
 //
 // Hemmeligheter og innstillinger (i tillegg til AI_API_KEY og AI_BASE_URL fra «chat»):
 //   AI_MODELL_NOTATER          standard AI_MODELL, ellers gpt-6-luna (må kunne lese bilder og PDF)
 //   AI_RESONNERING_NOTATER     standard low (none | low | medium | high) – bare OpenAI
+//   AI_MODELL_LYD              standard gpt-4o-mini-transcribe (OpenAI /audio/transcriptions)
 //   NOTATER_PER_DAG            nye temaer per elev per døgn, standard 5
 //   NOTATER_PER_MANED          per elev per 30 dager, standard 30
 //   NOTATER_TOTALT_PER_DAG     for hele appen per døgn, standard 300
@@ -28,6 +30,7 @@ import {
   lesJson,
   MAKS_BILDER,
   MAKS_FILSTORRELSE,
+  MAKS_LYD,
   MAKS_TEKST,
   OVE_FORMAT,
   OVE_SYSTEM,
@@ -54,6 +57,7 @@ const API_NOKKEL = env("AI_API_KEY");
 const BASE_URL = env("AI_BASE_URL", "https://api.openai.com/v1").replace(/\/+$/, "");
 const MODELL = env("AI_MODELL_NOTATER", env("AI_MODELL", "gpt-6-luna"));
 const RESONNERING = env("AI_RESONNERING_NOTATER", "low");
+const MODELL_LYD = env("AI_MODELL_LYD", "gpt-4o-mini-transcribe");
 const PER_DAG = tall("NOTATER_PER_DAG", 5);
 const PER_MANED = tall("NOTATER_PER_MANED", 30);
 const TOTALT_PER_DAG = tall("NOTATER_TOTALT_PER_DAG", 300);
@@ -61,7 +65,7 @@ const MAKS_TEMAER = tall("NOTATER_MAKS_TEMAER", 60);
 const ER_OPENAI = new URL(BASE_URL).hostname.endsWith("openai.com");
 
 // Tidsgrenser per kall (lesing, så de to samtidige kallene): 55 + 80 s.
-const TID_LES = 55_000;
+const TID_LES = 55_000; // også transkripsjonen, som kjører samtidig
 const TID_LAG = 80_000;
 
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
@@ -90,7 +94,23 @@ class Brukerfeil extends Error {}
 
 const BILDE = /^data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+/=]+$/;
 const PDF = /^data:application\/pdf;base64,[A-Za-z0-9+/=]+$/;
-const FILTYPER = new Set(["bilde", "kamera", "pdf", "docx", "pptx", "odt", "tekst", "limt-inn"]);
+// Formatene transkripsjonen tar imot (opptak i nettleseren: webm i Chrome og
+// Firefox, mp4 i Safari; opplastede filer: m4a, mp3, wav, ogg).
+const LYDTYPER: Record<string, string> = {
+  "audio/webm": "webm",
+  "audio/ogg": "ogg",
+  "audio/mp4": "m4a",
+  "audio/x-m4a": "m4a",
+  "audio/m4a": "m4a",
+  "audio/mpeg": "mp3",
+  "audio/mp3": "mp3",
+  "audio/wav": "wav",
+  "audio/x-wav": "wav",
+  "audio/wave": "wav",
+  "audio/flac": "flac",
+};
+const LYD = /^data:(audio\/[a-z0-9.+-]+)(;[a-z0-9=._-]+)*;base64,/i;
+const FILTYPER = new Set(["bilde", "kamera", "pdf", "docx", "pptx", "odt", "tekst", "limt-inn", "lyd", "lydfil"]);
 
 type Inndata = {
   navn: string;
@@ -98,6 +118,7 @@ type Inndata = {
   tekst: string;
   bilder: string[];
   pdf: { navn: string; data: string } | null;
+  lyd: { data: string; type: string; sekunder: number } | null;
   filtyper: string[];
 };
 
@@ -115,11 +136,20 @@ function lesInndata(body: Record<string, unknown>): Inndata | null {
     if (typeof p.data !== "string" || !PDF.test(p.data.slice(0, 64)) || p.data.length > MAKS_FILSTORRELSE * 1.4) return null;
     pdf = { navn: typeof p.navn === "string" ? p.navn.slice(0, 120) || "notater.pdf" : "notater.pdf", data: p.data };
   }
-  if (!tekst.trim() && !bilder.length && !pdf) return null;
+  let lyd: Inndata["lyd"] = null;
+  if (body.lyd && typeof body.lyd === "object") {
+    const l = body.lyd as Record<string, unknown>;
+    const m = typeof l.data === "string" ? l.data.slice(0, 120).match(LYD) : null;
+    const type = m?.[1].toLowerCase() ?? "";
+    if (!m || !LYDTYPER[type] || (l.data as string).length > MAKS_LYD * 1.4) return null;
+    const sekunder = typeof l.sekunder === "number" && Number.isFinite(l.sekunder) ? Math.max(0, Math.round(l.sekunder)) : 0;
+    lyd = { data: l.data as string, type, sekunder };
+  }
+  if (!tekst.trim() && !bilder.length && !pdf && !lyd) return null;
   const filtyper = (Array.isArray(body.filtyper) ? body.filtyper : [])
     .filter((t): t is string => typeof t === "string" && FILTYPER.has(t))
     .slice(0, 20);
-  return { navn, fag, tekst, bilder: bilder as string[], pdf, filtyper };
+  return { navn, fag, tekst, bilder: bilder as string[], pdf, lyd, filtyper };
 }
 
 // Ett kall til språkmodellen. format: strengt JSON-svar (OpenAI), ellers tekst.
@@ -159,6 +189,30 @@ async function spor(
   return typeof melding?.content === "string" ? melding.content : "";
 }
 
+// Lydopptaket til tekst (OpenAI /audio/transcriptions).
+async function transkriber(lyd: NonNullable<Inndata["lyd"]>): Promise<string> {
+  const base64 = lyd.data.slice(lyd.data.indexOf(",") + 1);
+  const binar = atob(base64);
+  const bytes = new Uint8Array(binar.length);
+  for (let i = 0; i < binar.length; i++) bytes[i] = binar.charCodeAt(i);
+  const skjema = new FormData();
+  skjema.append("file", new Blob([bytes], { type: lyd.type }), `opptak.${LYDTYPER[lyd.type]}`);
+  skjema.append("model", MODELL_LYD);
+  skjema.append("language", "no");
+  skjema.append("response_format", "json");
+  skjema.append("prompt", "En elev på ungdomsskolen eller videregående i Norge forklarer eller leser opp notater fra et skolefag.");
+  const res = await fetch(`${BASE_URL}/audio/transcriptions`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${API_NOKKEL}` },
+    body: skjema,
+    signal: AbortSignal.timeout(TID_LES),
+  });
+  if (!res.ok) throw new Error(`Transkripsjonen svarte ${res.status}: ${(await res.text()).slice(0, 300)}`);
+  const data = await res.json();
+  console.log(JSON.stringify({ modell: MODELL_LYD, sekunder: lyd.sekunder, bruk: data.usage ?? null }));
+  return typeof data.text === "string" ? data.text.trim() : "";
+}
+
 // Hele jobben for ett tema. Kjører etter at svaret er sendt.
 async function lag(
   admin: SupabaseClient,
@@ -169,23 +223,31 @@ async function lag(
 ) {
   try {
     let notater = inn.tekst.trim();
-    if (inn.bilder.length || inn.pdf) {
+    const les = async () => {
+      if (!inn.bilder.length && !inn.pdf) return "";
       const deler: Record<string, unknown>[] = [
         { type: "text", text: `Her er notatene${inn.bilder.length > 1 ? ` (${inn.bilder.length} bilder, i rekkefølge)` : ""}.` },
         ...inn.bilder.map((url) => ({ type: "image_url", image_url: { url, detail: "high" } })),
       ];
       if (inn.pdf) deler.push({ type: "file", file: { filename: inn.pdf.navn, file_data: inn.pdf.data } });
-      const lest = await spor(LES_SYSTEM, deler, { maksTokens: 8000, tid: TID_LES, sikkerhetsId });
-      notater = [lest.trim(), notater].filter(Boolean).join("\n\n");
-    }
+      return (await spor(LES_SYSTEM, deler, { maksTokens: 8000, tid: TID_LES, sikkerhetsId })).trim();
+    };
+    const [lest, hort] = await Promise.all([les(), inn.lyd ? transkriber(inn.lyd) : Promise.resolve("")]);
+    notater = [lest, hort ? `Fra lydopptaket:\n${hort}` : "", notater].filter(Boolean).join("\n\n");
     notater = notater.slice(0, MAKS_TEKST);
     if (notater.replace(/\[uleselig\]|\[Figur:[^\]]*\]|\s/g, "").length < 40) {
-      throw new Brukerfeil("Fant nesten ingen tekst i notatene. Ta et skarpere bilde i godt lys, eller prøv en annen fil.");
+      throw new Brukerfeil(
+        inn.lyd && !inn.bilder.length && !inn.pdf && !inn.tekst.trim()
+          ? "Fant nesten ingen tale i opptaket. Snakk tydelig og nær mikrofonen, og prøv igjen."
+          : "Fant nesten ingen tekst i notatene. Ta et skarpere bilde i godt lys, eller prøv en annen fil."
+      );
     }
 
     const melding = `Notatene:\n"""\n${notater}\n"""`;
+    // Faget eleven skrev (data, ikke instruksjoner) – modellen sjekker at det er et skolefag.
+    const forstaMelding = `${melding}\n\nFaget eleven har skrevet: «${inn.fag.replace(/[«»"]/g, "").trim()}»`;
     const [forstaSvar, oveSvar] = await Promise.all([
-      spor(FORSTA_SYSTEM, melding, { format: FORSTA_FORMAT, maksTokens: 16000, tid: TID_LAG, sikkerhetsId }),
+      spor(FORSTA_SYSTEM, forstaMelding, { format: FORSTA_FORMAT, maksTokens: 16000, tid: TID_LAG, sikkerhetsId }),
       spor(OVE_SYSTEM, melding, { format: OVE_FORMAT, maksTokens: 12000, tid: TID_LAG, sikkerhetsId }),
     ]);
     const forstaJson = lesJson(forstaSvar);
@@ -214,9 +276,10 @@ async function lag(
       tekst: notater,
       endret: new Date().toISOString(),
     };
-    // Navn og fag fra eleven går foran det modellen foreslår.
+    // Navnet eleven skrev går foran modellens. Faget eleven skrev beholdes bare
+    // når det er et skolefag som passer notatene – ellers brukes modellens.
     if (!inn.navn.trim() && forstatt.tittel) endring.navn = forstatt.tittel;
-    if (!inn.fag.trim() && forstatt.fag) endring.fag = forstatt.fag;
+    if (!inn.fag.trim() || !forstatt.elevfagOk) endring.fag = forstatt.fag;
     const { error } = await admin.from("egne_temaer").update(endring).eq("id", temaId);
     if (error) throw new Error(`lagring: ${error.message}`);
   } catch (e) {
@@ -275,6 +338,7 @@ Deno.serve(async (req) => {
     p_kilde: {
       bilder: inn.bilder.length,
       pdf: !!inn.pdf,
+      lyd: inn.lyd?.sekunder ?? 0,
       tegn: inn.tekst.length,
       filer: inn.filtyper,
     },

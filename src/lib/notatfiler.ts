@@ -16,7 +16,7 @@ const MB = 1024 * 1024;
 export const MAKS_TEKST = 40_000;
 const MAKS_SIDE = 1600;
 
-export type Filtype = "kamera" | "bilde" | "pdf" | "docx" | "pptx" | "odt" | "tekst" | "limt-inn";
+export type Filtype = "kamera" | "bilde" | "pdf" | "docx" | "pptx" | "odt" | "tekst" | "limt-inn" | "lyd" | "lydfil";
 
 export class Filfeil extends Error {}
 

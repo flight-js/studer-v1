@@ -85,9 +85,9 @@ export default function Personvern() {
           telefonnummer eller helseopplysninger, til AI-hjelpen.
         </p>
         <p>
-          <strong>Egne notater.</strong> Når du lager et tema av egne notater, sendes bildene, filene eller teksten til
-          OpenAI, som leser dem og lager øvingene. Bildene og filene lagres ikke hos oss. Vi lagrer teksten som ble lest
-          av notatene og øvingene (flashcards, sammendrag, quiz og miniprøve), hva slags filer du lastet opp og
+          <strong>Egne notater.</strong> Når du lager et tema av egne notater, sendes bildene, filene, lydopptaket eller
+          teksten til OpenAI, som leser dem (og gjør talen i lydopptaket om til tekst) og lager øvingene. Bildene, filene
+          og lyden lagres ikke hos oss. Vi lagrer teksten som ble lest av notatene og øvingene (flashcards, sammendrag, quiz og miniprøve), hva slags filer du lastet opp og
           fremdriften din, slik at du kan øve på temaet og få svarene rettet. Bare du kan se temaene dine. Vi teller
           også hvor mange temaer du lager, for å hindre misbruk. Grunnlaget er avtalen med deg, og for telleren vår
           berettigede interesse (artikkel 6 nr. 1 bokstav f). Ikke last opp personopplysninger om andre, som navn på

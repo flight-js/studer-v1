@@ -2078,6 +2078,15 @@ html:root[data-premium="sakura"] body::after,
   }
 }
 
+/* Lydopptak (notater): den røde ringen pulserer mens det tas opp. */
+.opptak-puls {
+  animation: opptak-puls 1.4s ease-out infinite;
+}
+@keyframes opptak-puls {
+  0% { scale: 0.6; opacity: 1; }
+  100% { scale: 1.5; opacity: 0; }
+}
+
 /* Blurting: resultatringen og stolpen med husket/delvis/glemt. */
 .resultatring circle {
   transition: stroke 400ms var(--ease-out-soft);
@@ -2104,7 +2113,8 @@ html:root[data-premium="sakura"] body::after,
   .best-ring,
   .stempel-pop,
   .pluss-pop,
-  .prikk-inn {
+  .prikk-inn,
+  .opptak-puls {
     animation: none;
   }
   .skanner {

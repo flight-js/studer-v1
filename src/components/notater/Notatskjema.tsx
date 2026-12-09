@@ -2,14 +2,15 @@
 
 import { useRouter } from "next/navigation";
 import { useId, useRef, useState } from "react";
-import { ArrowRight, Bilde, Close, Dokument, Kamera, Pen } from "@/components/icons";
+import { ArrowRight, Bilde, Close, Dokument, Kamera, Mikrofon, Pen } from "@/components/icons";
+import { Lydopptak, MAKS_LYD_MIN, type Lyd } from "@/components/notater/Lydopptak";
 import { lagEgetTema, notatfeiltekst, type Notatkilde } from "@/lib/egne";
 import { Filfeil, filtype, krympBilde, lesFil, MAKS_BILDER, MAKS_FIL_MB, MAKS_TEKST, type Filtype, type LestFil } from "@/lib/notatfiler";
 import { temaHref } from "@/lib/pensum";
 
 // Skjemaet for et nytt tema fra egne notater (app/notater/ny): ta bilde
 // (kameraet på mobilen), velg bilder fra kamerarullen, last opp en fil (PDF,
-// Word, PowerPoint, OpenDocument, tekst) eller skriv/lim inn tekst. Bildene
+// Word, PowerPoint, OpenDocument, tekst), spill inn lyd eller skriv/lim inn tekst. Bildene
 // krympes og filene leses her i nettleseren (lib/notatfiler.ts); så sendes alt
 // til serverfunksjonen «notater», og eleven går til temasiden, som viser
 // fremdriften.
@@ -26,6 +27,8 @@ export function Notatskjema() {
   const [deler, setDeler] = useState<Del[]>([]);
   const [tekst, setTekst] = useState("");
   const [skriver, setSkriver] = useState(false);
+  const [opptar, setOpptar] = useState(false);
+  const [lyd, setLyd] = useState<Lyd | null>(null);
   const [navn, setNavn] = useState("");
   const [fag, setFag] = useState("");
   const [feil, setFeil] = useState<string | null>(null);
@@ -37,7 +40,7 @@ export function Notatskjema() {
   const filer = deler.filter((d): d is Extract<Del, { type: "fil" }> => d.type === "fil");
   const leser = deler.some((d) => d.type === "leser");
   const pdfer = filer.filter((f) => f.fil.type === "pdf");
-  const harNoe = bilder.length > 0 || filer.length > 0 || tekst.trim().length > 0;
+  const harNoe = bilder.length > 0 || filer.length > 0 || tekst.trim().length > 0 || !!lyd;
 
   // Leser valgte filer: bilder krympes, dokumenter blir tekst. Hver fil får en
   // plass i lista med en gang («Leser …»), så rekkefølgen beholdes.
@@ -93,6 +96,7 @@ export function Notatskjema() {
       ...bilder.map((b) => b.fra),
       ...filer.map((f) => f.fil.type as Filtype),
       ...(tekst.trim() ? (["limt-inn"] as const) : []),
+      ...(lyd ? ([lyd.navn === "Lydopptak" ? "lyd" : "lydfil"] as const) : []),
     ];
     const kilde: Notatkilde = {
       navn: navn.trim() || undefined,
@@ -100,9 +104,14 @@ export function Notatskjema() {
       tekst: samlet.slice(0, MAKS_TEKST) || undefined,
       bilder: bilder.map((b) => b.data),
       pdf: pdf && pdf.fil.type === "pdf" ? { navn: pdf.fil.navn, data: pdf.fil.data } : null,
+      lyd: lyd ? { data: lyd.data, type: lyd.type, sekunder: lyd.sekunder } : null,
       filtyper: [...new Set(filtyper)],
     };
-    const storrelse = (kilde.tekst?.length ?? 0) + kilde.bilder!.reduce((n, b) => n + b.length, 0) + (kilde.pdf?.data.length ?? 0);
+    const storrelse =
+      (kilde.tekst?.length ?? 0) +
+      kilde.bilder!.reduce((n, b) => n + b.length, 0) +
+      (kilde.pdf?.data.length ?? 0) +
+      (kilde.lyd?.data.length ?? 0);
     // En PDF på 10 MB blir ca. 13,4 MB som tekst, pluss bildene (krympet).
     if (storrelse > 16_000_000) {
       setFeil("Det er for mye på én gang. Fjern noen bilder eller bruk en mindre fil.");
@@ -125,13 +134,13 @@ export function Notatskjema() {
           Lag øvinger fra notatene dine
         </h1>
         <p className="text-lg text-ink-soft max-w-[52ch]">
-          Ta bilde av notatene, et utdrag fra boka eller tavla – eller last opp et dokument. Studer lager flashcards,
-          sammendrag, tankekart, quiz og miniprøve av det.
+          Ta bilde av notatene, et utdrag fra boka eller tavla, last opp et dokument – eller spill inn deg selv mens du
+          forklarer. Studer lager flashcards, sammendrag, tankekart, quiz og miniprøve av det.
         </p>
       </div>
 
       {/* Kildene. Filvelgerne er skjult bak etikettene; på mobil åpner «Ta bilde» kameraet. */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 sm:grid-cols-5 gap-3">
         <Kilde id={`${id}-kamera`} ikon={<Kamera size={24} />} tittel="Ta bilde" tekst="Med kameraet" nr={0}>
           <input
             id={`${id}-kamera`}
@@ -177,12 +186,29 @@ export function Notatskjema() {
         <button
           type="button"
           disabled={sender}
+          onClick={() => setOpptar(true)}
+          className="kilde rise trykk relative"
+          style={{ animationDelay: "270ms" }}
+          aria-expanded={opptar || !!lyd}
+        >
+          <span className="absolute right-2.5 top-2.5 rounded-md bg-merke text-pa-merke px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.06em]">
+            Nytt
+          </span>
+          <span className="kilde-ikon" aria-hidden="true">
+            <Mikrofon size={24} />
+          </span>
+          <span className="font-semibold">Spill inn</span>
+          <span className="text-xs text-muted">Les opp eller forklar</span>
+        </button>
+        <button
+          type="button"
+          disabled={sender}
           onClick={() => {
             setSkriver(true);
             window.setTimeout(() => tekstfelt.current?.focus(), 0);
           }}
-          className="kilde rise trykk"
-          style={{ animationDelay: "270ms" }}
+          className="kilde rise trykk col-span-2 sm:col-span-1"
+          style={{ animationDelay: "340ms" }}
           aria-expanded={skriver}
         >
           <span className="kilde-ikon" aria-hidden="true">
@@ -194,10 +220,10 @@ export function Notatskjema() {
       </div>
 
       <p className="-mt-6 text-xs text-muted">
-        Maks {MAKS_FIL_MB} MB per fil og {MAKS_BILDER} bilder. Store bilder krympes automatisk.
+        Maks {MAKS_FIL_MB} MB per fil, {MAKS_BILDER} bilder og {MAKS_LYD_MIN} minutter lyd. Store bilder krympes automatisk.
       </p>
 
-      {(deler.length > 0 || skriver) && (
+      {(deler.length > 0 || skriver || opptar || lyd) && (
         <section aria-labelledby={`${id}-lagt-til`} className="flex flex-col gap-4 rise-rask">
           <h2 id={`${id}-lagt-til`} className="text-sm font-medium text-muted">
             Det du har lagt til
@@ -241,6 +267,7 @@ export function Notatskjema() {
               )}
             </ul>
           )}
+          {(opptar || lyd) && <Lydopptak lyd={lyd} onEndre={setLyd} disabled={sender} />}
           {skriver && (
             <div className="flex flex-col gap-1.5">
               <label htmlFor={`${id}-tekst`} className="text-sm font-semibold">
@@ -292,8 +319,9 @@ export function Notatskjema() {
           {!sender && !leser && <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />}
         </button>
         <p className="text-xs text-muted max-w-[60ch]">
-          Notatene sendes til KI-tjenesten vi bruker for å lese dem. Bildene og filene lagres ikke – bare teksten og øvingene,
-          til du sletter temaet. Last bare opp det du har lov til å bruke, og ikke personopplysninger om andre.
+          Notatene sendes til KI-tjenesten vi bruker for å lese dem. Bildene, filene og lyden lagres ikke – bare teksten og
+          øvingene, til du sletter temaet. Notatene må handle om et skolefag. Last bare opp det du har lov til å bruke, og
+          ikke personopplysninger om andre.
         </p>
       </div>
     </main>

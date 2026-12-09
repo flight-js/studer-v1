@@ -127,7 +127,8 @@ export default function Vilkar() {
         </p>
         <p>
           <strong>Egne notater.</strong> Temaer du lager av egne notater, lages automatisk av en språkmodell ut fra det du
-          laster opp, og de kan inneholde feil eller mangler – sjekk mot notatene og læreboka. Du kan lage et begrenset
+          laster opp eller spiller inn, og de kan inneholde feil eller mangler – sjekk mot notatene og læreboka. Notatene
+          må handle om et skolefag; andre emner blir avvist. Du kan lage et begrenset
           antall temaer per dag og per måned. Du er selv ansvarlig for at du har lov til å bruke det du laster opp, for
           eksempel bilder av sider fra en bok. Temaene er bare for deg og kan ikke deles. Egne temaer gir ikke poeng og er
           ikke med på rangeringene.

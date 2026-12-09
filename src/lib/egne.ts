@@ -252,6 +252,8 @@ export type Notatkilde = {
   tekst?: string;
   bilder?: string[]; // data-URL-er (JPEG, krympet i nettleseren)
   pdf?: { navn: string; data: string } | null;
+  // Lydopptak eller lydfil (data-URL); serveren gjør talen om til tekst.
+  lyd?: { data: string; type: string; sekunder: number } | null;
   filtyper?: string[];
 };
 
