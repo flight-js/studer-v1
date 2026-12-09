@@ -200,6 +200,68 @@
       "explain": "Grupper er ikke ensartede."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Majoritet",
+      "kort": "største eller dominerende gruppe"
+    },
+    {
+      "begrep": "Minoritet",
+      "kort": "mindre gruppe som skiller seg ut"
+    },
+    {
+      "begrep": "Urfolk",
+      "kort": "bodde der før dagens statsgrenser"
+    },
+    {
+      "begrep": "Duodji",
+      "kort": "samisk håndverk"
+    },
+    {
+      "begrep": "Joik",
+      "kort": "tradisjonell samisk sang"
+    },
+    {
+      "begrep": "Nasjonale minoriteter",
+      "kort": "jøder, kvener, skogfinner, rom og tatere"
+    },
+    {
+      "begrep": "Kvener/norskfinner",
+      "kort": "finsk opprinnelse, særlig i Nord-Norge"
+    },
+    {
+      "begrep": "Romanifolk/tatere",
+      "kort": "tradisjonelt reisende folk i Norge"
+    },
+    {
+      "begrep": "Innvandrer",
+      "kort": "flyttet hit fra et annet land"
+    },
+    {
+      "begrep": "Norskfødte med innvandrerforeldre",
+      "kort": "født her, mor og far utenfra"
+    },
+    {
+      "begrep": "Assimilering",
+      "kort": "må gi opp egen kultur"
+    },
+    {
+      "begrep": "Integrering",
+      "kort": "deltar i samfunnet, beholder egen kultur"
+    },
+    {
+      "begrep": "Segregering",
+      "kort": "grupper lever atskilt fra hverandre"
+    },
+    {
+      "begrep": "Flerkulturell identitet",
+      "kort": "føler seg hjemme i to verdener"
+    },
+    {
+      "begrep": "6. februar",
+      "kort": "samenes nasjonaldag"
+    }
+  ],
   "mindmap": {
     "label": "Majoritet og minoritet",
     "children": [

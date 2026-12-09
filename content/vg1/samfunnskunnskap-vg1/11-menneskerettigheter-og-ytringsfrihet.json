@@ -201,6 +201,68 @@
       "niva": "eksempel"
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Menneskerettigheter",
+      "kort": "gjelder alle, uten unntak"
+    },
+    {
+      "begrep": "Verdenserklæringen",
+      "kort": "vedtatt 10. desember 1948"
+    },
+    {
+      "begrep": "EMK",
+      "kort": "europeisk konvensjon fra 1950"
+    },
+    {
+      "begrep": "Barnekonvensjonen",
+      "kort": "FNs avtale fra 1989"
+    },
+    {
+      "begrep": "Menneskerettsloven",
+      "kort": "gjør sentrale avtaler til norsk lov"
+    },
+    {
+      "begrep": "Grunnloven 2014",
+      "kort": "fikk eget kapittel om rettigheter"
+    },
+    {
+      "begrep": "Sivile og politiske rettigheter",
+      "kort": "som ytringsfrihet og stemmerett"
+    },
+    {
+      "begrep": "Økonomiske, sosiale og kulturelle rettigheter",
+      "kort": "som utdanning, helse og arbeid"
+    },
+    {
+      "begrep": "Rasisme",
+      "kort": "dårligere behandling på grunn av bakgrunn"
+    },
+    {
+      "begrep": "Diskriminering",
+      "kort": "urettferdig forskjellsbehandling"
+    },
+    {
+      "begrep": "Strukturell rasisme",
+      "kort": "regler som gir grupper færre muligheter"
+    },
+    {
+      "begrep": "Hatefulle ytringer",
+      "kort": "trusler eller hån mot bestemte grupper"
+    },
+    {
+      "begrep": "Straffeloven § 185",
+      "kort": "forbyr grove hatefulle ytringer"
+    },
+    {
+      "begrep": "Grunnloven § 100",
+      "kort": "verner retten til å ytre seg"
+    },
+    {
+      "begrep": "Grenser for ytringsfriheten",
+      "kort": "trusler, hets og ærekrenkelser"
+    }
+  ],
   "mindmap": {
     "label": "Menneskerettigheter og ytringsfrihet",
     "children": [

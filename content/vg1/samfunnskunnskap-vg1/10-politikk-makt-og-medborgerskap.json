@@ -200,6 +200,68 @@
       "explain": "Maktfordeling og rettssikkerhet er også viktige."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Medborger",
+      "kort": "aktiv deltaker i samfunnet"
+    },
+    {
+      "begrep": "Demokrati",
+      "kort": "folkestyre"
+    },
+    {
+      "begrep": "Maktfordeling",
+      "kort": "makten delt i tre"
+    },
+    {
+      "begrep": "Parlamentarisme",
+      "kort": "regjering avhengig av Stortingets tillit"
+    },
+    {
+      "begrep": "Konstitusjonelt monarki",
+      "kort": "konge med symbolsk rolle"
+    },
+    {
+      "begrep": "Presidentstyre",
+      "kort": "direkte valgt statsleder har utøvende makt"
+    },
+    {
+      "begrep": "Checks and balances",
+      "kort": "maktene passer på hverandre"
+    },
+    {
+      "begrep": "Kongressen",
+      "kort": "USAs lovgivende forsamling"
+    },
+    {
+      "begrep": "Ettpartistat",
+      "kort": "én politisk gruppe har makten"
+    },
+    {
+      "begrep": "Teokrati",
+      "kort": "religiøse ledere styrer"
+    },
+    {
+      "begrep": "Max Weber om makt",
+      "kort": "få viljen gjennom tross motstand"
+    },
+    {
+      "begrep": "Mediemakt",
+      "kort": "bestemmer hva folk får vite"
+    },
+    {
+      "begrep": "Legitim makt",
+      "kort": "folk godtar den som rettmessig"
+    },
+    {
+      "begrep": "Avmakt",
+      "kort": "følelse av å ikke kunne påvirke"
+    },
+    {
+      "begrep": "Maktmisbruk",
+      "kort": "urett bruk, som korrupsjon eller sensur"
+    }
+  ],
   "mindmap": {
     "label": "Politikk og makt",
     "children": [

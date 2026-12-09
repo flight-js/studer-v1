@@ -194,6 +194,68 @@
       "explain": "Det er omdiskutert om grønn vekst er mulig i stor skala."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Industrialisering",
+      "kort": "overgang fra jordbruk til fabrikkproduksjon"
+    },
+    {
+      "begrep": "Tjenesteytende næringer",
+      "kort": "helse, skole, handel og IT-jobber"
+    },
+    {
+      "begrep": "Den nordiske modellen",
+      "kort": "styring, organisert arbeidsliv og velferd"
+    },
+    {
+      "begrep": "Trepartssamarbeid",
+      "kort": "staten, fagforeninger og bedrifter forhandler sammen"
+    },
+    {
+      "begrep": "Organisasjonsgrad",
+      "kort": "andel arbeidstakere i fagforening"
+    },
+    {
+      "begrep": "Universelle ordninger",
+      "kort": "velferdsordninger som gjelder alle"
+    },
+    {
+      "begrep": "Folketrygden",
+      "kort": "felles pensjon og stønader siden 1967"
+    },
+    {
+      "begrep": "Tillit",
+      "kort": "regne med at andre holder ord"
+    },
+    {
+      "begrep": "Eldrebølgen",
+      "kort": "større andel mennesker i høy alder"
+    },
+    {
+      "begrep": "Sysselsetting",
+      "kort": "andel innbyggere med arbeid"
+    },
+    {
+      "begrep": "Økonomisk vekst",
+      "kort": "mer varer og tjenester blir laget"
+    },
+    {
+      "begrep": "BNP",
+      "kort": "samlet verdi av landets produksjon"
+    },
+    {
+      "begrep": "Levestandard",
+      "kort": "materielle forhold, som inntekt og bolig"
+    },
+    {
+      "begrep": "Livskvalitet",
+      "kort": "helse, relasjoner, trygghet og tilfredshet"
+    },
+    {
+      "begrep": "Grønn vekst",
+      "kort": "økt produksjon, mindre utslipp og ressursbruk"
+    }
+  ],
   "mindmap": {
     "label": "Den nordiske modellen",
     "children": [

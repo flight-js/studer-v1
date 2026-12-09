@@ -197,6 +197,64 @@
       "niva": "eksempel"
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Konflikt",
+      "kort": "uforenlige mål eller interesser"
+    },
+    {
+      "begrep": "Hovedparter",
+      "kort": "de som står direkte mot hverandre"
+    },
+    {
+      "begrep": "Tredjepart",
+      "kort": "utenforstående som påvirker striden, som FN"
+    },
+    {
+      "begrep": "Bakenforliggende årsaker",
+      "kort": "langvarige forhold som fattigdom og ulikhet"
+    },
+    {
+      "begrep": "Utløsende årsak",
+      "kort": "hendelsen som satte det i gang"
+    },
+    {
+      "begrep": "Ressurskonflikt",
+      "kort": "uenighet om land, vann eller penger"
+    },
+    {
+      "begrep": "Identitetskonflikt",
+      "kort": "uenighet knyttet til religion eller etnisitet"
+    },
+    {
+      "begrep": "Maktforhold",
+      "kort": "hvem som har størst innflytelse"
+    },
+    {
+      "begrep": "Eskalering",
+      "kort": "blir mer alvorlig"
+    },
+    {
+      "begrep": "Deeskalering",
+      "kort": "blir mindre alvorlig"
+    },
+    {
+      "begrep": "Mekling",
+      "kort": "nøytral hjelp til å løse uenighet"
+    },
+    {
+      "begrep": "Kompromiss",
+      "kort": "løsning der begge gir litt"
+    },
+    {
+      "begrep": "Sanksjoner",
+      "kort": "straffetiltak mot en stat, som handelsrestriksjoner"
+    },
+    {
+      "begrep": "Propaganda",
+      "kort": "ensidig informasjon som påvirker holdninger"
+    }
+  ],
   "mindmap": {
     "label": "Analysere en konflikt",
     "children": [

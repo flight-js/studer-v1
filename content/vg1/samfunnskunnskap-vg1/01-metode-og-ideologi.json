@@ -194,6 +194,68 @@
       "explain": "Det gjør også dine egne argumenter bedre."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "tall fra spørreundersøkelser"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "dybde fra intervjuer"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "ligner gruppen det gjelder"
+    },
+    {
+      "begrep": "Validitet",
+      "kort": "måler det du vil måle"
+    },
+    {
+      "begrep": "Reliabilitet",
+      "kort": "gir samme resultat på nytt"
+    },
+    {
+      "begrep": "Interesse",
+      "kort": "det man tjener eller taper"
+    },
+    {
+      "begrep": "Ideologi",
+      "kort": "ideer om hvordan samfunnet bør være"
+    },
+    {
+      "begrep": "Liberalisme",
+      "kort": "frihet for enkeltmennesket og marked"
+    },
+    {
+      "begrep": "Konservatisme",
+      "kort": "tradisjoner og gradvis endring"
+    },
+    {
+      "begrep": "Sosialisme",
+      "kort": "likhet og fellesskap"
+    },
+    {
+      "begrep": "Sosialdemokrati",
+      "kort": "velferdsstat og omfordeling"
+    },
+    {
+      "begrep": "Grønn ideologi",
+      "kort": "naturen først, grenser for vekst"
+    },
+    {
+      "begrep": "Høyre–venstre-aksen",
+      "kort": "syn på likhet og statens rolle"
+    },
+    {
+      "begrep": "Fakta og verdier",
+      "kort": "hva som er og bør være"
+    },
+    {
+      "begrep": "SSB",
+      "kort": "offisiell statistikk"
+    }
+  ],
   "mindmap": {
     "label": "Metode og ideologi",
     "children": [

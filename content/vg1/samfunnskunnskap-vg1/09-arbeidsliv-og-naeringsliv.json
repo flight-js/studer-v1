@@ -197,6 +197,68 @@
       "explain": "Teknologi kan øke produktiviteten."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Næringsgrunnlag",
+      "kort": "arbeidsplasser stedet lever av"
+    },
+    {
+      "begrep": "Ensidig næringsliv",
+      "kort": "avhengig av én bedrift eller bransje"
+    },
+    {
+      "begrep": "Industristed",
+      "kort": "sted bygd opp rundt fabrikker"
+    },
+    {
+      "begrep": "Innovasjon",
+      "kort": "nye løsninger tatt i bruk"
+    },
+    {
+      "begrep": "Gründer",
+      "kort": "starter en ny bedrift"
+    },
+    {
+      "begrep": "Klynge",
+      "kort": "bedrifter, forskning og utdanning i samarbeid"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "maskiner overtar arbeidsoppgaver"
+    },
+    {
+      "begrep": "Digitalisering",
+      "kort": "tjenester flyttes til nettbaserte løsninger"
+    },
+    {
+      "begrep": "Kunstig intelligens",
+      "kort": "datamaskiner løser oppgaver på menneskelignende vis"
+    },
+    {
+      "begrep": "Produktivitet",
+      "kort": "varer laget per arbeidstime"
+    },
+    {
+      "begrep": "Livslang læring",
+      "kort": "utvikle kunnskap gjennom hele arbeidslivet"
+    },
+    {
+      "begrep": "Det grønne skiftet",
+      "kort": "overgang til lavere utslipp"
+    },
+    {
+      "begrep": "Plattformarbeid",
+      "kort": "oppdrag via apper, som matlevering"
+    },
+    {
+      "begrep": "Frilanser",
+      "kort": "jobber for flere uten fast ansettelse"
+    },
+    {
+      "begrep": "Robust lokalsamfunn",
+      "kort": "varierte arbeidsplasser tåler endringer"
+    }
+  ],
   "mindmap": {
     "label": "Næringsliv og lokalsamfunn",
     "children": [

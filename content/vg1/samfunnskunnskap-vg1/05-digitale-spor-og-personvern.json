@@ -198,6 +198,68 @@
       "explain": "Mer overvåking kan gi mer sikkerhet, men mindre personvern."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Digitale spor",
+      "kort": "data som blir igjen etter nettbruk"
+    },
+    {
+      "begrep": "Aktive spor",
+      "kort": "det du bevisst deler"
+    },
+    {
+      "begrep": "Passive spor",
+      "kort": "data du ikke vet samles inn"
+    },
+    {
+      "begrep": "Informasjonskapsler (cookies)",
+      "kort": "små filer som husker nettbruken"
+    },
+    {
+      "begrep": "Databroker",
+      "kort": "selskap som handler med persondata"
+    },
+    {
+      "begrep": "Målrettet reklame",
+      "kort": "annonser valgt ut fra nettbruken din"
+    },
+    {
+      "begrep": "Algoritme",
+      "kort": "regler som velger innhold du ser"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "bare meninger du allerede støtter"
+    },
+    {
+      "begrep": "Cambridge Analytica",
+      "kort": "Facebook-data brukt til politisk påvirkning"
+    },
+    {
+      "begrep": "Identitetstyveri",
+      "kort": "bruker data for å være deg"
+    },
+    {
+      "begrep": "Doxing",
+      "kort": "legge ut andres private opplysninger"
+    },
+    {
+      "begrep": "GDPR",
+      "kort": "EUs regler for personvern"
+    },
+    {
+      "begrep": "Innsynsrett",
+      "kort": "vite hvilke data en virksomhet har"
+    },
+    {
+      "begrep": "Retten til å bli glemt",
+      "kort": "rett til å få personopplysninger slettet"
+    },
+    {
+      "begrep": "Datatilsynet",
+      "kort": "norsk myndighet som passer på privatlivet"
+    }
+  ],
   "mindmap": {
     "label": "Digitale spor og personvern",
     "children": [

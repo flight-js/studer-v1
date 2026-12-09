@@ -193,6 +193,68 @@
       "explain": "Å fullføre videregående gir bedre muligheter i arbeidslivet."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Sosial ulikhet",
+      "kort": "ulik tilgang til goder"
+    },
+    {
+      "begrep": "Inntekt",
+      "kort": "penger tjent i en periode"
+    },
+    {
+      "begrep": "Formue",
+      "kort": "eiendeler som bolig eller aksjer"
+    },
+    {
+      "begrep": "Formuesulikhet",
+      "kort": "eiendeler fordelt skjevere enn lønn"
+    },
+    {
+      "begrep": "Helseulikhet",
+      "kort": "høy utdanning gir ofte lengre liv"
+    },
+    {
+      "begrep": "Gini-koeffisient",
+      "kort": "ulikhetstall fra 0 til 1"
+    },
+    {
+      "begrep": "Vedvarende lavinntekt",
+      "kort": "husholdning mangler penger år etter år"
+    },
+    {
+      "begrep": "Medianinntekt",
+      "kort": "midtbeløpet i sortert rekke"
+    },
+    {
+      "begrep": "Sosial mobilitet",
+      "kort": "bevege seg mellom samfunnslag"
+    },
+    {
+      "begrep": "Sosial arv",
+      "kort": "familiens penger, nettverk og vaner videreføres"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "ikke del av arbeidsliv eller vennekrets"
+    },
+    {
+      "begrep": "Ond sirkel",
+      "kort": "problemer som gjør hverandre verre"
+    },
+    {
+      "begrep": "Omfordeling",
+      "kort": "ressurser flyttes gjennom skatt og velferd"
+    },
+    {
+      "begrep": "Like muligheter",
+      "kort": "samme sjanser uansett bakgrunn"
+    },
+    {
+      "begrep": "Arbeidsinkludering",
+      "kort": "tiltak som får flere i jobb"
+    }
+  ],
   "mindmap": {
     "label": "Ulikhet og utenforskap",
     "children": [

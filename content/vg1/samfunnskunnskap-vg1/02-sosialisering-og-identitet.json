@@ -196,6 +196,68 @@
       "niva": "eksempel"
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Sosialisering",
+      "kort": "lærer regler og ferdigheter for samfunnet"
+    },
+    {
+      "begrep": "Primær sosialisering",
+      "kort": "læring hjemme som liten"
+    },
+    {
+      "begrep": "Sekundær sosialisering",
+      "kort": "læring gjennom skole, venner og medier"
+    },
+    {
+      "begrep": "Sosialiseringsagent",
+      "kort": "person eller institusjon som påvirker oss"
+    },
+    {
+      "begrep": "Norm",
+      "kort": "regel for oppførsel"
+    },
+    {
+      "begrep": "Uformell norm",
+      "kort": "uskreven forventning, som å hilse"
+    },
+    {
+      "begrep": "Sanksjon",
+      "kort": "reaksjon på hvordan noen oppfører seg"
+    },
+    {
+      "begrep": "Rolle",
+      "kort": "forventninger knyttet til en posisjon"
+    },
+    {
+      "begrep": "Rollekonflikt",
+      "kort": "når ulike forventninger krasjer"
+    },
+    {
+      "begrep": "Internalisering",
+      "kort": "regler blir en del av deg"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "opplevelse av hvem du er"
+    },
+    {
+      "begrep": "Selvtillit",
+      "kort": "tro på egne evner"
+    },
+    {
+      "begrep": "Selvfølelse",
+      "kort": "hvordan du vurderer deg som person"
+    },
+    {
+      "begrep": "Erving Goffman",
+      "kort": "mennesker opptrer for andre"
+    },
+    {
+      "begrep": "Kroppspress",
+      "kort": "forventning om perfekt utseende"
+    }
+  ],
   "mindmap": {
     "label": "Sosialisering og identitet",
     "children": [

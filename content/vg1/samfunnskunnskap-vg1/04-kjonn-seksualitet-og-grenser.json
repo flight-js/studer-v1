@@ -199,6 +199,64 @@
       "explain": "Å skille disse gjør drøftingen tydeligere."
     }
   ],
+  "begreper": [
+    {
+      "begrep": "Grensesetting",
+      "kort": "si fra om egne ønsker"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "frivillig og tydelig ja fra alle"
+    },
+    {
+      "begrep": "Samtykke kan trekkes tilbake",
+      "kort": "ja kan ombestemmes når som helst"
+    },
+    {
+      "begrep": "Seksuell lavalder",
+      "kort": "16 år i Norge"
+    },
+    {
+      "begrep": "Seksualiserte bilder av personer under 18 år",
+      "kort": "ulovlig å lage, ha eller dele"
+    },
+    {
+      "begrep": "Seksuell trakassering",
+      "kort": "uønsket oppmerksomhet med erotiske hint"
+    },
+    {
+      "begrep": "Slettmeg.no",
+      "kort": "hjelp med krenkende innhold på nett"
+    },
+    {
+      "begrep": "Kjønnsidentitet",
+      "kort": "hvordan man selv opplever seg"
+    },
+    {
+      "begrep": "Kjønnsuttrykk",
+      "kort": "klær, stil og væremåte"
+    },
+    {
+      "begrep": "Ikke-binær",
+      "kort": "hverken bare kvinne eller mann"
+    },
+    {
+      "begrep": "Endring av juridisk kjønn",
+      "kort": "kan ordnes selv fra 16 år"
+    },
+    {
+      "begrep": "Seksuell orientering",
+      "kort": "hvem man blir forelsket i"
+    },
+    {
+      "begrep": "Kjønnsnøytral ekteskapslov",
+      "kort": "innført i Norge i 2009"
+    },
+    {
+      "begrep": "Lover, normer og verdier",
+      "kort": "regler, forventninger og oppfatninger"
+    }
+  ],
   "mindmap": {
     "label": "Kjønn, seksualitet og grenser",
     "children": [
