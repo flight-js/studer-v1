@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "饭馆 fànguǎn",
+      "kort": "restaurant"
+    },
+    {
+      "begrep": "菜单 càidān",
+      "kort": "meny"
+    },
+    {
+      "begrep": "服务员 fúwùyuán",
+      "kort": "servitør"
+    },
+    {
+      "begrep": "点菜 diǎn cài",
+      "kort": "bestille mat"
+    },
+    {
+      "begrep": "买单 mǎidān",
+      "kort": "betale regningen"
+    },
+    {
+      "begrep": "想 xiǎng",
+      "kort": "ønske, ha lyst til"
+    },
+    {
+      "begrep": "要 yào",
+      "kort": "vil ha"
+    },
+    {
+      "begrep": "米饭 mǐfàn",
+      "kort": "ris"
+    },
+    {
+      "begrep": "面条 miàntiáo",
+      "kort": "nudler"
+    },
+    {
+      "begrep": "好吃 hǎochī",
+      "kort": "godt (om mat)"
+    },
+    {
+      "begrep": "辣 là",
+      "kort": "sterk (krydret)"
+    },
+    {
+      "begrep": "太……了 tài … le",
+      "kort": "altfor / kjempe-"
+    },
+    {
+      "begrep": "还是 háishi",
+      "kort": "eller (i spørsmål)"
+    },
+    {
+      "begrep": "或者 huòzhě",
+      "kort": "eller (i utsagn)"
+    },
+    {
+      "begrep": "北京烤鸭 Běijīng kǎoyā",
+      "kort": "Peking-and"
+    }
+  ]
 }

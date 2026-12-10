@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "坐 zuò",
+      "kort": "reise med (tog, fly, buss)"
+    },
+    {
+      "begrep": "火车 huǒchē",
+      "kort": "tog"
+    },
+    {
+      "begrep": "飞机 fēijī",
+      "kort": "fly"
+    },
+    {
+      "begrep": "地铁 dìtiě",
+      "kort": "t-bane"
+    },
+    {
+      "begrep": "高铁 gāotiě",
+      "kort": "høyhastighetstog"
+    },
+    {
+      "begrep": "骑自行车 qí zìxíngchē",
+      "kort": "sykle"
+    },
+    {
+      "begrep": "从……到…… cóng … dào …",
+      "kort": "fra … til …"
+    },
+    {
+      "begrep": "要多长时间？",
+      "kort": "hvor lang tid tar det? (yào duō cháng shíjiān)"
+    },
+    {
+      "begrep": "离 lí",
+      "kort": "(avstand) fra"
+    },
+    {
+      "begrep": "近 jìn / 远 yuǎn",
+      "kort": "nær / langt"
+    },
+    {
+      "begrep": "在哪儿？zài nǎr?",
+      "kort": "hvor er …?"
+    },
+    {
+      "begrep": "旁边 pángbiān",
+      "kort": "ved siden av"
+    },
+    {
+      "begrep": "怎么走？zěnme zǒu?",
+      "kort": "hvordan kommer jeg dit?"
+    },
+    {
+      "begrep": "一直走 yìzhí zǒu",
+      "kort": "gå rett fram"
+    },
+    {
+      "begrep": "往左拐 wǎng zuǒ guǎi",
+      "kort": "ta til venstre"
+    }
+  ]
 }

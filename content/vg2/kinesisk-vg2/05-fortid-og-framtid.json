@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "昨天 zuótiān",
+      "kort": "i går"
+    },
+    {
+      "begrep": "去年 qùnián",
+      "kort": "i fjor"
+    },
+    {
+      "begrep": "明年 míngnián",
+      "kort": "neste år"
+    },
+    {
+      "begrep": "以前 yǐqián",
+      "kort": "før"
+    },
+    {
+      "begrep": "以后 yǐhòu",
+      "kort": "senere, etter"
+    },
+    {
+      "begrep": "了 le",
+      "kort": "partikkel for fullført handling"
+    },
+    {
+      "begrep": "我买了一本书。",
+      "kort": "jeg kjøpte en bok"
+    },
+    {
+      "begrep": "没(有) + verb",
+      "kort": "nekting av fullført handling (uten 了)"
+    },
+    {
+      "begrep": "过 guo",
+      "kort": "partikkel for erfaring – har noen gang gjort"
+    },
+    {
+      "begrep": "我去过中国。",
+      "kort": "jeg har vært i Kina"
+    },
+    {
+      "begrep": "已经 yǐjīng",
+      "kort": "allerede"
+    },
+    {
+      "begrep": "还没 hái méi",
+      "kort": "ennå ikke"
+    },
+    {
+      "begrep": "要 yào (framtid)",
+      "kort": "skal, har tenkt"
+    },
+    {
+      "begrep": "会 huì (framtid)",
+      "kort": "vil (sannsynlighet)"
+    },
+    {
+      "begrep": "打算 dǎsuan",
+      "kort": "planlegge"
+    }
+  ]
 }

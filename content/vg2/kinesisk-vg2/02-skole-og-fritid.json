@@ -464,5 +464,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "上课 shàngkè",
+      "kort": "ha time"
+    },
+    {
+      "begrep": "作业 zuòyè",
+      "kort": "lekser"
+    },
+    {
+      "begrep": "考试 kǎoshì",
+      "kort": "prøve, eksamen"
+    },
+    {
+      "begrep": "同学 tóngxué",
+      "kort": "klassekamerat"
+    },
+    {
+      "begrep": "数学 shùxué",
+      "kort": "matematikk"
+    },
+    {
+      "begrep": "高考 gāokǎo",
+      "kort": "nasjonal opptaksprøve til universitetet i Kina"
+    },
+    {
+      "begrep": "爱好 àihào",
+      "kort": "hobby"
+    },
+    {
+      "begrep": "踢足球 tī zúqiú",
+      "kort": "spille fotball"
+    },
+    {
+      "begrep": "打篮球 dǎ lánqiú",
+      "kort": "spille basketball"
+    },
+    {
+      "begrep": "弹钢琴 tán gāngqín",
+      "kort": "spille piano"
+    },
+    {
+      "begrep": "会 huì",
+      "kort": "kan (lært ferdighet)"
+    },
+    {
+      "begrep": "能 néng",
+      "kort": "kan (er i stand til)"
+    },
+    {
+      "begrep": "可以 kěyǐ",
+      "kort": "kan (har lov til)"
+    },
+    {
+      "begrep": "常常 chángcháng",
+      "kort": "ofte"
+    },
+    {
+      "begrep": "每天 měi tiān",
+      "kort": "hver dag"
+    },
+    {
+      "begrep": "这个用中文怎么说？ zhège yòng Zhōngwén zěnme shuō?",
+      "kort": "hvordan sier man dette på kinesisk?"
+    },
+    {
+      "begrep": "请再说一遍 qǐng zài shuō yí biàn",
+      "kort": "vær så snill og si det en gang til"
+    }
+  ]
 }

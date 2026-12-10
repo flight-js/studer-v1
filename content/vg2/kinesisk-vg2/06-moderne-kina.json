@@ -447,5 +447,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Deng Xiaoping",
+      "kort": "leder som åpnet Kina for markedsøkonomi"
+    },
+    {
+      "begrep": "城市 chéngshì",
+      "kort": "by"
+    },
+    {
+      "begrep": "Shenzhen",
+      "kort": "by som ble en teknologimetropol på noen tiår"
+    },
+    {
+      "begrep": "微信 Wēixìn",
+      "kort": "WeChat – en «superapp»"
+    },
+    {
+      "begrep": "手机 shǒujī",
+      "kort": "mobil"
+    },
+    {
+      "begrep": "上网 shàngwǎng",
+      "kort": "gå på nett"
+    },
+    {
+      "begrep": "科技 kējì",
+      "kort": "teknologi"
+    },
+    {
+      "begrep": "污染 wūrǎn",
+      "kort": "forurensning"
+    },
+    {
+      "begrep": "高铁 gāotiě",
+      "kort": "høyhastighetstog"
+    },
+    {
+      "begrep": "Ettpartistat",
+      "kort": "styreform der én politisk gruppering har all makt og opposisjon er forbudt"
+    },
+    {
+      "begrep": "Den store brannmuren",
+      "kort": "betegnelse på Kinas internettsensur"
+    },
+    {
+      "begrep": "Taiwan",
+      "kort": "Øy med eget demokratisk styre og tradisjonelle tegn"
+    },
+    {
+      "begrep": "Hongkong 1997",
+      "kort": "britisk koloni overført til Kina"
+    },
+    {
+      "begrep": "Verdens nest største økonomi",
+      "kort": "Kinas plassering målt i BNP, etter USA"
+    }
+  ]
 }

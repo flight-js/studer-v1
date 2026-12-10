@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "商店 shāngdiàn",
+      "kort": "butikk"
+    },
+    {
+      "begrep": "买 mǎi / 卖 mài",
+      "kort": "kjøpe / selge"
+    },
+    {
+      "begrep": "衣服 yīfu",
+      "kort": "klær"
+    },
+    {
+      "begrep": "试试 shìshi",
+      "kort": "prøve (på)"
+    },
+    {
+      "begrep": "颜色 yánsè",
+      "kort": "farge"
+    },
+    {
+      "begrep": "红色 hóngsè",
+      "kort": "rød"
+    },
+    {
+      "begrep": "蓝色 lánsè",
+      "kort": "blå"
+    },
+    {
+      "begrep": "件 jiàn",
+      "kort": "måleord for klær på overkroppen"
+    },
+    {
+      "begrep": "双 shuāng",
+      "kort": "måleord for par"
+    },
+    {
+      "begrep": "便宜 piányi",
+      "kort": "billig"
+    },
+    {
+      "begrep": "可以便宜一点吗？",
+      "kort": "kan det bli litt billigere?"
+    },
+    {
+      "begrep": "微信支付 Wēixìn zhīfù",
+      "kort": "WeChat Pay – mobilbetaling"
+    },
+    {
+      "begrep": "A 比 B 贵",
+      "kort": "A er dyrere enn B"
+    },
+    {
+      "begrep": "A 没有 B 贵",
+      "kort": "A er ikke så dyr som B"
+    },
+    {
+      "begrep": "A 跟 B 一样",
+      "kort": "A er lik B"
+    }
+  ]
 }
