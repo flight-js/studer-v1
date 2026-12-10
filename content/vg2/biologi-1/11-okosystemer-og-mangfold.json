@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Økosystem",
+      "kort": "organismene i et område og det fysiske miljøet de lever i"
+    },
+    {
+      "begrep": "Populasjon",
+      "kort": "alle individene av én art i et område"
+    },
+    {
+      "begrep": "Abiotiske faktorer",
+      "kort": "ikke-levende forhold som lys, temperatur og vann"
+    },
+    {
+      "begrep": "Biotiske faktorer",
+      "kort": "påvirkninger fra andre organismer"
+    },
+    {
+      "begrep": "Toleranseområde",
+      "kort": "intervallet av en miljøfaktor, som temperatur, der en art kan overleve"
+    },
+    {
+      "begrep": "Begrensende faktor",
+      "kort": "det forholdet som er mest i underskudd og derfor bremser veksten"
+    },
+    {
+      "begrep": "Mutualisme",
+      "kort": "samliv til gjensidig nytte, som sopprot"
+    },
+    {
+      "begrep": "Parasittisme",
+      "kort": "samliv der den ene har nytte og verten tar skade, som flått på hjort"
+    },
+    {
+      "begrep": "Nisje",
+      "kort": "en arts rolle i økosystemet"
+    },
+    {
+      "begrep": "Nedbrytere",
+      "kort": "bakterier og sopp som omdanner dødt materiale til næringsstoffer"
+    },
+    {
+      "begrep": "Trofisk nivå",
+      "kort": "trinn i næringskjeden"
+    },
+    {
+      "begrep": "10 %-regelen",
+      "kort": "omtrent 10 % av energien går videre til neste trofiske nivå"
+    },
+    {
+      "begrep": "Biologisk mangfold",
+      "kort": "variasjonen av gener, arter og økosystemer"
+    },
+    {
+      "begrep": "Nøkkelart",
+      "kort": "art med stor betydning for andre arter, som beveren"
+    },
+    {
+      "begrep": "Økosystemtjenester",
+      "kort": "goder naturen gir oss, som pollinering og rent vann"
+    },
+    {
+      "begrep": "Egenverdi",
+      "kort": "at naturen har betydning i seg selv, uavhengig av nytten for mennesker"
+    }
+  ]
 }

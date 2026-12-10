@@ -446,5 +446,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Antibiotika",
+      "kort": "legemidler som dreper eller hemmer bakterier"
+    },
+    {
+      "begrep": "Alexander Fleming",
+      "kort": "skotsk forsker som oppdaget penicillin i 1928"
+    },
+    {
+      "begrep": "Selektiv toksisitet",
+      "kort": "skader bakterier uten å skade våre celler"
+    },
+    {
+      "begrep": "Penicillin",
+      "kort": "hindrer bakteriene i å bygge cellevegg"
+    },
+    {
+      "begrep": "Smalspektret antibiotikum",
+      "kort": "virker mot få typer bakterier"
+    },
+    {
+      "begrep": "Bredspektret antibiotikum",
+      "kort": "virker mot mange typer bakterier, også nyttige tarmbakterier"
+    },
+    {
+      "begrep": "Antibiotikaresistens",
+      "kort": "bakterier har utviklet evne til å overleve legemidler som før drepte dem"
+    },
+    {
+      "begrep": "Horisontal genoverføring",
+      "kort": "bakterier deler gener med hverandre"
+    },
+    {
+      "begrep": "Plasmid",
+      "kort": "liten DNA-ring som ofte bærer resistensgener"
+    },
+    {
+      "begrep": "Konjugasjon",
+      "kort": "overføring av plasmider mellom bakterier"
+    },
+    {
+      "begrep": "Seleksjon",
+      "kort": "resistente bakterier overlever og formerer seg når antibiotika brukes"
+    },
+    {
+      "begrep": "MRSA",
+      "kort": "meticillinresistente gule stafylokokker, som er vanskelige å behandle"
+    },
+    {
+      "begrep": "Multiresistent bakterie",
+      "kort": "motstandsdyktig mot flere typer antibiotika"
+    },
+    {
+      "begrep": "Bakteriofag",
+      "kort": "virus som angriper og dreper mikrober, et mulig alternativ når antibiotika svikter"
+    },
+    {
+      "begrep": "Antibiotika mot virus",
+      "kort": "har ingen effekt"
+    }
+  ]
 }

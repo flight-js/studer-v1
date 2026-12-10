@@ -400,5 +400,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ammoniakk",
+      "kort": "svært giftig nitrogenavfall fra proteiner; fisk skiller det ut direkte i vannet"
+    },
+    {
+      "begrep": "Urea",
+      "kort": "mindre giftig nitrogenavfall som lages i leveren hos pattedyr og skilles ut med urinen"
+    },
+    {
+      "begrep": "Urinsyre",
+      "kort": "lite løselig nitrogenavfall hos fugler, krypdyr og insekter, som sparer vann"
+    },
+    {
+      "begrep": "Nefron",
+      "kort": "nyrenes funksjonelle enhet, der blodet filtreres og urinen dannes"
+    },
+    {
+      "begrep": "Primærurin",
+      "kort": "væsken som filtreres ut av blodet i nyrenøstet, rundt 180 liter i døgnet"
+    },
+    {
+      "begrep": "Tilbakesuging",
+      "kort": "vann, glukose og salter tas opp igjen i blodet fra nyrekanalene"
+    },
+    {
+      "begrep": "Sansecelle",
+      "kort": "spesialisert enhet som fanger opp stimuli og gjør dem om til nerveimpulser"
+    },
+    {
+      "begrep": "Akson",
+      "kort": "den lange utløperen på nervecellen som leder impulsen videre"
+    },
+    {
+      "begrep": "Synapse",
+      "kort": "koblingen mellom to nerveceller, der signalstoffer bringer beskjeden videre"
+    },
+    {
+      "begrep": "Sentralnervesystemet",
+      "kort": "hjernen og ryggmargen"
+    },
+    {
+      "begrep": "Refleks",
+      "kort": "rask, automatisk reaksjon der signalet går via ryggmargen før hjernen registrerer det"
+    },
+    {
+      "begrep": "Fototropisme",
+      "kort": "at planter vokser mot lyset, styrt av plantehormonet auksin"
+    },
+    {
+      "begrep": "Ukjønnet formering",
+      "kort": "ett individ gir genetisk identisk avkom, for eksempel ved knoppskyting eller deling"
+    },
+    {
+      "begrep": "Kjønnet formering",
+      "kort": "egg og sædcelle smelter sammen og gir avkom med en ny kombinasjon av gener"
+    },
+    {
+      "begrep": "Ytre og indre befruktning",
+      "kort": "egg og sæd møtes i vann utenfor kroppen (mange fisk) eller inne i hunnen"
+    }
+  ]
 }

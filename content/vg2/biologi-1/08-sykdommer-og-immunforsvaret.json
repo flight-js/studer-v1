@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Patogen",
+      "kort": "mikroorganisme som kan gi sykdom"
+    },
+    {
+      "begrep": "Bakterie",
+      "kort": "encellet prokaryot organisme som kan formere seg på egen hånd"
+    },
+    {
+      "begrep": "Virus",
+      "kort": "arvestoff i en proteinkapsel som bare kan formere seg inne i vertsceller"
+    },
+    {
+      "begrep": "Toksin",
+      "kort": "giftstoff som enkelte bakterier lager"
+    },
+    {
+      "begrep": "Vektor",
+      "kort": "dyr som overfører smitte, som flått og mygg"
+    },
+    {
+      "begrep": "Zoonose",
+      "kort": "sykdom som smitter mellom dyr og mennesker"
+    },
+    {
+      "begrep": "Førstelinjeforsvaret",
+      "kort": "hud, slimhinner, flimmerhår og magesyre"
+    },
+    {
+      "begrep": "Betennelse",
+      "kort": "rødhet, varme og hevelse når forsvaret aktiveres"
+    },
+    {
+      "begrep": "Fagocytt",
+      "kort": "hvit blodcelle som spiser inntrengere"
+    },
+    {
+      "begrep": "Antigen",
+      "kort": "molekyl som immunforsvaret gjenkjenner"
+    },
+    {
+      "begrep": "Antistoff",
+      "kort": "protein fra plasmaceller som binder seg til antigener"
+    },
+    {
+      "begrep": "T-hjelpecelle",
+      "kort": "koordinerer og aktiverer de andre delene av immunforsvaret"
+    },
+    {
+      "begrep": "Drepende T-celle",
+      "kort": "lymfocytt som gjenkjenner og ødelegger infiserte kroppsceller"
+    },
+    {
+      "begrep": "Hukommelsescelle",
+      "kort": "husker patogenet og gir rask respons neste gang"
+    },
+    {
+      "begrep": "Sekundærrespons",
+      "kort": "raskere og kraftigere reaksjon ved nytt møte med samme patogen, takket være hukommelsesceller"
+    }
+  ]
 }

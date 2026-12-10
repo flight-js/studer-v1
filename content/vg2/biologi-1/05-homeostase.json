@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Homeostase",
+      "kort": "kroppen holder det indre miljøet stabilt"
+    },
+    {
+      "begrep": "Negativ tilbakekobling",
+      "kort": "responsen motvirker avviket fra settpunktet"
+    },
+    {
+      "begrep": "Positiv tilbakekobling",
+      "kort": "responsen forsterker endringen, som under fødsel"
+    },
+    {
+      "begrep": "Sensor, kontrollsenter, effektor",
+      "kort": "de tre leddene i en regulering"
+    },
+    {
+      "begrep": "Settpunkt",
+      "kort": "verdien kroppen prøver å holde, som 37 °C"
+    },
+    {
+      "begrep": "Nervesystemet",
+      "kort": "raske, kortvarige elektriske impulser langs nevroner til bestemte mål"
+    },
+    {
+      "begrep": "Hormonsystemet",
+      "kort": "langsommere og mer langvarige signaler via kjemiske stoffer i blodet"
+    },
+    {
+      "begrep": "Hypothalamus",
+      "kort": "del av hjernen som styrer blant annet temperatur og binder nerve- og hormonsystemet sammen"
+    },
+    {
+      "begrep": "Insulin",
+      "kort": "hormon fra betacellene i bukspyttkjertelen som senker blodsukkeret"
+    },
+    {
+      "begrep": "Glukagon",
+      "kort": "hormon fra alfacellene som øker blodsukkeret ved å frigjøre glukose fra leveren"
+    },
+    {
+      "begrep": "Glykogen",
+      "kort": "lagringsform for glukose i lever og muskler"
+    },
+    {
+      "begrep": "ADH",
+      "kort": "hormon som får nyrene til å holde tilbake vann"
+    },
+    {
+      "begrep": "Diabetes type 1",
+      "kort": "autoimmun sykdom der immunforsvaret ødelegger betacellene, så kroppen mangler insulin"
+    },
+    {
+      "begrep": "Diabetes type 2",
+      "kort": "insulinresistens: cellene reagerer dårlig på insulin; risikoen øker med inaktivitet og overvekt"
+    },
+    {
+      "begrep": "Kortisol",
+      "kort": "stresshormon fra binyrene som ved langvarig stress kan påvirke mange reguleringer"
+    }
+  ]
 }

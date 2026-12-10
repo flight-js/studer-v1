@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Systematikk",
+      "kort": "faget som navngir, ordner og finner slektskap mellom organismer"
+    },
+    {
+      "begrep": "Taksonomi",
+      "kort": "læren om å beskrive og navngi arter"
+    },
+    {
+      "begrep": "Binomial nomenklatur",
+      "kort": "vitenskapelig navn i to deler, slekt og artsepitet, som Homo sapiens"
+    },
+    {
+      "begrep": "Carl von Linné",
+      "kort": "svensk naturforsker som innførte systemet på 1700-tallet"
+    },
+    {
+      "begrep": "Taksonomiske nivåer",
+      "kort": "domene, rike, rekke, klasse, orden, familie, slekt, art"
+    },
+    {
+      "begrep": "Biologisk artsbegrep",
+      "kort": "individer som kan få fruktbart avkom sammen"
+    },
+    {
+      "begrep": "Prokaryot celle",
+      "kort": "livsenhet uten kjerne og membranomsluttede organeller, som hos bakterier og arker"
+    },
+    {
+      "begrep": "Eukaryot celle",
+      "kort": "livsenhet med ekte kjerne og organeller omgitt av membraner, som hos dyr og planter"
+    },
+    {
+      "begrep": "Tre domener",
+      "kort": "bakterier, arker og eukaryoter"
+    },
+    {
+      "begrep": "Carl Woese",
+      "kort": "viste med genanalyser at arkene er et eget domene"
+    },
+    {
+      "begrep": "Fylogenetisk tre",
+      "kort": "diagram som viser evolusjonært slektskap og felles forfedre"
+    },
+    {
+      "begrep": "Felles stamform",
+      "kort": "forgreningspunkt i slektstreet: siste forfar som to grupper deler"
+    },
+    {
+      "begrep": "Homologe trekk",
+      "kort": "egenskaper med samme evolusjonære opphav, som menneskearm og hvalluffe"
+    },
+    {
+      "begrep": "Analoge trekk",
+      "kort": "lik funksjon utviklet uavhengig, som vinger hos insekter og flaggermus"
+    },
+    {
+      "begrep": "Konvergent evolusjon",
+      "kort": "at ulike grupper utvikler like trekk uavhengig av hverandre"
+    }
+  ]
 }

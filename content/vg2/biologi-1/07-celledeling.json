@@ -432,5 +432,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Todeling",
+      "kort": "bakteriers formering ved at én celle deles i to like celler"
+    },
+    {
+      "begrep": "Cellesyklus",
+      "kort": "interfase, mitose og cytokinese"
+    },
+    {
+      "begrep": "Interfase",
+      "kort": "cellen vokser, kopierer DNA og forbereder deling"
+    },
+    {
+      "begrep": "Mitose",
+      "kort": "kjernedeling som gir to genetisk like datterceller"
+    },
+    {
+      "begrep": "Cytokinese",
+      "kort": "delingen av selve cellen"
+    },
+    {
+      "begrep": "Profase",
+      "kort": "kromosomene kveiles opp og kjernemembranen brytes ned"
+    },
+    {
+      "begrep": "Metafase",
+      "kort": "kromosomene stiller seg på midtplanet"
+    },
+    {
+      "begrep": "Anafase",
+      "kort": "søsterkromatidene trekkes mot hver sin pol"
+    },
+    {
+      "begrep": "Telofase",
+      "kort": "nye kjernemembraner dannes"
+    },
+    {
+      "begrep": "Meiose",
+      "kort": "to delinger som gir fire haploide kjønnsceller"
+    },
+    {
+      "begrep": "Haploid",
+      "kort": "med halvt kromosomtall, 23 hos mennesket"
+    },
+    {
+      "begrep": "Overkrysning",
+      "kort": "homologe kromosomer bytter biter i meiosen, som gir nye genkombinasjoner"
+    },
+    {
+      "begrep": "Kontrollpunkt",
+      "kort": "sted i cellesyklusen der cellen sjekker at alt er i orden"
+    },
+    {
+      "begrep": "Apoptose",
+      "kort": "programmert celledød"
+    },
+    {
+      "begrep": "Onkogen",
+      "kort": "mutert gen som driver ukontrollert deling, som en gasspedal som har låst seg"
+    },
+    {
+      "begrep": "Tumorsuppressorgen",
+      "kort": "gen som bremser deling, som genet for p53"
+    }
+  ]
 }

@@ -433,5 +433,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Anatomi",
+      "kort": "hvordan organismer er bygd opp"
+    },
+    {
+      "begrep": "Fysiologi",
+      "kort": "hvordan organismer fungerer"
+    },
+    {
+      "begrep": "Fotosyntese",
+      "kort": "6 CO₂ + 6 H₂O + lys → C₆H₁₂O₆ + 6 O₂, i kloroplastene"
+    },
+    {
+      "begrep": "Celleånding",
+      "kort": "glukose + oksygen → CO₂ + vann + energi (ATP), i mitokondriene"
+    },
+    {
+      "begrep": "ATP",
+      "kort": "cellenes energibærer, som frigjør energi når en fosfatgruppe spaltes av"
+    },
+    {
+      "begrep": "Overflate–volum-forhold",
+      "kort": "når en organisme vokser, øker innholdet raskere enn ytterflaten, så store dyr trenger lunger"
+    },
+    {
+      "begrep": "Lungeblærer (alveoler)",
+      "kort": "hulrom innerst i luftveiene som gir stor flate for utveksling av O₂ og CO₂"
+    },
+    {
+      "begrep": "Tarmtotter",
+      "kort": "fingerlignende utposninger i tynntarmen som gir stor flate for opptak av næring"
+    },
+    {
+      "begrep": "Motstrømsprinsippet",
+      "kort": "blod og vann går hver sin vei i gjellene og gir maksimalt O₂-opptak"
+    },
+    {
+      "begrep": "Trakéer",
+      "kort": "forgreinede luftrør som leder luft direkte til cellene hos insekter"
+    },
+    {
+      "begrep": "Spalteåpninger",
+      "kort": "små porer i bladene som åpnes og lukkes for gassutveksling og fordamping"
+    },
+    {
+      "begrep": "Lukket blodkretsløp",
+      "kort": "blodet holdes inne i blodårer"
+    },
+    {
+      "begrep": "Dobbelt kretsløp",
+      "kort": "blodet går én runde gjennom lungene og én gjennom kroppen, med hjertet som pumpe"
+    },
+    {
+      "begrep": "Vedvev (xylem)",
+      "kort": "rørsystem av døde celler som frakter vann og mineraler opp fra røttene"
+    },
+    {
+      "begrep": "Silvev (floem)",
+      "kort": "levende ledningsvev som frakter sukker fra bladene til resten av planten"
+    },
+    {
+      "begrep": "Diffusjon",
+      "kort": "stoffer beveger seg fra høy til lav konsentrasjon"
+    }
+  ]
 }

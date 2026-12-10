@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "IPBES",
+      "kort": "naturpanelet, FNs kunnskapsorgan for natur og naturmangfold"
+    },
+    {
+      "begrep": "Største trussel på land",
+      "kort": "arealendringer, som nedbygging og omdisponering av natur"
+    },
+    {
+      "begrep": "Nedbygging",
+      "kort": "når natur blir til veier, bygninger og anlegg"
+    },
+    {
+      "begrep": "Fragmentering",
+      "kort": "at natur deles opp i små, isolerte biter"
+    },
+    {
+      "begrep": "Innavl",
+      "kort": "paring mellom nære slektninger – et problem i små bestander"
+    },
+    {
+      "begrep": "Myr",
+      "kort": "våtmark med spesialiserte arter som lagrer mye karbon"
+    },
+    {
+      "begrep": "Utbredelse flytter seg",
+      "kort": "arter forskyves nordover og oppover i høyden når klimaet blir varmere"
+    },
+    {
+      "begrep": "Havforsuring",
+      "kort": "havet blir surere fordi det tar opp CO₂"
+    },
+    {
+      "begrep": "Artsdatabanken",
+      "kort": "vurderer hvor truet artene i Norge er"
+    },
+    {
+      "begrep": "Rødlista",
+      "kort": "oversikt over arter med risiko for å dø ut i Norge"
+    },
+    {
+      "begrep": "Fremmedartslista",
+      "kort": "vurdering av arter spredt til Norge med menneskers hjelp"
+    },
+    {
+      "begrep": "Fremmed art",
+      "kort": "art spredt utenfor sitt naturlige område med menneskers hjelp, som stillehavsøsters"
+    },
+    {
+      "begrep": "Restaurering",
+      "kort": "å gjenopprette ødelagt natur, som å tette grøfter i myr"
+    },
+    {
+      "begrep": "Grønne korridorer",
+      "kort": "naturstriper som binder leveområder sammen, så arter kan spre seg"
+    },
+    {
+      "begrep": "Naturavtalen (2022)",
+      "kort": "mål om å bevare 30 % av land og hav innen 2030"
+    }
+  ]
 }

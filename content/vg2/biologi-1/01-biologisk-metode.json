@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotetisk-deduktiv metode",
+      "kort": "man setter fram en mulig forklaring, utleder prediksjoner og tester dem med forsøk"
+    },
+    {
+      "begrep": "Hypotese",
+      "kort": "en mulig, testbar forklaring"
+    },
+    {
+      "begrep": "Prediksjon",
+      "kort": "hva du forventer å se hvis hypotesen stemmer"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det du endrer i forsøket"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det du måler i forsøket"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "del av forsøket som ikke får behandlingen, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "Replikat",
+      "kort": "gjentak av forsøket for å få mer pålitelige data"
+    },
+    {
+      "begrep": "Katalase",
+      "kort": "enzym som bryter ned hydrogenperoksid til vann og oksygen"
+    },
+    {
+      "begrep": "Ruteanalyse",
+      "kort": "opptelling av arter i ruter med fast størrelse for å beregne dekning og mangfold"
+    },
+    {
+      "begrep": "Transekt",
+      "kort": "linje der du registrerer endringer i arter og miljø"
+    },
+    {
+      "begrep": "Fangst–gjenfangst",
+      "kort": "metode for å anslå størrelsen på en dyrebestand"
+    },
+    {
+      "begrep": "Standardavvik",
+      "kort": "mål på spredningen i dataene"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "at to størrelser varierer sammen – ikke nødvendigvis årsak"
+    },
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "at andre forskere kritisk gjennomgår en studie før den publiseres"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "noe som kan ha påvirket resultatet uten at det var meningen"
+    }
+  ]
 }

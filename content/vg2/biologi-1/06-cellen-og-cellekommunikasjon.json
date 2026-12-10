@@ -444,5 +444,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Prokaryot celle",
+      "kort": "liten livsenhet uten kjerne, der arvestoffet ligger fritt i cytoplasma"
+    },
+    {
+      "begrep": "Eukaryot celle",
+      "kort": "livsenhet med kjerne og organeller omgitt av membraner"
+    },
+    {
+      "begrep": "Ribosom",
+      "kort": "lager proteiner"
+    },
+    {
+      "begrep": "Ru ER",
+      "kort": "endoplasmatisk nettverk med ribosomer, der proteiner lages"
+    },
+    {
+      "begrep": "Golgiapparatet",
+      "kort": "bearbeider, sorterer og pakker proteiner i vesikler"
+    },
+    {
+      "begrep": "Mitokondrie",
+      "kort": "står for celleåndingen og lager ATP"
+    },
+    {
+      "begrep": "Lysosom",
+      "kort": "bryter ned avfall i cellen"
+    },
+    {
+      "begrep": "Fosfolipid-dobbeltlag",
+      "kort": "grunnstrukturen i cellemembranen, med vannskyende haler inn og vannelskende hoder ut"
+    },
+    {
+      "begrep": "Væske-mosaikk-modellen",
+      "kort": "membranen består av lipider og proteiner som beveger seg fritt sideveis"
+    },
+    {
+      "begrep": "Selektivt permeabel",
+      "kort": "slipper noen stoffer gjennom, men ikke andre"
+    },
+    {
+      "begrep": "Osmose",
+      "kort": "diffusjon av vann gjennom en halvgjennomtrengelig membran"
+    },
+    {
+      "begrep": "Fasilitert diffusjon",
+      "kort": "passiv transport gjennom kanal- eller bærerproteiner, uten bruk av energi"
+    },
+    {
+      "begrep": "Aktiv transport",
+      "kort": "flytting av stoffer mot konsentrasjonsforskjellen, med energi fra ATP"
+    },
+    {
+      "begrep": "Natrium-kalium-pumpen",
+      "kort": "membranprotein som bruker ATP til å flytte 3 Na⁺ ut og 2 K⁺ inn"
+    },
+    {
+      "begrep": "Reseptor",
+      "kort": "protein som et signalmolekyl binder seg til"
+    },
+    {
+      "begrep": "Synapse",
+      "kort": "koblingen mellom to nerveceller"
+    }
+  ]
 }

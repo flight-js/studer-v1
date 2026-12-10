@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vaksine",
+      "kort": "Øver immunforsvaret med antigener uten at du blir syk"
+    },
+    {
+      "begrep": "Oppfriskningsdose",
+      "kort": "ny dose som forsterker eller forlenger beskyttelsen"
+    },
+    {
+      "begrep": "Levende, svekket vaksine",
+      "kort": "inneholder et smittestoff som lever, men er gjort ufarlig, som i MMR-sprøyta"
+    },
+    {
+      "begrep": "Inaktivert vaksine",
+      "kort": "inneholder drepte patogener"
+    },
+    {
+      "begrep": "Subenhetsvaksine",
+      "kort": "bare deler av patogenet, som et overflateprotein"
+    },
+    {
+      "begrep": "Toksoidvaksine",
+      "kort": "ufarliggjort toksin som lærer kroppen å lage antistoffer, som mot stivkrampe"
+    },
+    {
+      "begrep": "mRNA-vaksine",
+      "kort": "oppskrift som får cellene til å lage et virusprotein en kort tid"
+    },
+    {
+      "begrep": "Flokkimmunitet",
+      "kort": "når nok i befolkningen er beskyttet, stopper smitten og også uvaksinerte vernes"
+    },
+    {
+      "begrep": "R₀",
+      "kort": "hvor mange én smittet i snitt smitter i en befolkning uten immunitet"
+    },
+    {
+      "begrep": "Terskel for flokkimmunitet",
+      "kort": "omtrent 1 − 1/R₀"
+    },
+    {
+      "begrep": "Meslinger",
+      "kort": "svært smittsom sykdom som krever rundt 95 % vaksinasjonsdekning"
+    },
+    {
+      "begrep": "Kopper",
+      "kort": "erklært utryddet av WHO i 1980"
+    },
+    {
+      "begrep": "Barnevaksinasjonsprogrammet",
+      "kort": "gratis og frivillige sprøyter mot alvorlige sykdommer som tilbys alle barn i Norge"
+    },
+    {
+      "begrep": "Klinisk studie",
+      "kort": "stor utprøving av en vaksine før godkjenning"
+    },
+    {
+      "begrep": "MMR",
+      "kort": "vaksine mot meslinger, kusma og røde hunder"
+    }
+  ]
 }
