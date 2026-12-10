@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "BNP",
+      "kort": "verdien av varer og tjenester produsert i et land i en periode"
+    },
+    {
+      "begrep": "Nominelt BNP",
+      "kort": "BNP målt i løpende priser"
+    },
+    {
+      "begrep": "Reelt BNP",
+      "kort": "BNP justert for prisstigning"
+    },
+    {
+      "begrep": "BNP per innbygger",
+      "kort": "samlet verdiskaping delt på folketallet"
+    },
+    {
+      "begrep": "BNP for Fastlands-Norge",
+      "kort": "BNP uten olje- og gassutvinning og utenriks sjøfart"
+    },
+    {
+      "begrep": "Økonomisk vekst",
+      "kort": "en økning i reelt BNP"
+    },
+    {
+      "begrep": "Produktivitet",
+      "kort": "verdiskaping per arbeidstime"
+    },
+    {
+      "begrep": "Humankapital",
+      "kort": "kunnskap, ferdigheter og helse hos arbeidskraften"
+    },
+    {
+      "begrep": "Institusjoner",
+      "kort": "rettsstat, eiendomsrett og lav korrupsjon som gir trygghet for investeringer"
+    },
+    {
+      "begrep": "Ubetalt arbeid",
+      "kort": "husarbeid, omsorg og frivillighet, som ikke er med i BNP"
+    },
+    {
+      "begrep": "Svart arbeid",
+      "kort": "lønnet jobb som ikke meldes til myndighetene, så skatt unndras"
+    },
+    {
+      "begrep": "HDI",
+      "kort": "FNs indeks for menneskelig utvikling: levealder, utdanning og inntekt"
+    },
+    {
+      "begrep": "Nasjonalformue",
+      "kort": "hva et land eier – i Norge er humankapitalen størst"
+    },
+    {
+      "begrep": "Grønn vekst",
+      "kort": "økt verdiskaping samtidig som utslipp og ressursbruk går ned"
+    },
+    {
+      "begrep": "Konjunkturer",
+      "kort": "kortsiktige svingninger i den økonomiske aktiviteten"
+    }
+  ]
 }

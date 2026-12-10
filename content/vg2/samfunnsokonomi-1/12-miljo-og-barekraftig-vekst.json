@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "dekke dagens behov uten å ødelegge for framtidige generasjoner"
+    },
+    {
+      "begrep": "Ekstern virkning",
+      "kort": "en aktivitet påvirker andre uten at det gjenspeiles i prisen"
+    },
+    {
+      "begrep": "Negativ ekstern virkning",
+      "kort": "for eksempel forurensning som rammer andre"
+    },
+    {
+      "begrep": "Markedssvikt",
+      "kort": "når fri handel ikke gir best mulig resultat for fellesskapet, som ved forurensning"
+    },
+    {
+      "begrep": "Fellesgode",
+      "kort": "gode alle kan bruke og ingen kan utestenges fra, som ren luft"
+    },
+    {
+      "begrep": "Allmenningens tragedie",
+      "kort": "felles ressurser overbeskattes når alle tar litt for mye"
+    },
+    {
+      "begrep": "Forurenser betaler",
+      "kort": "prinsippet om at den som slipper ut skadelige stoffer, skal dekke kostnaden"
+    },
+    {
+      "begrep": "CO₂-avgift",
+      "kort": "skatt på utslipp av karbondioksid"
+    },
+    {
+      "begrep": "Utslippskvote",
+      "kort": "rett til å forurense med en viss mengde CO₂, som kan kjøpes og selges"
+    },
+    {
+      "begrep": "EUs kvotesystem",
+      "kort": "marked for utslippsrettigheter i industri, kraft og luftfart, der Norge deltar"
+    },
+    {
+      "begrep": "Kostnadseffektiv",
+      "kort": "utslippene kuttes der det er billigst"
+    },
+    {
+      "begrep": "Avkobling",
+      "kort": "verdiskapingen øker uten at utslippene øker"
+    },
+    {
+      "begrep": "Tilbakeslagseffekt",
+      "kort": "når noe blir mer energisparende og billigere, bruker vi mer av det"
+    },
+    {
+      "begrep": "Gratispassasjer",
+      "kort": "å nyte godt av andres innsats uten å bidra selv"
+    },
+    {
+      "begrep": "Parisavtalen",
+      "kort": "klimaavtale fra 2015 om å begrense oppvarmingen til godt under 2 grader"
+    }
+  ]
 }

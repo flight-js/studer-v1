@@ -432,5 +432,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Spesialisering",
+      "kort": "å konsentrere seg om det man er best på"
+    },
+    {
+      "begrep": "Stordriftsfordeler",
+      "kort": "lavere kostnader per enhet ved stor produksjon"
+    },
+    {
+      "begrep": "Absolutt fortrinn",
+      "kort": "å kunne produsere en vare billigere enn andre"
+    },
+    {
+      "begrep": "Komparativt fortrinn",
+      "kort": "å ha lavest alternativkostnad for en vare"
+    },
+    {
+      "begrep": "David Ricardo",
+      "kort": "Økonom som beskrev komparative fortrinn"
+    },
+    {
+      "begrep": "Åpen økonomi",
+      "kort": "land med mye handel med utlandet, som Norge"
+    },
+    {
+      "begrep": "Toll",
+      "kort": "skatt på importerte varer"
+    },
+    {
+      "begrep": "Importkvote",
+      "kort": "grense for hvor mye av en vare som kan føres inn i landet"
+    },
+    {
+      "begrep": "Proteksjonisme",
+      "kort": "å beskytte egne næringer mot utenlandsk konkurranse, med toll eller kvoter"
+    },
+    {
+      "begrep": "WTO",
+      "kort": "verdens handelsorganisasjon, lager regler for internasjonal handel"
+    },
+    {
+      "begrep": "EØS-avtalen",
+      "kort": "gir Norge tilgang til EUs indre marked siden 1994"
+    },
+    {
+      "begrep": "De fire friheter",
+      "kort": "fri flyt av varer, tjenester, kapital og personer"
+    },
+    {
+      "begrep": "EFTA",
+      "kort": "frihandelsorganisasjon som Norge er medlem av"
+    },
+    {
+      "begrep": "Globalisering",
+      "kort": "at landenes økonomier knyttes tettere sammen"
+    },
+    {
+      "begrep": "Verdikjede",
+      "kort": "alle leddene fra råvare til ferdig produkt"
+    },
+    {
+      "begrep": "Selvforsyning",
+      "kort": "å produsere det man trenger selv"
+    }
+  ]
 }

@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Privat sektor",
+      "kort": "virksomheter eid av enkeltpersoner og selskaper, finansiert gjennom salg"
+    },
+    {
+      "begrep": "Offentlig sektor",
+      "kort": "stat, fylkeskommuner og kommuner, finansiert av skatter"
+    },
+    {
+      "begrep": "Blandingsøkonomi",
+      "kort": "både privat og offentlig sektor er store"
+    },
+    {
+      "begrep": "Primærnæringer",
+      "kort": "jordbruk, skogbruk, fiske og havbruk"
+    },
+    {
+      "begrep": "Sekundærnæringer",
+      "kort": "industri, bygg, kraft og utvinning av olje og gass"
+    },
+    {
+      "begrep": "Tertiærnæringer",
+      "kort": "tjenesteytende virksomheter, der de fleste jobber"
+    },
+    {
+      "begrep": "Fylkeskommunens oppgaver",
+      "kort": "videregående skole, regionale veier og kollektivtrafikk"
+    },
+    {
+      "begrep": "Kommunens oppgaver",
+      "kort": "barnehage, grunnskole, eldreomsorg og fastleger"
+    },
+    {
+      "begrep": "Statens pensjonsfond utland",
+      "kort": "Oljefondet, der inntektene fra olje og gass investeres i aksjer i andre land"
+    },
+    {
+      "begrep": "Handlingsregelen",
+      "kort": "staten bruker om lag den forventede realavkastningen av fondet"
+    },
+    {
+      "begrep": "Eldrebølgen",
+      "kort": "andelen over 67 år øker, som gir flere pensjonister per arbeidstaker"
+    },
+    {
+      "begrep": "Det grønne skiftet",
+      "kort": "omstilling til en økonomi med lave utslipp"
+    },
+    {
+      "begrep": "Produktivitet",
+      "kort": "verdiskaping per arbeidstime"
+    },
+    {
+      "begrep": "Omstilling",
+      "kort": "at arbeidskraft og kapital flytter til nye næringer"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "at personer i arbeidsfør alder verken jobber eller studerer"
+    }
+  ]
 }

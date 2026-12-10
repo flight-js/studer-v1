@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Realligningen",
+      "kort": "BNP + import = privat konsum + offentlig konsum + realinvesteringer + eksport"
+    },
+    {
+      "begrep": "Tilgang",
+      "kort": "BNP og import"
+    },
+    {
+      "begrep": "Anvendelse",
+      "kort": "konsum, investeringer og eksport"
+    },
+    {
+      "begrep": "BNP",
+      "kort": "verdien av varer og tjenester produsert i landet"
+    },
+    {
+      "begrep": "Privat konsum",
+      "kort": "husholdningenes kjøp av forbruksvarer og tjenester"
+    },
+    {
+      "begrep": "Offentlig konsum",
+      "kort": "tjenester stat og kommuner produserer, som skole og helse"
+    },
+    {
+      "begrep": "Realinvesteringer",
+      "kort": "nye boliger, maskiner, bygninger og endringer i lager"
+    },
+    {
+      "begrep": "Eksport",
+      "kort": "varer og tjenester solgt til utlandet"
+    },
+    {
+      "begrep": "Import",
+      "kort": "varer og tjenester kjøpt fra utlandet"
+    },
+    {
+      "begrep": "Nettoeksport",
+      "kort": "salg til utlandet minus kjøp fra utlandet"
+    },
+    {
+      "begrep": "Handelsbalanse",
+      "kort": "forskjellen mellom eksport og import"
+    },
+    {
+      "begrep": "Overføringer",
+      "kort": "pensjoner og trygder – ikke offentlig konsum"
+    },
+    {
+      "begrep": "Nasjonalregnskapet",
+      "kort": "SSBs oversikt over produksjon og bruk av varer og tjenester"
+    },
+    {
+      "begrep": "Lagerendring",
+      "kort": "økning eller nedgang i varebeholdninger, som regnes med i investeringene"
+    },
+    {
+      "begrep": "Regnskapssammenheng",
+      "kort": "en likning som alltid går opp per definisjon, som tilgang = anvendelse"
+    }
+  ]
 }

@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Finansmarkeder",
+      "kort": "arenaer der penger, aksjer og obligasjoner handles"
+    },
+    {
+      "begrep": "Aksje",
+      "kort": "eierandel i et selskap"
+    },
+    {
+      "begrep": "Obligasjon",
+      "kort": "verdipapir som viser at noen har lånt penger og betaler renter"
+    },
+    {
+      "begrep": "Valutamarked",
+      "kort": "handel der ulike lands penger byttes"
+    },
+    {
+      "begrep": "Oslo Børs",
+      "kort": "markedsplass for handel med aksjer i Norge"
+    },
+    {
+      "begrep": "Kanalisere sparing",
+      "kort": "å flytte oppsparte midler til bedrifter som vil investere"
+    },
+    {
+      "begrep": "Risikospredning",
+      "kort": "å fordele pengene på mange investeringer"
+    },
+    {
+      "begrep": "Betalingsformidling",
+      "kort": "bankenes rolle i å flytte penger mellom kunder"
+    },
+    {
+      "begrep": "Boble",
+      "kort": "priser som stiger langt over det som er fundamentalt begrunnet"
+    },
+    {
+      "begrep": "Finanskrisen 2008",
+      "kort": "tap på amerikanske boliglån spredte seg til banker verden over"
+    },
+    {
+      "begrep": "Bankpanikk",
+      "kort": "mange vil ta ut pengene sine samtidig"
+    },
+    {
+      "begrep": "Finanstilsynet",
+      "kort": "statlig etat som overvåker banker, forsikring og verdipapirhandel"
+    },
+    {
+      "begrep": "Innskuddsgaranti",
+      "kort": "sikrer bankinnskudd opp til et visst beløp"
+    },
+    {
+      "begrep": "Finansiell stabilitet",
+      "kort": "at banker og betalingssystemer fungerer også i krevende tider"
+    },
+    {
+      "begrep": "Grønne obligasjoner",
+      "kort": "lån som skal finansiere klimavennlige prosjekter"
+    }
+  ]
 }

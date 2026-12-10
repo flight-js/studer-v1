@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Lønnsforskjeller",
+      "kort": "ulik betaling mellom personer, yrker og bransjer"
+    },
+    {
+      "begrep": "Tariffavtale",
+      "kort": "kontrakt mellom fagforbund og arbeidsgivere om lønn og vilkår"
+    },
+    {
+      "begrep": "Frontfagsmodellen",
+      "kort": "konkurranseutsatte næringer forhandler først og setter normen"
+    },
+    {
+      "begrep": "Trepartssamarbeidet",
+      "kort": "samspillet mellom bedriftene, fagbevegelsen og staten"
+    },
+    {
+      "begrep": "Inntektsfordeling",
+      "kort": "hvordan samlet lønn og kapitalavkastning er spredt i befolkningen"
+    },
+    {
+      "begrep": "Lorenzkurven",
+      "kort": "viser hvor stor andel av inntekten som går til ulike andeler av befolkningen"
+    },
+    {
+      "begrep": "Gini-koeffisient",
+      "kort": "mål på ulikhet fra 0 (full likhet) til 1 (én har alt)"
+    },
+    {
+      "begrep": "Formue",
+      "kort": "det man eier av bolig, aksjer og sparepenger"
+    },
+    {
+      "begrep": "Progressiv skatt",
+      "kort": "jo høyere inntekt, desto større andel betales til staten"
+    },
+    {
+      "begrep": "Trinnskatt",
+      "kort": "ekstra avgift til staten på lønn over visse grenser, med økende sats"
+    },
+    {
+      "begrep": "Overføringer",
+      "kort": "ytelser som barnetrygd, bostøtte og pensjoner"
+    },
+    {
+      "begrep": "Omfordeling",
+      "kort": "når staten flytter ressurser fra noen grupper til andre"
+    },
+    {
+      "begrep": "Sosial mobilitet",
+      "kort": "muligheten til å bevege seg opp eller ned i samfunnet"
+    },
+    {
+      "begrep": "Allmenngjøring",
+      "kort": "at en tariffavtale gjøres gjeldende for alle i en bransje"
+    },
+    {
+      "begrep": "Insentiv",
+      "kort": "noe som motiverer til en handling, som å jobbe mer"
+    }
+  ]
 }

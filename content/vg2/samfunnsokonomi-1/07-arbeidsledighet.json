@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arbeidsstyrken",
+      "kort": "sysselsatte og ledige til sammen"
+    },
+    {
+      "begrep": "Sysselsatt",
+      "kort": "person som er i arbeid"
+    },
+    {
+      "begrep": "Arbeidsledig",
+      "kort": "uten jobb, har søkt aktivt og kan begynne snart"
+    },
+    {
+      "begrep": "Arbeidsledighetsrate",
+      "kort": "andelen av sysselsatte og jobbsøkere som står uten jobb, i prosent"
+    },
+    {
+      "begrep": "AKU",
+      "kort": "SSBs arbeidskraftundersøkelse – spør et utvalg om arbeidssituasjonen"
+    },
+    {
+      "begrep": "Registrert ledighet",
+      "kort": "personer meldt som helt uten jobb hos NAV"
+    },
+    {
+      "begrep": "Friksjonsledighet",
+      "kort": "kortvarig periode uten jobb mens man bytter stilling"
+    },
+    {
+      "begrep": "Strukturledighet",
+      "kort": "jobbsøkerne mangler kompetansen eller bor et annet sted enn jobbene finnes"
+    },
+    {
+      "begrep": "Konjunkturledighet",
+      "kort": "folk mister jobben fordi samlet etterspørsel er for lav, som i nedgangstider"
+    },
+    {
+      "begrep": "Sesongledighet",
+      "kort": "folk er uten jobb deler av året, som i turisme og bygg"
+    },
+    {
+      "begrep": "Ekspansiv politikk",
+      "kort": "økte utgifter, lavere skatt eller lavere rente for å øke etterspørselen"
+    },
+    {
+      "begrep": "Omskolering",
+      "kort": "ny utdanning for å passe til jobbene som finnes"
+    },
+    {
+      "begrep": "Lønnstilskudd",
+      "kort": "støtte fra NAV til en bedrift som ansetter en ledig"
+    },
+    {
+      "begrep": "Dagpenger",
+      "kort": "ytelse fra NAV til arbeidsledige"
+    },
+    {
+      "begrep": "Utenfor arbeidsstyrken",
+      "kort": "personer som verken jobber eller søker jobb"
+    }
+  ]
 }

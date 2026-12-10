@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Prisstigning",
+      "kort": "generell økning i prisnivået over tid"
+    },
+    {
+      "begrep": "Inflasjon",
+      "kort": "et annet ord for prisstigning"
+    },
+    {
+      "begrep": "Konsumprisindeksen (KPI)",
+      "kort": "SSBs mål på prisutviklingen for husholdningenes forbruk"
+    },
+    {
+      "begrep": "Vekter i KPI",
+      "kort": "hvor stor del av budsjettet husholdningene bruker på hver varegruppe"
+    },
+    {
+      "begrep": "Basisår",
+      "kort": "året indeksen settes til 100"
+    },
+    {
+      "begrep": "KPI-JAE",
+      "kort": "KPI justert for avgiftsendringer og uten energivarer"
+    },
+    {
+      "begrep": "Realverdi",
+      "kort": "et beløp justert for prisstigning, så kjøpekraften kan sammenlignes"
+    },
+    {
+      "begrep": "Reallønn",
+      "kort": "lønn justert for prisstigning – viser kjøpekraften"
+    },
+    {
+      "begrep": "Inflasjonsmålet",
+      "kort": "Norges Banks mål om prisstigning på om lag 2 % over tid"
+    },
+    {
+      "begrep": "Etterspørselspress",
+      "kort": "samlet kjøpelyst er større enn det økonomien klarer å produsere"
+    },
+    {
+      "begrep": "Kostnadspress",
+      "kort": "høyere lønn, råvarer eller energi gjør produksjonen dyrere"
+    },
+    {
+      "begrep": "Importert inflasjon",
+      "kort": "prisstigning som skyldes dyrere varer fra utlandet"
+    },
+    {
+      "begrep": "Lønns- og prisspiral",
+      "kort": "høyere priser gir høyere lønn, som gir høyere priser"
+    },
+    {
+      "begrep": "Kjøpekraft",
+      "kort": "mengden varer og tjenester en inntekt rekker til"
+    },
+    {
+      "begrep": "Deflasjon",
+      "kort": "prisene faller over tid"
+    }
+  ]
 }

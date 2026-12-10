@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Marked",
+      "kort": "sted der kjøpere og selgere møtes"
+    },
+    {
+      "begrep": "Etterspørsel",
+      "kort": "hvor mye kjøperne vil kjøpe ved ulike priser"
+    },
+    {
+      "begrep": "Etterspørselskurven",
+      "kort": "heller nedover: lavere pris gir større kjøpt mengde"
+    },
+    {
+      "begrep": "Tilbud",
+      "kort": "hvor mye selgerne vil selge ved ulike priser"
+    },
+    {
+      "begrep": "Tilbudskurven",
+      "kort": "heller oppover: høyere pris gir større solgt mengde"
+    },
+    {
+      "begrep": "Erstatningsvare",
+      "kort": "vare som kan brukes i stedet for en annen, som margarin for smør"
+    },
+    {
+      "begrep": "Tilleggsvare",
+      "kort": "vare som brukes sammen med en annen, som bensin og bil"
+    },
+    {
+      "begrep": "Likevektspris",
+      "kort": "prisen der tilbudt og etterspurt mengde er like store"
+    },
+    {
+      "begrep": "Overskuddstilbud",
+      "kort": "prisen er over likevekt, og selgerne får ikke solgt alt"
+    },
+    {
+      "begrep": "Overskuddsetterspørsel",
+      "kort": "prisen er under likevekt, og varene blir utsolgt"
+    },
+    {
+      "begrep": "Forskyvning av kurven",
+      "kort": "skjer når andre forhold enn prisen endres"
+    },
+    {
+      "begrep": "Bevegelse langs kurven",
+      "kort": "skjer når prisen på varen endres"
+    },
+    {
+      "begrep": "Subsidie",
+      "kort": "tilskudd fra staten som senker produsentens kostnader"
+    },
+    {
+      "begrep": "Priselastisitet",
+      "kort": "hvor mange % kjøpt mengde endres når varen blir 1 % dyrere"
+    },
+    {
+      "begrep": "Nødvendighetsvare",
+      "kort": "vare med få alternativer, som strøm – lite prisfølsom"
+    }
+  ]
 }

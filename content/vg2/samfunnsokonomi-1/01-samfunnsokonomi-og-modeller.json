@@ -437,5 +437,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Samfunnsøkonomi",
+      "kort": "fag om hvordan et land bruker knappe ressurser for å dekke behov"
+    },
+    {
+      "begrep": "Knapphet",
+      "kort": "ressursene er begrenset, mens behovene nesten er ubegrensede"
+    },
+    {
+      "begrep": "Alternativkostnad",
+      "kort": "verdien av det beste valget man går glipp av, som tapt lønn under studier"
+    },
+    {
+      "begrep": "Produksjonsfaktorer",
+      "kort": "arbeidskraft, realkapital, naturressurser og teknologi"
+    },
+    {
+      "begrep": "Realkapital",
+      "kort": "maskiner, bygninger og utstyr som brukes i produksjonen"
+    },
+    {
+      "begrep": "Markedsøkonomi",
+      "kort": "tilbud og etterspørsel styrer hva som produseres"
+    },
+    {
+      "begrep": "Planøkonomi",
+      "kort": "staten bestemmer hva som produseres"
+    },
+    {
+      "begrep": "Blandingsøkonomi",
+      "kort": "marked og stat styrer sammen, som i Norge"
+    },
+    {
+      "begrep": "Mikroøkonomi",
+      "kort": "studerer husholdninger, bedrifter og enkeltmarkeder"
+    },
+    {
+      "begrep": "Makroøkonomi",
+      "kort": "studerer helheten, som samlet produksjon, ledighet og prisstigning"
+    },
+    {
+      "begrep": "Økonomisk modell",
+      "kort": "forenkling av virkeligheten med forutsetninger"
+    },
+    {
+      "begrep": "Kretsløpsmodellen",
+      "kort": "viser strømmene av varer, arbeid og penger mellom husholdninger og bedrifter"
+    },
+    {
+      "begrep": "Positiv påstand",
+      "kort": "hvordan noe er – kan testes"
+    },
+    {
+      "begrep": "Normativ påstand",
+      "kort": "hvordan noe bør være – bygger på verdier"
+    },
+    {
+      "begrep": "Prosentpoeng",
+      "kort": "differansen mellom to andeler, som fra 3 % til 5 % er 2"
+    },
+    {
+      "begrep": "Reelle tall",
+      "kort": "verdier justert for prisstigning, så de kan sammenlignes over tid"
+    },
+    {
+      "begrep": "Indeks",
+      "kort": "viser utviklingen i forhold til et basisår satt til 100"
+    }
+  ]
 }

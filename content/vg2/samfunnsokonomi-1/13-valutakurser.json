@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Valutakurs",
+      "kort": "prisen på ett lands penger målt i et annet lands"
+    },
+    {
+      "begrep": "Flytende valutakurs",
+      "kort": "kursen bestemmes av tilbud og etterspørsel i markedet"
+    },
+    {
+      "begrep": "Fast valutakurs",
+      "kort": "sentralbanken holder kursen stabil"
+    },
+    {
+      "begrep": "Styrket krone",
+      "kort": "vi betaler færre NOK for en euro eller en dollar"
+    },
+    {
+      "begrep": "Svekket krone",
+      "kort": "vi betaler flere NOK for en euro eller en dollar"
+    },
+    {
+      "begrep": "Etterspørsel etter kroner",
+      "kort": "øker når utlendinger kjøper norske varer eller investerer i Norge"
+    },
+    {
+      "begrep": "Renteforskjell",
+      "kort": "høyere avkastning på innskudd i Norge gjør NOK mer attraktiv"
+    },
+    {
+      "begrep": "Oljeprisen og kronen",
+      "kort": "dyr olje gir ofte sterkere NOK"
+    },
+    {
+      "begrep": "Trygg havn",
+      "kort": "store valutaer investorer søker mot i urolige tider"
+    },
+    {
+      "begrep": "Importert inflasjon",
+      "kort": "prisstigning fordi varer fra utlandet blir dyrere, ofte når NOK svekkes"
+    },
+    {
+      "begrep": "Konkurranseevne",
+      "kort": "norske bedrifters evne til å hevde seg mot utenlandske"
+    },
+    {
+      "begrep": "Eksportbedrift",
+      "kort": "virksomhet som selger varer eller tjenester til utlandet"
+    },
+    {
+      "begrep": "Felles valuta",
+      "kort": "flere land bruker samme penger, som euroen"
+    },
+    {
+      "begrep": "Valutamarked",
+      "kort": "handelen der ulike lands penger kjøpes og selges"
+    },
+    {
+      "begrep": "Oljefondet i kroner",
+      "kort": "verdien målt i NOK stiger når NOK svekkes"
+    }
+  ]
 }

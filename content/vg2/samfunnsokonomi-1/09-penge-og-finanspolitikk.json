@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Konjunkturer",
+      "kort": "svingninger mellom høy og lav økonomisk aktivitet"
+    },
+    {
+      "begrep": "Høykonjunktur",
+      "kort": "høy produksjon, lav ledighet og press på priser"
+    },
+    {
+      "begrep": "Lavkonjunktur",
+      "kort": "lav produksjon og økende arbeidsledighet"
+    },
+    {
+      "begrep": "Stabiliseringspolitikk",
+      "kort": "tiltak som skal dempe svingningene mellom høy- og lavkonjunktur"
+    },
+    {
+      "begrep": "Pengepolitikk",
+      "kort": "Norges Banks bruk av renten for å påvirke økonomien"
+    },
+    {
+      "begrep": "Styringsrenten",
+      "kort": "det bankene får i avkastning på innskudd i Norges Bank"
+    },
+    {
+      "begrep": "Kontraktiv politikk",
+      "kort": "tiltak som demper samlet etterspørsel, som høyere rente"
+    },
+    {
+      "begrep": "Ekspansiv politikk",
+      "kort": "tiltak som øker samlet etterspørsel, som lavere skatt"
+    },
+    {
+      "begrep": "Tidsetterslep",
+      "kort": "at tiltak virker med forsinkelse, ofte et til to år"
+    },
+    {
+      "begrep": "Finanspolitikk",
+      "kort": "regjeringens og Stortingets bruk av statsbudsjettet"
+    },
+    {
+      "begrep": "Statsbudsjettet",
+      "kort": "statens plan for utgifter og inntekter"
+    },
+    {
+      "begrep": "Handlingsregelen",
+      "kort": "staten bruker om lag den forventede realavkastningen av oljefondet"
+    },
+    {
+      "begrep": "Automatiske stabilisatorer",
+      "kort": "dagpenger og skatter som av seg selv demper svingningene"
+    },
+    {
+      "begrep": "Uavhengig sentralbank",
+      "kort": "Norges Bank setter renten uten politisk styring fra dag til dag"
+    },
+    {
+      "begrep": "Krisepakker",
+      "kort": "ekstra offentlige tiltak i en vanskelig situasjon, som under pandemien"
+    }
+  ]
 }

@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsform",
+      "kort": "hvordan bransjen er organisert ut fra antall aktører, produkter og etablering"
+    },
+    {
+      "begrep": "Fullkommen konkurranse",
+      "kort": "mange små aktører, like produkter, full informasjon og fri etablering"
+    },
+    {
+      "begrep": "Pristaker",
+      "kort": "bedrift som ikke kan påvirke prisen"
+    },
+    {
+      "begrep": "Monopolistisk konkurranse",
+      "kort": "mange tilbydere med ulike produkter"
+    },
+    {
+      "begrep": "Oligopol",
+      "kort": "få, store tilbydere som er gjensidig avhengige"
+    },
+    {
+      "begrep": "Gjensidig avhengighet",
+      "kort": "hver bedrift må ta hensyn til hva konkurrentene gjør"
+    },
+    {
+      "begrep": "Kartell",
+      "kort": "ulovlig samarbeid om priser eller markedsdeling"
+    },
+    {
+      "begrep": "Monopol",
+      "kort": "Én tilbyder uten nære erstatninger"
+    },
+    {
+      "begrep": "Naturlig monopol",
+      "kort": "det er billigst med én aktør, som strømnettet"
+    },
+    {
+      "begrep": "Etableringshindringer",
+      "kort": "forhold som gjør det vanskelig for nye å komme inn i markedet"
+    },
+    {
+      "begrep": "Markedsmakt",
+      "kort": "evnen til å påvirke prisen"
+    },
+    {
+      "begrep": "Samfunnsøkonomisk tap",
+      "kort": "verdi som går tapt når mengden blir mindre og prisen høyere enn ved konkurranse"
+    },
+    {
+      "begrep": "Vinmonopolet",
+      "kort": "statlig enerett på salg av sterk alkohol for å begrense skadene"
+    },
+    {
+      "begrep": "Konkurransetilsynet",
+      "kort": "statlig etat som griper inn mot prissamarbeid og maktmisbruk"
+    },
+    {
+      "begrep": "Dominerende stilling",
+      "kort": "så stor markedsmakt at man kan opptre uavhengig av konkurrentene"
+    }
+  ]
 }
