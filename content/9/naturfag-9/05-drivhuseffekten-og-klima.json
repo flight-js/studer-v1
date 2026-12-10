@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vær",
+      "kort": "forholdene i atmosfæren på et bestemt sted og tidspunkt"
+    },
+    {
+      "begrep": "Klima",
+      "kort": "gjennomsnittsværet over lang tid, vanligvis 30 år"
+    },
+    {
+      "begrep": "Drivhuseffekten",
+      "kort": "gasser i atmosfæren holder på varmestråling fra jorda og gjør den varmere"
+    },
+    {
+      "begrep": "Uten drivhuseffekt",
+      "kort": "jorda ville hatt en gjennomsnittstemperatur på rundt −18 °C i stedet for +15 °C"
+    },
+    {
+      "begrep": "Drivhusgasser",
+      "kort": "vanndamp, karbondioksid (CO₂), metan (CH₄) og lystgass (N₂O)"
+    },
+    {
+      "begrep": "Forsterket drivhuseffekt",
+      "kort": "ekstra oppvarming fordi menneskeskapte utslipp øker mengden klimagasser"
+    },
+    {
+      "begrep": "CO₂ i atmosfæren",
+      "kort": "økt fra rundt 280 ppm før industrialiseringen til over 425 ppm i dag"
+    },
+    {
+      "begrep": "Albedo",
+      "kort": "andelen sollys en flate reflekterer; snø og is reflekterer mye"
+    },
+    {
+      "begrep": "Tilbakekobling",
+      "kort": "endring som forsterker eller demper seg selv, som når smeltende is gir mer oppvarming"
+    },
+    {
+      "begrep": "FNs klimapanel (IPCC)",
+      "kort": "sammenstiller forskningen og slår fast at mennesker er hovedårsaken til oppvarmingen"
+    },
+    {
+      "begrep": "Parisavtalen",
+      "kort": "klimaavtale fra 2015 om å holde oppvarmingen godt under 2 °C, helst 1,5 °C"
+    },
+    {
+      "begrep": "Havnivåstigning",
+      "kort": "skyldes smeltende isbreer og at varmere havvann utvider seg"
+    },
+    {
+      "begrep": "Havforsuring",
+      "kort": "havet blir surere når det tar opp CO₂"
+    },
+    {
+      "begrep": "Vulkanutbrudd og klima",
+      "kort": "partikler fra store eksplosive erupsjoner kan kjøle ned jorda i et par år"
+    },
+    {
+      "begrep": "Istider",
+      "kort": "skyldes blant annet langsomme endringer i jordas bane og helning"
+    }
+  ]
 }

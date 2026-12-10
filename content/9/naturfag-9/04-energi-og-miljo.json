@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ikke-fornybar energikilde",
+      "kort": "begrenset lager som tømmes: kull, olje, gass og uran"
+    },
+    {
+      "begrep": "Fornybar energikilde",
+      "kort": "tilføres hele tiden på nytt: vann, vind, sol, biomasse, bølger og jordvarme"
+    },
+    {
+      "begrep": "Fossile brensler",
+      "kort": "kull, olje og gass, som gir CO₂-utslipp når de brennes"
+    },
+    {
+      "begrep": "Vannkraft",
+      "kort": "gir nesten all strømmen i Norge. Krever dammer og regulerte elver"
+    },
+    {
+      "begrep": "Klimagass",
+      "kort": "gass som forsterker drivhuseffekten, som CO₂ og metan"
+    },
+    {
+      "begrep": "Global oppvarming",
+      "kort": "økningen i jordas gjennomsnittstemperatur, forsterket av klimagassutslipp"
+    },
+    {
+      "begrep": "Sur nedbør",
+      "kort": "regn og snø forsuret av svovel- og nitrogenforbindelser fra forbrenning"
+    },
+    {
+      "begrep": "Vindkraft – ulemper",
+      "kort": "støy, synlige turbiner, arealbruk, fuglekollisjoner og tapt reinbeite"
+    },
+    {
+      "begrep": "Kjernekraft",
+      "kort": "gir lite CO₂, men radioaktivt avfall som må lagres i svært lang tid"
+    },
+    {
+      "begrep": "Bioenergi",
+      "kort": "kraft og varme fra biologisk materiale, som ved, flis og biogass"
+    },
+    {
+      "begrep": "Energieffektivisering",
+      "kort": "å få samme nytte med mindre forbruk, som bedre isolasjon og LED"
+    },
+    {
+      "begrep": "Varmepumpe",
+      "kort": "henter energi fra luft, jord eller vann og leverer mer enn strømmen den bruker"
+    },
+    {
+      "begrep": "Elbil",
+      "kort": "har høyere virkningsgrad enn bensinbil og ingen utslipp fra eksosrør"
+    },
+    {
+      "begrep": "Hydrogen",
+      "kort": "mulig energibærer for tungtransport og industri i framtida"
+    },
+    {
+      "begrep": "Ingen energikilde uten kostnad",
+      "kort": "alle måter å produsere kraft på har ulemper for miljøet, lokalt eller globalt"
+    }
+  ]
 }

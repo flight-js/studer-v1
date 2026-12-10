@@ -450,5 +450,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Evolusjon",
+      "kort": "at arter endrer seg gradvis over mange generasjoner"
+    },
+    {
+      "begrep": "Charles Darwin",
+      "kort": "britisk naturforsker som forklarte artenes utvikling med naturlig utvalg i 1859"
+    },
+    {
+      "begrep": "Alfred Russel Wallace",
+      "kort": "kom uavhengig av Darwin fram til teorien om naturlig utvalg"
+    },
+    {
+      "begrep": "Lamarck",
+      "kort": "mente at egenskaper man skaffer seg i livet, arves – noe som er feil"
+    },
+    {
+      "begrep": "Galápagosfinkene",
+      "kort": "småfugler med ulike nebb på ulike øyer, tilpasset hver sin matkilde"
+    },
+    {
+      "begrep": "Naturlig utvalg",
+      "kort": "individer med gunstige egenskaper overlever og får flere avkom"
+    },
+    {
+      "begrep": "Variasjon",
+      "kort": "at individer i en art er forskjellige"
+    },
+    {
+      "begrep": "Tilpasning",
+      "kort": "en egenskap som gjør en organisme bedre egnet til miljøet"
+    },
+    {
+      "begrep": "Gen",
+      "kort": "et stykke DNA som styrer en egenskap"
+    },
+    {
+      "begrep": "Mutasjon",
+      "kort": "en tilfeldig endring i DNA-et"
+    },
+    {
+      "begrep": "Art",
+      "kort": "en gruppe organismer som kan få levedyktig avkom med hverandre"
+    },
+    {
+      "begrep": "Artsdannelse",
+      "kort": "nye arter oppstår når grupper blir skilt og utvikler seg hver for seg"
+    },
+    {
+      "begrep": "Fossil",
+      "kort": "rester eller avtrykk av organismer fra lenge siden, bevart i stein"
+    },
+    {
+      "begrep": "Homologe organer",
+      "kort": "kroppsdeler med samme grunnbygning hos ulike arter, som arm, vinge og luffe"
+    },
+    {
+      "begrep": "Antibiotikaresistens",
+      "kort": "bakterier som overlever medisinene, et eksempel på evolusjon i dag"
+    }
+  ]
 }

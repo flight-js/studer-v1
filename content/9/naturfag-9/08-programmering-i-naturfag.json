@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Simulering",
+      "kort": "et program som etterligner en naturfaglig prosess etter bestemte regler"
+    },
+    {
+      "begrep": "Modell",
+      "kort": "en forenklet beskrivelse av virkeligheten som simuleringer bygger på"
+    },
+    {
+      "begrep": "Mikrokontroller",
+      "kort": "liten programmerbar datamaskin, som micro:bit, som kan lese sensorer"
+    },
+    {
+      "begrep": "Sensor",
+      "kort": "måler noe i omgivelsene, som temperatur, lys eller bevegelse"
+    },
+    {
+      "begrep": "Automatisk måling",
+      "kort": "programmet registrerer verdier med faste mellomrom, uten at noen må lese av"
+    },
+    {
+      "begrep": "Liste",
+      "kort": "struktur i et program som lagrer mange verdier, for eksempel målinger"
+    },
+    {
+      "begrep": "Tidssteg",
+      "kort": "et lite tidsintervall som simuleringen regner ut ett og ett av, i en løkke"
+    },
+    {
+      "begrep": "Populasjonsvekst",
+      "kort": "økningen i antall individer, som kan simuleres med et program"
+    },
+    {
+      "begrep": "Rovdyr–byttedyr-modell",
+      "kort": "simulering av hvordan bestanden av predatorer og arten de spiser påvirker hverandre"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden det tar før halvparten av et radioaktivt stoff har brutt ned"
+    },
+    {
+      "begrep": "Betingelse i måleprogram",
+      "kort": "for eksempel: hvis temperaturen er over 25 °C, skru på vifta"
+    },
+    {
+      "begrep": "Tilfeldige tall",
+      "kort": "brukes for å etterligne uforutsigbare hendelser i simuleringer"
+    },
+    {
+      "begrep": "Kontrollere sensoren",
+      "kort": "sammenligne målingene med et kjent, pålitelig instrument"
+    },
+    {
+      "begrep": "Hva-om-spørsmål",
+      "kort": "å endre én variabel i en simulering for å se hvordan systemet reagerer"
+    },
+    {
+      "begrep": "Modellens begrensninger",
+      "kort": "forenklingene gjør at simuleringen ikke stemmer helt med virkeligheten"
+    }
+  ]
 }

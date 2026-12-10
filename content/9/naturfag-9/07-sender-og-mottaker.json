@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Signal",
+      "kort": "noe som bærer informasjon fra sender til mottaker, som lys, lyd eller radiobølger"
+    },
+    {
+      "begrep": "Sender",
+      "kort": "delen som gjør informasjon om til et signal"
+    },
+    {
+      "begrep": "Mottaker",
+      "kort": "delen som fanger opp signalet og gjør det om til noe nyttig"
+    },
+    {
+      "begrep": "Kanal",
+      "kort": "det signalet går gjennom: luft, ledning, optisk fiber eller tomt rom"
+    },
+    {
+      "begrep": "Infrarødt lys",
+      "kort": "usynlig stråling som brukes i fjernkontroller og varmekameraer"
+    },
+    {
+      "begrep": "Radiobølger",
+      "kort": "elektromagnetisk stråling brukt i mobilnett, wifi, bluetooth og GPS"
+    },
+    {
+      "begrep": "Optisk fiber",
+      "kort": "tynn glasstråd som leder lys og gir svært rask dataoverføring"
+    },
+    {
+      "begrep": "Analogt signal",
+      "kort": "varierer jevnt og kontinuerlig, som en lydbølge"
+    },
+    {
+      "begrep": "Digitalt signal",
+      "kort": "informasjon gjort om til ett-tall og null-tall"
+    },
+    {
+      "begrep": "Sensor",
+      "kort": "en komponent som måler noe i omgivelsene, som lys eller temperatur"
+    },
+    {
+      "begrep": "Mikrokontroller",
+      "kort": "en liten programmerbar datamaskin, som micro:bit eller Arduino"
+    },
+    {
+      "begrep": "Prototype",
+      "kort": "en tidlig, enkel versjon av et produkt som testes og forbedres"
+    },
+    {
+      "begrep": "Utviklingsprosess",
+      "kort": "behov → plan → prototype → test → forbedring"
+    },
+    {
+      "begrep": "Ekkolodd",
+      "kort": "sender lydbølger og måler ekkoet for å finne dybde eller fisk"
+    },
+    {
+      "begrep": "Støy",
+      "kort": "uønskede forstyrrelser som digitale signaler er mindre utsatt for"
+    }
+  ]
 }

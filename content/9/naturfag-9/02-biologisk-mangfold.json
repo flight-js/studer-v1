@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Biologisk mangfold",
+      "kort": "variasjonen av liv: arter, genetisk variasjon og økosystemer"
+    },
+    {
+      "begrep": "Genetisk mangfold",
+      "kort": "variasjonen innenfor en art, som gjør at arten kan tilpasse seg endringer"
+    },
+    {
+      "begrep": "Økosystemtjenester",
+      "kort": "goder naturen gir oss, som mat, rent vann, pollinering og karbonlagring"
+    },
+    {
+      "begrep": "Pollinering",
+      "kort": "overføring av pollen, ofte av insekter, som gjør at planter får frukt og frø"
+    },
+    {
+      "begrep": "Arealendringer",
+      "kort": "at natur bygges ned eller endres, den største trusselen mot naturmangfoldet i Norge"
+    },
+    {
+      "begrep": "Overbeskatning",
+      "kort": "å høste mer av en ressurs enn den tåler, som overfiske"
+    },
+    {
+      "begrep": "Rødlista",
+      "kort": "oversikt over arter i fare for å dø ut, laget av Artsdatabanken"
+    },
+    {
+      "begrep": "Fremmed art",
+      "kort": "en art som er spredt av mennesker til områder der den ikke hører hjemme"
+    },
+    {
+      "begrep": "Dilemma",
+      "kort": "en situasjon der ulike gode hensyn står mot hverandre"
+    },
+    {
+      "begrep": "Myr",
+      "kort": "våtmark som lagrer mye karbon og demper flom"
+    },
+    {
+      "begrep": "Reindrift",
+      "kort": "samisk næring med tamrein som flyttes mellom årstidsbeiter"
+    },
+    {
+      "begrep": "Tradisjonell kunnskap",
+      "kort": "innsikt om naturen utviklet og overlevert gjennom generasjoner"
+    },
+    {
+      "begrep": "Ikke ta mer enn naturen tåler",
+      "kort": "prinsipp i samisk tradisjon om å høste bærekraftig"
+    },
+    {
+      "begrep": "Bærekraftig forvaltning",
+      "kort": "å bruke naturen slik at også framtidige generasjoner kan dekke sine behov"
+    },
+    {
+      "begrep": "Verneområde",
+      "kort": "areal der naturen er beskyttet mot inngrep, som nasjonalparker"
+    }
+  ]
 }

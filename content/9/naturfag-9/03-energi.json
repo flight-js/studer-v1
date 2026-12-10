@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Energi",
+      "kort": "evnen til å utføre arbeid eller skape endring, målt i joule (J)"
+    },
+    {
+      "begrep": "Kilowattime (kWh)",
+      "kort": "enhet for energi: 1 kWh = 3,6 millioner joule"
+    },
+    {
+      "begrep": "Effekt",
+      "kort": "energi omdannet per sekund. Måles i watt (W)"
+    },
+    {
+      "begrep": "Bevegelsesenergi",
+      "kort": "det et legeme har fordi det er i fart (kinetisk), Ek = ½mv²"
+    },
+    {
+      "begrep": "Stillingsenergi",
+      "kort": "potensiell evne til arbeid som en gjenstand har fordi den er høyt oppe"
+    },
+    {
+      "begrep": "Kjemisk energi",
+      "kort": "lagret i bindingene i stoffer, som mat, ved og drivstoff"
+    },
+    {
+      "begrep": "Strålingsenergi",
+      "kort": "transporteres med lys og andre elektromagnetiske bølger, som fra sola"
+    },
+    {
+      "begrep": "Loven om energibevaring",
+      "kort": "den totale mengden kan verken skapes eller forsvinne, bare omdannes"
+    },
+    {
+      "begrep": "Energiomdanning i vannkraftverk",
+      "kort": "stillings- blir bevegelses- og deretter elektrisk via turbin og generator"
+    },
+    {
+      "begrep": "Energikvalitet",
+      "kort": "hvor nyttig formen er: elektrisitet har høy, lunken varme lav"
+    },
+    {
+      "begrep": "Virkningsgrad",
+      "kort": "nyttig energi delt på tilført energi"
+    },
+    {
+      "begrep": "LED-pære",
+      "kort": "har høy virkningsgrad fordi det meste av energien blir lys"
+    },
+    {
+      "begrep": "Glødepære",
+      "kort": "har lav virkningsgrad fordi det meste blir varme"
+    },
+    {
+      "begrep": "Energilagring",
+      "kort": "vannmagasiner, batterier, drivstoff og varmtvannstanker"
+    },
+    {
+      "begrep": "Å «bruke» energi",
+      "kort": "å omdanne strøm eller drivstoff til lunken varme med lav kvalitet"
+    }
+  ]
 }

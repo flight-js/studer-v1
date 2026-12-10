@@ -424,5 +424,71 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Elektrisk ladning",
+      "kort": "positiv eller negativ egenskap ved partikler; like frastøter, ulike tiltrekker hverandre"
+    },
+    {
+      "begrep": "Elektrisk strøm",
+      "kort": "ladninger i bevegelse gjennom en leder, målt i ampere"
+    },
+    {
+      "begrep": "Leder",
+      "kort": "stoff som slipper ladning lett gjennom, for eksempel kobber"
+    },
+    {
+      "begrep": "Isolator",
+      "kort": "stoff som nesten ikke leder strøm, for eksempel plast og gummi"
+    },
+    {
+      "begrep": "Lukket krets",
+      "kort": "strømkrets uten brudd, slik at strømmen kan gå hele veien rundt"
+    },
+    {
+      "begrep": "Spenning (U)",
+      "kort": "hvor mye energi kilden gir hver ladning, målt i volt (V)"
+    },
+    {
+      "begrep": "Strømstyrke (I)",
+      "kort": "hvor mye ladning som passerer per sekund, målt i ampere (A)"
+    },
+    {
+      "begrep": "Resistans (R)",
+      "kort": "hvor mye en komponent hindrer strømmen, målt i ohm (Ω)"
+    },
+    {
+      "begrep": "Ohms lov",
+      "kort": "U = R · I: spenningen er lik resistansen ganget med strømstyrken"
+    },
+    {
+      "begrep": "Seriekobling",
+      "kort": "komponentene etter hverandre i samme krets: lik strøm overalt, spenningen deles"
+    },
+    {
+      "begrep": "Parallellkobling",
+      "kort": "komponentene i hver sin grein: lik spenning over alle, strømmen deles"
+    },
+    {
+      "begrep": "Effekt (P)",
+      "kort": "hvor fort energi omdannes, målt i watt (W): P = U · I"
+    },
+    {
+      "begrep": "Kilowattime (kWh)",
+      "kort": "energienheten på strømregningen: 1000 W i én time"
+    },
+    {
+      "begrep": "Elektromagnet",
+      "kort": "spole med strøm rundt en jernkjerne, som bare virker når strømmen er på"
+    },
+    {
+      "begrep": "Generator",
+      "kort": "induserer spenning når en magnet og en spole beveger seg i forhold til hverandre"
+    },
+    {
+      "begrep": "Jordfeilbryter",
+      "kort": "slår av kretsen hvis strøm lekker ut, for eksempel gjennom en person"
+    }
+  ]
 }
