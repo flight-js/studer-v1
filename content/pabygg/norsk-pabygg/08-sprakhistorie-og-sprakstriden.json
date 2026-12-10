@@ -436,5 +436,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dansketiden",
+      "kort": "1380–1814, da skriftspråket i Norge var det samme som i København"
+    },
+    {
+      "begrep": "Dannet dagligtale",
+      "kort": "embetsmennenes dansk-norske talespråk"
+    },
+    {
+      "begrep": "Knud Knudsen",
+      "kort": "ville fornorske dansk gradvis – grunnlaget for riksmål og bokmål"
+    },
+    {
+      "begrep": "Ivar Aasen",
+      "kort": "laget landsmålet bygd på dialektene – grunnlaget for nynorsk"
+    },
+    {
+      "begrep": "Landsmålet",
+      "kort": "Aasens skriftspråk, senere kalt nynorsk"
+    },
+    {
+      "begrep": "Jamstillingsvedtaket",
+      "kort": "12. mai 1885 – landsmålet likestilt med det dansk-norske skriftspråket"
+    },
+    {
+      "begrep": "Rettskrivningsreformen 1907",
+      "kort": "riksmålet ble mer norsk, med harde konsonanter"
+    },
+    {
+      "begrep": "Samnorsk",
+      "kort": "målet om å slå sammen bokmål og nynorsk til ett skriftspråk"
+    },
+    {
+      "begrep": "Foreldreaksjonen",
+      "kort": "protest mot samnorsk på 1950-tallet der mødre og fedre rettet skolebøker"
+    },
+    {
+      "begrep": "Språkstriden",
+      "kort": "den politiske kampen om hvordan norsk skal skrives, bokmål mot nynorsk"
+    },
+    {
+      "begrep": "Språkloven",
+      "kort": "lov fra 2022 som likestiller bokmål og nynorsk"
+    },
+    {
+      "begrep": "Språkrådet",
+      "kort": "statens fagorgan for rettskriving og normering av bokmål og nynorsk"
+    },
+    {
+      "begrep": "Hovedmål",
+      "kort": "den målformen en elev bruker mest i skolen"
+    },
+    {
+      "begrep": "Dialektaksept",
+      "kort": "at folk snakker sitt eget talemål i nesten alle sammenhenger i Norge"
+    }
+  ]
 }

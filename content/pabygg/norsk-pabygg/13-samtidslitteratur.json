@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Postmodernisme",
+      "kort": "retning som er skeptisk til én sannhet og leker med sjangre og fortellere"
+    },
+    {
+      "begrep": "Metafiksjon",
+      "kort": "tekst som kommenterer seg selv som tekst"
+    },
+    {
+      "begrep": "Jan Kjærstad",
+      "kort": "postmodernistisk forfatter, skrev Homo falsus og Wergeland-trilogien"
+    },
+    {
+      "begrep": "Beatles",
+      "kort": "Lars Saabye Christensens oppvekstroman fra 1984"
+    },
+    {
+      "begrep": "Herbjørg Wassmo",
+      "kort": "skrev Tora-bøkene og Dinas bok"
+    },
+    {
+      "begrep": "Jon Fosse",
+      "kort": "nynorskforfatter med minimalistisk stil, Nobelprisen 2023"
+    },
+    {
+      "begrep": "Minimalisme",
+      "kort": "stil med korte setninger, gjentakelser og pauser"
+    },
+    {
+      "begrep": "Autofiksjon",
+      "kort": "litteratur der grensen mellom forfatterens liv og diktning viskes ut"
+    },
+    {
+      "begrep": "Min kamp",
+      "kort": "Knausgårds romanverk i seks bind (2009–2011)"
+    },
+    {
+      "begrep": "Arv og miljø",
+      "kort": "Vigdis Hjorths roman fra 2016 om en familiekonflikt"
+    },
+    {
+      "begrep": "Alle utlendinger har lukka gardiner",
+      "kort": "Maria Navarro Skarangers roman fra 2015"
+    },
+    {
+      "begrep": "Tante Ulrikkes vei",
+      "kort": "Zeshan Shakars roman fra 2017 om unge menn i en drabantby"
+    },
+    {
+      "begrep": "Bienes historie",
+      "kort": "Maja Lundes klimaroman fra 2015"
+    },
+    {
+      "begrep": "Klimalitteratur",
+      "kort": "diktning om menneskets forhold til naturen og en truet framtid"
+    },
+    {
+      "begrep": "Spoken word",
+      "kort": "poesi skrevet for å framføres muntlig"
+    }
+  ]
 }

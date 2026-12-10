@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sammensatt tekst",
+      "kort": "ytring som bruker flere uttrykksformer samtidig"
+    },
+    {
+      "begrep": "Multimodal",
+      "kort": "et annet ord for sammensatt"
+    },
+    {
+      "begrep": "Uttrykksformer",
+      "kort": "skrift, bilde, lyd, farger, layout og bevegelse"
+    },
+    {
+      "begrep": "Utsnitt",
+      "kort": "hvor mye av motivet som vises – helbilde, halvnært eller nærbilde"
+    },
+    {
+      "begrep": "Froskeperspektiv",
+      "kort": "bilde tatt nedenfra – motivet virker mektig"
+    },
+    {
+      "begrep": "Fugleperspektiv",
+      "kort": "bilde tatt ovenfra – motivet virker lite"
+    },
+    {
+      "begrep": "Blikkfang",
+      "kort": "det som først fanger oppmerksomheten"
+    },
+    {
+      "begrep": "Gyldne snitt",
+      "kort": "komposisjonsprinsipp der motivet plasseres utenfor midten"
+    },
+    {
+      "begrep": "Forsterkende samspill",
+      "kort": "uttrykksformene sier det samme"
+    },
+    {
+      "begrep": "Utdypende samspill",
+      "kort": "den ene uttrykksformen gir mer informasjon enn den andre"
+    },
+    {
+      "begrep": "Motstridende samspill",
+      "kort": "uttrykksformene sier noe ulikt, noe som kan gi ironi"
+    },
+    {
+      "begrep": "Slagord",
+      "kort": "kort og minneverdig setning i reklame"
+    },
+    {
+      "begrep": "Ingress",
+      "kort": "kort, innledende tekst under tittelen i en nyhetsartikkel"
+    },
+    {
+      "begrep": "Klipp",
+      "kort": "overgangen mellom to bilder eller scener i film"
+    },
+    {
+      "begrep": "Interaktiv tekst",
+      "kort": "innhold som brukeren selv påvirker, som i dataspill og nettsider"
+    }
+  ]
 }

@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vestnordiske språk",
+      "kort": "norsk, islandsk og færøysk"
+    },
+    {
+      "begrep": "Østnordiske språk",
+      "kort": "svensk og dansk"
+    },
+    {
+      "begrep": "Islandsk",
+      "kort": "språket som ligger nærmest norrønt"
+    },
+    {
+      "begrep": "Fire kasus i norrønt",
+      "kort": "nominativ, akkusativ, dativ og genitiv"
+    },
+    {
+      "begrep": "Kasusrester",
+      "kort": "uttrykk som til bords, i live og til fots"
+    },
+    {
+      "begrep": "þ og ð",
+      "kort": "norrøne bokstaver som uttales omtrent som engelsk th"
+    },
+    {
+      "begrep": "Stød",
+      "kort": "et knekk i stemmen i dansk uttale"
+    },
+    {
+      "begrep": "ä, ö",
+      "kort": "svenske bokstaver som tilsvarer norsk æ, ø"
+    },
+    {
+      "begrep": "halvtreds",
+      "kort": "dansk for 50"
+    },
+    {
+      "begrep": "rolig (svensk)",
+      "kort": "morsom"
+    },
+    {
+      "begrep": "rar (svensk)",
+      "kort": "søt, snill"
+    },
+    {
+      "begrep": "grine (dansk)",
+      "kort": "le"
+    },
+    {
+      "begrep": "Dobbel bestemthet",
+      "kort": "det store huset – norsk og svensk; dansk: det store hus"
+    },
+    {
+      "begrep": "s-passiv",
+      "kort": "leideform med -s, vanlig i svensk: boken skrevs"
+    },
+    {
+      "begrep": "Nabospråksforståelse",
+      "kort": "evnen til å skjønne svensk og dansk uten opplæring"
+    }
+  ]
 }

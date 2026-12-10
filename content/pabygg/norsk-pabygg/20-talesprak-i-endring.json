@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Offisiell talemålsnorm",
+      "kort": "Norge har ingen slik norm – det er vanlig å snakke dialekt"
+    },
+    {
+      "begrep": "Dialektutjevning",
+      "kort": "særtrekk ved små talemål forsvinner til fordel for større"
+    },
+    {
+      "begrep": "Regionalisering",
+      "kort": "bydialekten sprer seg til omlandet, så storområder får felles talemål"
+    },
+    {
+      "begrep": "Skarre-r",
+      "kort": "R uttalt bak i munnen – har spredt seg langs kysten"
+    },
+    {
+      "begrep": "Sosiolekt",
+      "kort": "talemåte knyttet til sosial bakgrunn"
+    },
+    {
+      "begrep": "Multietnolekt",
+      "kort": "talemåte som har utviklet seg i flerkulturelle bymiljøer"
+    },
+    {
+      "begrep": "Kebabnorsk",
+      "kort": "uformell betegnelse på multietnolektisk ungdomsspråk"
+    },
+    {
+      "begrep": "V2-regelen",
+      "kort": "verbet står på andreplass i norske helsetninger – brytes i multietnolekt"
+    },
+    {
+      "begrep": "Lånord",
+      "kort": "ord som er hentet fra et annet språk"
+    },
+    {
+      "begrep": "Kodeveksling",
+      "kort": "å bytte mellom to språk i samme samtale"
+    },
+    {
+      "begrep": "Domenetap",
+      "kort": "at et språk mister terreng innen et område, som forskning"
+    },
+    {
+      "begrep": "Språk og identitet",
+      "kort": "måten vi snakker på viser hvem vi er og hvor vi hører til"
+    },
+    {
+      "begrep": "Språkloven",
+      "kort": "lov fra 2022 om norsk, samisk, minoritetsspråk og tegnspråk"
+    },
+    {
+      "begrep": "Nasjonale minoritetsspråk",
+      "kort": "kvensk, romani, romanes og skogfinsk"
+    },
+    {
+      "begrep": "Mobilitet",
+      "kort": "at folk flytter og reiser mer – en årsak til språkendring"
+    }
+  ]
 }

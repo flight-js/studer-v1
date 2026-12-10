@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Inventio",
+      "kort": "å finne stoff: argumenter, eksempler og kilder"
+    },
+    {
+      "begrep": "Dispositio",
+      "kort": "å ordne stoffet: innledning, hoveddel og avslutning"
+    },
+    {
+      "begrep": "Elocutio",
+      "kort": "å formulere seg med passende ord og virkemidler"
+    },
+    {
+      "begrep": "Memoria",
+      "kort": "å huske – å kunne snakke fritt ut fra stikkord"
+    },
+    {
+      "begrep": "Actio",
+      "kort": "framføringen: stemme, kroppsspråk og blikkontakt"
+    },
+    {
+      "begrep": "Etos i muntlig framføring",
+      "kort": "troverdighet gjennom forberedelse, fagbegreper og kilder"
+    },
+    {
+      "begrep": "Logos i muntlig framføring",
+      "kort": "logisk struktur, argumenter og eksempler"
+    },
+    {
+      "begrep": "Patos i muntlig framføring",
+      "kort": "engasjement gjennom åpning, anekdote eller spørsmål"
+    },
+    {
+      "begrep": "Pause",
+      "kort": "virkemiddel for å understreke viktige poenger"
+    },
+    {
+      "begrep": "Blikkontakt",
+      "kort": "å se på hele publikummet"
+    },
+    {
+      "begrep": "Faglig samtale",
+      "kort": "drøfting med sensor og lærer etter presentasjonen på muntlig eksamen"
+    },
+    {
+      "begrep": "Å bygge videre",
+      "kort": "å knytte eget innspill til det andre har sagt"
+    },
+    {
+      "begrep": "Stikkord",
+      "kort": "korte notater som støtter fri tale"
+    },
+    {
+      "begrep": "Anekdote",
+      "kort": "kort fortelling som illustrerer et poeng"
+    },
+    {
+      "begrep": "Å tenke høyt",
+      "kort": "å resonnere åpent i samtalen"
+    }
+  ]
 }

@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Norrøn tid",
+      "kort": "omtrent 800–1350"
+    },
+    {
+      "begrep": "Eddadikt",
+      "kort": "anonyme dikt om guder og helter"
+    },
+    {
+      "begrep": "Voluspå",
+      "kort": "eddadikt om verdens skapelse og undergang"
+    },
+    {
+      "begrep": "Ragnarok",
+      "kort": "verdens undergang i norrøn mytologi"
+    },
+    {
+      "begrep": "Håvamål",
+      "kort": "eddadikt med leveregler om vennskap, måtehold og ettermæle"
+    },
+    {
+      "begrep": "Ettermæle",
+      "kort": "det omdømmet du har blant folk når du er død"
+    },
+    {
+      "begrep": "Skald",
+      "kort": "dikter ved kongens hoff"
+    },
+    {
+      "begrep": "Kenning",
+      "kort": "poetisk omskrivning i norrøn diktning, som «havets hest» for skip"
+    },
+    {
+      "begrep": "Islendingesagaer",
+      "kort": "fortellinger skrevet på 1200-tallet om islandske ætter omkring 900–1050"
+    },
+    {
+      "begrep": "Njåls saga",
+      "kort": "en av de mest kjente islendingesagaene"
+    },
+    {
+      "begrep": "Lakonisk replikk",
+      "kort": "kort, underdrevet utsagn, typisk i sagaene"
+    },
+    {
+      "begrep": "Ære og hevn",
+      "kort": "sentrale verdier i sagasamfunnet"
+    },
+    {
+      "begrep": "Snorre Sturlason",
+      "kort": "skrev Heimskringla, sagaene om de norske kongene"
+    },
+    {
+      "begrep": "Heimskringla",
+      "kort": "Snorres kongesagaer, som fikk stor betydning for norsk nasjonal identitet"
+    },
+    {
+      "begrep": "Frampek i sagaene",
+      "kort": "drømmer og varsler som peker fram mot det som skal skje"
+    }
+  ]
 }

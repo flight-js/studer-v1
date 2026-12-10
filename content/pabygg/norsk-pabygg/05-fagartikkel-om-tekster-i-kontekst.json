@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kontekst",
+      "kort": "tiden, samfunnet og ideene et verk ble skrevet i"
+    },
+    {
+      "begrep": "Litteraturhistorisk kontekst",
+      "kort": "epoken verket hører til, og typiske trekk fra den"
+    },
+    {
+      "begrep": "Biografisk kontekst",
+      "kort": "forhold i forfatterens liv som kan kaste lys over verket"
+    },
+    {
+      "begrep": "Samfunnsmessig kontekst",
+      "kort": "politiske forhold, konflikter og verdier i perioden"
+    },
+    {
+      "begrep": "Problemstilling",
+      "kort": "spørsmålet fagartikkelen skal besvare"
+    },
+    {
+      "begrep": "Gjøre rede for",
+      "kort": "forklare fakta og bakgrunn ryddig"
+    },
+    {
+      "begrep": "Drøfte",
+      "kort": "tolke, sammenligne og vurdere fra flere sider"
+    },
+    {
+      "begrep": "Belegg",
+      "kort": "sitat eller eksempel som støtter en tolkning"
+    },
+    {
+      "begrep": "Kommentere sitater",
+      "kort": "å forklare hva utdraget viser, siden det ikke forklarer seg selv"
+    },
+    {
+      "begrep": "Punkt-for-punkt",
+      "kort": "sammenligningsstruktur der samme aspekt drøftes i begge tekstene i hvert avsnitt"
+    },
+    {
+      "begrep": "Tekst-for-tekst",
+      "kort": "sammenligningsstruktur der ett verk behandles om gangen"
+    },
+    {
+      "begrep": "Tekstbindere for sammenligning",
+      "kort": "derimot, likeledes, i motsetning til, likevel"
+    },
+    {
+      "begrep": "Konklusjon",
+      "kort": "svar på problemstillingen i avslutningen"
+    },
+    {
+      "begrep": "Revisjon",
+      "kort": "å bearbeide teksten ut fra tilbakemeldinger og kriterier"
+    },
+    {
+      "begrep": "Typiske feil",
+      "kort": "egne gjentatte svakheter som det lønner seg å holde oversikt over"
+    }
+  ]
 }
