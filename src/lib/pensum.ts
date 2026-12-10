@@ -196,7 +196,15 @@ export const hentQuiz = (id: string) => (erEgetTema(id) ? hentEgenQuiz(id) : hen
 // Skriveoppgave i miniprøven. Fasiten kan ikke leses herfra – den kommer
 // sammen med vurderingen (se lib/miniprove.ts).
 // kilder: i repetisjonstemaet, temaene oppgaven bygger på.
-export type Skriveoppgave = { nokkel: string; tekst: string; kjerne: boolean; kilder: string[] | null };
+// vanskelighet: enkel (sikter mot 2–3), middels (4–5) eller vanskelig (5–6).
+export type Vanskelighet = "enkel" | "middels" | "vanskelig";
+export type Skriveoppgave = {
+  nokkel: string;
+  tekst: string;
+  kjerne: boolean;
+  kilder: string[] | null;
+  vanskelighet?: Vanskelighet;
+};
 // kunProve: spørsmålet finnes bare i prøven, ikke i quizen.
 export type ProveSporsmal = Sporsmal & { kunProve: boolean };
 
@@ -209,14 +217,25 @@ export async function hentMiniprove(id: string) {
       .eq("tema_id", id)
       .eq("i_miniprove", true)
       .order("sortering"),
-    supabase.from("skriveoppgaver").select("nokkel, tekst, kjerne, kilder").eq("tema_id", id).order("sortering"),
+    hentSkriveoppgaver(id),
     supabase.from("miniprover").select("minutter").eq("tema_id", id).maybeSingle(),
   ]);
   return {
     raske: sjekk(sporsmal).map(({ i_quiz, ...q }) => ({ ...(q as Sporsmal), kunProve: !i_quiz })) as ProveSporsmal[],
-    skriv: sjekk(skriv) as Skriveoppgave[],
+    skriv,
     minutter: sjekk(prove).minutter,
   };
+}
+
+// Kolonnen vanskelighet kom med migrasjonen miniprove_vanskelighet. Finnes den
+// ikke ennå (42703), hentes oppgavene uten nivå – da er alle «enkel», som før.
+async function hentSkriveoppgaver(id: string): Promise<Skriveoppgave[]> {
+  const felt = "nokkel, tekst, kjerne, kilder";
+  const svar = await supabase.from("skriveoppgaver").select(`${felt}, vanskelighet`).eq("tema_id", id).order("sortering");
+  if (svar.error?.code === "42703") {
+    return sjekk(await supabase.from("skriveoppgaver").select(felt).eq("tema_id", id).order("sortering")) as Skriveoppgave[];
+  }
+  return sjekk(svar) as Skriveoppgave[];
 }
 
 export async function hentSammendrag(id: string): Promise<string> {

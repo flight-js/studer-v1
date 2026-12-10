@@ -1,19 +1,31 @@
-// Retter skriveoppgaver i miniprøven. Eleven sender tema, oppgave og svar;
-// funksjonen henter fasiten (som eleven ikke kan lese), lar språkmodellen
-// vurdere svaret og sender tilbake vurdering, poeng, tilbakemelding og fasit.
-// Krever abonnement. Svarene lagres ikke – bare antall vurderinger (ai_bruk).
+// Retter skriveoppgaver i miniprøven. Eleven sender tema, oppgave og svar –
+// tekst, bilder (utregning for hånd, tatt med kamera eller valgt fra
+// kamerarullen) eller begge deler. Funksjonen henter fasiten og nivået (som
+// eleven ikke kan lese), lar språkmodellen vurdere svaret og sender tilbake
+// vurdering, poeng, tilbakemelding og fasit. Krever abonnement. Svarene og
+// bildene lagres ikke – bare antall vurderinger (ai_bruk).
 // Egne temaer (id «egne:<uuid>», se «notater») hentes fra egne_temaer, og bare
 // eleven som eier temaet, kan få det rettet.
 //
 // Hemmeligheter og innstillinger (i tillegg til AI_API_KEY og AI_BASE_URL fra «chat»):
-//   AI_MODELL_VURDERING         standard AI_MODELL, ellers gpt-6-luna
-//   AI_RESONNERING_VURDERING    standard low (none | low | medium | high) – bare OpenAI
-//   AI_GRENSE_VURDERING         vurderinger per dag per elev, standard 150
-//   AI_GRENSE_VURDERING_TOTALT  vurderinger per dag for hele appen, standard 30000
+//   AI_MODELL_VURDERING                   standard AI_MODELL, ellers gpt-6-luna (må kunne lese bilder)
+//   AI_RESONNERING_VURDERING              standard low (none | low | medium | high) – bare OpenAI
+//   AI_RESONNERING_VURDERING_KREVENDE     standard medium – vanskelige oppgaver og svar med bilder
+//   AI_GRENSE_VURDERING                   vurderinger per dag per elev, standard 150
+//   AI_GRENSE_VURDERING_TOTALT            vurderinger per dag for hele appen, standard 30000
 // Grensene vises aldri for eleven.
 
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
-import { lagVurdering, lesVurdering, MAKS_SVAR, POENG, VURDERING_FORMAT } from "./prompt.ts";
+import {
+  lagInnhold,
+  lagVurdering,
+  lesVurdering,
+  MAKS_BILDER,
+  MAKS_SVAR,
+  POENG,
+  VURDERING_FORMAT,
+  type Vanskelighet,
+} from "./prompt.ts";
 
 const cors = {
   "Access-Control-Allow-Origin": "*",
@@ -31,6 +43,7 @@ const API_NOKKEL = env("AI_API_KEY");
 const BASE_URL = env("AI_BASE_URL", "https://api.openai.com/v1").replace(/\/+$/, "");
 const MODELL = env("AI_MODELL_VURDERING", env("AI_MODELL", "gpt-6-luna"));
 const RESONNERING = env("AI_RESONNERING_VURDERING", "low");
+const RESONNERING_KREVENDE = env("AI_RESONNERING_VURDERING_KREVENDE", "medium");
 const GRENSE_DAG = tall("AI_GRENSE_VURDERING", 150);
 const GRENSE_TOTALT = tall("AI_GRENSE_VURDERING_TOTALT", 30000);
 const ER_OPENAI = new URL(BASE_URL).hostname.endsWith("openai.com");
@@ -59,8 +72,14 @@ type Rad = {
   tekst: string;
   fasit: string;
   kriterier: string[];
+  vanskelighet?: Vanskelighet;
   temaer: { navn: string; publisert: boolean; fag: { navn: string; trinn: { navn: string } } };
 };
+
+// Bildene krympes til 1600 px JPEG i appen (src/lib/notatfiler.ts), så de er
+// godt under grensen her.
+const BILDE = /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
+const MAKS_BILDE_TEGN = 3_000_000;
 
 // Egne temaer: oppgaven ligger i innholdet til elevens eget tema.
 const EGNE = "egne:";
@@ -110,19 +129,22 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!API_NOKKEL) return svar(503, { feil: "ikke-satt-opp" });
 
-  let temaId: unknown, nokkel: unknown, elevsvar: unknown;
+  let temaId: unknown, nokkel: unknown, elevsvar: unknown, elevbilder: unknown;
   try {
-    ({ temaId, nokkel, svar: elevsvar } = await req.json());
+    ({ temaId, nokkel, svar: elevsvar, bilder: elevbilder = [] } = await req.json());
   } catch {
     return svar(400, { feil: "ugyldig" });
   }
   if (
     typeof temaId !== "string" || temaId.length > 200 ||
     typeof nokkel !== "string" || nokkel.length > 20 ||
-    typeof elevsvar !== "string" || elevsvar.length > MAKS_SVAR * 2
+    typeof elevsvar !== "string" || elevsvar.length > MAKS_SVAR * 2 ||
+    !Array.isArray(elevbilder) || elevbilder.length > MAKS_BILDER ||
+    !elevbilder.every((b) => typeof b === "string" && b.length <= MAKS_BILDE_TEGN && BILDE.test(b))
   ) {
     return svar(400, { feil: "ugyldig" });
   }
+  const bilder = elevbilder as string[];
 
   // Samme regel som RLS: abonnement, prøveperiode eller en gave fra en venn.
   const { data: tilgang } = await bruker.rpc("har_tilgang");
@@ -135,18 +157,23 @@ Deno.serve(async (req) => {
   const rad = temaId.startsWith(EGNE)
     ? await egenOppgave(admin, temaId.slice(EGNE.length), nokkel, brukerId)
     : await (async () => {
-        const { data } = await admin
-          .from("skriveoppgaver")
-          .select("tekst, fasit, kriterier, temaer!inner(navn, publisert, fag(navn, trinn(navn)))")
-          .eq("tema_id", temaId)
-          .eq("nokkel", nokkel)
-          .maybeSingle();
+        // Uten kolonnen vanskelighet (migrasjonen er ikke kjørt ennå, 42703)
+        // rettes oppgaven uten nivå, som før.
+        const hent = (felt: string) =>
+          admin
+            .from("skriveoppgaver")
+            .select(`${felt}, temaer!inner(navn, publisert, fag(navn, trinn(navn)))`)
+            .eq("tema_id", temaId)
+            .eq("nokkel", nokkel)
+            .maybeSingle();
+        let { data, error } = await hent("tekst, fasit, kriterier, vanskelighet");
+        if (error?.code === "42703") ({ data, error } = await hent("tekst, fasit, kriterier"));
         return data as unknown as Rad | null;
       })();
   if (!rad || !rad.temaer.publisert) return svar(404, { feil: "fant-ikke-oppgave" });
 
   const tekst = elevsvar.trim();
-  if (!tekst) {
+  if (!tekst && !bilder.length) {
     return svar(200, { vurdering: "feil", poeng: 0, tilbakemelding: "Du svarte ikke på denne oppgaven.", fasit: rad.fasit });
   }
 
@@ -169,24 +196,29 @@ Deno.serve(async (req) => {
       sporsmal: rad.tekst,
       fasit: rad.fasit,
       kriterier: rad.kriterier,
+      vanskelighet: rad.vanskelighet,
     },
-    tekst
+    tekst,
+    bilder.length
   );
+  // Vanskelige oppgaver og håndskrift trenger mer resonnering for å rettes riktig.
+  const krevende = rad.vanskelighet === "vanskelig" || bilder.length > 0;
   const foresporsel: Record<string, unknown> = {
     model: MODELL,
     messages: [
       { role: "system", content: system },
-      { role: "user", content: melding },
+      { role: "user", content: lagInnhold(melding, bilder) },
     ],
   };
   if (ER_OPENAI) {
-    foresporsel.max_completion_tokens = 1500;
+    foresporsel.max_completion_tokens = krevende ? 4000 : 1500;
     foresporsel.response_format = VURDERING_FORMAT;
     foresporsel.store = false;
     foresporsel.safety_identifier = await sha256(brukerId);
-    if (RESONNERING) foresporsel.reasoning_effort = RESONNERING;
+    const resonnering = krevende ? RESONNERING_KREVENDE : RESONNERING;
+    if (resonnering) foresporsel.reasoning_effort = resonnering;
   } else {
-    foresporsel.max_tokens = 300;
+    foresporsel.max_tokens = 400;
   }
 
   try {
@@ -194,7 +226,7 @@ Deno.serve(async (req) => {
       method: "POST",
       headers: { Authorization: `Bearer ${API_NOKKEL}`, "Content-Type": "application/json" },
       body: JSON.stringify(foresporsel),
-      signal: AbortSignal.timeout(45_000),
+      signal: AbortSignal.timeout(krevende ? 90_000 : 45_000),
     });
     if (!res.ok) throw new Error(`AI-tjenesten svarte ${res.status}: ${(await res.text()).slice(0, 300)}`);
     const data = await res.json();

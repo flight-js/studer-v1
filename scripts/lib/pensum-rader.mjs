@@ -227,14 +227,33 @@ export function pensumRader({ publiserUtkast = false, fag: bareFag } = {}) {
           };
         }),
         miniprove: { tema_id: id, minutter: t.miniprove.minutter },
-        skriveoppgaver: (t.miniprove.skriv ?? []).map((s, i) => ({
+        skriveoppgaver: [
+          ...(t.miniprove.skriv ?? []).map((s) => ({
+            nokkel: s.id,
+            s,
+            kilder: erRep && s.temaer?.length ? s.temaer.map((x) => filer.get(x)?.name).filter(Boolean) : null,
+          })),
+          // Repetisjonen (tentamen) får de middels og vanskelige oppgavene fra
+          // alle temaene i faget, med temaet som kilde. Nøkkelen får temaets
+          // nummer foran, så den er unik i repetisjonstemaet («t04-v01»).
+          ...(erRep
+            ? slugs
+                .filter((x) => x !== "repetisjon")
+                .flatMap((x, nr) =>
+                  (filer.get(x).miniprove.skriv ?? [])
+                    .filter((s) => s.vanskelighet && s.vanskelighet !== "enkel")
+                    .map((s) => ({ nokkel: `t${String(nr + 1).padStart(2, "0")}-${s.id}`, s, kilder: [filer.get(x).name] }))
+                )
+            : []),
+        ].map(({ nokkel, s, kilder }, i) => ({
           tema_id: id,
-          nokkel: s.id,
+          nokkel,
           tekst: s.text,
           fasit: s.fasit,
           kriterier: s.kriterier,
           kjerne: !s.niva,
-          kilder: erRep && s.temaer?.length ? s.temaer.map((x) => filer.get(x)?.name).filter(Boolean) : null,
+          vanskelighet: s.vanskelighet ?? "enkel",
+          kilder,
           sortering: i,
         })),
       };

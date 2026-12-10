@@ -76,8 +76,9 @@ export default function Personvern() {
         </p>
         <p>
           <strong>AI-hjelp og retting av skriveoppgaver.</strong> Det du skriver til AI-hjelpen, og svarene dine på
-          skriveoppgavene i miniprøven, sendes til OpenAI for å lage svar og retting. Et kallenavn du velger, sendes
-          også til OpenAI for å sjekke at det ikke er støtende. Vi lagrer ikke samtalene eller svarene dine. Vi lagrer
+          skriveoppgavene i miniprøven (tekst og bilder du tar av svaret, for eksempel en utregning for hånd), sendes
+          til OpenAI for å lage svar og retting. Et kallenavn du velger, sendes
+          også til OpenAI for å sjekke at det ikke er støtende. Vi lagrer ikke samtalene, svarene eller bildene dine. Vi lagrer
           bare poengsummen fra miniprøven, hvor mange meldinger, rettinger og kallenavnsjekker du har brukt per
           dag, og når du har prøvd eller byttet kallenavn (bare tidspunktet, ikke navnet), slik at ingen kan
           misbruke tjenesten. Grunnlaget er avtalen med deg, og for tellerne vår berettigede

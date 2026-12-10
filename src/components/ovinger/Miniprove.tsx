@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Dot } from "@/components/Dot";
 import { Ekstramerke } from "@/components/Ekstramerke";
 import { Feiringsmerke, feiringFor } from "@/components/Feiringsmerke";
 import { ArrowRight, Check, Close, Pen, Repeat, Timer } from "@/components/icons";
+import { Bildesvar } from "@/components/ovinger/Bildesvar";
 import { Ovingstopp } from "@/components/Ovingsramme";
 import { Rapporter } from "@/components/Rapporter";
 import { Tall } from "@/components/Tall";
@@ -14,26 +15,48 @@ import { Tips } from "@/components/Tips";
 import {
   antallOppgaver,
   MAKS_SVAR,
+  minutterFor,
+  NIVAER,
+  nivaFor,
   poengTekst,
   settSammen,
+  tilgjengeligeNivaer,
   vurderingsfeiltekst,
   vurderSvar,
   type Vurdering,
 } from "@/lib/miniprove";
 import { huskSvar } from "@/lib/minne";
-import { lagreResultat, temaHref, type ProveSporsmal, type Skriveoppgave } from "@/lib/pensum";
+import { lagreResultat, temaHref, type ProveSporsmal, type Skriveoppgave, type Vanskelighet } from "@/lib/pensum";
 import { TIPS } from "@/lib/tips";
 
 const LETTERS = ["A", "B", "C", "D"];
 
 type Fase = "start" | "pagar" | "levert";
 
-// Rettingen av ett skrivesvar. svar er teksten som ble sendt – endrer eleven
+// Rettingen av ett svar. svar og bilder er det som ble sendt – endrer eleven
 // svaret etterpå, sendes det til retting på nytt.
-type Retting =
-  | { svar: string; status: "venter" }
-  | { svar: string; status: "ferdig"; resultat: Vurdering }
-  | { svar: string; status: "feil"; melding: string };
+type Retting = { svar: string; bilder: string[] } & (
+  | { status: "venter" }
+  | { status: "ferdig"; resultat: Vurdering }
+  | { status: "feil"; melding: string }
+);
+
+const sammeSvar = (r: Retting | undefined, svar: string, bilder: string[]) =>
+  !!r && r.svar === svar && r.bilder.length === bilder.length && r.bilder.every((b, i) => b === bilder[i]);
+
+// Nivået eleven valgte sist, så det er valgt neste gang også.
+const NIVA_NOKKEL = "studer:miniprove-niva";
+function husketNiva(tilgjengelige: Vanskelighet[]): Vanskelighet {
+  try {
+    const n = localStorage.getItem(NIVA_NOKKEL) as Vanskelighet | null;
+    if (n && tilgjengelige.includes(n)) return n;
+  } catch {}
+  return "enkel";
+}
+
+// Etter et nytt bilde venter rettingen litt, så flere bilder av samme svar
+// sendes samlet.
+const BILDEPAUSE_MS = 4000;
 
 export function Miniprove({
   temaId,
@@ -62,19 +85,35 @@ export function Miniprove({
   const [utvalg, setUtvalg] = useState<ReturnType<typeof settSammen> | null>(null);
   const [valg, setValg] = useState<Record<string, number>>({});
   const [tekster, setTekster] = useState<Record<string, string>>({});
+  const [bilder, setBilder] = useState<Record<string, string[]>>({});
   const [rettinger, setRettinger] = useState<Record<string, Retting>>({});
   const [slutt, setSlutt] = useState(0);
   const [igjen, setIgjen] = useState(minutter * 60);
   const [tidenUte, setTidenUte] = useState(false);
   const [bekreft, setBekreft] = useState(false);
-  // Rettingene leses også i tilbakekall, der state kan være utdatert.
+  // Rettingene og svarene leses også i tilbakekall og tidtakere, der state kan være utdatert.
   const rettingerRef = useRef<Record<string, Retting>>({});
+  const teksterRef = useRef<Record<string, string>>({});
+  const bilderRef = useRef<Record<string, string[]>>({});
+  const bildepause = useRef<Record<string, ReturnType<typeof setTimeout>>>({});
   const forsok = useRef(0);
   const lagretForsok = useRef(0);
 
-  const antall = antallOppgaver(temaId);
-  const antallSkriv = Math.min(antall.skriv, skriv.length);
+  // Nivåene med oppgaver nok. Bare ett nivå: ingen nivåvalg (som før).
+  const nivaer = useMemo(() => tilgjengeligeNivaer(temaId, skriv), [temaId, skriv]);
+  const [niva, setNiva] = useState<Vanskelighet>(() => husketNiva(nivaer));
+  const velgNiva = (n: Vanskelighet) => {
+    setNiva(n);
+    try {
+      localStorage.setItem(NIVA_NOKKEL, n);
+    } catch {}
+  };
+
+  const antall = antallOppgaver(temaId, niva);
+  const antallSkriv = Math.min(antall.skriv, skriv.filter((s) => nivaFor(s) === niva).length);
   const antallRaske = Math.min(raske.length, antall.raske + antall.skriv - antallSkriv);
+  const minutterNiva = minutterFor(minutter, niva);
+  const nivaNavn = NIVAER.find((n) => n.id === niva)?.navn ?? "";
 
   const settRetting = useCallback((nokkel: string, r: Retting) => {
     rettingerRef.current = { ...rettingerRef.current, [nokkel]: r };
@@ -84,22 +123,46 @@ export function Miniprove({
   // Sender et svar til retting, med mindre akkurat det svaret er rettet eller
   // er under retting allerede.
   const rett = useCallback(
-    (nokkel: string, svar: string) => {
+    (nokkel: string, svar: string, svarbilder: string[]) => {
+      clearTimeout(bildepause.current[nokkel]);
       const na = rettingerRef.current[nokkel];
-      if (na && na.svar === svar && na.status !== "feil") return;
-      settRetting(nokkel, { svar, status: "venter" });
-      vurderSvar(temaId, nokkel, svar).then(
+      if (na && sammeSvar(na, svar, svarbilder) && na.status !== "feil") return;
+      settRetting(nokkel, { svar, bilder: svarbilder, status: "venter" });
+      const gjeldende = () => sammeSvar(rettingerRef.current[nokkel], svar, svarbilder);
+      vurderSvar(temaId, nokkel, svar, svarbilder).then(
         (resultat) => {
-          if (rettingerRef.current[nokkel]?.svar === svar) settRetting(nokkel, { svar, status: "ferdig", resultat });
+          if (gjeldende()) settRetting(nokkel, { svar, bilder: svarbilder, status: "ferdig", resultat });
         },
         (e) => {
-          if (rettingerRef.current[nokkel]?.svar === svar)
-            settRetting(nokkel, { svar, status: "feil", melding: vurderingsfeiltekst(e) });
+          if (gjeldende()) settRetting(nokkel, { svar, bilder: svarbilder, status: "feil", melding: vurderingsfeiltekst(e) });
         }
       );
     },
     [temaId, settRetting]
   );
+
+  const settTekst = (nokkel: string, tekst: string) => {
+    teksterRef.current = { ...teksterRef.current, [nokkel]: tekst };
+    setTekster(teksterRef.current);
+  };
+
+  // Nye eller fjernede bilder: rettes i bakgrunnen når eleven har latt bildene
+  // være en liten stund, så resultatet er klart ved levering.
+  const settBilder = (nokkel: string, nye: string[]) => {
+    bilderRef.current = { ...bilderRef.current, [nokkel]: nye };
+    setBilder(bilderRef.current);
+    clearTimeout(bildepause.current[nokkel]);
+    bildepause.current[nokkel] = setTimeout(() => {
+      const tekst = (teksterRef.current[nokkel] ?? "").trim();
+      const naa = bilderRef.current[nokkel] ?? [];
+      if (tekst || naa.length) rett(nokkel, tekst, naa);
+    }, BILDEPAUSE_MS);
+  };
+
+  useEffect(() => {
+    const pauser = bildepause.current;
+    return () => Object.values(pauser).forEach(clearTimeout);
+  }, []);
 
   const lever = useCallback(() => {
     if (!utvalg) return;
@@ -108,24 +171,28 @@ export function Miniprove({
     window.scrollTo({ top: 0 });
     // Svar som ikke er rettet ennå (eller er endret siden), sendes nå. Tomme svar
     // rettes også – da får eleven se fasiten.
-    for (const s of utvalg.skriv) rett(s.nokkel, (tekster[s.nokkel] ?? "").trim());
+    for (const s of utvalg.skriv) rett(s.nokkel, (tekster[s.nokkel] ?? "").trim(), bilder[s.nokkel] ?? []);
     // De raske spørsmålene eleven svarte på, kommer tilbake i repetisjonen.
     huskSvar(
       utvalg.raske
         .filter((q) => valg[q.nokkel] !== undefined)
         .map((q) => ({ type: "sporsmal" as const, nokkel: q.minne, kan: valg[q.nokkel] === q.riktig }))
     );
-  }, [utvalg, tekster, valg, rett]);
+  }, [utvalg, tekster, bilder, valg, rett]);
 
   function start() {
     forsok.current += 1;
     rettingerRef.current = {};
+    teksterRef.current = {};
+    bilderRef.current = {};
+    Object.values(bildepause.current).forEach(clearTimeout);
     setRettinger({});
-    setUtvalg(settSammen(raske, skriv, antall));
+    setUtvalg(settSammen(raske, skriv, antall, niva));
     setValg({});
     setTekster({});
-    setSlutt(Date.now() + minutter * 60_000);
-    setIgjen(minutter * 60);
+    setBilder({});
+    setSlutt(Date.now() + minutterNiva * 60_000);
+    setIgjen(minutterNiva * 60);
     setTidenUte(false);
     setFase("pagar");
     window.scrollTo({ top: 0 });
@@ -151,7 +218,7 @@ export function Miniprove({
   const total = (utvalg?.raske.length ?? 0) + (utvalg?.skriv.length ?? 0);
   const besvart =
     (utvalg?.raske.filter((q) => valg[q.nokkel] !== undefined).length ?? 0) +
-    (utvalg?.skriv.filter((s) => tekster[s.nokkel]?.trim()).length ?? 0);
+    (utvalg?.skriv.filter((s) => tekster[s.nokkel]?.trim() || bilder[s.nokkel]?.length).length ?? 0);
   const poeng =
     (utvalg?.raske.filter((q) => valg[q.nokkel] === q.riktig).length ?? 0) +
     skrivRettinger.reduce((sum, r) => sum + (r?.status === "ferdig" ? r.resultat.poeng : 0), 0);
@@ -209,15 +276,16 @@ export function Miniprove({
               {temaNavn}
             </p>
             <h1 className="font-display text-5xl sm:text-6xl font-semibold tracking-[-0.025em]">Miniprøve</h1>
+            {nivaer.length > 1 && <Nivavalg valgt={niva} tilgjengelige={nivaer} onVelg={velgNiva} />}
             {antallSkriv ? (
               <p className="text-lg text-ink-soft max-w-[40ch]">
-                {antallRaske} raske spørsmål og {antallSkriv} skriveoppgaver på {minutter} minutter. Skriveoppgavene
-                rettes av KI: helt riktig gir 1 poeng, delvis riktig ½. Du får poeng, tilbakemelding og fasit når du
-                leverer.
+                {antallRaske > 0 ? `${antallRaske} raske spørsmål og ${antallSkriv} skriveoppgaver` : `${antallSkriv} skriveoppgaver`}{" "}
+                på {minutterNiva} minutter. Skriv svaret, eller ta bilde av det du har regnet for hånd. KI retter: helt
+                riktig gir 1 poeng, delvis riktig ½, og du får tilbakemelding og fasit når du leverer.
               </p>
             ) : (
               <p className="text-lg text-ink-soft max-w-[38ch]">
-                {antallRaske} spørsmål på {minutter} minutter, både flervalg og sant/usant. Du ser svarene og
+                {antallRaske} spørsmål på {minutterNiva} minutter, både flervalg og sant/usant. Du ser svarene og
                 forklaringene når du leverer.
               </p>
             )}
@@ -230,7 +298,8 @@ export function Miniprove({
             </button>
             {antallSkriv > 0 && (
               <p className="text-xs text-faint max-w-[44ch]">
-                Svarene sendes til en KI-tjeneste for retting og lagres ikke. Ikke skriv personlige opplysninger.
+                Svarene og bildene sendes til en KI-tjeneste for retting og lagres ikke. Ikke ta med navn, ansikter
+                eller andre personlige opplysninger.
               </p>
             )}
             {/* Under knappen, så det ikke dekker den på mobil. */}
@@ -300,7 +369,11 @@ export function Miniprove({
             {utvalg.skriv.length > 0 && (
               <Del
                 tittel="Skriveoppgaver"
-                tekst="Svar med egne ord, gjerne 1–4 setninger. Helt riktig gir 1 poeng, delvis riktig ½."
+                tekst={
+                  niva === "enkel"
+                    ? "Svar med egne ord, gjerne 1–4 setninger. Regnet for hånd? Ta bilde av svaret. Helt riktig gir 1 poeng, delvis riktig ½."
+                    : "Vis hvordan du tenker, og begrunn svaret. Skriv her, eller ta bilde av det du har skrevet for hånd. Helt riktig gir 1 poeng, delvis riktig ½."
+                }
               >
                 {utvalg.skriv.map((s, i) => {
                   const nr = utvalg.raske.length + i + 1;
@@ -315,9 +388,12 @@ export function Miniprove({
                           </span>
                           {!s.kjerne && <Ekstramerke />}
                         </span>
+                        {/* Deloppgaver (a, b, c) står på hver sin linje. */}
                         <h2
                           id={`oppgave-${s.nokkel}`}
-                          className="font-display text-xl sm:text-2xl font-semibold leading-snug tracking-[-0.01em]"
+                          className={`font-display font-semibold leading-snug tracking-[-0.01em] whitespace-pre-line ${
+                            niva === "enkel" ? "text-xl sm:text-2xl" : "text-lg sm:text-xl"
+                          }`}
                         >
                           {s.tekst}
                         </h2>
@@ -326,15 +402,29 @@ export function Miniprove({
                         aria-labelledby={`oppgave-${s.nokkel}`}
                         value={tekster[s.nokkel] ?? ""}
                         maxLength={MAKS_SVAR}
-                        rows={3}
-                        onChange={(e) => setTekster((t) => ({ ...t, [s.nokkel]: e.target.value }))}
+                        rows={niva === "enkel" ? 3 : 5}
+                        onChange={(e) => settTekst(s.nokkel, e.target.value)}
                         // Rettes i bakgrunnen når eleven går videre, så resultatet er klart ved levering.
                         onBlur={(e) => {
                           const svar = e.target.value.trim();
-                          if (svar) rett(s.nokkel, svar);
+                          const svarbilder = bilder[s.nokkel] ?? [];
+                          if (svar || svarbilder.length) rett(s.nokkel, svar, svarbilder);
                         }}
-                        placeholder="Skriv svaret ditt her"
-                        className="w-full min-h-28 resize-y field-sizing-content bg-background border-[1.5px] border-border rounded-xl px-4 py-3 text-base leading-relaxed placeholder:text-faint focus:border-primary transition-colors"
+                        placeholder={bilder[s.nokkel]?.length ? "Vil du forklare noe mer? Skriv det her" : "Skriv svaret ditt her"}
+                        className={`w-full ${niva === "enkel" ? "min-h-28" : "min-h-36"} resize-y field-sizing-content bg-background border-[1.5px] border-border rounded-xl px-4 py-3 text-base leading-relaxed placeholder:text-faint focus:border-primary transition-colors`}
+                      />
+                      <Bildesvar
+                        nr={nr}
+                        bilder={bilder[s.nokkel] ?? []}
+                        onEndre={(nye) => settBilder(s.nokkel, nye)}
+                        uleselig={(() => {
+                          const r = rettinger[s.nokkel];
+                          return (
+                            r?.status === "ferdig" &&
+                            !!r.resultat.uleselig &&
+                            sammeSvar(r, (tekster[s.nokkel] ?? "").trim(), bilder[s.nokkel] ?? [])
+                          );
+                        })()}
                       />
                     </li>
                   );
@@ -392,7 +482,16 @@ export function Miniprove({
           <div className="w-full max-w-2xl mx-auto flex flex-col gap-10">
             <div className="flex flex-col items-center text-center gap-5 rise">
               {feiringFor(poeng / total) && <Feiringsmerke type={feiringFor(poeng / total)!} />}
-              <p className="text-sm font-medium text-muted">Miniprøve levert{tidenUte ? " – tiden var ute" : ""}</p>
+              <p className="text-sm font-medium text-muted">
+                Miniprøve levert
+                {nivaer.length > 1 && (
+                  <>
+                    <Dot />
+                    {nivaNavn}
+                  </>
+                )}
+                {tidenUte ? " – tiden var ute" : ""}
+              </p>
               <div className="font-display text-7xl sm:text-8xl font-semibold tracking-[-0.03em] tabular-nums">
                 <Tall verdi={poeng} varighet={Math.min(300 + poeng * 80, 1100)} format={(n) => poengTekst(Math.round(n * 2) / 2)} />
                 <span className="text-faint">/{total}</span>
@@ -413,7 +512,12 @@ export function Miniprove({
                     resultatet er ikke lagret ennå. {feilet[0]?.status === "feil" ? feilet[0].melding : ""}
                   </p>
                   <button
-                    onClick={() => utvalg.skriv.forEach((s) => rettinger[s.nokkel]?.status === "feil" && rett(s.nokkel, rettinger[s.nokkel].svar))}
+                    onClick={() =>
+                      utvalg.skriv.forEach((s) => {
+                        const r = rettinger[s.nokkel];
+                        if (r?.status === "feil") rett(s.nokkel, r.svar, r.bilder);
+                      })
+                    }
                     className="shrink-0 px-4 py-2.5 rounded-xl text-sm font-semibold bg-foreground text-background active:scale-[0.98] transition-transform"
                   >
                     Prøv å rette igjen
@@ -428,6 +532,17 @@ export function Miniprove({
                   <Repeat size={16} />
                   Ta prøven igjen
                 </button>
+                {nivaer.length > 1 && (
+                  <button
+                    onClick={() => {
+                      setFase("start");
+                      window.scrollTo({ top: 0 });
+                    }}
+                    className="trykk inline-flex items-center gap-2 border-[1.5px] border-border-strong bg-surface px-5 py-3.5 rounded-xl text-sm font-semibold hover:border-foreground"
+                  >
+                    Bytt nivå
+                  </button>
+                )}
                 <Link
                   href={poeng === total ? tilbake : temaHref("/sammendrag", temaId)}
                   className="trykk trykk-blaa inline-flex items-center gap-2 bg-primary text-white px-5 py-3.5 rounded-xl text-sm font-semibold hover:bg-primary-dark"
@@ -476,7 +591,7 @@ export function Miniprove({
                       <Merke vurdering={ferdig?.vurdering ?? null} />
                       <div className="flex-1 min-w-0 flex flex-col gap-3">
                         <div className="flex items-start justify-between gap-3">
-                          <p className="font-semibold leading-snug">
+                          <p className="font-semibold leading-snug whitespace-pre-line">
                             {utvalg.raske.length + i + 1}. {s.tekst}
                           </p>
                           {ferdig && (
@@ -487,16 +602,31 @@ export function Miniprove({
                         </div>
                         <div className="flex flex-col gap-1">
                           <span className="text-xs font-medium text-muted">Ditt svar</span>
-                          <p className="text-sm leading-relaxed whitespace-pre-wrap break-words bg-sunken rounded-xl px-3.5 py-2.5">
-                            {r?.svar || <span className="text-faint">Ikke besvart</span>}
-                          </p>
+                          {(r?.svar || !r?.bilder.length) && (
+                            <p className="text-sm leading-relaxed whitespace-pre-wrap break-words bg-sunken rounded-xl px-3.5 py-2.5">
+                              {r?.svar || <span className="text-faint">Ikke besvart</span>}
+                            </p>
+                          )}
+                          {!!r?.bilder.length && (
+                            <div className="flex flex-wrap gap-2">
+                              {r.bilder.map((url, j) => (
+                                // eslint-disable-next-line @next/next/no-img-element -- data-URL fra elevens kamera
+                                <img
+                                  key={j}
+                                  src={url}
+                                  alt={`Bilde ${j + 1} av svaret ditt`}
+                                  className="max-h-72 max-w-full rounded-xl border border-border bg-sunken object-contain"
+                                />
+                              ))}
+                            </div>
+                          )}
                         </div>
                         {ferdig ? (
                           <>
                             {ferdig.tilbakemelding && (
                               <p className="text-sm text-ink-soft leading-relaxed">{ferdig.tilbakemelding}</p>
                             )}
-                            <p className="text-sm leading-relaxed">
+                            <p className="text-sm leading-relaxed whitespace-pre-line">
                               <span className="font-semibold text-success-ink">Fasit: </span>
                               {ferdig.fasit}
                             </p>
@@ -515,6 +645,50 @@ export function Miniprove({
         </main>
       )}
     </>
+  );
+}
+
+// Enkel, middels eller vanskelig. Nivåer uten oppgaver nok vises ikke.
+function Nivavalg({
+  valgt,
+  tilgjengelige,
+  onVelg,
+}: {
+  valgt: Vanskelighet;
+  tilgjengelige: Vanskelighet[];
+  onVelg: (n: Vanskelighet) => void;
+}) {
+  const nivaer = NIVAER.filter((n) => tilgjengelige.includes(n.id));
+  return (
+    <div
+      role="radiogroup"
+      aria-label="Velg nivå"
+      className={`w-full grid gap-2.5 ${nivaer.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}
+    >
+      {nivaer.map((n) => {
+        const aktiv = n.id === valgt;
+        return (
+          <button
+            key={n.id}
+            type="button"
+            role="radio"
+            aria-checked={aktiv}
+            onClick={() => onVelg(n.id)}
+            className={`trykk group flex sm:flex-col items-center sm:items-start gap-x-3 gap-y-1 text-left rounded-2xl px-4 py-3.5 border-[1.5px] transition-[border-color,background-color] duration-200 ${
+              aktiv ? "bg-primary-tint border-primary" : "bg-surface border-border hover:border-border-strong"
+            }`}
+          >
+            <span className="flex-1 sm:flex-none flex items-baseline justify-between sm:justify-start gap-2 w-full">
+              <span className="font-semibold">{n.navn}</span>
+              <span className={`text-xs font-semibold tabular-nums ${aktiv ? "text-primary" : "text-muted"}`}>
+                Mål: {n.karakter}
+              </span>
+            </span>
+            <span className="hidden sm:block text-xs text-muted leading-snug">{n.tekst}</span>
+          </button>
+        );
+      })}
+    </div>
   );
 }
 

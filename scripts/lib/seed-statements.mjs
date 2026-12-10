@@ -87,10 +87,10 @@ export function seedStatements(opts = {}) {
           `delete from public.skriveoppgaver where tema_id = ${str(t.id)};`,
           ...(skriveoppgaver.length
             ? [
-                "insert into public.skriveoppgaver (tema_id, nokkel, tekst, fasit, kriterier, kjerne, kilder, sortering) values\n" +
+                "insert into public.skriveoppgaver (tema_id, nokkel, tekst, fasit, kriterier, kjerne, vanskelighet, kilder, sortering) values\n" +
                   values(
                     skriveoppgaver.map((s) => [
-                      str(s.tema_id), str(s.nokkel), str(s.tekst), str(s.fasit), textArr(s.kriterier), bool(s.kjerne), s.kilder ? textArr(s.kilder) : "null", int(s.sortering),
+                      str(s.tema_id), str(s.nokkel), str(s.tekst), str(s.fasit), textArr(s.kriterier), bool(s.kjerne), str(s.vanskelighet), s.kilder ? textArr(s.kilder) : "null", int(s.sortering),
                     ])
                   ) + ";",
               ]

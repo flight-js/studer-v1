@@ -548,6 +548,7 @@ export type Database = {
           sortering: number
           tekst: string
           tema_id: string
+          vanskelighet: string
         }
         Insert: {
           fasit: string
@@ -558,6 +559,7 @@ export type Database = {
           sortering: number
           tekst: string
           tema_id: string
+          vanskelighet?: string
         }
         Update: {
           fasit?: string
@@ -568,6 +570,7 @@ export type Database = {
           sortering?: number
           tekst?: string
           tema_id?: string
+          vanskelighet?: string
         }
         Relationships: [
           {
