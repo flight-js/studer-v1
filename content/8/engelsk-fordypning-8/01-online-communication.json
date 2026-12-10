@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Purpose",
+      "kort": "why a text is written, for example to inform, ask or entertain"
+    },
+    {
+      "begrep": "Receiver",
+      "kort": "the person or group who reads or listens to a message"
+    },
+    {
+      "begrep": "Register",
+      "kort": "how formal or informal your language is"
+    },
+    {
+      "begrep": "Informal language",
+      "kort": "relaxed style used with friends: contractions, slang and emojis"
+    },
+    {
+      "begrep": "Formal language",
+      "kort": "polite, correct style used with teachers, employers and strangers"
+    },
+    {
+      "begrep": "Contraction",
+      "kort": "a short form of two words, like don't (do not) or I'm (I am)"
+    },
+    {
+      "begrep": "Subject line",
+      "kort": "a short heading that tells the receiver what an email is about"
+    },
+    {
+      "begrep": "Greeting",
+      "kort": "how you start a letter or email, like “Dear Ms Smith,”"
+    },
+    {
+      "begrep": "Closing",
+      "kort": "how you end a formal email, like “Kind regards,” followed by your name"
+    },
+    {
+      "begrep": "Netiquette",
+      "kort": "good manners online"
+    },
+    {
+      "begrep": "Asynchronous communication",
+      "kort": "messaging where people answer when it suits them, like email"
+    },
+    {
+      "begrep": "Synchronous communication",
+      "kort": "contact in real time, like a video call or a live chat"
+    },
+    {
+      "begrep": "Non-verbal cues",
+      "kort": "facial expressions, tone of voice and body language"
+    },
+    {
+      "begrep": "Direct communication",
+      "kort": "saying exactly what you mean"
+    },
+    {
+      "begrep": "Indirect communication",
+      "kort": "expressing yourself more carefully and politely, often with hints"
+    }
+  ]
 }

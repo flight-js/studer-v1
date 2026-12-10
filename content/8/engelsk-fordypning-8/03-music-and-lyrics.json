@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Speaker",
+      "kort": "the voice or character who talks in the lyrics"
+    },
+    {
+      "begrep": "Theme",
+      "kort": "what a song is about on a deeper level, like love or identity"
+    },
+    {
+      "begrep": "Verse",
+      "kort": "the part of a song that tells the story and changes each time"
+    },
+    {
+      "begrep": "Chorus",
+      "kort": "the repeated part with the main message, often the catchiest"
+    },
+    {
+      "begrep": "Bridge",
+      "kort": "a contrasting part of a song, often near the end"
+    },
+    {
+      "begrep": "Rhyme",
+      "kort": "words with the same ending sound, like night and light"
+    },
+    {
+      "begrep": "Rhythm",
+      "kort": "the beat and flow of words and music"
+    },
+    {
+      "begrep": "Repetition",
+      "kort": "repeating words or lines to make them memorable"
+    },
+    {
+      "begrep": "Metaphor",
+      "kort": "saying something is something else: “You are my sunshine”"
+    },
+    {
+      "begrep": "Simile",
+      "kort": "a comparison with like or as: “She runs like the wind”"
+    },
+    {
+      "begrep": "Alliteration",
+      "kort": "repeating the first sound in several words"
+    },
+    {
+      "begrep": "Imagery",
+      "kort": "words that create pictures in your mind"
+    },
+    {
+      "begrep": "Protest song",
+      "kort": "a piece of music that criticises injustice or something in society"
+    },
+    {
+      "begrep": "Genre",
+      "kort": "a type of music with typical features, like pop, hip hop or country"
+    },
+    {
+      "begrep": "Music video",
+      "kort": "a film that adds pictures and often a story to a song"
+    }
+  ]
 }

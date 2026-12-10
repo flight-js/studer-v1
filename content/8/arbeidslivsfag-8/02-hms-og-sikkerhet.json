@@ -444,5 +444,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "HMS",
+      "kort": "helse, miljø og sikkerhet"
+    },
+    {
+      "begrep": "Arbeidsmiljøloven",
+      "kort": "lov som skal sikre trygge og gode forhold på jobben i Norge"
+    },
+    {
+      "begrep": "Verneombud",
+      "kort": "arbeidstaker som ivaretar de ansattes interesser i saker om arbeidsmiljø"
+    },
+    {
+      "begrep": "Arbeidstilsynet",
+      "kort": "myndigheten som kontrollerer at regler for helse og sikkerhet på jobb følges"
+    },
+    {
+      "begrep": "Risikovurdering",
+      "kort": "å kartlegge hva som kan gå galt, hvor sannsynlig og alvorlig det er"
+    },
+    {
+      "begrep": "Risikomatrise",
+      "kort": "tabell som kombinerer sannsynlighet og konsekvens for å anslå hvor farlig noe er"
+    },
+    {
+      "begrep": "Personlig verneutstyr",
+      "kort": "beskyttelse den ansatte bærer, som hansker, hjelm, øreklokker og briller"
+    },
+    {
+      "begrep": "Hørselvern",
+      "kort": "øreklokker eller ørepropper som beskytter ørene mot skadelig støy"
+    },
+    {
+      "begrep": "Farepiktogram",
+      "kort": "symbol i en rød rombe som viser at et stoff er farlig"
+    },
+    {
+      "begrep": "Sikkerhetsdatablad",
+      "kort": "dokument med informasjon om farene ved et kjemisk produkt og hvordan det håndteres"
+    },
+    {
+      "begrep": "Ergonomi",
+      "kort": "å tilpasse arbeidet til kroppen for å unngå belastningsskader"
+    },
+    {
+      "begrep": "Riktig løfteteknikk",
+      "kort": "rett rygg, bøyde knær og lasten nær kroppen"
+    },
+    {
+      "begrep": "Avvik",
+      "kort": "noe som ikke er som det skal, og som må meldes fra om"
+    },
+    {
+      "begrep": "Nesten-ulykke",
+      "kort": "hendelse som kunne ført til skade, men ikke gjorde det"
+    }
+  ]
 }

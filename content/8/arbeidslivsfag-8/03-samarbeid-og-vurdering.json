@@ -483,5 +483,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arbeidsfellesskap",
+      "kort": "de man jobber sammen med, og måten man samarbeider på"
+    },
+    {
+      "begrep": "Rolle",
+      "kort": "en bestemt oppgave og et ansvar i en gruppe, som leder eller sekretær"
+    },
+    {
+      "begrep": "Ansvar",
+      "kort": "det man har plikt til å sørge for"
+    },
+    {
+      "begrep": "Aktiv lytting",
+      "kort": "å lytte oppmerksomt og vise at man forstår"
+    },
+    {
+      "begrep": "Tilbakemelding",
+      "kort": "kommentar om hva som fungerer og hva som kan bli bedre"
+    },
+    {
+      "begrep": "Dagsorden",
+      "kort": "liste over saker som skal tas opp på et møte"
+    },
+    {
+      "begrep": "Referat",
+      "kort": "skriftlig oversikt over hva som ble bestemt på et møte"
+    },
+    {
+      "begrep": "Avstemning",
+      "kort": "beslutning der flertallet bestemmer"
+    },
+    {
+      "begrep": "Konsensus",
+      "kort": "at alle blir enige"
+    },
+    {
+      "begrep": "Kompromiss",
+      "kort": "en løsning der begge parter gir litt"
+    },
+    {
+      "begrep": "Jeg-budskap",
+      "kort": "å si hvordan man selv opplever noe, uten å anklage"
+    },
+    {
+      "begrep": "Tillitsvalgt",
+      "kort": "person som representerer arbeidstakerne overfor ledelsen"
+    },
+    {
+      "begrep": "Egenvurdering",
+      "kort": "å se kritisk på sitt eget arbeid og sin egen innsats"
+    },
+    {
+      "begrep": "Evaluering",
+      "kort": "vurdering av hva som gikk bra og hva som kan forbedres"
+    },
+    {
+      "begrep": "Vurderingskriterier",
+      "kort": "beskrivelser av hva som kjennetegner godt arbeid"
+    },
+    {
+      "begrep": "Fagsamtale",
+      "kort": "drøfting med læreren før og etter et oppdrag, der du begrunner valgene dine"
+    }
+  ]
 }

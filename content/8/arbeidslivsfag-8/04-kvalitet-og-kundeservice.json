@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kvalitet",
+      "kort": "at en vare eller tjeneste er så god som den skal være"
+    },
+    {
+      "begrep": "Kvalitetskrav",
+      "kort": "krav som er avtalt med oppdragsgiveren"
+    },
+    {
+      "begrep": "Kvalitetskontroll",
+      "kort": "å sjekke arbeidet underveis og til slutt"
+    },
+    {
+      "begrep": "Sjekkliste",
+      "kort": "oversikt med punkter som krysses av når de er kontrollert"
+    },
+    {
+      "begrep": "Holdbarhet",
+      "kort": "hvor lenge noe tåler bruk"
+    },
+    {
+      "begrep": "Levering",
+      "kort": "å overlevere produktet til kunden til avtalt tid og sted"
+    },
+    {
+      "begrep": "Merking",
+      "kort": "informasjon på produktet, for eksempel om innhold og allergener"
+    },
+    {
+      "begrep": "Allergener",
+      "kort": "stoffer i mat som kan gi overfølsomhetsreaksjoner, som nøtter, melk og gluten"
+    },
+    {
+      "begrep": "Kundeservice",
+      "kort": "måten man møter og hjelper kjøperen på, høflig og løsningsorientert"
+    },
+    {
+      "begrep": "Klage",
+      "kort": "når kunden sier fra om at noe ikke er som det skal"
+    },
+    {
+      "begrep": "Reklamasjon",
+      "kort": "forbrukerens rett til å klage på en vare med feil"
+    },
+    {
+      "begrep": "Kalkulasjon",
+      "kort": "utregning av hva et produkt koster å lage, og hva prisen bør være"
+    },
+    {
+      "begrep": "Materialkostnader",
+      "kort": "utgiftene til råvarer og deler som går med i produktet"
+    },
+    {
+      "begrep": "Fortjeneste",
+      "kort": "det som blir igjen når kostnadene er trukket fra inntektene"
+    },
+    {
+      "begrep": "Merverdiavgift (moms)",
+      "kort": "skatt på de fleste varer og tjenester, som går til staten (25 %)"
+    }
+  ]
 }

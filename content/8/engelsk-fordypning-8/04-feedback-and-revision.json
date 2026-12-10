@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Writing process",
+      "kort": "the stages from idea to finished text: planning, drafting, feedback, revising, editing"
+    },
+    {
+      "begrep": "Pre-writing",
+      "kort": "brainstorming and planning before you start the first draft"
+    },
+    {
+      "begrep": "Draft",
+      "kort": "a first or early version of a text"
+    },
+    {
+      "begrep": "Feedback",
+      "kort": "comments from a reader about what works and what can be improved"
+    },
+    {
+      "begrep": "Two stars and a wish",
+      "kort": "feedback with two positive comments and one suggestion"
+    },
+    {
+      "begrep": "Revising",
+      "kort": "making bigger changes to content, structure and language"
+    },
+    {
+      "begrep": "Editing",
+      "kort": "correcting details like spelling, grammar and punctuation"
+    },
+    {
+      "begrep": "Proofreading",
+      "kort": "a final careful check for small mistakes"
+    },
+    {
+      "begrep": "Topic sentence",
+      "kort": "an opening line that presents the main idea of a paragraph"
+    },
+    {
+      "begrep": "Paragraph",
+      "kort": "a group of sentences about one main idea"
+    },
+    {
+      "begrep": "Synonym",
+      "kort": "a word with the same or similar meaning, like big and large"
+    },
+    {
+      "begrep": "Subject–verb agreement",
+      "kort": "singular and plural must match: she goes, they go"
+    },
+    {
+      "begrep": "Their / there / they're",
+      "kort": "belonging to them, a place, and a contraction with «are»"
+    },
+    {
+      "begrep": "Its / it's",
+      "kort": "its = belonging to it, it's = it is"
+    },
+    {
+      "begrep": "Reading aloud",
+      "kort": "a good way to discover mistakes in your own text"
+    }
+  ]
 }

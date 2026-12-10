@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Presentation",
+      "kort": "a talk where you share information about a topic with an audience"
+    },
+    {
+      "begrep": "Narrow a topic",
+      "kort": "make a wide subject smaller and more specific"
+    },
+    {
+      "begrep": "Audience",
+      "kort": "the people who listen to or watch your presentation"
+    },
+    {
+      "begrep": "Purpose",
+      "kort": "what you want to achieve: inform, explain, tell a story or persuade"
+    },
+    {
+      "begrep": "Hook",
+      "kort": "an opening that catches the audience's attention"
+    },
+    {
+      "begrep": "Main points",
+      "kort": "the two to four most important ideas in the body of a talk"
+    },
+    {
+      "begrep": "Conclusion",
+      "kort": "the ending, where you sum up and leave the audience with something memorable"
+    },
+    {
+      "begrep": "Linking words",
+      "kort": "phrases that guide the audience: first, however, finally, to sum up"
+    },
+    {
+      "begrep": "Visual aids",
+      "kort": "slides, pictures, videos or objects that support your talk"
+    },
+    {
+      "begrep": "Key words",
+      "kort": "short terms on slides or cards instead of full sentences"
+    },
+    {
+      "begrep": "Cue cards",
+      "kort": "small notes with key terms that help you remember what to say"
+    },
+    {
+      "begrep": "Eye contact",
+      "kort": "looking at your audience to connect with them"
+    },
+    {
+      "begrep": "Pace",
+      "kort": "how fast you speak; not too fast, with pauses after important points"
+    },
+    {
+      "begrep": "Body language",
+      "kort": "how you use your posture, face and hands when you speak"
+    },
+    {
+      "begrep": "Q&A",
+      "kort": "questions and answers, often at the end of a presentation"
+    }
+  ]
 }

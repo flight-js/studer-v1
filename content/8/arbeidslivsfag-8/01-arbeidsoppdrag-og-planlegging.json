@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arbeidslivsfag",
+      "kort": "praktisk skolefag der elevene løser ekte oppdrag og produserer varer eller tjenester"
+    },
+    {
+      "begrep": "Yrkesfaglige utdanningsprogram",
+      "kort": "løp i videregående som fører fram mot fagbrev eller svennebrev"
+    },
+    {
+      "begrep": "Behov",
+      "kort": "noe noen trenger, som en vare eller en tjeneste"
+    },
+    {
+      "begrep": "Vare",
+      "kort": "noe fysisk som lages eller selges, som en kake eller en benk"
+    },
+    {
+      "begrep": "Tjeneste",
+      "kort": "noe man gjør for andre, som å servere, reparere eller passe barn"
+    },
+    {
+      "begrep": "Oppdragsgiver",
+      "kort": "den som ønsker varen eller tjenesten, kunden"
+    },
+    {
+      "begrep": "Bestilling",
+      "kort": "avklaring av hva som skal lages, hvor mange, når og til hvilken kvalitet"
+    },
+    {
+      "begrep": "Kvalitetskrav",
+      "kort": "krav til hvor godt produktet eller tjenesten skal være"
+    },
+    {
+      "begrep": "Arbeidsplan",
+      "kort": "plan som viser hva som skal gjøres, av hvem, når og hvordan"
+    },
+    {
+      "begrep": "Tidsplan",
+      "kort": "oversikt over når oppgavene skal gjøres, med frister"
+    },
+    {
+      "begrep": "Budsjett",
+      "kort": "oversikt over hva oppdraget vil koste"
+    },
+    {
+      "begrep": "Materialliste",
+      "kort": "oversikt over alle innkjøp som trengs, med type, mål og antall"
+    },
+    {
+      "begrep": "Arbeidstegning",
+      "kort": "målsatt skisse som viser nøyaktig hvordan noe skal lages"
+    },
+    {
+      "begrep": "Logg",
+      "kort": "notater om hva man har gjort, valgt og lært underveis"
+    },
+    {
+      "begrep": "Dokumentasjon",
+      "kort": "å vise arbeidet med logg, bilder eller film"
+    }
+  ]
 }

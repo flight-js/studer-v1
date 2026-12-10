@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Digital footprint",
+      "kort": "the traces you leave online"
+    },
+    {
+      "begrep": "Active footprint",
+      "kort": "what you post yourself, like pictures, comments and likes"
+    },
+    {
+      "begrep": "Passive footprint",
+      "kort": "data collected about you without you noticing, like your location"
+    },
+    {
+      "begrep": "Privacy",
+      "kort": "your right to control information about yourself"
+    },
+    {
+      "begrep": "Personal data",
+      "kort": "information that can identify you, like your name, photo or IP address"
+    },
+    {
+      "begrep": "GDPR",
+      "kort": "EU privacy rules that also apply in Norway"
+    },
+    {
+      "begrep": "Privacy settings",
+      "kort": "options that decide who can see what you share"
+    },
+    {
+      "begrep": "Two-step verification",
+      "kort": "an extra security check, like a code sent to your phone"
+    },
+    {
+      "begrep": "Consent",
+      "kort": "a clear yes to something, like having your picture shared"
+    },
+    {
+      "begrep": "Online identity",
+      "kort": "the way you present yourself on the internet and social media"
+    },
+    {
+      "begrep": "Copyright",
+      "kort": "the creator's exclusive control over their work, lasting until 70 years after death"
+    },
+    {
+      "begrep": "Creative Commons",
+      "kort": "licences that let authors allow others to reuse their work on certain conditions"
+    },
+    {
+      "begrep": "Credit",
+      "kort": "saying who made something and where it comes from"
+    },
+    {
+      "begrep": "Plagiarism",
+      "kort": "using someone else's words or ideas without saying where they come from"
+    },
+    {
+      "begrep": "Source list",
+      "kort": "an overview of the references you have used: author, title, website and date"
+    }
+  ]
 }
