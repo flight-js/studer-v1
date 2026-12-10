@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Gen",
+      "kort": "del av DNA med oppskriften på et protein eller funksjonelt RNA"
+    },
+    {
+      "begrep": "Genuttrykk",
+      "kort": "veien fra gen til protein"
+    },
+    {
+      "begrep": "Transkripsjon",
+      "kort": "RNA-polymerase lager en mRNA-kopi av genet"
+    },
+    {
+      "begrep": "Promotor",
+      "kort": "område der RNA-polymerase binder seg"
+    },
+    {
+      "begrep": "Spleising",
+      "kort": "introner klippes ut og eksoner skjøtes sammen"
+    },
+    {
+      "begrep": "Translasjon",
+      "kort": "ribosomet lager protein etter oppskriften i mRNA"
+    },
+    {
+      "begrep": "Kodon",
+      "kort": "tre baser i mRNA som koder for én aminosyre"
+    },
+    {
+      "begrep": "tRNA",
+      "kort": "bringer riktig aminosyre til ribosomet"
+    },
+    {
+      "begrep": "Startkodon",
+      "kort": "AUG"
+    },
+    {
+      "begrep": "Universell kode",
+      "kort": "de samme kodonene gir de samme aminosyrene i nesten alle organismer"
+    },
+    {
+      "begrep": "Lac-operonet",
+      "kort": "gener hos bakterier som slås på når laktose er til stede"
+    },
+    {
+      "begrep": "Transkripsjonsfaktorer",
+      "kort": "proteiner som slår gener av eller på"
+    },
+    {
+      "begrep": "Epigenetikk",
+      "kort": "endringer i genuttrykk uten endring i DNA-sekvensen, som metylering"
+    },
+    {
+      "begrep": "PCR",
+      "kort": "metode som kopierer et DNA-stykke millioner av ganger"
+    },
+    {
+      "begrep": "CRISPR-Cas9",
+      "kort": "gensaks som klipper DNA på et bestemt sted"
+    }
+  ]
 }

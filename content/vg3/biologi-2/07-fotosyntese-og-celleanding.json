@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kloroplast",
+      "kort": "organellen der fotosyntesen skjer"
+    },
+    {
+      "begrep": "Lysreaksjoner",
+      "kort": "skjer i tylakoidmembranene – vann spaltes og ATP og NADPH dannes"
+    },
+    {
+      "begrep": "Klorofyll",
+      "kort": "grønt pigment som fanger lysenergi"
+    },
+    {
+      "begrep": "Calvin-syklusen",
+      "kort": "skjer i stroma – CO₂ bindes og sukker bygges opp"
+    },
+    {
+      "begrep": "Rubisco",
+      "kort": "enzymet som binder CO₂ i Calvin-syklusen"
+    },
+    {
+      "begrep": "Glykolyse",
+      "kort": "glukose brytes ned til pyruvat i cytoplasma – 2 ATP netto"
+    },
+    {
+      "begrep": "Sitronsyresyklusen",
+      "kort": "pyruvat brytes ned i mitokondriematriksen, CO₂ frigjøres"
+    },
+    {
+      "begrep": "Elektrontransportkjeden",
+      "kort": "gir mesteparten av ATP-en i den indre mitokondriemembranen"
+    },
+    {
+      "begrep": "ATP-syntase",
+      "kort": "enzym som lager ATP når H⁺ strømmer tilbake"
+    },
+    {
+      "begrep": "Oksygen i celleåndingen",
+      "kort": "tar imot elektronene til slutt og danner vann"
+    },
+    {
+      "begrep": "ATP per glukose",
+      "kort": "omtrent 30–32 ved celleånding"
+    },
+    {
+      "begrep": "Melkesyregjæring",
+      "kort": "anaerob prosess i muskler og yoghurtbakterier"
+    },
+    {
+      "begrep": "Alkoholgjæring",
+      "kort": "gjær lager etanol og CO₂"
+    },
+    {
+      "begrep": "Begrensende faktor",
+      "kort": "den ressursen det er minst av, som bestemmer hvor fort prosessen går"
+    },
+    {
+      "begrep": "NADPH og NADH",
+      "kort": "elektronbærere i fotosyntesen og celleåndingen"
+    }
+  ]
 }

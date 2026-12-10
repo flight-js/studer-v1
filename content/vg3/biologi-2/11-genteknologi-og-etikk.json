@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "GMO",
+      "kort": "genmodifisert organisme med gener fra andre arter"
+    },
+    {
+      "begrep": "Genredigering",
+      "kort": "endring av organismens egne gener, for eksempel med CRISPR"
+    },
+    {
+      "begrep": "Insulin fra bakterier",
+      "kort": "hormon til diabetikere laget av genmodifiserte mikrober"
+    },
+    {
+      "begrep": "mRNA-vaksine",
+      "kort": "gir cellene oppskrift på et virusprotein, så immunforsvaret lærer å kjenne det igjen"
+    },
+    {
+      "begrep": "Persontilpasset medisin",
+      "kort": "behandling valgt ut fra pasientens arvemateriale"
+    },
+    {
+      "begrep": "Genterapi",
+      "kort": "tilføring eller reparasjon av gener for å behandle sykdom"
+    },
+    {
+      "begrep": "CAR-T-behandling",
+      "kort": "pasientens immunceller genmodifiseres til å angripe kreft"
+    },
+    {
+      "begrep": "Gyllen ris",
+      "kort": "genmodifisert ris med vitamin A"
+    },
+    {
+      "begrep": "Genteknologiloven",
+      "kort": "norsk lov som regulerer bruk av GMO"
+    },
+    {
+      "begrep": "Bioteknologiloven",
+      "kort": "norsk lov som regulerer genetiske undersøkelser og assistert befruktning på mennesker"
+    },
+    {
+      "begrep": "Føre var-prinsippet",
+      "kort": "forsiktighet når langsiktige virkninger er usikre"
+    },
+    {
+      "begrep": "Patent på gener",
+      "kort": "enerett som kan gjøre bønder avhengige av selskaper"
+    },
+    {
+      "begrep": "Redigering av embryoer",
+      "kort": "endringer som arves videre – forbudt i de fleste land"
+    },
+    {
+      "begrep": "Genetisk personvern",
+      "kort": "hvem som skal få se DNA-testene dine, som forsikringsselskaper og arbeidsgivere"
+    },
+    {
+      "begrep": "Merking av GMO",
+      "kort": "krav om at GMO-mat skal merkes i Norge"
+    }
+  ]
 }

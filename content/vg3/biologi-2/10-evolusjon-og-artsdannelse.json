@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Genlager",
+      "kort": "summen av alle allelene i en populasjon"
+    },
+    {
+      "begrep": "Allelfrekvens",
+      "kort": "andelen av en genvariant blant alle kopier av genet i populasjonen"
+    },
+    {
+      "begrep": "Evolusjon",
+      "kort": "endring i allelfrekvenser over generasjoner"
+    },
+    {
+      "begrep": "Hardy–Weinberg-likevekt",
+      "kort": "konstante allelfrekvenser når ingen evolusjonære krefter virker"
+    },
+    {
+      "begrep": "Retningsbestemt seleksjon",
+      "kort": "favoriserer det ene ytterpunktet"
+    },
+    {
+      "begrep": "Stabiliserende seleksjon",
+      "kort": "favoriserer gjennomsnittet"
+    },
+    {
+      "begrep": "Splittende seleksjon",
+      "kort": "favoriserer begge ytterpunktene"
+    },
+    {
+      "begrep": "Seksuell seleksjon",
+      "kort": "egenskaper som gir paringssuksess, blir vanligere"
+    },
+    {
+      "begrep": "Genetisk drift",
+      "kort": "tilfeldige endringer i allelfrekvenser, særlig i små populasjoner"
+    },
+    {
+      "begrep": "Flaskehalseffekt",
+      "kort": "kraftig reduksjon av en populasjon gir tap av variasjon"
+    },
+    {
+      "begrep": "Grunnleggereffekt",
+      "kort": "få individer starter en ny bestand, med mindre genetisk variasjon"
+    },
+    {
+      "begrep": "Genflyt",
+      "kort": "flytting av alleler mellom populasjoner"
+    },
+    {
+      "begrep": "Allopatrisk artsdannelse",
+      "kort": "nye arter etter geografisk isolasjon"
+    },
+    {
+      "begrep": "Sympatrisk artsdannelse",
+      "kort": "nye arter i samme område, for eksempel ved polyploidi"
+    },
+    {
+      "begrep": "Reproduktiv barriere",
+      "kort": "hindrer paring eller fruktbart avkom mellom arter"
+    }
+  ]
 }

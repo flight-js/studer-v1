@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Antropocen",
+      "kort": "tidsalder der mennesket er den viktigste kraften som endrer jorda"
+    },
+    {
+      "begrep": "Drivhuseffekt",
+      "kort": "gasser i atmosfæren holder på varme"
+    },
+    {
+      "begrep": "Havforsuring",
+      "kort": "havets pH synker når det tar opp mye CO₂"
+    },
+    {
+      "begrep": "Drenering av myr",
+      "kort": "frigjør karbon som har vært lagret i torven"
+    },
+    {
+      "begrep": "Kunstgjødsel",
+      "kort": "industrielt nitrogen og fosfor som tilføres jorda"
+    },
+    {
+      "begrep": "Eutrofiering",
+      "kort": "overgjødsling av vann som gir algeoppblomstring og oksygenmangel"
+    },
+    {
+      "begrep": "Algeoppblomstring",
+      "kort": "kraftig vekst av alger ved mye næring"
+    },
+    {
+      "begrep": "Døde soner",
+      "kort": "områder uten oksygen etter nedbrytning av alger"
+    },
+    {
+      "begrep": "Lystgass",
+      "kort": "N₂O – kraftig drivhusgass fra gjødslet jord"
+    },
+    {
+      "begrep": "Sur nedbør",
+      "kort": "regn og snø med lav pH fra svovel- og nitrogenoksider"
+    },
+    {
+      "begrep": "Fosforreserver",
+      "kort": "begrensede forekomster av fosfatmineraler som utvinnes til kunstgjødsel"
+    },
+    {
+      "begrep": "Kantsone",
+      "kort": "vegetasjon langs bekker som fanger opp avrenning"
+    },
+    {
+      "begrep": "Fangvekster",
+      "kort": "planter som tar opp næring etter innhøsting"
+    },
+    {
+      "begrep": "Karbonfangst og -lagring",
+      "kort": "CO₂ fanges og lagres, for eksempel under havbunnen"
+    },
+    {
+      "begrep": "Presis gjødsling",
+      "kort": "riktig mengde næringsstoffer til riktig tid, styrt av målinger"
+    }
+  ]
 }

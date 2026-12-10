@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Problemstilling",
+      "kort": "spørsmål som kan undersøkes"
+    },
+    {
+      "begrep": "Hypotese",
+      "kort": "testbar påstand"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det du endrer"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det du måler"
+    },
+    {
+      "begrep": "Kontrollerte variabler",
+      "kort": "alt som holdes konstant"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "deltakerne som ikke får tiltaket, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "Replikater",
+      "kort": "flere gjentak av hver behandling"
+    },
+    {
+      "begrep": "Tilfeldig fordeling",
+      "kort": "reduserer skjevheter i forsøket"
+    },
+    {
+      "begrep": "Feltarbeid",
+      "kort": "undersøkelser i naturen med realistiske forhold"
+    },
+    {
+      "begrep": "Observasjonsstudie",
+      "kort": "undersøkelse der forskeren registrerer uten å endre forholdene, som atferd hos ville dyr"
+    },
+    {
+      "begrep": "Standardavvik",
+      "kort": "mål på spredningen i dataene"
+    },
+    {
+      "begrep": "Feilstolper",
+      "kort": "viser usikkerheten i en graf"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "samvariasjon mellom to variabler, som ikke nødvendigvis betyr årsak"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "forhold som kan gi feil i resultatene"
+    },
+    {
+      "begrep": "Etterprøvbarhet",
+      "kort": "andre skal kunne gjenta undersøkelsen"
+    }
+  ]
 }

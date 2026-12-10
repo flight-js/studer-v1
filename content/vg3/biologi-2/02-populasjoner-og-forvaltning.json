@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Populasjon",
+      "kort": "alle individene av én art innenfor et område"
+    },
+    {
+      "begrep": "Eksponentiell vekst",
+      "kort": "økning med fast prosent per tidsenhet, som gir en J-formet kurve"
+    },
+    {
+      "begrep": "Logistisk vekst",
+      "kort": "økningen bremser opp mot bæreevnen, som gir en S-formet kurve"
+    },
+    {
+      "begrep": "Bæreevne K",
+      "kort": "det største antallet individer miljøet kan bære over tid"
+    },
+    {
+      "begrep": "Tetthetsavhengige faktorer",
+      "kort": "konkurranse, predasjon og sykdom, som virker sterkere når bestanden er tett"
+    },
+    {
+      "begrep": "Tetthetsuavhengige faktorer",
+      "kort": "vær, klima og katastrofer, som rammer uansett bestandens størrelse"
+    },
+    {
+      "begrep": "r-strategist",
+      "kort": "mange avkom, lite omsorg, raske svingninger"
+    },
+    {
+      "begrep": "K-strategist",
+      "kort": "få avkom, mye omsorg, lang levetid"
+    },
+    {
+      "begrep": "Predator–byttedyr-syklus",
+      "kort": "bestander som svinger i takt, som gaupe og snøskohare"
+    },
+    {
+      "begrep": "Smågnagerår",
+      "kort": "år med mye lemen og mus som gir flere rovdyrunger"
+    },
+    {
+      "begrep": "Forvaltning",
+      "kort": "regulering av bruken av en bestand for å gjøre den bærekraftig"
+    },
+    {
+      "begrep": "Bærekraftig høsting",
+      "kort": "uttaket er mindre enn tilveksten"
+    },
+    {
+      "begrep": "Bestandsmål",
+      "kort": "mål for størrelsen på rovdyrbestandene vedtatt av Stortinget"
+    },
+    {
+      "begrep": "Lisensfelling",
+      "kort": "jakt på ulv, bjørn eller jerv etter vedtak når bestanden er over målet"
+    },
+    {
+      "begrep": "Lakselus",
+      "kort": "parasitt fra havbruk som truer villaksen"
+    }
+  ]
 }

@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Metabolisme",
+      "kort": "alle kjemiske reaksjoner i en organisme"
+    },
+    {
+      "begrep": "Katabolisme",
+      "kort": "nedbrytning som frigjør energi"
+    },
+    {
+      "begrep": "Anabolisme",
+      "kort": "oppbygging av store molekyler, som krever energi"
+    },
+    {
+      "begrep": "ATP",
+      "kort": "cellens energivaluta"
+    },
+    {
+      "begrep": "Enzym",
+      "kort": "biologisk katalysator, som regel et protein"
+    },
+    {
+      "begrep": "Aktivt sete",
+      "kort": "stedet der substratet bindes"
+    },
+    {
+      "begrep": "Enzym–substrat-kompleks",
+      "kort": "det kortvarige bindingsstadiet når molekylet sitter i det aktive setet"
+    },
+    {
+      "begrep": "Temperaturoptimum",
+      "kort": "varmegraden der reaksjonsfarten er høyest, før proteinet denatureres"
+    },
+    {
+      "begrep": "Denaturering",
+      "kort": "enzymets form ødelegges av varme eller feil pH"
+    },
+    {
+      "begrep": "Metning",
+      "kort": "alle aktive seter er opptatt"
+    },
+    {
+      "begrep": "Kompetitiv hemming",
+      "kort": "hemmer konkurrerer om det aktive setet"
+    },
+    {
+      "begrep": "Ikke-kompetitiv hemming",
+      "kort": "hemmer binder et annet sted og endrer enzymets form"
+    },
+    {
+      "begrep": "Koenzym",
+      "kort": "organisk hjelpemolekyl, ofte laget av vitaminer, som NAD⁺"
+    },
+    {
+      "begrep": "Tilbakekoblingshemming",
+      "kort": "sluttproduktet hemmer et tidlig enzym i veien"
+    },
+    {
+      "begrep": "Laktase",
+      "kort": "enzym som bryter ned melkesukker"
+    }
+  ]
 }

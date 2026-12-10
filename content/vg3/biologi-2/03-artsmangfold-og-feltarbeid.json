@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Artsmangfold",
+      "kort": "hvor mange arter det finnes og hvor jevnt individene er fordelt"
+    },
+    {
+      "begrep": "Artsrikdom",
+      "kort": "antall arter i et område"
+    },
+    {
+      "begrep": "Jevnhet",
+      "kort": "hvor jevnt individene er fordelt mellom artene"
+    },
+    {
+      "begrep": "Simpsons indeks",
+      "kort": "en mangfoldsindeks"
+    },
+    {
+      "begrep": "Ruteanalyse",
+      "kort": "registrering av arter i en ramme med kjent størrelse"
+    },
+    {
+      "begrep": "Transekt",
+      "kort": "linje gjennom en gradient der arter registreres med jevne mellomrom"
+    },
+    {
+      "begrep": "Fangst–gjenfangst",
+      "kort": "metode for å anslå bestandsstørrelse: N = M · C / R"
+    },
+    {
+      "begrep": "Fallfelle",
+      "kort": "nedgravd beger som fanger smådyr som kryper på bakken"
+    },
+    {
+      "begrep": "Bestemmelsesnøkkel",
+      "kort": "verktøy for å artsbestemme organismer"
+    },
+    {
+      "begrep": "Artsdatabanken",
+      "kort": "nasjonal kunnskapsbank om arter og naturtyper"
+    },
+    {
+      "begrep": "Morfologisk tilpasning",
+      "kort": "egenskap i kroppsbygningen som øker overlevelse, som tykk pels"
+    },
+    {
+      "begrep": "Fysiologisk tilpasning",
+      "kort": "egenskap i kroppens funksjoner som øker overlevelse, som dvale"
+    },
+    {
+      "begrep": "Atferdsmessig tilpasning",
+      "kort": "medfødt eller lært handling som øker overlevelse, som fugletrekk"
+    },
+    {
+      "begrep": "Økologisk nisje",
+      "kort": "en arts rolle og krav i økosystemet"
+    },
+    {
+      "begrep": "Økosystemtjenester",
+      "kort": "goder naturen gir oss, som pollinering og rent vann"
+    }
+  ]
 }

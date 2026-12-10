@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Energistrøm",
+      "kort": "solenergi går gjennom næringskjedene og forsvinner til slutt som varme"
+    },
+    {
+      "begrep": "Stoffkretsløp",
+      "kort": "karbon, nitrogen og andre grunnstoffer brukes om igjen i naturen"
+    },
+    {
+      "begrep": "Produsent",
+      "kort": "organisme som fanger solenergi gjennom fotosyntese"
+    },
+    {
+      "begrep": "Primærkonsument",
+      "kort": "planteeter"
+    },
+    {
+      "begrep": "Nedbryter",
+      "kort": "bakterie eller sopp som spalter dødt materiale til uorganiske stoffer"
+    },
+    {
+      "begrep": "Trofisk nivå",
+      "kort": "et trinn i næringskjeden"
+    },
+    {
+      "begrep": "10 %-regelen",
+      "kort": "omtrent 10 % av energien går videre til neste trofiske nivå"
+    },
+    {
+      "begrep": "Energipyramide",
+      "kort": "figur som viser at bare rundt 10 % går videre til hvert ernæringsnivå"
+    },
+    {
+      "begrep": "Bruttoproduksjon",
+      "kort": "all energi plantene og algene binder i fotosyntesen"
+    },
+    {
+      "begrep": "Nettoproduksjon",
+      "kort": "det plantene har igjen til vekst etter egen celleånding"
+    },
+    {
+      "begrep": "Karbonlager",
+      "kort": "fossile brensler, kalkstein, myr, skog og hav"
+    },
+    {
+      "begrep": "Nitrogenfiksering",
+      "kort": "bakterier gjør N₂ om til ammonium"
+    },
+    {
+      "begrep": "Nitrifikasjon",
+      "kort": "ammonium gjøres om til nitrat"
+    },
+    {
+      "begrep": "Denitrifikasjon",
+      "kort": "nitrat gjøres om til N₂ i oksygenfattige miljøer"
+    },
+    {
+      "begrep": "Fosforkretsløpet",
+      "kort": "syklus uten gassfase, så stoffet er ofte begrensende for vekst"
+    }
+  ]
 }

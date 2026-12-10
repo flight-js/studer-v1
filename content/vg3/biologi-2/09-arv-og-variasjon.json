@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Allel",
+      "kort": "variant av et gen"
+    },
+    {
+      "begrep": "Genotype",
+      "kort": "hvilke alleler et individ har"
+    },
+    {
+      "begrep": "Fenotype",
+      "kort": "egenskapene som vises"
+    },
+    {
+      "begrep": "Homozygot",
+      "kort": "to like alleler, som AA eller aa"
+    },
+    {
+      "begrep": "Heterozygot",
+      "kort": "to ulike alleler, som Aa"
+    },
+    {
+      "begrep": "Dominant allel",
+      "kort": "vises selv om det bare finnes ett av det"
+    },
+    {
+      "begrep": "Recessivt allel",
+      "kort": "vises bare hos homozygote individer"
+    },
+    {
+      "begrep": "Spaltningsloven",
+      "kort": "hver kjønnscelle får ett av de to allelene"
+    },
+    {
+      "begrep": "Uavhengig fordeling",
+      "kort": "Mendel: arveanlegg på ulike kromosomer havner tilfeldig sammen i kjønnscellene"
+    },
+    {
+      "begrep": "Aa × Aa",
+      "kort": "gir fenotypeforholdet 3 : 1"
+    },
+    {
+      "begrep": "Kodominans",
+      "kort": "begge allelene uttrykkes fullt, som blodtype AB"
+    },
+    {
+      "begrep": "Kjønnsbundet arv",
+      "kort": "gener på X-kromosomet – recessive trekk vanligere hos menn"
+    },
+    {
+      "begrep": "Polygen arv",
+      "kort": "mange gener påvirker samme egenskap"
+    },
+    {
+      "begrep": "Overkrysning",
+      "kort": "utbytting av DNA mellom kromosomer i meiosen"
+    },
+    {
+      "begrep": "Mutasjon",
+      "kort": "endring i DNA – den eneste kilden til nye alleler"
+    }
+  ]
 }
