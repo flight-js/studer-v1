@@ -5,9 +5,10 @@
   "name": "Geologisk tid og datering",
   "intro": "Hvordan geologer finner relativ alder med prinsipper som superposisjon og gjennomskjæring, hvordan radiometrisk datering og halveringstid gir absolutt alder, og hvordan den geologiske tidsskalaen er bygd opp.",
   "kompetansemaal": [
-    4
+    4,
+    5
   ],
-  "sammendrag": "## Dyp tid\n\nJorda er omtrent **4,6 milliarder år** gammel. Det er vanskelig å forestille seg: Hvis hele jordas historie var ett døgn, ville mennesket først dukke opp noen få sekunder før midnatt. For å forstå en så lang historie trenger vi to typer datering.\n\n## Relativ datering\n\n**Relativ datering** forteller hva som er **eldst og yngst**, men ikke hvor gammelt noe er i år. Viktige prinsipper:\n\n- **Superposisjon**: I en uforstyrret lagrekke er de **nederste** lagene **eldst**.\n- **Opprinnelig horisontalitet**: Sedimenter avsettes i **vannrette** lag. Er lagene foldet eller skråstilt, har det skjedd noe **etter** avsetningen.\n- **Gjennomskjæring**: En **gang** eller en **forkastning** som skjærer gjennom lag, er **yngre** enn lagene den skjærer.\n- **Inneslutninger**: Biter av en bergart inne i en annen er **eldre** enn bergarten rundt.\n- **Fossilsuksesjon**: Fossiler opptrer i en fast rekkefølge. **Ledefossiler** – arter som levde kort tid, men var utbredt – gjør det mulig å **korrelere** lag på ulike steder.\n- **Diskordans**: et brudd i lagrekka, der lag har blitt erodert bort før nye ble avsatt. Den viser et **hull** i historien.\n\n**Eksempel**: Du ser tre sedimentlag A (nederst), B og C, og en gang som skjærer gjennom A og B, men ikke C. Rekkefølgen blir A – B – gangen – C.\n\n## Absolutt datering\n\n**Absolutt datering** gir alderen i **år**. Den viktigste metoden er **radiometrisk datering**:\n\n- Noen grunnstoffer har **radioaktive isotoper** som brytes ned til **datterisotoper** i et fast tempo.\n- **Halveringstiden** er tiden det tar før **halvparten** av mor-isotopen er brutt ned. Etter én halveringstid er 50 % igjen, etter to 25 %, etter tre 12,5 %.\n- Ved å måle forholdet mellom mor- og datterisotoper kan vi regne ut **når bergarten ble dannet**.\n\nUlike metoder passer for ulike aldre:\n\n- **Uran–bly** har halveringstider på hundrevis av millioner til milliarder år og brukes på svært gamle bergarter, ofte i mineralet **zirkon**.\n- **Kalium–argon** brukes særlig på vulkanske bergarter.\n- **Karbon-14** har en halveringstid på rundt **5730 år** og brukes på **organisk materiale** opp til omtrent 50 000 år.\n\nRadiometrisk datering fungerer best på **magmatiske** bergarter, fordi «klokka» starter når magmaen størkner. Sedimentære bergarter dateres ofte **indirekte** – for eksempel med vulkanske askelag over og under.\n\nAndre metoder er **årringer** i trær, **varv** (årlige lag i innsjøsedimenter) og **iskjerner** med årlige snølag.\n\n## Den geologiske tidsskalaen\n\nJordas historie er delt i **eoner**, **æraer**, **perioder** og **epoker**. Grensene er ofte satt ved store endringer i livet:\n\n- **Prekambrium**: fra jordas dannelse til for rundt 540 millioner år siden – det meste av jordas historie.\n- **Paleozoikum** (oldtiden): mangfold av liv i havet, de første landplantene og -dyrene.\n- **Mesozoikum** (middelalderen): dinosaurenes tid.\n- **Kenozoikum** (nytiden): pattedyrenes tid, de siste 66 millionene år.\n\nTo store **masseutryddelser** markerer grensene: ved slutten av **perm** for rundt 252 millioner år siden og ved slutten av **kritt** for 66 millioner år siden, da et stort **meteorittnedslag** bidro til at dinosaurene (unntatt fuglene) døde ut.",
+  "sammendrag": "## Dyp tid\n\nJorda er omtrent **4,6 milliarder år** gammel. Det er vanskelig å forestille seg: Hvis hele jordas historie var ett døgn, ville mennesket først dukke opp noen få sekunder før midnatt. For å forstå en så lang historie trenger vi to typer datering.\n\n## Relativ datering\n\n**Relativ datering** forteller hva som er **eldst og yngst**, men ikke hvor gammelt noe er i år. Viktige prinsipper:\n\n- **Superposisjon**: I en uforstyrret lagrekke er de **nederste** lagene **eldst**.\n- **Opprinnelig horisontalitet**: Sedimenter avsettes i **vannrette** lag. Er lagene foldet eller skråstilt, har det skjedd noe **etter** avsetningen.\n- **Gjennomskjæring**: En **gang** eller en **forkastning** som skjærer gjennom lag, er **yngre** enn lagene den skjærer.\n- **Inneslutninger**: Biter av en bergart inne i en annen er **eldre** enn bergarten rundt.\n- **Fossilsuksesjon**: Fossiler opptrer i en fast rekkefølge. **Ledefossiler** – arter som levde kort tid, men var utbredt – gjør det mulig å **korrelere** lag på ulike steder.\n- **Diskordans**: et brudd i lagrekka, der lag har blitt erodert bort før nye ble avsatt. Den viser et **hull** i historien.\n\n**Eksempel**: Du ser tre sedimentlag A (nederst), B og C, og en gang som skjærer gjennom A og B, men ikke C. Rekkefølgen blir A – B – gangen – C.\n\n## Absolutt datering\n\n**Absolutt datering** gir alderen i **år**. Den viktigste metoden er **radiometrisk datering**:\n\n- Noen grunnstoffer har **radioaktive isotoper** som brytes ned til **datterisotoper** i et fast tempo.\n- **Halveringstiden** er tiden det tar før **halvparten** av mor-isotopen er brutt ned. Etter én halveringstid er 50 % igjen, etter to 25 %, etter tre 12,5 %.\n- Ved å måle forholdet mellom mor- og datterisotoper kan vi regne ut **når bergarten ble dannet**.\n\nUlike metoder passer for ulike aldre:\n\n- **Uran–bly** har halveringstider på hundrevis av millioner til milliarder år og brukes på svært gamle bergarter, ofte i mineralet **zirkon**.\n- **Kalium–argon** brukes særlig på vulkanske bergarter.\n- **Karbon-14** har en halveringstid på rundt **5730 år** og brukes på **organisk materiale** opp til omtrent 50 000 år.\n\nRadiometrisk datering fungerer best på **magmatiske** bergarter, fordi «klokka» starter når magmaen størkner. Sedimentære bergarter dateres ofte **indirekte** – for eksempel med vulkanske askelag over og under.\n\nAndre metoder er **årringer** i trær, **varv** (årlige lag i innsjøsedimenter) og **iskjerner** med årlige snølag.\n\n## Norges geologiske historie\n\n- **Grunnfjellet** er Norges eldste berggrunn, fra **prekambrium**. De eldste bergartene er nesten **3 milliarder** år gamle.\n- For rundt **430–400 millioner** år siden kolliderte kontinentene **Baltika** og **Laurentia**, og den **kaledonske fjellkjeden** ble dannet.\n- I **perm** revnet jordskorpa i **Oslofeltet**, med vulkanisme og bergarter som **larvikitt**.\n- I **jura** ble det avsatt sedimenter rike på organisk materiale, som senere ble til **olje og gass** i Nordsjøen. **Atlanterhavet** åpnet seg for rundt **55 millioner** år siden.\n- **Istidene** de siste 2,6 millioner årene gravde ut **fjorder** og **daler**.\n\n## Den geologiske tidsskalaen\n\nJordas historie er delt i **eoner**, **æraer**, **perioder** og **epoker**. Grensene er ofte satt ved store endringer i livet:\n\n- **Prekambrium**: fra jordas dannelse til for rundt 540 millioner år siden – det meste av jordas historie.\n- **Paleozoikum** (oldtiden): mangfold av liv i havet, de første landplantene og -dyrene.\n- **Mesozoikum** (middelalderen): dinosaurenes tid.\n- **Kenozoikum** (nytiden): pattedyrenes tid, de siste 66 millionene år.\n\nTo store **masseutryddelser** markerer grensene: ved slutten av **perm** for rundt 252 millioner år siden og ved slutten av **kritt** for 66 millioner år siden, da et stort **meteorittnedslag** bidro til at dinosaurene (unntatt fuglene) døde ut.",
   "flashcards": [
     {
       "term": "Jordas alder",
@@ -70,6 +71,18 @@
     {
       "term": "Masseutryddelse",
       "def": "Når svært mange arter dør ut på kort geologisk tid."
+    },
+    {
+      "term": "Grunnfjellet",
+      "def": "Norges eldste berggrunn, fra prekambrium. De eldste bergartene er nesten 3 milliarder år gamle."
+    },
+    {
+      "term": "Den kaledonske fjellkjeden",
+      "def": "Fjellkjede som ble dannet da Baltika og Laurentia kolliderte for rundt 430–400 millioner år siden."
+    },
+    {
+      "term": "Oslofeltet",
+      "def": "Område der jordskorpa revnet i perm, med vulkanisme og bergarter som larvikitt."
     }
   ],
   "quiz": [
@@ -193,6 +206,30 @@
       "correct": 1,
       "explain": "De kan telles som årringer.",
       "niva": "eksempel"
+    },
+    {
+      "id": "q11",
+      "text": "Hva skjedde da den kaledonske fjellkjeden ble dannet?",
+      "options": [
+        "Atlanterhavet åpnet seg",
+        "Isen gravde ut fjordene",
+        "Kontinentene Baltika og Laurentia kolliderte",
+        "Jordskorpa revnet i Oslofeltet"
+      ],
+      "correct": 2,
+      "explain": "Kollisjonen for rundt 430–400 millioner år siden presset opp en høy fjellkjede."
+    },
+    {
+      "id": "q12",
+      "text": "Hvilken rekkefølge er riktig, fra eldst til yngst?",
+      "options": [
+        "Oslofeltet – grunnfjellet – istidene – kaledonsk fjellkjede",
+        "Istidene – Oslofeltet – kaledonsk fjellkjede – grunnfjellet",
+        "Kaledonsk fjellkjede – grunnfjellet – Oslofeltet – istidene",
+        "Grunnfjellet – kaledonsk fjellkjede – Oslofeltet – istidene"
+      ],
+      "correct": 3,
+      "explain": "Prekambrium, så kaledonsk fjellkjede, så perm i Oslofeltet og til slutt istidene."
     }
   ],
   "formler": [],
@@ -263,6 +300,23 @@
           },
           {
             "label": "Kritt–paleogen"
+          }
+        ]
+      },
+      {
+        "label": "Norges historie",
+        "children": [
+          {
+            "label": "Grunnfjellet"
+          },
+          {
+            "label": "Kaledonsk fjellkjede"
+          },
+          {
+            "label": "Oslofeltet i perm"
+          },
+          {
+            "label": "Istidene"
           }
         ]
       }
@@ -425,6 +479,15 @@
           "Forklarer at dinosaurene døde ut, men at fuglene var et unntak."
         ],
         "niva": "eksempel"
+      },
+      {
+        "id": "s09",
+        "text": "Beskriv hovedtrekkene i Norges geologiske historie fra grunnfjellet til istidene, og forklar hvordan vi kan vite noe om rekkefølgen.",
+        "fasit": "Grunnfjellet er fra prekambrium, og de eldste bergartene er nesten 3 milliarder år. For rundt 430–400 millioner år siden kolliderte Baltika og Laurentia, og den kaledonske fjellkjeden ble dannet. I perm revnet jordskorpa i Oslofeltet med vulkanisme. I jura ble det avsatt organisk rike sedimenter som ble til olje og gass, og Atlanterhavet åpnet seg for rundt 55 millioner år siden. Istidene formet fjorder og daler. Rekkefølgen finner vi med relativ datering, som superposisjon og gjennomsetting, og alderen med radiometrisk datering.",
+        "kriterier": [
+          "Beskriver minst fire hovedhendelser i riktig rekkefølge.",
+          "Forklarer hvordan relativ og absolutt datering gir rekkefølge og alder."
+        ]
       }
     ]
   },
