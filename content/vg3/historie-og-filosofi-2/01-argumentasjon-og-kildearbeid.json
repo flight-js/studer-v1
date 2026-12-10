@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Filosofisk samtale",
+      "kort": "felles utforsking av et åpent spørsmål for å forstå bedre"
+    },
+    {
+      "begrep": "Sokratisk metode",
+      "kort": "å stille spørsmål for å avsløre motsigelser i tenkningen"
+    },
+    {
+      "begrep": "Premiss",
+      "kort": "en påstand som et argument bygger på"
+    },
+    {
+      "begrep": "Konklusjon",
+      "kort": "det argumentet vil vise"
+    },
+    {
+      "begrep": "Gyldig argument",
+      "kort": "konklusjonen følger logisk av premissene"
+    },
+    {
+      "begrep": "Holdbart argument",
+      "kort": "gyldig slutning med sanne premisser"
+    },
+    {
+      "begrep": "Deduksjon",
+      "kort": "fra det generelle til det spesielle – kan gi sikre konklusjoner"
+    },
+    {
+      "begrep": "Induksjon",
+      "kort": "fra enkelttilfeller til en generell regel – gir sannsynlige konklusjoner"
+    },
+    {
+      "begrep": "Moteksempel",
+      "kort": "et tilfelle som viser at en generell påstand ikke stemmer"
+    },
+    {
+      "begrep": "Sirkelargument",
+      "kort": "konklusjonen står allerede i premissene"
+    },
+    {
+      "begrep": "Naturalistisk feilslutning",
+      "kort": "å trekke konklusjoner om hvordan noe bør være, fra hvordan det er"
+    },
+    {
+      "begrep": "Appell til flertallet",
+      "kort": "å mene noe er riktig fordi mange mener det"
+    },
+    {
+      "begrep": "Originaltekst",
+      "kort": "verket slik forfatteren skrev det, for eksempel Platons dialoger"
+    },
+    {
+      "begrep": "Nøkkelbegrep",
+      "kort": "sentralt ord eller uttrykk som er avgjørende for å forstå et verk"
+    },
+    {
+      "begrep": "Tendens",
+      "kort": "at en kilde har interesse i å framstille noe på en bestemt måte"
+    }
+  ]
 }

@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Forbrukersamfunn",
+      "kort": "kultur der kjøp av varer er sentralt for økonomi og identitet"
+    },
+    {
+      "begrep": "Planlagt foreldelse",
+      "kort": "at produkter lages for å ha kort levetid"
+    },
+    {
+      "begrep": "Økologisk fotavtrykk",
+      "kort": "hvor mye natur som trengs for å dekke forbruket"
+    },
+    {
+      "begrep": "Global rettferdighet",
+      "kort": "rimelig fordeling av goder mellom rike og fattige land"
+    },
+    {
+      "begrep": "Generasjonsrettferdighet",
+      "kort": "plikten til å etterlate en levelig verden til dem som kommer etter oss"
+    },
+    {
+      "begrep": "John Rawls",
+      "kort": "filosof som i 1971 foreslo uvitenhetens slør"
+    },
+    {
+      "begrep": "Uvitenhetens slør",
+      "kort": "Rawls: å velge samfunnsprinsipper uten å vite hvilken plass man selv får"
+    },
+    {
+      "begrep": "Differensprinsippet",
+      "kort": "Rawls: ulikhet er bare rettferdig hvis den hjelper de dårligst stilte"
+    },
+    {
+      "begrep": "Robert Nozick",
+      "kort": "mente rettferdig ervervet eiendom ikke bør omfordeles mer enn nødvendig"
+    },
+    {
+      "begrep": "Kapabilitetstilnærmingen",
+      "kort": "Sen og Nussbaum: hva mennesker faktisk er i stand til å gjøre og være"
+    },
+    {
+      "begrep": "Antroposentrisme",
+      "kort": "synet at bare mennesket har egenverdi, og naturen er verdifull fordi den er nyttig"
+    },
+    {
+      "begrep": "Dypøkologi",
+      "kort": "Næss: alt liv har egenverdi, og mennesket er en del av naturen"
+    },
+    {
+      "begrep": "Antropocen",
+      "kort": "ny geologisk epoke der mennesket er den viktigste kraften som endrer jorda"
+    },
+    {
+      "begrep": "Nøysomhet",
+      "kort": "å forbruke mindre og prioritere tid og relasjoner"
+    },
+    {
+      "begrep": "Nedvekst",
+      "kort": "ideen om at rike land må redusere produksjon og forbruk"
+    }
+  ]
 }

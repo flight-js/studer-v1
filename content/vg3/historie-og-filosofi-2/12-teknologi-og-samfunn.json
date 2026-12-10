@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Teknologi",
+      "kort": "redskaper, metoder og systemer mennesker lager for å løse problemer"
+    },
+    {
+      "begrep": "Teknologideterminisme",
+      "kort": "synet at maskiner og oppfinnelser driver samfunnsutviklingen"
+    },
+    {
+      "begrep": "Sosial forming av teknologi",
+      "kort": "synet at mennesker og interesser bestemmer hvordan oppfinnelser utvikles"
+    },
+    {
+      "begrep": "Teknologioptimisme",
+      "kort": "troen på at nye oppfinnelser vil løse de store problemene"
+    },
+    {
+      "begrep": "Teknologipessimisme",
+      "kort": "vekt på de skadelige følgene av nye oppfinnelser"
+    },
+    {
+      "begrep": "Grønn revolusjon",
+      "kort": "ny teknologi i jordbruket som økte matproduksjonen kraftig"
+    },
+    {
+      "begrep": "Livsutfoldelse",
+      "kort": "menneskers mulighet til å utvikle seg og leve fullt ut"
+    },
+    {
+      "begrep": "Digitalt utenforskap",
+      "kort": "å mangle tilgang til eller ferdigheter i bruk av nett og datamaskiner"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "at maskiner overtar arbeid mennesker gjorde"
+    },
+    {
+      "begrep": "Tilbakeslagseffekt",
+      "kort": "når noe blir mer energisparende og billigere, bruker vi mer av det"
+    },
+    {
+      "begrep": "Elektronisk avfall",
+      "kort": "kasserte telefoner og datautstyr, et voksende miljøproblem"
+    },
+    {
+      "begrep": "Kritiske mineraler",
+      "kort": "råvarer som trengs til batterier og elektronikk"
+    },
+    {
+      "begrep": "Skjevheter i KI",
+      "kort": "at KI gjentar diskriminering fra dataene den er trent på"
+    },
+    {
+      "begrep": "Regulering av teknologi",
+      "kort": "lover og regler for hvordan nye oppfinnelser kan brukes, som EUs KI-forordning"
+    },
+    {
+      "begrep": "Samspill",
+      "kort": "teknologi former samfunnet, og samfunnet former teknologien"
+    }
+  ]
 }

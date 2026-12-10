@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ideologi",
+      "kort": "sett av ideer om hvordan samfunnet er og bør være"
+    },
+    {
+      "begrep": "Adam Smith",
+      "kort": "skrev Nasjonenes velstand i 1776"
+    },
+    {
+      "begrep": "Den usynlige hånd",
+      "kort": "Smith: egeninteresse i et fritt marked gir fellesgode"
+    },
+    {
+      "begrep": "Arbeidsdeling",
+      "kort": "Smith: oppgavene splittes i spesialiserte deler for å øke produktiviteten"
+    },
+    {
+      "begrep": "Karl Marx",
+      "kort": "kritiserte kapitalismen som utbytting og skrev Kapitalen"
+    },
+    {
+      "begrep": "Merverdi",
+      "kort": "Marx: det arbeiderne produserer utover lønnen de får, som eieren beholder"
+    },
+    {
+      "begrep": "Klassekamp",
+      "kort": "Marx: konflikten mellom borgerskap og proletariat som driver historien"
+    },
+    {
+      "begrep": "Planøkonomi",
+      "kort": "staten styrer produksjon og priser"
+    },
+    {
+      "begrep": "John Maynard Keynes",
+      "kort": "mente staten må øke etterspørselen i krisetider"
+    },
+    {
+      "begrep": "Den store depresjonen",
+      "kort": "den økonomiske krisen på 1930-tallet"
+    },
+    {
+      "begrep": "Friedrich Hayek",
+      "kort": "advarte i Veien til trelldom mot statlig styring"
+    },
+    {
+      "begrep": "Milton Friedman",
+      "kort": "Økonom som mente staten burde gripe mindre inn"
+    },
+    {
+      "begrep": "Nyliberalisme",
+      "kort": "privatisering, deregulering, lavere skatter og frihandel fra 1980-tallet"
+    },
+    {
+      "begrep": "Privatisering",
+      "kort": "at offentlige virksomheter selges eller overlates til selskaper"
+    },
+    {
+      "begrep": "Medborgerskap",
+      "kort": "å være en aktiv deltaker i samfunnet med rettigheter og plikter"
+    }
+  ]
 }

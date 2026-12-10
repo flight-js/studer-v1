@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Magna Carta",
+      "kort": "dokument fra 1215 som begrenset den engelske kongens makt"
+    },
+    {
+      "begrep": "Bill of Rights",
+      "kort": "engelsk lov fra 1689 som styrket parlamentet"
+    },
+    {
+      "begrep": "Naturlige rettigheter",
+      "kort": "Lockes idé om rett til liv, frihet og eiendom"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "Locke: styret er bare legitimt hvis folket har godtatt det"
+    },
+    {
+      "begrep": "Maktfordeling",
+      "kort": "Montesquieu: lovgivende, utøvende og dømmende myndighet skilles"
+    },
+    {
+      "begrep": "Folkesuverenitet",
+      "kort": "den øverste myndigheten i staten ligger hos innbyggerne"
+    },
+    {
+      "begrep": "Allmennviljen",
+      "kort": "Rousseau: fellesskapets ønske om det som er best for alle"
+    },
+    {
+      "begrep": "Mary Wollstonecraft",
+      "kort": "krevde i 1792 like rettigheter for kvinner"
+    },
+    {
+      "begrep": "Flertallets tyranni",
+      "kort": "Tocqueville: majoriteten kan undertrykke minoriteter"
+    },
+    {
+      "begrep": "Om friheten",
+      "kort": "Mills bok fra 1859 om individets rett til å leve som det vil"
+    },
+    {
+      "begrep": "Skadeprinsippet",
+      "kort": "Mill: staten kan bare gripe inn for å hindre at andre lider overlast"
+    },
+    {
+      "begrep": "Vanetenkning",
+      "kort": "forestillinger som tas for gitt uten å bli undersøkt"
+    },
+    {
+      "begrep": "Patriarkat",
+      "kort": "samfunnsordning der menn har makt over kvinner"
+    },
+    {
+      "begrep": "Demokratisk tilbakegang",
+      "kort": "at folkestyret svekkes, med svakere domstoler og presse"
+    },
+    {
+      "begrep": "Verdenserklæringen",
+      "kort": "FNs grunnleggende dokument om universelle friheter fra 1948"
+    }
+  ]
 }

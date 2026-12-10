@@ -419,5 +419,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hannah Arendt",
+      "kort": "filosof som fulgte Eichmann-rettssaken i 1961"
+    },
+    {
+      "begrep": "Ondskapens banalitet",
+      "kort": "at store forbrytelser kan begås av vanlige mennesker som ikke tenker selv"
+    },
+    {
+      "begrep": "Adolf Eichmann",
+      "kort": "nazist som organiserte transporten av jøder til dødsleirene"
+    },
+    {
+      "begrep": "Stanley Milgram",
+      "kort": "psykolog som undersøkte lydighet mot autoriteter i 1961"
+    },
+    {
+      "begrep": "Lydighet",
+      "kort": "å følge ordre fra en autoritet"
+    },
+    {
+      "begrep": "Hiroshima og Nagasaki",
+      "kort": "byene som ble rammet av atombomber i august 1945"
+    },
+    {
+      "begrep": "Robert Oppenheimer",
+      "kort": "fysiker som ledet arbeidet med atombomben"
+    },
+    {
+      "begrep": "Vitenskapens ansvar",
+      "kort": "hvor mye forskere må svare for hvordan kunnskapen deres brukes"
+    },
+    {
+      "begrep": "Prioritering",
+      "kort": "å fordele knappe ressurser, som intensivplasser"
+    },
+    {
+      "begrep": "Generasjonsrettferdighet",
+      "kort": "plikten til å etterlate en levelig verden til dem som kommer etter oss"
+    },
+    {
+      "begrep": "Klimaangst",
+      "kort": "bekymring og uro knyttet til global oppvarming"
+    },
+    {
+      "begrep": "Skjevheter i data",
+      "kort": "at KI gjentar diskriminering som finnes i materialet den er trent på"
+    },
+    {
+      "begrep": "Aktiv dødshjelp",
+      "kort": "å bevisst avslutte livet til en person etter ønske, forbudt i Norge"
+    },
+    {
+      "begrep": "Målet helliger midlene",
+      "kort": "ideen om at et godt mål rettferdiggjør alle virkemidler"
+    }
+  ]
 }

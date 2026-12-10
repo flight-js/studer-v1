@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Positivisme",
+      "kort": "vitenskap bygd på observerbare fakta, målinger og lover"
+    },
+    {
+      "begrep": "Objektivitet",
+      "kort": "idealet om at forskeren skal være nøytral"
+    },
+    {
+      "begrep": "Hermeneutikk",
+      "kort": "læren om tolkning"
+    },
+    {
+      "begrep": "Forforståelse",
+      "kort": "det vi vet og tror fra før, som preger tolkningen"
+    },
+    {
+      "begrep": "Den hermeneutiske sirkelen",
+      "kort": "veksling mellom deler og helhet i tolkningen"
+    },
+    {
+      "begrep": "Teoriladet observasjon",
+      "kort": "at forventninger og begreper styrer hva vi ser"
+    },
+    {
+      "begrep": "Thomas Kuhn",
+      "kort": "vitenskapsfilosof som skrev om paradigmer i 1962"
+    },
+    {
+      "begrep": "Paradigme",
+      "kort": "felles teorier, metoder og syn på viktige spørsmål i et fag"
+    },
+    {
+      "begrep": "Normalvitenskap",
+      "kort": "forskning innenfor et etablert paradigme"
+    },
+    {
+      "begrep": "Paradigmeskifte",
+      "kort": "Kuhn: rådende rammeverk for forskningen byttes ut, som da Einstein avløste Newton"
+    },
+    {
+      "begrep": "Feministisk perspektiv",
+      "kort": "viser hvordan menn har blitt tatt som norm"
+    },
+    {
+      "begrep": "Postkolonialt perspektiv",
+      "kort": "viser hvordan historien ble fortalt fra de europeiske herskernes ståsted"
+    },
+    {
+      "begrep": "Nedenfra-perspektiv",
+      "kort": "historie om vanlige mennesker i stedet for makthavere"
+    },
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "statistikk og målinger som gir oversikt og mønstre"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "intervjuer og tekstanalyse som gir dybde"
+    }
+  ]
 }

@@ -491,5 +491,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Autonomi",
+      "kort": "selvstyre: å styre eget liv ut fra egne vurderinger"
+    },
+    {
+      "begrep": "Heteronomi",
+      "kort": "å være styrt utenfra av lyster eller autoriteter"
+    },
+    {
+      "begrep": "Negativ frihet",
+      "kort": "å slippe tvang og innblanding fra andre"
+    },
+    {
+      "begrep": "Positiv frihet",
+      "kort": "reelle muligheter og evne til å styre eget liv"
+    },
+    {
+      "begrep": "Isaiah Berlin",
+      "kort": "skilte i 1958 mellom negativ og positiv frihet"
+    },
+    {
+      "begrep": "Ond tro",
+      "kort": "Sartre: å late som man ikke har valg"
+    },
+    {
+      "begrep": "Epikur",
+      "kort": "det gode liv er fravær av smerte og indre ro"
+    },
+    {
+      "begrep": "Stoisisme",
+      "kort": "skill mellom det du kan og ikke kan påvirke, og møt livet med sinnsro"
+    },
+    {
+      "begrep": "Markus Aurelius",
+      "kort": "romersk keiser og stoisk filosof"
+    },
+    {
+      "begrep": "Eudaimonia",
+      "kort": "Aristoteles' begrep om det gode liv"
+    },
+    {
+      "begrep": "Høyere og lavere nytelser",
+      "kort": "Mills skille mellom ulike typer glede"
+    },
+    {
+      "begrep": "Erfaringsmaskinen",
+      "kort": "Nozicks tankeeksperiment om et liv med bare gode opplevelser"
+    },
+    {
+      "begrep": "Lykkeforskning",
+      "kort": "studier som viser at relasjoner og mening betyr mer enn penger for trivsel"
+    },
+    {
+      "begrep": "Selvrealisering",
+      "kort": "å utvikle seg og nå sitt fulle potensial"
+    },
+    {
+      "begrep": "Valgets byrde",
+      "kort": "presset som følger av mange valgmuligheter"
+    },
+    {
+      "begrep": "Kierkegaard",
+      "kort": "dansk filosof, eksistensialismens far: den enkelte må velge seg selv"
+    },
+    {
+      "begrep": "Heidegger",
+      "kort": "tysk filosof: vi er kastet inn i verden og lever ofte uegentlig"
+    },
+    {
+      "begrep": "Det absurde",
+      "kort": "Camus: møtet mellom menneskets lengsel etter mening og en verden som ikke svarer"
+    }
+  ]
 }

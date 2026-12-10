@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Demarkasjonsproblemet",
+      "kort": "spørsmålet om hva som skiller vitenskap fra pseudovitenskap"
+    },
+    {
+      "begrep": "Pseudovitenskap",
+      "kort": "påstander som gir seg ut for å være forskning uten å følge metodens krav"
+    },
+    {
+      "begrep": "Karl Popper",
+      "kort": "filosof som mente vitenskapelige teorier må være falsifiserbare"
+    },
+    {
+      "begrep": "Falsifiserbarhet",
+      "kort": "Popper: det må være mulig å tenke seg observasjoner som motbeviser teorien"
+    },
+    {
+      "begrep": "Etterprøvbarhet",
+      "kort": "at andre kan gjenta undersøkelsen"
+    },
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "andre eksperter går gjennom en studie før den publiseres"
+    },
+    {
+      "begrep": "Selvkorrigering",
+      "kort": "at vitenskapen endrer teorier når nye funn krever det"
+    },
+    {
+      "begrep": "Konsensus",
+      "kort": "bred enighet i forskningen basert på mange studier"
+    },
+    {
+      "begrep": "Anekdote",
+      "kort": "enkelthistorie som ikke gir systematisk bevis"
+    },
+    {
+      "begrep": "Feilinformasjon",
+      "kort": "uriktige påstander som spres uten vilje til å villede"
+    },
+    {
+      "begrep": "Desinformasjon",
+      "kort": "bevisst villedende påstander, spredt for å oppnå et mål"
+    },
+    {
+      "begrep": "Konspirasjonsteori",
+      "kort": "påstand om at hendelser styres av en hemmelig, mektig gruppe"
+    },
+    {
+      "begrep": "Syndebukk",
+      "kort": "gruppe som får skylden for problemer"
+    },
+    {
+      "begrep": "Faktasjekk",
+      "kort": "kontroll av om påstander er sanne"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at grupper beveger seg lenger fra hverandre"
+    }
+  ]
 }

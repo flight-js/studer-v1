@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Historieframstilling",
+      "kort": "en fortelling om fortiden, som en lærebok eller dokumentar"
+    },
+    {
+      "begrep": "Intensjon",
+      "kort": "hva opphavspersonen vil oppnå med framstillingen"
+    },
+    {
+      "begrep": "Ståsted",
+      "kort": "opphavspersonens bakgrunn og synspunkter"
+    },
+    {
+      "begrep": "Perspektiv",
+      "kort": "hvem sitt blikk historien fortelles fra"
+    },
+    {
+      "begrep": "Frigjørende historiebruk",
+      "kort": "fortiden brukes til å gi grupper stemme og rettigheter"
+    },
+    {
+      "begrep": "Undertrykkende historiebruk",
+      "kort": "fortiden brukes til å rettferdiggjøre makt og overgrep"
+    },
+    {
+      "begrep": "Kvinnehistorie",
+      "kort": "forskning som viser hvordan mødre, arbeidersker og jenter formet fortiden"
+    },
+    {
+      "begrep": "Sannhetskommisjon",
+      "kort": "organ som lar ofre fortelle om urett som ble fortiet"
+    },
+    {
+      "begrep": "Retusjerte bilder",
+      "kort": "sovjetisk forfalskning der personer ble fjernet fra historien"
+    },
+    {
+      "begrep": "Folk uten historie",
+      "kort": "kolonimaktenes nedvurdering av de koloniserte"
+    },
+    {
+      "begrep": "Historiebevissthet",
+      "kort": "forbindelsen mellom fortid, nåtid og framtid"
+    },
+    {
+      "begrep": "Toveis påvirkning",
+      "kort": "samtiden preger synet på fortiden, og fortiden preger vår selvforståelse"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "opplevelsen av hvem vi er – formes av historiene vi forteller"
+    },
+    {
+      "begrep": "Jødeparagrafen",
+      "kort": "Grunnlovens forbud mot jøder fra 1814 til 1851"
+    },
+    {
+      "begrep": "Minnesmerke",
+      "kort": "monument som former historiebevisstheten"
+    }
+  ]
 }

@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Offentlig sfære",
+      "kort": "stedet der borgerne diskuterer felles saker"
+    },
+    {
+      "begrep": "Jürgen Habermas",
+      "kort": "beskrev framveksten av den borgerlige offentligheten"
+    },
+    {
+      "begrep": "Det beste argumentet",
+      "kort": "Habermas: i en fri samtale skal fornuftige grunner vinne, ikke makt"
+    },
+    {
+      "begrep": "Johann Gutenberg",
+      "kort": "utviklet trykkekunsten i Europa rundt 1450"
+    },
+    {
+      "begrep": "Massemedier",
+      "kort": "aviser, radio og TV som når mange samtidig"
+    },
+    {
+      "begrep": "Propaganda",
+      "kort": "ensidig kommunikasjon for å påvirke folk"
+    },
+    {
+      "begrep": "Algoritme",
+      "kort": "program som styrer hva vi ser i sosiale medier"
+    },
+    {
+      "begrep": "Filterboble",
+      "kort": "at vi mest får se innhold som passer våre synspunkter"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at grupper beveger seg lenger fra hverandre"
+    },
+    {
+      "begrep": "Oppmerksomhetsøkonomi",
+      "kort": "plattformene tjener penger på tiden og dataene våre"
+    },
+    {
+      "begrep": "Deepfake",
+      "kort": "falsk video eller lyd laget med kunstig intelligens"
+    },
+    {
+      "begrep": "Post-truth",
+      "kort": "når følelser og identitet betyr mer enn fakta i offentlig debatt"
+    },
+    {
+      "begrep": "Redaktørstyrte medier",
+      "kort": "nyhetskanaler der en ansvarlig sjef følger presseetiske regler"
+    },
+    {
+      "begrep": "Mobilisering",
+      "kort": "å samle folk til handling, for eksempel gjennom sosiale medier"
+    },
+    {
+      "begrep": "Personvern",
+      "kort": "retten til kontroll over opplysninger om deg selv"
+    }
+  ]
 }
