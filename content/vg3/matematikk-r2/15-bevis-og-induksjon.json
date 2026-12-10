@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Matematisk bevis",
+      "kort": "logisk argumentasjon som viser at en påstand gjelder i alle tilfeller"
+    },
+    {
+      "begrep": "Implikasjon P ⇒ Q",
+      "kort": "hvis P er sann, er Q sann"
+    },
+    {
+      "begrep": "Ekvivalens P ⇔ Q",
+      "kort": "P og Q er sanne i nøyaktig de samme tilfellene"
+    },
+    {
+      "begrep": "Tilstrekkelig vilkår",
+      "kort": "P i P ⇒ Q"
+    },
+    {
+      "begrep": "Nødvendig vilkår",
+      "kort": "Q i P ⇒ Q"
+    },
+    {
+      "begrep": "Direkte bevis",
+      "kort": "fra antakelse til konklusjon steg for steg"
+    },
+    {
+      "begrep": "Kontrapositivt bevis",
+      "kort": "viser ikke Q ⇒ ikke P i stedet for P ⇒ Q"
+    },
+    {
+      "begrep": "Motsigelsesbevis",
+      "kort": "anta det motsatte og vis at det fører til noe umulig"
+    },
+    {
+      "begrep": "Moteksempel",
+      "kort": "ett tilfelle som viser at en generell påstand er usann"
+    },
+    {
+      "begrep": "Induksjonsbevis",
+      "kort": "vis P(1), og vis at P(k) medfører P(k+1), for alle naturlige tall"
+    },
+    {
+      "begrep": "Induksjonsantakelse",
+      "kort": "forutsetningen om at P(k) er sann, som brukes for å vise P(k+1)"
+    },
+    {
+      "begrep": "Partall og oddetall",
+      "kort": "2k og 2k + 1"
+    },
+    {
+      "begrep": "√2 er irrasjonal",
+      "kort": "klassisk motsigelsesbevis"
+    },
+    {
+      "begrep": "Euklids setning",
+      "kort": "det finnes uendelig mange primtall"
+    },
+    {
+      "begrep": "Sirkelargument",
+      "kort": "å bruke det man skal bevise som forutsetning"
+    }
+  ]
 }

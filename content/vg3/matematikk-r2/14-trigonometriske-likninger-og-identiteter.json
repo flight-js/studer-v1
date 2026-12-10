@@ -486,5 +486,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Identitet",
+      "kort": "likhet som gjelder for alle x der den er definert"
+    },
+    {
+      "begrep": "Enhetsformelen",
+      "kort": "sin²x + cos²x = 1"
+    },
+    {
+      "begrep": "tan x",
+      "kort": "sin x / cos x"
+    },
+    {
+      "begrep": "sin(π − x)",
+      "kort": "sin x"
+    },
+    {
+      "begrep": "cos(−x)",
+      "kort": "cos x"
+    },
+    {
+      "begrep": "sin(u + v)",
+      "kort": "sin u cos v + cos u sin v"
+    },
+    {
+      "begrep": "cos(u + v)",
+      "kort": "cos u cos v − sin u sin v"
+    },
+    {
+      "begrep": "sin 2x",
+      "kort": "2 sin x cos x"
+    },
+    {
+      "begrep": "cos 2x",
+      "kort": "cos²x − sin²x = 1 − 2sin²x = 2cos²x − 1"
+    },
+    {
+      "begrep": "a sin x + b cos x",
+      "kort": "A sin(x + φ) med A = √(a² + b²)"
+    },
+    {
+      "begrep": "Andregradslikning i sinus",
+      "kort": "sett u = sin x og løs for u"
+    },
+    {
+      "begrep": "Ikke del på sin x",
+      "kort": "du kan miste løsninger – faktoriser i stedet"
+    }
+  ]
 }

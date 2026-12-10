@@ -460,5 +460,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Substitusjon",
+      "kort": "variabelskifte u = g(x): kjerneregelen brukt baklengs"
+    },
+    {
+      "begrep": "Når substitusjon?",
+      "kort": "når integranden inneholder en kjerne og kjernens deriverte"
+    },
+    {
+      "begrep": "du",
+      "kort": "u′ dx"
+    },
+    {
+      "begrep": "∫ f′(x)/f(x) dx",
+      "kort": "ln|f(x)| + C"
+    },
+    {
+      "begrep": "Nye grenser",
+      "kort": "ved variabelskifte i bestemte integraler regnes øvre og nedre x-verdi om til u"
+    },
+    {
+      "begrep": "Delvis integrasjon",
+      "kort": "∫ u′v dx = uv − ∫ uv′ dx"
+    },
+    {
+      "begrep": "Når delvis integrasjon?",
+      "kort": "ved produkter der én faktor forenkles ved derivasjon"
+    },
+    {
+      "begrep": "∫ x eˣ dx",
+      "kort": "(x − 1)eˣ + C"
+    },
+    {
+      "begrep": "∫ ln x dx",
+      "kort": "x ln x − x + C"
+    },
+    {
+      "begrep": "Delbrøkoppspalting",
+      "kort": "brøk med faktoriserbar nevner skrives som sum av enklere brøker"
+    },
+    {
+      "begrep": "Polynomdivisjon først",
+      "kort": "når telleren har minst like høy grad som nevneren"
+    },
+    {
+      "begrep": "∫ e^(kx) dx",
+      "kort": "e^(kx)/k + C"
+    },
+    {
+      "begrep": "∫ cos(kx) dx",
+      "kort": "sin(kx)/k + C"
+    },
+    {
+      "begrep": "∫ sin(kx) dx",
+      "kort": "−cos(kx)/k + C"
+    },
+    {
+      "begrep": "Kontroll",
+      "kort": "deriver svaret og sammenlign med integranden"
+    }
+  ]
 }

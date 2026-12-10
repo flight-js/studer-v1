@@ -456,5 +456,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Skivemetoden",
+      "kort": "V = ∫ₐᵇ A(x) dx med tverrsnittsareal A(x)"
+    },
+    {
+      "begrep": "Omdreiningslegeme",
+      "kort": "romfigur som oppstår når et område under en graf roteres om x-aksen"
+    },
+    {
+      "begrep": "Volum rundt x-aksen",
+      "kort": "V = π · ∫ₐᵇ (f(x))² dx"
+    },
+    {
+      "begrep": "Tverrsnitt ved rotasjon",
+      "kort": "sirkelskive med radius f(x)"
+    },
+    {
+      "begrep": "Kjeglevolum",
+      "kort": "πr²h/3 – fra rotasjon av f(x) = (r/h)x"
+    },
+    {
+      "begrep": "Kulevolum",
+      "kort": "4πr³/3 – fra rotasjon av √(r² − x²)"
+    },
+    {
+      "begrep": "Sylindervolum",
+      "kort": "πr²h – fra en konstant funksjon"
+    },
+    {
+      "begrep": "Legeme med hulrom",
+      "kort": "V = π · ∫ₐᵇ ((f(x))² − (g(x))²) dx"
+    },
+    {
+      "begrep": "Vanlig feil med hulrom",
+      "kort": "å kvadrere differansen i stedet for å trekke fra kvadratene"
+    },
+    {
+      "begrep": "Rotasjon om y-aksen",
+      "kort": "V = π · ∫ (x(y))² dy"
+    },
+    {
+      "begrep": "Største radius",
+      "kort": "finnes i toppunktet til f"
+    },
+    {
+      "begrep": "1 dm³",
+      "kort": "1 liter"
+    },
+    {
+      "begrep": "Halvfull tank",
+      "kort": "løs π ∫₀ʰ (f(x))² dx = V/2 for h"
+    },
+    {
+      "begrep": "Numerisk volum",
+      "kort": "trapesmetoden brukt på A(x) = π·r(x)² fra målinger"
+    },
+    {
+      "begrep": "Enhet for volum",
+      "kort": "lengdeenhet i tredje potens, for eksempel cm³"
+    }
+  ]
 }

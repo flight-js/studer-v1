@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Numerisk integrasjon",
+      "kort": "tilnærming av arealet under en kurve med en algoritme"
+    },
+    {
+      "begrep": "Når numerisk?",
+      "kort": "når vi ikke finner en antiderivert, eller bare har måledata"
+    },
+    {
+      "begrep": "e^(−x²)",
+      "kort": "har ingen antiderivert med kjente funksjoner"
+    },
+    {
+      "begrep": "Midtpunktmetoden",
+      "kort": "rektangler med høyde i midten av hvert delintervall"
+    },
+    {
+      "begrep": "Trapesmetoden",
+      "kort": "rette linjer mellom punktene på grafen, og arealene av firkantene summeres"
+    },
+    {
+      "begrep": "Trapesformelen",
+      "kort": "Δx · (f(x₀)/2 + f(x₁) + … + f(xₙ₋₁) + f(xₙ)/2)"
+    },
+    {
+      "begrep": "Simpsons metode",
+      "kort": "parabelbuer gjennom tre og tre punkter; krever partall n"
+    },
+    {
+      "begrep": "Simpsons vekter",
+      "kort": "1, 4, 2, 4, …, 4, 1 ganget med Δx/3"
+    },
+    {
+      "begrep": "Feil i rektangelmetoder",
+      "kort": "omtrent proporsjonal med 1/n"
+    },
+    {
+      "begrep": "Feil i trapes og midtpunkt",
+      "kort": "omtrent proporsjonal med 1/n²"
+    },
+    {
+      "begrep": "Feil i Simpson",
+      "kort": "omtrent proporsjonal med 1/n⁴ for glatte funksjoner"
+    },
+    {
+      "begrep": "Trapes ved oppoverkrumning",
+      "kort": "gir for stor verdi"
+    },
+    {
+      "begrep": "Pseudokode",
+      "kort": "beskrivelse av algoritmen med ord og enkle steg"
+    },
+    {
+      "begrep": "Testing av algoritme",
+      "kort": "prøv den på et integral med kjent eksakt svar"
+    },
+    {
+      "begrep": "Stabilisering",
+      "kort": "svaret endrer seg lite når n dobles"
+    }
+  ]
 }

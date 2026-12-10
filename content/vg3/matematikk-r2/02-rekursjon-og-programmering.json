@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rekursiv formel",
+      "kort": "beskriver et ledd ved hjelp av tidligere ledd"
+    },
+    {
+      "begrep": "Eksplisitt formel",
+      "kort": "regner ut aₙ direkte fra n"
+    },
+    {
+      "begrep": "Startverdi",
+      "kort": "første ledd som rekursjonen bygger på"
+    },
+    {
+      "begrep": "Fibonacci-følgen",
+      "kort": "Fₙ = Fₙ₋₁ + Fₙ₋₂ med F₁ = F₂ = 1"
+    },
+    {
+      "begrep": "Det gylne snitt",
+      "kort": "(1 + √5)/2 ≈ 1,618"
+    },
+    {
+      "begrep": "Restgjeld rekursivt",
+      "kort": "Bₙ = (1 + r) · Bₙ₋₁ − terminbeløp"
+    },
+    {
+      "begrep": "Diskret logistisk modell",
+      "kort": "Pₙ₊₁ = Pₙ + r · Pₙ(1 − Pₙ/K)"
+    },
+    {
+      "begrep": "Bæreevne K",
+      "kort": "største bestand miljøet kan bære"
+    },
+    {
+      "begrep": "for-løkke",
+      "kort": "gjentar et bestemt antall ganger"
+    },
+    {
+      "begrep": "while-løkke",
+      "kort": "gjentar så lenge et vilkår er oppfylt"
+    },
+    {
+      "begrep": "Rekursiv funksjon",
+      "kort": "programdel som kaller seg selv med et mindre problem"
+    },
+    {
+      "begrep": "Grunntilfelle",
+      "kort": "det enkleste inputet, der kallene stopper og svaret er kjent"
+    },
+    {
+      "begrep": "n!",
+      "kort": "n · (n − 1) · … · 1, med 0! = 1"
+    },
+    {
+      "begrep": "Memoisering",
+      "kort": "å lagre tidligere svar så de ikke regnes ut igjen"
+    },
+    {
+      "begrep": "Liste i Python",
+      "kort": "lagrer mange verdier, for eksempel alle leddene"
+    }
+  ]
 }

@@ -460,5 +460,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Parameterframstilling",
+      "kort": "kurve der x og y begge uttrykkes ved en variabel t"
+    },
+    {
+      "begrep": "Posisjonsvektor",
+      "kort": "r(t) = [x(t), y(t)]"
+    },
+    {
+      "begrep": "Fartsvektor",
+      "kort": "v(t) = r′(t) – tangent til banen"
+    },
+    {
+      "begrep": "Banefart",
+      "kort": "|v(t)| = √(x′(t)² + y′(t)²)"
+    },
+    {
+      "begrep": "Akselerasjonsvektor",
+      "kort": "a(t) = v′(t) = r″(t)"
+    },
+    {
+      "begrep": "Skrått kast",
+      "kort": "r(t) = [v₀ cos α · t, v₀ sin α · t − ½gt²]"
+    },
+    {
+      "begrep": "Akselerasjon i skrått kast",
+      "kort": "[0, −g] – konstant og rett ned"
+    },
+    {
+      "begrep": "Høyeste punkt i kast",
+      "kort": "y′(t) = 0"
+    },
+    {
+      "begrep": "Sirkelbevegelse",
+      "kort": "r(t) = [R cos(ωt), R sin(ωt)]"
+    },
+    {
+      "begrep": "Banefart i sirkelbevegelse",
+      "kort": "Rω"
+    },
+    {
+      "begrep": "Sentripetalakselerasjon",
+      "kort": "peker inn mot midten av sirkelen og har størrelse Rω²"
+    },
+    {
+      "begrep": "Horisontal tangent",
+      "kort": "y′(t) = 0 og x′(t) ≠ 0"
+    },
+    {
+      "begrep": "Vertikal tangent",
+      "kort": "x′(t) = 0 og y′(t) ≠ 0"
+    },
+    {
+      "begrep": "Buelengde",
+      "kort": "s = ∫ₐᵇ |v(t)| dt"
+    },
+    {
+      "begrep": "Skruelinje",
+      "kort": "[cos t, sin t, kt] – sirkel som stiger jevnt"
+    }
+  ]
 }

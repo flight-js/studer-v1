@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Parameterframstilling av linje",
+      "kort": "x=x₀+at, y=y₀+bt, z=z₀+ct"
+    },
+    {
+      "begrep": "Retningsvektor",
+      "kort": "pil som angir hvilken vei linja går, som [a, b, c]"
+    },
+    {
+      "begrep": "Vindskjeve linjer",
+      "kort": "rette streker i rommet som verken er parallelle eller møtes"
+    },
+    {
+      "begrep": "Normalvektor",
+      "kort": "pil som står vinkelrett på en flate i rommet"
+    },
+    {
+      "begrep": "Planlikning",
+      "kort": "ax+by+cz+d=0, der [a, b, c] står vinkelrett på flaten"
+    },
+    {
+      "begrep": "Plan gjennom tre punkter",
+      "kort": "n = AB × AC"
+    },
+    {
+      "begrep": "Skjæring linje–plan",
+      "kort": "sett x, y og z uttrykt ved t inn i flatens likning og løs"
+    },
+    {
+      "begrep": "Skjæringslinje mellom plan",
+      "kort": "retningsvektor n₁ × n₂"
+    },
+    {
+      "begrep": "Vinkel mellom plan",
+      "kort": "regnes ut fra skalarproduktet av de to normalvektorene"
+    },
+    {
+      "begrep": "Avstand punkt–plan",
+      "kort": "|ax₁ + by₁ + cz₁ + d| / √(a² + b² + c²)"
+    },
+    {
+      "begrep": "Avstand punkt–linje",
+      "kort": "|PQ × r| / |r|"
+    },
+    {
+      "begrep": "Kulelikning",
+      "kort": "(x − x₀)² + (y − y₀)² + (z − z₀)² = r²"
+    },
+    {
+      "begrep": "Fullstendige kvadrater",
+      "kort": "brukes for å finne sentrum og radius"
+    },
+    {
+      "begrep": "Tangentplan til kule",
+      "kort": "har radien ST som normalvektor"
+    },
+    {
+      "begrep": "Plan som skjærer kule",
+      "kort": "avstanden fra sentrum til flaten er mindre enn radien, og snittet er en sirkel"
+    }
+  ]
 }

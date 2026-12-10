@@ -464,5 +464,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "f′(x) i en modell",
+      "kort": "momentan vekstfart, med benevning y per x"
+    },
+    {
+      "begrep": "f″(x)",
+      "kort": "forteller om vekstfarten øker eller avtar"
+    },
+    {
+      "begrep": "Vendepunkt",
+      "kort": "der f″ skifter fortegn – størst eller minst vekst"
+    },
+    {
+      "begrep": "Størst vekst i logistisk modell",
+      "kort": "når bestanden er K/2"
+    },
+    {
+      "begrep": "Integral av en rate",
+      "kort": "samlet mengde"
+    },
+    {
+      "begrep": "Integral av effekt i kW over timer",
+      "kort": "energi i kWh"
+    },
+    {
+      "begrep": "Gjennomsnittsverdi",
+      "kort": "(1/(b − a)) · ∫ₐᵇ f(x) dx"
+    },
+    {
+      "begrep": "Total endring",
+      "kort": "f(b) = f(a) + ∫ₐᵇ f′(x) dx"
+    },
+    {
+      "begrep": "Differensiallikning",
+      "kort": "sammenheng mellom en ukjent funksjon og dens deriverte, som y′ = ky"
+    },
+    {
+      "begrep": "Avkjølingsmodell",
+      "kort": "T′ = −k(T − Tₒ) med løsning T = Tₒ + C · e^(−kt)"
+    },
+    {
+      "begrep": "Logistisk vekstfart",
+      "kort": "y′ = k · y(1 − y/K)"
+    },
+    {
+      "begrep": "Kontroll av løsning",
+      "kort": "deriver og sett inn i likningen"
+    },
+    {
+      "begrep": "Rimelighet",
+      "kort": "sjekk at svaret gir mening i virkeligheten"
+    },
+    {
+      "begrep": "Enheter",
+      "kort": "viktige for å tolke deriverte og integraler"
+    }
+  ]
 }

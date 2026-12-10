@@ -479,5 +479,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Punkt i rommet",
+      "kort": "P(x, y, z)"
+    },
+    {
+      "begrep": "Vektor AB",
+      "kort": "[x₂ − x₁, y₂ − y₁, z₂ − z₁]"
+    },
+    {
+      "begrep": "Lengde av vektor",
+      "kort": "√(a² + b² + c²)"
+    },
+    {
+      "begrep": "Parallelle vektorer",
+      "kort": "den ene er et tall ganger den andre"
+    },
+    {
+      "begrep": "Skalarprodukt",
+      "kort": "u₁v₁ + u₂v₂ + u₃v₃ = |u| · |v| · cos θ"
+    },
+    {
+      "begrep": "Vinkelrette vektorer",
+      "kort": "u · v = 0"
+    },
+    {
+      "begrep": "Vektorprodukt",
+      "kort": "u×v: ny pil normalt på både u og v, med lengde lik parallellogramarealet"
+    },
+    {
+      "begrep": "Lengden av u × v",
+      "kort": "|u| · |v| · sin θ – arealet av parallellogrammet"
+    },
+    {
+      "begrep": "v × u",
+      "kort": "−(u × v)"
+    },
+    {
+      "begrep": "Høyrehåndsregelen",
+      "kort": "bestemmer retningen til u × v"
+    },
+    {
+      "begrep": "Trekantareal",
+      "kort": "½ · |AB × AC|"
+    },
+    {
+      "begrep": "Parallellepiped",
+      "kort": "V = |(u × v) · w|"
+    },
+    {
+      "begrep": "Tetraeder",
+      "kort": "V = (1/6) · |(u × v) · w|"
+    },
+    {
+      "begrep": "Skalartrippelprodukt",
+      "kort": "(u × v) · w – er 0 når vektorene ligger i samme plan"
+    },
+    {
+      "begrep": "Dreiemoment",
+      "kort": "τ = r × F"
+    }
+  ]
 }

@@ -456,5 +456,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Δx",
+      "kort": "bredden på hvert delintervall: (b − a)/n"
+    },
+    {
+      "begrep": "Venstresum",
+      "kort": "arealtilnærming der rektanglenes høyde hentes i starten av hvert delintervall"
+    },
+    {
+      "begrep": "Høyresum",
+      "kort": "arealtilnærming der rektanglenes høyde hentes i slutten av hvert delintervall"
+    },
+    {
+      "begrep": "Undersum",
+      "kort": "bruker den minste funksjonsverdien i hvert delintervall"
+    },
+    {
+      "begrep": "Oversum",
+      "kort": "bruker den største funksjonsverdien i hvert delintervall"
+    },
+    {
+      "begrep": "Riemann-sum",
+      "kort": "Σ f(xᵢ) · Δx"
+    },
+    {
+      "begrep": "Bestemt integral",
+      "kort": "grenseverdien av Riemann-summene når n → ∞"
+    },
+    {
+      "begrep": "Integrasjonsgrenser",
+      "kort": "a og b i ∫ₐᵇ f(x) dx"
+    },
+    {
+      "begrep": "Integraltegnet ∫",
+      "kort": "en langstrakt S for «sum»"
+    },
+    {
+      "begrep": "Areal med fortegn",
+      "kort": "områder under x-aksen teller negativt"
+    },
+    {
+      "begrep": "∫ₐᵃ f(x) dx",
+      "kort": "0"
+    },
+    {
+      "begrep": "Bytte grenser",
+      "kort": "∫ᵦₐ f(x) dx = −∫ₐᵇ f(x) dx"
+    },
+    {
+      "begrep": "Enhet til integral",
+      "kort": "benevning på y ganget med benevning på x, som m/s · s = m"
+    },
+    {
+      "begrep": "Integral av fart",
+      "kort": "forflytning"
+    },
+    {
+      "begrep": "Integral av effekt",
+      "kort": "energi"
+    }
+  ]
 }

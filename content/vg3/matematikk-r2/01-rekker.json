@@ -452,5 +452,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Følge",
+      "kort": "ordnet liste med tall: a₁, a₂, a₃, …"
+    },
+    {
+      "begrep": "Rekke",
+      "kort": "summen av leddene i en følge"
+    },
+    {
+      "begrep": "Sₙ",
+      "kort": "summen av de n første leddene"
+    },
+    {
+      "begrep": "Σ",
+      "kort": "summetegn: Σaₖ betyr a₁ + a₂ + … + aₙ"
+    },
+    {
+      "begrep": "Aritmetisk rekke",
+      "kort": "konstant differanse d mellom naboledd"
+    },
+    {
+      "begrep": "aₙ i aritmetisk rekke",
+      "kort": "a₁ + (n − 1)d"
+    },
+    {
+      "begrep": "Sₙ i aritmetisk rekke",
+      "kort": "n(a₁ + aₙ)/2"
+    },
+    {
+      "begrep": "Geometrisk rekke",
+      "kort": "konstant kvotient k mellom naboledd"
+    },
+    {
+      "begrep": "aₙ i geometrisk rekke",
+      "kort": "a₁ · kⁿ⁻¹"
+    },
+    {
+      "begrep": "Sₙ i geometrisk rekke",
+      "kort": "a₁(kⁿ − 1)/(k − 1)"
+    },
+    {
+      "begrep": "Konvergens",
+      "kort": "summen av uendelig mange ledd nærmer seg et endelig tall"
+    },
+    {
+      "begrep": "Konvergensbetingelse",
+      "kort": "|k| < 1 for en uendelig geometrisk rekke"
+    },
+    {
+      "begrep": "Sum av uendelig geometrisk rekke",
+      "kort": "a₁/(1 − k)"
+    },
+    {
+      "begrep": "Divergens",
+      "kort": "summen av leddene vokser uten grense eller svinger og har ingen endelig verdi"
+    },
+    {
+      "begrep": "Harmonisk rekke",
+      "kort": "1 + 1/2 + 1/3 + … – divergerer"
+    },
+    {
+      "begrep": "Sum av 1 + 2 + … + n",
+      "kort": "n(n + 1)/2"
+    }
+  ]
 }

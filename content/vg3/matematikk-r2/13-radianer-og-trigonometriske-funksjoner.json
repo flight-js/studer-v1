@@ -468,5 +468,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "1 radian",
+      "kort": "vinkelen der buen er like lang som radien – omtrent 57,3°"
+    },
+    {
+      "begrep": "Buelengde",
+      "kort": "s = rθ"
+    },
+    {
+      "begrep": "Sektorareal",
+      "kort": "A = ½r²θ"
+    },
+    {
+      "begrep": "Enhetssirkelen",
+      "kort": "punktet med vinkel v har koordinatene (cos v, sin v)"
+    },
+    {
+      "begrep": "sin(π/6)",
+      "kort": "½"
+    },
+    {
+      "begrep": "cos(π/6)",
+      "kort": "√3/2"
+    },
+    {
+      "begrep": "sin(π/4)",
+      "kort": "√2/2"
+    },
+    {
+      "begrep": "Periode til tan x",
+      "kort": "π"
+    },
+    {
+      "begrep": "Amplitude",
+      "kort": "|A| – halve forskjellen mellom største og minste verdi"
+    },
+    {
+      "begrep": "Periode til A sin(cx + φ) + d",
+      "kort": "2π/c"
+    },
+    {
+      "begrep": "Likevektslinje",
+      "kort": "y = d"
+    },
+    {
+      "begrep": "(sin x)′",
+      "kort": "cos x"
+    },
+    {
+      "begrep": "(cos x)′",
+      "kort": "−sin x"
+    },
+    {
+      "begrep": "(tan x)′",
+      "kort": "1/cos²x = 1 + tan²x"
+    },
+    {
+      "begrep": "Viktig grenseverdi",
+      "kort": "lim sin x / x = 1 når x → 0, i radianer"
+    }
+  ]
 }

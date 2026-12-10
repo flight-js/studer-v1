@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Matematisk modell",
+      "kort": "forenklet beskrivelse av en virkelig situasjon med funksjoner eller likninger"
+    },
+    {
+      "begrep": "Lineær modell",
+      "kort": "konstant endring"
+    },
+    {
+      "begrep": "Eksponentiell modell",
+      "kort": "konstant prosentvis endring"
+    },
+    {
+      "begrep": "Logistisk modell",
+      "kort": "vekst som bremses mot en øvre grense K"
+    },
+    {
+      "begrep": "Potensmodell",
+      "kort": "f(x) = a · xᵇ"
+    },
+    {
+      "begrep": "Trigonometrisk modell",
+      "kort": "sinusfunksjon som beskriver periodiske fenomener, som tidevann og dagslengde"
+    },
+    {
+      "begrep": "Regresjon",
+      "kort": "tilpasser parameterne så modellen passer best med dataene"
+    },
+    {
+      "begrep": "Residual",
+      "kort": "avviket mellom målt og beregnet verdi"
+    },
+    {
+      "begrep": "Mønster i residualene",
+      "kort": "tyder på feil modelltype"
+    },
+    {
+      "begrep": "Forklaringsgrad R²",
+      "kort": "nær 1 viser god tilpasning, men er ikke nok alene"
+    },
+    {
+      "begrep": "Overtilpasning",
+      "kort": "modellen følger dataene for tett og svinger utenfor dem"
+    },
+    {
+      "begrep": "Interpolasjon",
+      "kort": "bruke modellen innenfor dataområdet"
+    },
+    {
+      "begrep": "Ekstrapolasjon",
+      "kort": "bruke modellen utenfor dataområdet – mer usikkert"
+    },
+    {
+      "begrep": "Bæreevne K",
+      "kort": "øvre grense i en logistisk modell"
+    },
+    {
+      "begrep": "Avkjøling",
+      "kort": "temperaturen nærmer seg romtemperaturen eksponentielt"
+    }
+  ]
 }

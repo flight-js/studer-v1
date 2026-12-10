@@ -484,5 +484,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Antiderivert",
+      "kort": "F med F′(x) = f(x)"
+    },
+    {
+      "begrep": "Ubestemt integral",
+      "kort": "∫ f(x) dx = F(x) + C"
+    },
+    {
+      "begrep": "Integrasjonskonstant C",
+      "kort": "trengs fordi alle funksjoner som skiller seg med et tall, har samme derivert"
+    },
+    {
+      "begrep": "∫ xʳ dx",
+      "kort": "xʳ⁺¹/(r + 1) + C, for r ≠ −1"
+    },
+    {
+      "begrep": "∫ 1/x dx",
+      "kort": "ln|x| + C"
+    },
+    {
+      "begrep": "∫ eˣ dx",
+      "kort": "eˣ + C"
+    },
+    {
+      "begrep": "∫ cos x dx",
+      "kort": "sin x + C"
+    },
+    {
+      "begrep": "∫ sin x dx",
+      "kort": "−cos x + C"
+    },
+    {
+      "begrep": "Arealfunksjon",
+      "kort": "A(x) = ∫ₐˣ f(t) dt"
+    },
+    {
+      "begrep": "Fundamentalteoremet, del 1",
+      "kort": "A′(x) = f(x)"
+    },
+    {
+      "begrep": "Fundamentalteoremet, del 2",
+      "kort": "∫ₐᵇ f(x) dx = F(b) − F(a)"
+    },
+    {
+      "begrep": "Areal mellom grafer",
+      "kort": "∫ₐᵇ (f(x) − g(x)) dx når f ≥ g"
+    },
+    {
+      "begrep": "Total endring",
+      "kort": "∫ₐᵇ f′(x) dx = f(b) − f(a)"
+    },
+    {
+      "begrep": "Kontroll av integral",
+      "kort": "deriver svaret og sjekk at du får funksjonen under tegnet"
+    },
+    {
+      "begrep": "Newton og Leibniz",
+      "kort": "utviklet teoremet uavhengig av hverandre"
+    }
+  ]
 }
