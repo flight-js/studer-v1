@@ -8,7 +8,7 @@ export type KatalogTrinn = {
   fag: { id: string; navn: string; temaer: string[] }[];
 };
 
-export const TELLING = {"trinn":7,"fag":88,"temaer":898,"flashcards":12381,"quiz":8144,"skriveoppgaver":6415,"formler":526} as const;
+export const TELLING = {"trinn":7,"fag":88,"temaer":898,"flashcards":12422,"quiz":8164,"skriveoppgaver":6428,"formler":526} as const;
 
 export const EKSEMPEL = {
   "trinn": "Vg2",
@@ -118,7 +118,6 @@ export const BEGREPER: Begrep[] = [{"term":"Resultat","def":"Inntekter minus kos
   {"term":"Tilbakesuging","def":"Vann, glukose og salter tas tilbake til blodet fra nyrekanalene.","fag":"Biologi 1","trinn":"Vg2"},
   {"term":"Årsregnskap","def":"Oppsummering av året med resultatregnskap og balanse.","fag":"Entreprenørskap og bedriftsutvikling 1","trinn":"Vg2"},
   {"term":"Proton","def":"Positivt ladd partikkel i atomkjernen.","fag":"Naturfag","trinn":"8. trinn"},
-  {"term":"den guten Film","def":"den gode filmen (akkusativ)","fag":"Tysk","trinn":"Vg2"},
   {"term":"J'y pense.","def":"Jeg tenker på det. (y = à + ting)","fag":"Fransk","trinn":"Vg2"},
   {"term":"Naturressurs","def":"Noe fra naturen som mennesker kan bruke.","fag":"Geografi","trinn":"Vg1"},
   {"term":"Innsynsrett","def":"Rett til å vite hvilke opplysninger en virksomhet har om deg.","fag":"Samfunnskunnskap","trinn":"Vg1"},
@@ -146,6 +145,7 @@ export const BEGREPER: Begrep[] = [{"term":"Resultat","def":"Inntekter minus kos
   {"term":"Pålitelig kilde","def":"For eksempel SSB, Meteorologisk institutt eller forskningsinstitusjoner.","fag":"Matematikk R1","trinn":"Vg2"},
   {"term":"la francophonie","def":"Fellesskapet av fransktalende land og mennesker","fag":"Fransk","trinn":"8. trinn"},
   {"term":"digitalWrite","def":"Setter en digital utgang HIGH eller LOW.","fag":"Teknologi og forskningslære 1","trinn":"Vg2"},
+  {"term":"man muss nicht","def":"man trenger ikke – ikke det samme som man darf nicht.","fag":"Tysk","trinn":"Vg2"},
   {"term":"Nettolønn","def":"Lønn etter skattetrekk – det som utbetales.","fag":"Matematikk 2P-Y","trinn":"Påbygg"},
   {"term":"au Canada","def":"i eller til Canada (hankjønnsland)","fag":"Fransk","trinn":"10. trinn"},
   {"term":"Brahman","def":"Den guddommelige kraften som er i alt og bak alt.","fag":"KRLE","trinn":"9. trinn"},
