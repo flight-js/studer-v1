@@ -449,5 +449,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Yrkesfaglig utdanningsprogram",
+      "kort": "løp i videregående som fører fram til fag- eller svennebrev"
+    },
+    {
+      "begrep": "2 + 2-modellen",
+      "kort": "to år i skole og to år som lærling i bedrift"
+    },
+    {
+      "begrep": "Lærling",
+      "kort": "person som får opplæring i et fag i en bedrift etter lærekontrakt"
+    },
+    {
+      "begrep": "Lærekontrakt",
+      "kort": "avtale mellom lærling og lærebedrift om opplæringen"
+    },
+    {
+      "begrep": "Lærlinglønn",
+      "kort": "betaling som øker gradvis og er en prosentandel av fagarbeiderlønn"
+    },
+    {
+      "begrep": "Fagprøve",
+      "kort": "praktisk eksamen som avslutter læretiden og gir fag- eller svennebrev"
+    },
+    {
+      "begrep": "Fagbrev",
+      "kort": "bevis på at man er utdannet fagarbeider"
+    },
+    {
+      "begrep": "Svennebrev",
+      "kort": "fagbrev i håndverksfag, som frisør og tømrer"
+    },
+    {
+      "begrep": "Mesterbrev",
+      "kort": "videreutdanning etter fagbrev som gir rett til å drive og lede egen bedrift"
+    },
+    {
+      "begrep": "Fagskole",
+      "kort": "høyere yrkesfaglig utdanning som bygger på fagbrev"
+    },
+    {
+      "begrep": "Påbygging",
+      "kort": "Vg3 som gir generell studiekompetanse etter yrkesfag"
+    },
+    {
+      "begrep": "Y-veien",
+      "kort": "vei til ingeniørutdanning for søkere med fagbrev"
+    },
+    {
+      "begrep": "Hospitering",
+      "kort": "å besøke og prøve et utdanningsprogram eller en arbeidsplass"
+    },
+    {
+      "begrep": "Livslang læring",
+      "kort": "å fortsette å lære gjennom hele arbeidslivet"
+    }
+  ]
 }

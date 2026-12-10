@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Entreprenørskap",
+      "kort": "å se muligheter og gjøre ideer om til handling"
+    },
+    {
+      "begrep": "Entreprenør",
+      "kort": "person som starter og utvikler en virksomhet"
+    },
+    {
+      "begrep": "Elevbedrift",
+      "kort": "øvingsbedrift drevet av elever på ungdomsskolen for å lære entreprenørskap"
+    },
+    {
+      "begrep": "Ungt Entreprenørskap",
+      "kort": "organisasjon som støtter skoler som driver elev- og ungdomsbedrifter"
+    },
+    {
+      "begrep": "Forretningsidé",
+      "kort": "beskrivelse av hva man tilbyr, til hvem, og hvordan man skiller seg ut"
+    },
+    {
+      "begrep": "Målgruppe",
+      "kort": "de kundene bedriften ønsker å nå"
+    },
+    {
+      "begrep": "Markedsundersøkelse",
+      "kort": "kartlegging av om noen vil kjøpe produktet, og til hvilken pris"
+    },
+    {
+      "begrep": "Konkurrent",
+      "kort": "bedrift som tilbyr lignende produkter til de samme kundene"
+    },
+    {
+      "begrep": "De fire P-ene",
+      "kort": "produkt, pris, plass og påvirkning – hovedområdene i markedsføring"
+    },
+    {
+      "begrep": "Daglig leder",
+      "kort": "har hovedansvaret for driften og tar de viktigste beslutningene i bedriften"
+    },
+    {
+      "begrep": "Startkapital",
+      "kort": "penger bedriften trenger for å komme i gang"
+    },
+    {
+      "begrep": "Andel",
+      "kort": "eierandel i bedriften som selges for å skaffe startkapital"
+    },
+    {
+      "begrep": "Resultat",
+      "kort": "inntekter minus kostnader i en periode"
+    },
+    {
+      "begrep": "Nullpunkt",
+      "kort": "antallet man må selge for at inntektene skal dekke kostnadene"
+    },
+    {
+      "begrep": "Avvikling",
+      "kort": "når bedriften avsluttes og eierne får tilbake pengene sine"
+    }
+  ]
 }

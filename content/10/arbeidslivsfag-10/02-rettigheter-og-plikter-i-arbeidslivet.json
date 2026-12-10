@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arbeidsavtale",
+      "kort": "skriftlig kontrakt om oppgaver, timer, lønn og oppsigelsestid – påkrevd ved alle ansettelser"
+    },
+    {
+      "begrep": "Prøvetid",
+      "kort": "periode i starten av en jobb, inntil seks måneder, med kortere oppsigelsestid"
+    },
+    {
+      "begrep": "Fast og midlertidig stilling",
+      "kort": "den ene varer til den sies opp, den andre har en sluttdato"
+    },
+    {
+      "begrep": "Lønnsslipp",
+      "kort": "oversikt over lønn, skattetrekk og andre trekk"
+    },
+    {
+      "begrep": "Frikort",
+      "kort": "gjør at man ikke betaler skatt av inntekt opp til en viss grense"
+    },
+    {
+      "begrep": "Feriepenger",
+      "kort": "opptjenes året før og utgjør minst 10,2 prosent av lønnen"
+    },
+    {
+      "begrep": "Ferieloven",
+      "kort": "lov som gir rett til fire uker og én dag fri hvert år"
+    },
+    {
+      "begrep": "Normal arbeidstid",
+      "kort": "høyst 40 timer i uka og 9 timer i døgnet"
+    },
+    {
+      "begrep": "Overtid",
+      "kort": "arbeid ut over normal arbeidstid, med tillegg på minst 40 prosent"
+    },
+    {
+      "begrep": "Lett arbeid",
+      "kort": "ufarlige oppgaver som unge fra 13 år kan gjøre, som avislevering"
+    },
+    {
+      "begrep": "Lojalitetsplikt",
+      "kort": "ansvar for å ivareta arbeidsgiverens interesser og ikke skade bedriften"
+    },
+    {
+      "begrep": "Svart arbeid",
+      "kort": "jobb der lønnen ikke oppgis til skattemyndighetene, så ingen skatt betales"
+    },
+    {
+      "begrep": "Fagforening",
+      "kort": "organisasjon for arbeidstakere som forhandler om lønn og vilkår"
+    },
+    {
+      "begrep": "Tariffavtale",
+      "kort": "kollektiv overenskomst mellom fagforening og arbeidsgiverorganisasjon om lønn og vilkår"
+    },
+    {
+      "begrep": "Trepartssamarbeidet",
+      "kort": "faste drøftinger mellom fagforeninger, bedriftenes organisasjoner og staten om lønn og vilkår"
+    }
+  ]
 }

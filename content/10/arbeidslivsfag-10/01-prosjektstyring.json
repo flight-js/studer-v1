@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Prosjekt",
+      "kort": "arbeidsoppgave med tydelig mål, start og slutt, budsjett og team"
+    },
+    {
+      "begrep": "SMART-mål",
+      "kort": "mål som er spesifikt, målbart, akseptert, realistisk og tidsbestemt"
+    },
+    {
+      "begrep": "Idéfasen",
+      "kort": "første steg: finne et behov, utvikle en idé og avklare bestillingen"
+    },
+    {
+      "begrep": "Planleggingsfasen",
+      "kort": "steget der man setter mål og lager tidsplan, budsjett og risikovurdering"
+    },
+    {
+      "begrep": "Gjennomføringsfasen",
+      "kort": "steget der arbeidet utføres og framdriften følges opp mot planen"
+    },
+    {
+      "begrep": "Avslutningsfasen",
+      "kort": "siste steg: levere, evaluere og skrive sluttrapport"
+    },
+    {
+      "begrep": "Gantt-diagram",
+      "kort": "tidsplan der oppgavene vises som stolper langs en tidslinje"
+    },
+    {
+      "begrep": "Milepæl",
+      "kort": "viktig delmål eller kontrollpunkt i et prosjekt, som en ferdig prototyp"
+    },
+    {
+      "begrep": "Ressurser",
+      "kort": "det prosjektet trenger: personer, tid, penger, materialer og verktøy"
+    },
+    {
+      "begrep": "Prosjektleder",
+      "kort": "har ansvaret for å styre arbeidet, fordele oppgaver og holde oversikt"
+    },
+    {
+      "begrep": "Budsjett",
+      "kort": "plan for forventede inntekter og utgifter, laget før prosjektet"
+    },
+    {
+      "begrep": "Regnskap",
+      "kort": "oversikt over faktiske inntekter og utgifter"
+    },
+    {
+      "begrep": "Statusmøte",
+      "kort": "møte der teamet går gjennom hva som er gjort og hva som gjenstår"
+    },
+    {
+      "begrep": "Prototyp",
+      "kort": "første utkast av et produkt som testes før endelig produksjon"
+    },
+    {
+      "begrep": "Sluttrapport",
+      "kort": "dokument om mål, gjennomføring, resultat, økonomi og erfaringer etter prosjektet"
+    }
+  ]
 }

@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Stillingsannonse",
+      "kort": "utlysning av en ledig jobb som beskriver oppgaver, krav og søknadsfrist"
+    },
+    {
+      "begrep": "Kvalifikasjoner",
+      "kort": "utdanning, erfaring og ferdigheter som kreves til en jobb"
+    },
+    {
+      "begrep": "Krav og ønsker",
+      "kort": "det første må du ha, det andre er en fordel"
+    },
+    {
+      "begrep": "Søknadsfrist",
+      "kort": "siste dag for å sende inn en jobbsøknad"
+    },
+    {
+      "begrep": "CV",
+      "kort": "kort, strukturert oversikt over utdanning, erfaring, ferdigheter og verv"
+    },
+    {
+      "begrep": "Personalia",
+      "kort": "navn og kontaktinformasjon"
+    },
+    {
+      "begrep": "Arbeidserfaring",
+      "kort": "jobber du har hatt, også små jobber"
+    },
+    {
+      "begrep": "Verv",
+      "kort": "tillitsoppdrag, som å sitte i elevrådet eller være trener"
+    },
+    {
+      "begrep": "Søknadsbrev",
+      "kort": "brev som forklarer hvorfor du søker og hva du kan bidra med"
+    },
+    {
+      "begrep": "Referanse",
+      "kort": "person som kan fortelle arbeidsgiveren om deg"
+    },
+    {
+      "begrep": "Digitalt fotavtrykk",
+      "kort": "sporene du etterlater deg på nettet"
+    },
+    {
+      "begrep": "Jobbintervju",
+      "kort": "samtale der arbeidsgiveren blir kjent med søkeren"
+    },
+    {
+      "begrep": "Forberedelse",
+      "kort": "å lese om bedriften og tenke gjennom vanlige spørsmål før intervjuet"
+    },
+    {
+      "begrep": "Konkrete eksempler",
+      "kort": "situasjoner som viser egenskapene dine i praksis"
+    },
+    {
+      "begrep": "Korrekturlesing",
+      "kort": "å lese gjennom teksten for å finne skrivefeil"
+    }
+  ]
 }

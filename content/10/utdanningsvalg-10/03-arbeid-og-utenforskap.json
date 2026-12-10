@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Økonomisk selvstendighet",
+      "kort": "å kunne forsørge seg selv"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "hvem man er og opplever seg som"
+    },
+    {
+      "begrep": "Mestring",
+      "kort": "følelsen av å få til noe"
+    },
+    {
+      "begrep": "Velferdsstaten",
+      "kort": "stat som sørger for utdanning, helse og trygd for innbyggerne, finansiert med skatt"
+    },
+    {
+      "begrep": "Verdiskaping",
+      "kort": "produksjon av varer og tjenester som har nytte for samfunnet"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "å stå på siden av viktige fellesskap som skole, arbeid og sosiale nettverk"
+    },
+    {
+      "begrep": "NEET",
+      "kort": "unge som verken er i utdanning, arbeid eller opplæring"
+    },
+    {
+      "begrep": "Frafall",
+      "kort": "at elever slutter før de har fullført videregående"
+    },
+    {
+      "begrep": "Oppfølgingstjenesten",
+      "kort": "fylkeskommunens tilbud som hjelper unge som verken er i skole eller jobb"
+    },
+    {
+      "begrep": "NAV",
+      "kort": "offentlig etat for arbeid, trygd og sosiale tjenester"
+    },
+    {
+      "begrep": "Arbeidstrening",
+      "kort": "tiltak der man prøver seg i en jobb med støtte og oppfølging"
+    },
+    {
+      "begrep": "Tilrettelegging",
+      "kort": "tilpasning av arbeid eller skole til den enkeltes behov"
+    },
+    {
+      "begrep": "Inkludering",
+      "kort": "å ta andre med i fellesskapet"
+    },
+    {
+      "begrep": "Trygd",
+      "kort": "økonomisk støtte fra staten, for eksempel ved sykdom eller arbeidsledighet"
+    },
+    {
+      "begrep": "Nettverk",
+      "kort": "personer man kjenner, som kan hjelpe med jobb og kontakter"
+    }
+  ]
 }

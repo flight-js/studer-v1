@@ -440,5 +440,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vigo.no",
+      "kort": "søknadsportalen for videregående opplæring i de fleste fylker"
+    },
+    {
+      "begrep": "Fortrinnsrett",
+      "kort": "rett til et bestemt tilbud for søkere med særlige behov"
+    },
+    {
+      "begrep": "Individuell behandling",
+      "kort": "søknad som vurderes særskilt, for eksempel når søkeren mangler karakterer"
+    },
+    {
+      "begrep": "Prioriterte ønsker",
+      "kort": "utdanningsprogrammene du søker, satt opp etter hva du helst vil"
+    },
+    {
+      "begrep": "Grunnskolepoeng",
+      "kort": "gjennomsnittet av standpunkt- og eksamenskarakterene ganget med ti"
+    },
+    {
+      "begrep": "Opptaksprøve",
+      "kort": "test som enkelte utdanningsprogram bruker ved inntak, som musikk, dans og drama"
+    },
+    {
+      "begrep": "Inntak",
+      "kort": "prosessen der søkerne får tilbud om skoleplass"
+    },
+    {
+      "begrep": "Venteliste",
+      "kort": "oversikt over søkere som står i kø for plass på et høyere ønske"
+    },
+    {
+      "begrep": "Svarfrist",
+      "kort": "siste dato for å takke ja eller nei til et tilbud om skoleplass"
+    },
+    {
+      "begrep": "Rett til videregående opplæring",
+      "kort": "alle med fullført grunnskole har krav på plass og på å fullføre"
+    },
+    {
+      "begrep": "Åpen dag",
+      "kort": "dag der videregående skoler viser fram tilbudet sitt"
+    },
+    {
+      "begrep": "Reserveønske",
+      "kort": "et alternativ lenger ned på lista, i tilfelle du ikke kommer inn på førstevalget"
+    },
+    {
+      "begrep": "SMART-mål",
+      "kort": "mål som er spesifikt, målbart, akseptert, realistisk og tidsbestemt"
+    },
+    {
+      "begrep": "Omvalg",
+      "kort": "å bytte utdanningsprogram hvis det første valget ikke passet"
+    }
+  ]
 }

@@ -453,5 +453,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Overgang",
+      "kort": "når man går fra én fase i livet til en annen"
+    },
+    {
+      "begrep": "Fraværsgrense",
+      "kort": "regel om udokumenterte timer borte i et fag som kan gi tap av karakter"
+    },
+    {
+      "begrep": "Hybel",
+      "kort": "eget rom eller liten leilighet, ofte for elever som bor borte fra familien"
+    },
+    {
+      "begrep": "Mestringsstrategi",
+      "kort": "måte å håndtere utfordringer og stress på"
+    },
+    {
+      "begrep": "Stress",
+      "kort": "kroppens reaksjon på press og krav"
+    },
+    {
+      "begrep": "Robusthet",
+      "kort": "evnen til å komme seg gjennom motgang"
+    },
+    {
+      "begrep": "Nettverk",
+      "kort": "venner, familie og andre man kan støtte seg på"
+    },
+    {
+      "begrep": "Kontaktlærer",
+      "kort": "pedagogen med hovedansvar for å følge opp en klasse eller gruppe elever"
+    },
+    {
+      "begrep": "Rådgiver",
+      "kort": "person på skolen som hjelper med valg av utdanning og yrke"
+    },
+    {
+      "begrep": "Helsesykepleier",
+      "kort": "skolens fagperson for kropp, trivsel og psykisk velvære, som elever kan oppsøke"
+    },
+    {
+      "begrep": "PP-tjenesten",
+      "kort": "pedagogisk-psykologisk instans som utreder og hjelper ved lærevansker og spesielle behov"
+    },
+    {
+      "begrep": "Ung.no",
+      "kort": "offentlig nettsted der unge kan finne informasjon og stille spørsmål anonymt"
+    },
+    {
+      "begrep": "Omvalg",
+      "kort": "å bytte utdanningsprogram hvis det første valget ikke passet"
+    },
+    {
+      "begrep": "Fra idé til handling",
+      "kort": "steg for steg: idé, mål, plan, gjennomføring og evaluering"
+    },
+    {
+      "begrep": "Frivillig arbeid",
+      "kort": "ubetalt innsats for andre, for eksempel i et idrettslag"
+    }
+  ]
 }
