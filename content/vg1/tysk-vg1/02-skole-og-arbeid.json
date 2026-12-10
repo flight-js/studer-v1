@@ -463,5 +463,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die Grundschule",
+      "kort": "barneskolen"
+    },
+    {
+      "begrep": "das Gymnasium",
+      "kort": "skoletype som fører til Abitur"
+    },
+    {
+      "begrep": "das Abitur",
+      "kort": "avgangseksamen som gir adgang til universitetet"
+    },
+    {
+      "begrep": "das duale System",
+      "kort": "yrkesutdanning i bedrift og på Berufsschule"
+    },
+    {
+      "begrep": "der/die Auszubildende (Azubi)",
+      "kort": "lærlingen"
+    },
+    {
+      "begrep": "ich war / ich hatte",
+      "kort": "jeg var / jeg hadde"
+    },
+    {
+      "begrep": "ich konnte / ich musste",
+      "kort": "jeg kunne / jeg måtte"
+    },
+    {
+      "begrep": "ich wollte",
+      "kort": "jeg ville"
+    },
+    {
+      "begrep": "die Note",
+      "kort": "karakteren"
+    },
+    {
+      "begrep": "die Prüfung",
+      "kort": "prøven, eksamen"
+    },
+    {
+      "begrep": "das Praktikum",
+      "kort": "praksisplassen"
+    },
+    {
+      "begrep": "die Bewerbung",
+      "kort": "søknaden"
+    },
+    {
+      "begrep": "der Lebenslauf",
+      "kort": "CV-en"
+    },
+    {
+      "begrep": "Sehr geehrte Damen und Herren",
+      "kort": "formell hilsen når man ikke vet navnet"
+    },
+    {
+      "begrep": "Mit freundlichen Grüßen",
+      "kort": "med vennlig hilsen"
+    },
+    {
+      "begrep": "Wie sagt man … auf Deutsch?",
+      "kort": "hvordan sier man … på tysk?"
+    },
+    {
+      "begrep": "Können Sie das bitte wiederholen?",
+      "kort": "kan De gjenta det, er De snill?"
+    },
+    {
+      "begrep": "Ich verstehe das nicht.",
+      "kort": "jeg forstår ikke det"
+    }
+  ]
 }

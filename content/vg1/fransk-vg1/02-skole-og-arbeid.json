@@ -461,5 +461,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le collège",
+      "kort": "ungdomsskolen (11–15 år)"
+    },
+    {
+      "begrep": "le lycée",
+      "kort": "videregående skole"
+    },
+    {
+      "begrep": "la terminale",
+      "kort": "siste året på lycée"
+    },
+    {
+      "begrep": "le bac",
+      "kort": "avsluttende eksamen som gir adgang til høyere utdanning"
+    },
+    {
+      "begrep": "Je vais passer le bac.",
+      "kort": "jeg skal ta bac. (futur proche)"
+    },
+    {
+      "begrep": "je travaillerai",
+      "kort": "jeg skal/vil jobbe (futur simple)"
+    },
+    {
+      "begrep": "je serai",
+      "kort": "jeg skal/vil være"
+    },
+    {
+      "begrep": "j'aurai",
+      "kort": "jeg skal/vil ha"
+    },
+    {
+      "begrep": "j'irai",
+      "kort": "jeg skal/vil dra"
+    },
+    {
+      "begrep": "je ferai",
+      "kort": "jeg skal/vil gjøre"
+    },
+    {
+      "begrep": "Si j'ai le bac, j'irai à l'université.",
+      "kort": "hvis jeg får studiekompetanse, skal jeg studere videre"
+    },
+    {
+      "begrep": "un stage",
+      "kort": "en praksisplass"
+    },
+    {
+      "begrep": "une lettre de motivation",
+      "kort": "et søknadsbrev"
+    },
+    {
+      "begrep": "un entretien d'embauche",
+      "kort": "et jobbintervju"
+    },
+    {
+      "begrep": "Cordialement",
+      "kort": "med vennlig hilsen (i formelle e-poster)"
+    },
+    {
+      "begrep": "Comment dit-on … en français ?",
+      "kort": "hvordan sier man … på fransk?"
+    },
+    {
+      "begrep": "Vous pouvez répéter, s'il vous plaît ?",
+      "kort": "kan De gjenta, er De snill?"
+    },
+    {
+      "begrep": "Je ne comprends pas.",
+      "kort": "jeg forstår ikke"
+    }
+  ]
 }

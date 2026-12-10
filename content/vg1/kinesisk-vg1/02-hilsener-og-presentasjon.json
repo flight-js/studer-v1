@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "你好 nǐ hǎo",
+      "kort": "hei"
+    },
+    {
+      "begrep": "您好 nín hǎo",
+      "kort": "hei (høflig)"
+    },
+    {
+      "begrep": "不客气 bú kèqi",
+      "kort": "ingen årsak"
+    },
+    {
+      "begrep": "对不起 duìbuqǐ",
+      "kort": "unnskyld"
+    },
+    {
+      "begrep": "没关系 méi guānxi",
+      "kort": "det går bra"
+    },
+    {
+      "begrep": "我 wǒ / 你 nǐ",
+      "kort": "jeg / du"
+    },
+    {
+      "begrep": "他 tā / 她 tā",
+      "kort": "han / hun"
+    },
+    {
+      "begrep": "们 men",
+      "kort": "flertallsendelse for pronomen: 我们 = vi"
+    },
+    {
+      "begrep": "我叫…… wǒ jiào …",
+      "kort": "jeg heter …"
+    },
+    {
+      "begrep": "什么 shénme",
+      "kort": "hva"
+    },
+    {
+      "begrep": "我是挪威人。",
+      "kort": "jeg er norsk. (Wǒ shì Nuówēi rén.)"
+    },
+    {
+      "begrep": "岁 suì",
+      "kort": "år (om alder)"
+    },
+    {
+      "begrep": "吗 ma",
+      "kort": "gjør en setning til ja/nei-spørsmål"
+    },
+    {
+      "begrep": "你呢？nǐ ne?",
+      "kort": "og du?"
+    },
+    {
+      "begrep": "很高兴认识你",
+      "kort": "hyggelig å treffe deg (hěn gāoxìng rènshi nǐ)"
+    }
+  ]
 }

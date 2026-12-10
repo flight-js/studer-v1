@@ -443,5 +443,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Cristóbal Colón",
+      "kort": "kristoffer Columbus"
+    },
+    {
+      "begrep": "los Reyes Católicos",
+      "kort": "de katolske kongene Isabel og Fernando"
+    },
+    {
+      "begrep": "los conquistadores",
+      "kort": "de spanske erobrerne"
+    },
+    {
+      "begrep": "Hernán Cortés",
+      "kort": "erobret aztekerriket i 1521"
+    },
+    {
+      "begrep": "Francisco Pizarro",
+      "kort": "erobret inkariket på 1530-tallet"
+    },
+    {
+      "begrep": "Simón Bolívar",
+      "kort": "el Libertador – ledet frigjøringen i Sør-Amerika"
+    },
+    {
+      "begrep": "la Guerra Civil",
+      "kort": "den spanske borgerkrigen 1936–1939"
+    },
+    {
+      "begrep": "Francisco Franco",
+      "kort": "diktator i Spania 1939–1975"
+    },
+    {
+      "begrep": "Guernica",
+      "kort": "baskisk by som ble bombet i 1937"
+    },
+    {
+      "begrep": "la Transición",
+      "kort": "overgangen til demokrati etter 1975"
+    },
+    {
+      "begrep": "la Constitución de 1978",
+      "kort": "spanias demokratiske grunnlov"
+    },
+    {
+      "begrep": "llegó / murió",
+      "kort": "kom / døde (indefinido)"
+    },
+    {
+      "begrep": "fue conquistada",
+      "kort": "ble erobret (passiv)"
+    },
+    {
+      "begrep": "en 1492",
+      "kort": "i året da Columbus kom til Amerika"
+    }
+  ]
 }

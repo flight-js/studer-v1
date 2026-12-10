@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "21 land",
+      "kort": "antall stater med spansk som offisielt språk"
+    },
+    {
+      "begrep": "México",
+      "kort": "landet med flest spansktalende"
+    },
+    {
+      "begrep": "las comunidades autónomas",
+      "kort": "spanias 17 autonome regioner"
+    },
+    {
+      "begrep": "el catalán",
+      "kort": "katalansk – språk i nordøst-Spania"
+    },
+    {
+      "begrep": "el euskera",
+      "kort": "baskisk – ikke i slekt med noe annet kjent språk"
+    },
+    {
+      "begrep": "el gallego",
+      "kort": "galisisk – språk i Galicia"
+    },
+    {
+      "begrep": "los pueblos indígenas",
+      "kort": "urfolkene"
+    },
+    {
+      "begrep": "la desigualdad",
+      "kort": "ulikheten"
+    },
+    {
+      "begrep": "la migración",
+      "kort": "det at folk flytter mellom land"
+    },
+    {
+      "begrep": "En mi opinión …",
+      "kort": "etter min mening …"
+    },
+    {
+      "begrep": "Estoy en contra de …",
+      "kort": "jeg er mot …"
+    },
+    {
+      "begrep": "por un lado … por otro lado",
+      "kort": "på den ene siden … på den andre"
+    },
+    {
+      "begrep": "Quiero que vengas.",
+      "kort": "jeg vil at du skal komme. (subjuntivo)"
+    },
+    {
+      "begrep": "Espero que tengas suerte.",
+      "kort": "jeg håper du har flaks"
+    },
+    {
+      "begrep": "No creo que sea verdad.",
+      "kort": "jeg tror ikke det er sant"
+    }
+  ]
 }

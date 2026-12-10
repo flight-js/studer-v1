@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "gentil / gentille",
+      "kort": "snill"
+    },
+    {
+      "begrep": "sérieux / sérieuse",
+      "kort": "seriøs"
+    },
+    {
+      "begrep": "curieux / curieuse",
+      "kort": "nysgjerrig"
+    },
+    {
+      "begrep": "travailleur / travailleuse",
+      "kort": "arbeidsom"
+    },
+    {
+      "begrep": "timide",
+      "kort": "sjenert"
+    },
+    {
+      "begrep": "s'entendre bien avec",
+      "kort": "komme godt overens med"
+    },
+    {
+      "begrep": "se disputer",
+      "kort": "krangle"
+    },
+    {
+      "begrep": "s'amuser",
+      "kort": "ha det gøy"
+    },
+    {
+      "begrep": "s'inquiéter",
+      "kort": "bekymre seg"
+    },
+    {
+      "begrep": "je la vois",
+      "kort": "jeg ser henne/den (direkte objekt)"
+    },
+    {
+      "begrep": "je leur parle",
+      "kort": "jeg snakker med dem (indirekte objekt)"
+    },
+    {
+      "begrep": "déçu / déçue",
+      "kort": "skuffet"
+    },
+    {
+      "begrep": "J'en ai marre !",
+      "kort": "jeg er lei!"
+    },
+    {
+      "begrep": "la petite amie",
+      "kort": "kjæresten (jente)"
+    },
+    {
+      "begrep": "On se voit demain ?",
+      "kort": "ses vi i morgen?"
+    }
+  ]
 }

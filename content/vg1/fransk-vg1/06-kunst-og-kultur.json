@@ -456,5 +456,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Molière",
+      "kort": "komedieforfatter på 1600-tallet"
+    },
+    {
+      "begrep": "la langue de Molière",
+      "kort": "kallenavn på fransk"
+    },
+    {
+      "begrep": "Victor Hugo",
+      "kort": "skrev Les Misérables (1862) og Notre-Dame de Paris (1831)"
+    },
+    {
+      "begrep": "Le Petit Prince",
+      "kort": "den lille prinsen (1943) av Saint-Exupéry"
+    },
+    {
+      "begrep": "l'impressionnisme",
+      "kort": "kunstretning fra 1870-tallet som ville fange lys og øyeblikk"
+    },
+    {
+      "begrep": "Claude Monet",
+      "kort": "impresjonist som malte Impression, soleil levant (1872)"
+    },
+    {
+      "begrep": "le Louvre",
+      "kort": "kunstmuseum i Paris med Mona Lisa"
+    },
+    {
+      "begrep": "la chanson",
+      "kort": "fransk visetradisjon"
+    },
+    {
+      "begrep": "Édith Piaf",
+      "kort": "sanger kjent for La Vie en rose"
+    },
+    {
+      "begrep": "Stromae",
+      "kort": "belgisk artist"
+    },
+    {
+      "begrep": "la bande dessinée (BD)",
+      "kort": "tegneserien – den niende kunstart"
+    },
+    {
+      "begrep": "Intouchables",
+      "kort": "fransk film fra 2011 om et uventet vennskap"
+    },
+    {
+      "begrep": "je voudrais",
+      "kort": "jeg vil gjerne (høflig)"
+    },
+    {
+      "begrep": "ce serait",
+      "kort": "det ville vært"
+    },
+    {
+      "begrep": "Si j'avais …, j'irais …",
+      "kort": "hvis jeg hadde …, ville jeg dratt …"
+    }
+  ]
 }

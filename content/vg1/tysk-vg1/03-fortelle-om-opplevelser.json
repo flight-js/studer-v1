@@ -418,5 +418,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Perfektum",
+      "kort": "haben/sein + partisipp – brukes mest muntlig"
+    },
+    {
+      "begrep": "Preteritum",
+      "kort": "brukes mest i skriftlige fortellinger"
+    },
+    {
+      "begrep": "ich machte",
+      "kort": "jeg gjorde (svakt verb i preteritum)"
+    },
+    {
+      "begrep": "gehen – ging – ist gegangen",
+      "kort": "gå"
+    },
+    {
+      "begrep": "kommen – kam – ist gekommen",
+      "kort": "å ankomme (sterkt verb med «sein» i perfektum)"
+    },
+    {
+      "begrep": "sehen – sah – hat gesehen",
+      "kort": "se"
+    },
+    {
+      "begrep": "finden – fand – hat gefunden",
+      "kort": "finne"
+    },
+    {
+      "begrep": "fahren – fuhr – ist gefahren",
+      "kort": "kjøre, reise"
+    },
+    {
+      "begrep": "als",
+      "kort": "da – om én hendelse i fortiden"
+    },
+    {
+      "begrep": "wenn",
+      "kort": "når – om gjentatte hendelser, nåtid og framtid"
+    },
+    {
+      "begrep": "plötzlich",
+      "kort": "plutselig"
+    },
+    {
+      "begrep": "vor zwei Jahren",
+      "kort": "for to år siden"
+    },
+    {
+      "begrep": "am Ende",
+      "kort": "til slutt"
+    },
+    {
+      "begrep": "Plusquamperfektum",
+      "kort": "hatte/war + partisipp – noe som skjedde før noe annet i fortiden"
+    },
+    {
+      "begrep": "Es war einmal …",
+      "kort": "det var en gang …"
+    }
+  ]
 }

@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "pretérito imperfecto",
+      "kort": "fortid for bakgrunn, vaner og tilstander"
+    },
+    {
+      "begrep": "pretérito indefinido",
+      "kort": "fortid for avsluttede handlinger og hendelser"
+    },
+    {
+      "begrep": "hablaba / comía",
+      "kort": "snakket / spiste (imperfecto)"
+    },
+    {
+      "begrep": "era / iba / veía",
+      "kort": "de tre uregelmessige i imperfecto: ser, ir, ver"
+    },
+    {
+      "begrep": "hablé / comí",
+      "kort": "jeg snakket / jeg spiste (indefinido)"
+    },
+    {
+      "begrep": "fui",
+      "kort": "jeg var / jeg dro (ser og ir)"
+    },
+    {
+      "begrep": "tuve",
+      "kort": "jeg hadde (tener)"
+    },
+    {
+      "begrep": "hice",
+      "kort": "jeg gjorde (hacer)"
+    },
+    {
+      "begrep": "estuve",
+      "kort": "jeg var (estar)"
+    },
+    {
+      "begrep": "había salido",
+      "kort": "hadde gått (pluskvamperfektum)"
+    },
+    {
+      "begrep": "de repente",
+      "kort": "plutselig"
+    },
+    {
+      "begrep": "al final",
+      "kort": "til slutt"
+    },
+    {
+      "begrep": "hace dos años",
+      "kort": "for to år siden"
+    },
+    {
+      "begrep": "el verano pasado",
+      "kort": "i fjor sommer"
+    },
+    {
+      "begrep": "Hacía sol.",
+      "kort": "det var sol"
+    }
+  ]
 }

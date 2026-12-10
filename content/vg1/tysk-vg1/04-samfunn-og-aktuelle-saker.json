@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die Bundesrepublik Deutschland",
+      "kort": "forbundsrepublikken Tyskland"
+    },
+    {
+      "begrep": "das Bundesland",
+      "kort": "delstaten – Tyskland har 16"
+    },
+    {
+      "begrep": "der Bundestag",
+      "kort": "den tyske nasjonalforsamlingen"
+    },
+    {
+      "begrep": "der Bundeskanzler / die Bundeskanzlerin",
+      "kort": "den tyske regjeringssjefen"
+    },
+    {
+      "begrep": "die Schweiz",
+      "kort": "sveits – 26 kantoner, fire nasjonalspråk"
+    },
+    {
+      "begrep": "die Volksabstimmung",
+      "kort": "folkeavstemningen"
+    },
+    {
+      "begrep": "der Gastarbeiter",
+      "kort": "gjestearbeideren"
+    },
+    {
+      "begrep": "der Migrationshintergrund",
+      "kort": "innvandrerbakgrunn"
+    },
+    {
+      "begrep": "die Energiewende",
+      "kort": "Tysklands omlegging fra kull og atomkraft til fornybar kraft"
+    },
+    {
+      "begrep": "die Mülltrennung",
+      "kort": "kildesorteringen"
+    },
+    {
+      "begrep": "Meiner Meinung nach …",
+      "kort": "etter min mening … (+ inversjon)"
+    },
+    {
+      "begrep": "einerseits … andererseits",
+      "kort": "på den ene siden … på den andre siden"
+    },
+    {
+      "begrep": "Ich bin dafür.",
+      "kort": "jeg er for"
+    },
+    {
+      "begrep": "der Mann, der …",
+      "kort": "relativsetning om et hankjønnsord: «den … som …»"
+    },
+    {
+      "begrep": "die Stadt, die …",
+      "kort": "byen som … (relativsetning)"
+    }
+  ]
 }

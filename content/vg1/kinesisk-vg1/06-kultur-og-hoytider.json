@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "中国 Zhōngguó",
+      "kort": "kina"
+    },
+    {
+      "begrep": "北京 Běijīng",
+      "kort": "beijing – hovedstaden"
+    },
+    {
+      "begrep": "上海 Shànghǎi",
+      "kort": "shanghai – den største byen"
+    },
+    {
+      "begrep": "长城 Chángchéng",
+      "kort": "den kinesiske mur"
+    },
+    {
+      "begrep": "春节 Chūnjié",
+      "kort": "vårfestivalen – kinesisk nyttår"
+    },
+    {
+      "begrep": "红包 hóngbāo",
+      "kort": "rød konvolutt med penger"
+    },
+    {
+      "begrep": "饺子 jiǎozi",
+      "kort": "dumplings"
+    },
+    {
+      "begrep": "新年快乐！",
+      "kort": "godt nytt år! (xīnnián kuàilè)"
+    },
+    {
+      "begrep": "Dyrekretsen",
+      "kort": "12 dyr knyttet til hvert sitt år"
+    },
+    {
+      "begrep": "中秋节 Zhōngqiūjié",
+      "kort": "midthøstfestivalen"
+    },
+    {
+      "begrep": "月饼 yuèbing",
+      "kort": "månekake"
+    },
+    {
+      "begrep": "端午节 Duānwǔjié",
+      "kort": "dragebåtfestivalen"
+    },
+    {
+      "begrep": "筷子 kuàizi",
+      "kort": "spisepinner"
+    },
+    {
+      "begrep": "书法 shūfǎ",
+      "kort": "kalligrafi"
+    },
+    {
+      "begrep": "京剧 jīngjù",
+      "kort": "Beijing-opera"
+    }
+  ]
 }

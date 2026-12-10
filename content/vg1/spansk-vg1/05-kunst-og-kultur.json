@@ -455,5 +455,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Don Quijote",
+      "kort": "roman av Cervantes (1605), ofte kalt den første moderne romanen"
+    },
+    {
+      "begrep": "Sancho Panza",
+      "kort": "don Quijotes praktiske væpner"
+    },
+    {
+      "begrep": "Cien años de soledad",
+      "kort": "hundre års ensomhet (1967) av García Márquez"
+    },
+    {
+      "begrep": "el realismo mágico",
+      "kort": "litterær stil der det overnaturlige er en naturlig del av hverdagen"
+    },
+    {
+      "begrep": "Las Meninas",
+      "kort": "maleri av Velázquez (1656)"
+    },
+    {
+      "begrep": "Guernica",
+      "kort": "picassos antikrigsmaleri fra 1937"
+    },
+    {
+      "begrep": "el cubismo",
+      "kort": "kubismen – kunstretning Picasso var med på å skape"
+    },
+    {
+      "begrep": "Frida Kahlo",
+      "kort": "meksikansk kunstner kjent for selvportretter"
+    },
+    {
+      "begrep": "el flamenco",
+      "kort": "sang, gitar og dans fra Andalucía"
+    },
+    {
+      "begrep": "el tango",
+      "kort": "dans og musikk fra Buenos Aires og Montevideo"
+    },
+    {
+      "begrep": "Pedro Almodóvar",
+      "kort": "spanias mest kjente filmregissør"
+    },
+    {
+      "begrep": "Me gustaría …",
+      "kort": "jeg skulle gjerne …"
+    },
+    {
+      "begrep": "¿Podría ayudarme?",
+      "kort": "kunne De hjelpe meg?"
+    },
+    {
+      "begrep": "Sería genial.",
+      "kort": "det ville vært kjempebra"
+    },
+    {
+      "begrep": "Esta canción me recuerda a …",
+      "kort": "denne sangen minner meg om …"
+    }
+  ]
 }

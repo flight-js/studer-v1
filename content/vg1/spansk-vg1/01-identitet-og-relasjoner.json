@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "ser",
+      "kort": "å være – om egenskaper, identitet, opprinnelse og yrke"
+    },
+    {
+      "begrep": "estar",
+      "kort": "å være – om tilstander, følelser og sted"
+    },
+    {
+      "begrep": "Estoy cansado/a.",
+      "kort": "jeg er trøtt"
+    },
+    {
+      "begrep": "ser aburrido / estar aburrido",
+      "kort": "være kjedelig / kjede seg"
+    },
+    {
+      "begrep": "simpático/a",
+      "kort": "hyggelig"
+    },
+    {
+      "begrep": "celoso/a",
+      "kort": "sjalu"
+    },
+    {
+      "begrep": "Me gustan los perros.",
+      "kort": "jeg liker hunder (verbet står i flertall)"
+    },
+    {
+      "begrep": "Me encanta …",
+      "kort": "jeg elsker …"
+    },
+    {
+      "begrep": "Me molesta …",
+      "kort": "det irriterer meg …"
+    },
+    {
+      "begrep": "caer bien",
+      "kort": "like (en person)"
+    },
+    {
+      "begrep": "llevarse bien con",
+      "kort": "komme godt overens med"
+    },
+    {
+      "begrep": "enamorarse de",
+      "kort": "forelske seg i"
+    },
+    {
+      "begrep": "enfadarse",
+      "kort": "bli sint"
+    },
+    {
+      "begrep": "Tengo miedo.",
+      "kort": "jeg er redd"
+    },
+    {
+      "begrep": "el novio / la novia",
+      "kort": "kjæresten"
+    }
+  ]
 }

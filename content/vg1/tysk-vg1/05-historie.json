@@ -433,5 +433,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "das Kaiserreich",
+      "kort": "keiserriket – Tyskland samlet i 1871"
+    },
+    {
+      "begrep": "die Weimarer Republik",
+      "kort": "tysklands første demokrati, 1919–1933"
+    },
+    {
+      "begrep": "die Inflation",
+      "kort": "prisstigningen – hyperinflasjon i 1923"
+    },
+    {
+      "begrep": "der Holocaust / die Shoah",
+      "kort": "folkemordet på rundt seks millioner jøder"
+    },
+    {
+      "begrep": "die BRD",
+      "kort": "Vest-Tyskland, opprettet 1949"
+    },
+    {
+      "begrep": "die DDR",
+      "kort": "Øst-Tyskland, kommunistisk ettpartistat, opprettet 1949"
+    },
+    {
+      "begrep": "die Stasi",
+      "kort": "det hemmelige politiet i DDR"
+    },
+    {
+      "begrep": "die Berliner Mauer",
+      "kort": "muren som delte den tyske hovedstaden fra 1961"
+    },
+    {
+      "begrep": "der Mauerfall",
+      "kort": "murens fall 9. november 1989"
+    },
+    {
+      "begrep": "die Wiedervereinigung",
+      "kort": "gjenforeningen 3. oktober 1990"
+    },
+    {
+      "begrep": "der Tag der Deutschen Einheit",
+      "kort": "tysklands nasjonaldag, 3. oktober"
+    },
+    {
+      "begrep": "die Stolpersteine",
+      "kort": "snublesteiner til minne om ofre for nazismen"
+    },
+    {
+      "begrep": "wurde gebaut",
+      "kort": "ble bygd (passiv i fortid)"
+    },
+    {
+      "begrep": "Im Jahr 1989 …",
+      "kort": "slik man sier årstall: «i året …», ikke «in …»"
+    }
+  ]
 }

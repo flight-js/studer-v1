@@ -450,5 +450,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Johann Wolfgang von Goethe",
+      "kort": "tysklands største forfatter, skrev Faust"
+    },
+    {
+      "begrep": "die Brüder Grimm",
+      "kort": "samlet eventyr i Kinder- und Hausmärchen (1812)"
+    },
+    {
+      "begrep": "Rotkäppchen",
+      "kort": "rødhette"
+    },
+    {
+      "begrep": "Franz Kafka",
+      "kort": "skrev Die Verwandlung på tysk i Praha"
+    },
+    {
+      "begrep": "kafkaesk",
+      "kort": "absurd og uoversiktlig"
+    },
+    {
+      "begrep": "Wolfgang Amadeus Mozart",
+      "kort": "komponist fra Salzburg, skrev Die Zauberflöte"
+    },
+    {
+      "begrep": "Ludwig van Beethoven",
+      "kort": "komponist fra Bonn; Ode an die Freude er EUs hymne"
+    },
+    {
+      "begrep": "das Bauhaus",
+      "kort": "kunst- og designskole grunnlagt i Weimar i 1919"
+    },
+    {
+      "begrep": "Good Bye, Lenin!",
+      "kort": "film fra 2003 om DDRs oppløsning"
+    },
+    {
+      "begrep": "Das Leben der Anderen",
+      "kort": "Oscar-vinnende film fra 2006 om Stasi-overvåking"
+    },
+    {
+      "begrep": "Ich würde gern …",
+      "kort": "jeg ville gjerne …"
+    },
+    {
+      "begrep": "Ich hätte gern …",
+      "kort": "jeg vil gjerne ha …"
+    },
+    {
+      "begrep": "Das wäre toll!",
+      "kort": "det hadde vært kult!"
+    },
+    {
+      "begrep": "Könnten Sie …?",
+      "kort": "kunne De …? (høflig)"
+    },
+    {
+      "begrep": "Der Film hat mir gefallen.",
+      "kort": "jeg likte forestillingen på kino"
+    }
+  ]
 }

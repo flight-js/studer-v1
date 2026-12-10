@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "汉字 hànzì",
+      "kort": "kinesiske tegn"
+    },
+    {
+      "begrep": "人 rén",
+      "kort": "menneske"
+    },
+    {
+      "begrep": "山 shān",
+      "kort": "fjell"
+    },
+    {
+      "begrep": "日 rì",
+      "kort": "sol, dag"
+    },
+    {
+      "begrep": "月 yuè",
+      "kort": "måne, måned"
+    },
+    {
+      "begrep": "木 mù",
+      "kort": "tre"
+    },
+    {
+      "begrep": "水 shuǐ",
+      "kort": "vann"
+    },
+    {
+      "begrep": "林 lín",
+      "kort": "skog (to trær)"
+    },
+    {
+      "begrep": "休 xiū",
+      "kort": "hvile (person ved et tre)"
+    },
+    {
+      "begrep": "好 hǎo",
+      "kort": "god (kvinne + barn)"
+    },
+    {
+      "begrep": "明 míng",
+      "kort": "lys, klar (sol + måne)"
+    },
+    {
+      "begrep": "氵",
+      "kort": "vann-radikalen, som i 河 og 海"
+    },
+    {
+      "begrep": "亻",
+      "kort": "menneske-radikalen, som i 你 og 他"
+    },
+    {
+      "begrep": "简体字 jiǎntǐzì",
+      "kort": "forenklede tegn (Kina og Singapore)"
+    },
+    {
+      "begrep": "繁体字 fántǐzì",
+      "kort": "tradisjonelle tegn (Taiwan, Hongkong, Macao)"
+    }
+  ]
 }

@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "一 二 三 yī èr sān",
+      "kort": "1 2 3"
+    },
+    {
+      "begrep": "四 五 六 sì wǔ liù",
+      "kort": "4 5 6"
+    },
+    {
+      "begrep": "七 八 九 十 qī bā jiǔ shí",
+      "kort": "7 8 9 10"
+    },
+    {
+      "begrep": "二十 èrshí",
+      "kort": "20"
+    },
+    {
+      "begrep": "一百 yìbǎi",
+      "kort": "100"
+    },
+    {
+      "begrep": "个 gè",
+      "kort": "det vanligste måleordet"
+    },
+    {
+      "begrep": "两 liǎng",
+      "kort": "to (foran måleord)"
+    },
+    {
+      "begrep": "多少钱？duōshao qián?",
+      "kort": "hvor mye koster det?"
+    },
+    {
+      "begrep": "块 kuài",
+      "kort": "yuan i dagligtale"
+    },
+    {
+      "begrep": "现在几点？",
+      "kort": "hva er klokka nå? (xiànzài jǐ diǎn)"
+    },
+    {
+      "begrep": "三点半 sān diǎn bàn",
+      "kort": "halv fire"
+    },
+    {
+      "begrep": "星期一 xīngqīyī",
+      "kort": "mandag"
+    },
+    {
+      "begrep": "星期天 xīngqītiān",
+      "kort": "søndag"
+    },
+    {
+      "begrep": "今天 / 明天 / 昨天",
+      "kort": "i dag / i morgen / i går (jīntiān, míngtiān, zuótiān)"
+    },
+    {
+      "begrep": "生日 shēngrì",
+      "kort": "bursdag"
+    }
+  ]
 }

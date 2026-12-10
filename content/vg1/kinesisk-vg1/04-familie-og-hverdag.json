@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "爸爸 bàba / 妈妈 māma",
+      "kort": "far / mor"
+    },
+    {
+      "begrep": "哥哥 gēge",
+      "kort": "eldre bror"
+    },
+    {
+      "begrep": "弟弟 dìdi",
+      "kort": "yngre bror"
+    },
+    {
+      "begrep": "姐姐 jiějie",
+      "kort": "eldre søster"
+    },
+    {
+      "begrep": "妹妹 mèimei",
+      "kort": "yngre søster"
+    },
+    {
+      "begrep": "有 yǒu",
+      "kort": "ha"
+    },
+    {
+      "begrep": "没有 méiyǒu",
+      "kort": "ikke ha (有 nektes med 没)"
+    },
+    {
+      "begrep": "口 kǒu",
+      "kort": "måleord for familiemedlemmer"
+    },
+    {
+      "begrep": "很 hěn",
+      "kort": "veldig – brukes ofte foran adjektiver"
+    },
+    {
+      "begrep": "喜欢 xǐhuan",
+      "kort": "like"
+    },
+    {
+      "begrep": "听音乐 tīng yīnyuè",
+      "kort": "høre på musikk"
+    },
+    {
+      "begrep": "睡觉 shuìjiào",
+      "kort": "sove"
+    },
+    {
+      "begrep": "也 yě",
+      "kort": "også (foran verbet)"
+    },
+    {
+      "begrep": "都 dōu",
+      "kort": "alle, begge (foran verbet)"
+    },
+    {
+      "begrep": "的 de",
+      "kort": "viser eiendom: 我的 = min"
+    }
+  ]
 }

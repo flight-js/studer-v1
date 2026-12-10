@@ -439,5 +439,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la Révolution française",
+      "kort": "den franske revolusjon, 1789"
+    },
+    {
+      "begrep": "la prise de la Bastille",
+      "kort": "stormingen av fengselet i Paris 14. juli 1789"
+    },
+    {
+      "begrep": "le 14 juillet",
+      "kort": "frankrikes nasjonaldag"
+    },
+    {
+      "begrep": "la Déclaration des droits de l'homme",
+      "kort": "menneskerettighetserklæringen fra 1789"
+    },
+    {
+      "begrep": "Napoléon Bonaparte",
+      "kort": "keiser fra 1804, beseiret ved Waterloo i 1815"
+    },
+    {
+      "begrep": "le Code civil",
+      "kort": "napoleons lovbok"
+    },
+    {
+      "begrep": "la colonisation",
+      "kort": "koloniseringen"
+    },
+    {
+      "begrep": "l'Occupation",
+      "kort": "den tyske okkupasjonen 1940–1944"
+    },
+    {
+      "begrep": "la Résistance",
+      "kort": "motstandsbevegelsen"
+    },
+    {
+      "begrep": "Charles de Gaulle",
+      "kort": "ledet De frie franske styrkene fra London"
+    },
+    {
+      "begrep": "le Débarquement",
+      "kort": "landgangen i Normandie 6. juni 1944"
+    },
+    {
+      "begrep": "en 1789",
+      "kort": "i året da den franske revolusjonen brøt ut"
+    },
+    {
+      "begrep": "il fut / il eut",
+      "kort": "han var / han hadde (passé simple)"
+    },
+    {
+      "begrep": "a été prise",
+      "kort": "ble tatt (passiv)"
+    }
+  ]
 }

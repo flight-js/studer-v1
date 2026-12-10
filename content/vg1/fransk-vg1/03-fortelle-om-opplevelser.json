@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "imparfait",
+      "kort": "fortid for bakgrunn, vaner og tilstander"
+    },
+    {
+      "begrep": "passé composé",
+      "kort": "fortid for avsluttede handlinger og hendelser"
+    },
+    {
+      "begrep": "j'étais",
+      "kort": "jeg var (imparfait av être)"
+    },
+    {
+      "begrep": "il faisait froid",
+      "kort": "det var kaldt"
+    },
+    {
+      "begrep": "il pleuvait",
+      "kort": "det regnet"
+    },
+    {
+      "begrep": "Elle est partie.",
+      "kort": "hun dro. (samsvar med être)"
+    },
+    {
+      "begrep": "Je me suis levé(e).",
+      "kort": "jeg sto opp. (pronominale verb bruker être)"
+    },
+    {
+      "begrep": "fait / pris / vu",
+      "kort": "partisipp av faire, prendre, voir"
+    },
+    {
+      "begrep": "eu / été",
+      "kort": "partisipp av avoir og être"
+    },
+    {
+      "begrep": "soudain / tout à coup",
+      "kort": "plutselig"
+    },
+    {
+      "begrep": "d'abord",
+      "kort": "først"
+    },
+    {
+      "begrep": "finalement",
+      "kort": "til slutt"
+    },
+    {
+      "begrep": "il y a deux ans",
+      "kort": "for to år siden"
+    },
+    {
+      "begrep": "l'été dernier",
+      "kort": "i fjor sommer"
+    },
+    {
+      "begrep": "J'avais peur.",
+      "kort": "jeg var redd"
+    }
+  ]
 }

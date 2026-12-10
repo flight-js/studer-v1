@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "ehrlich",
+      "kort": "ærlig"
+    },
+    {
+      "begrep": "zuverlässig",
+      "kort": "pålitelig"
+    },
+    {
+      "begrep": "schüchtern",
+      "kort": "sjenert"
+    },
+    {
+      "begrep": "neugierig",
+      "kort": "nysgjerrig"
+    },
+    {
+      "begrep": "sich freuen auf",
+      "kort": "glede seg til (noe som kommer)"
+    },
+    {
+      "begrep": "sich freuen über",
+      "kort": "glede seg over (noe som har skjedd)"
+    },
+    {
+      "begrep": "sich streiten",
+      "kort": "krangle"
+    },
+    {
+      "begrep": "sich verlieben in",
+      "kort": "forelske seg i"
+    },
+    {
+      "begrep": "sich interessieren für",
+      "kort": "være opptatt av, ha lyst til å vite mer om"
+    },
+    {
+      "begrep": "sich verstehen mit",
+      "kort": "komme overens med"
+    },
+    {
+      "begrep": "Angst haben vor",
+      "kort": "være redd for"
+    },
+    {
+      "begrep": "Wir treffen uns.",
+      "kort": "vi møtes"
+    },
+    {
+      "begrep": "mir / dir / ihm / ihr",
+      "kort": "dativformer av ich, du, er, sie"
+    },
+    {
+      "begrep": "Kannst du mir helfen?",
+      "kort": "kan du hjelpe meg? (verbet styrer dativ)"
+    },
+    {
+      "begrep": "enttäuscht",
+      "kort": "skuffet"
+    }
+  ]
 }

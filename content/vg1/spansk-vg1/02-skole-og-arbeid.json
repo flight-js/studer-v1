@@ -462,5 +462,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la ESO",
+      "kort": "obligatorisk ungdomsskole i Spania (12–16 år)"
+    },
+    {
+      "begrep": "el bachillerato",
+      "kort": "to år studieforberedende utdanning"
+    },
+    {
+      "begrep": "la Formación Profesional (FP)",
+      "kort": "yrkesfaglig utdanning"
+    },
+    {
+      "begrep": "Voy a estudiar …",
+      "kort": "jeg skal studere … (ir a + infinitiv)"
+    },
+    {
+      "begrep": "trabajaré",
+      "kort": "jeg skal/vil jobbe (futuro)"
+    },
+    {
+      "begrep": "tendré",
+      "kort": "jeg skal/vil ha"
+    },
+    {
+      "begrep": "haré",
+      "kort": "jeg skal/vil gjøre"
+    },
+    {
+      "begrep": "podré",
+      "kort": "jeg vil kunne"
+    },
+    {
+      "begrep": "Si apruebo, iré …",
+      "kort": "hvis jeg består, skal jeg dra …"
+    },
+    {
+      "begrep": "las prácticas",
+      "kort": "praksisplassen"
+    },
+    {
+      "begrep": "el sueldo",
+      "kort": "lønnen"
+    },
+    {
+      "begrep": "la carta de presentación",
+      "kort": "søknadsbrevet"
+    },
+    {
+      "begrep": "la entrevista de trabajo",
+      "kort": "jobbintervjuet"
+    },
+    {
+      "begrep": "Estimado/a señor/a:",
+      "kort": "formell hilsen"
+    },
+    {
+      "begrep": "Atentamente",
+      "kort": "med vennlig hilsen (formelt)"
+    },
+    {
+      "begrep": "¿Cómo se dice … en español?",
+      "kort": "hvordan sier man … på spansk?"
+    },
+    {
+      "begrep": "¿Puedes repetir, por favor?",
+      "kort": "kan du gjenta, er du snill?"
+    },
+    {
+      "begrep": "No entiendo.",
+      "kort": "jeg forstår ikke"
+    }
+  ]
 }

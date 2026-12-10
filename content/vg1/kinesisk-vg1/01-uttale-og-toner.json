@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "普通话 Pǔtōnghuà",
+      "kort": "mandarin – «fellesspråket»"
+    },
+    {
+      "begrep": "pinyin",
+      "kort": "lydskrift for kinesisk med latinske bokstaver"
+    },
+    {
+      "begrep": "mā (1. tone)",
+      "kort": "høy og jevn, som å holde en lang note"
+    },
+    {
+      "begrep": "má (2. tone)",
+      "kort": "stigende, som når man spør «hæ?»"
+    },
+    {
+      "begrep": "mǎ (3. tone)",
+      "kort": "først fallende, så stigende igjen"
+    },
+    {
+      "begrep": "mà (4. tone)",
+      "kort": "kort og bestemt fallende, som et irritert «nei!»"
+    },
+    {
+      "begrep": "妈 mā",
+      "kort": "mor"
+    },
+    {
+      "begrep": "马 mǎ",
+      "kort": "hest"
+    },
+    {
+      "begrep": "吗 ma",
+      "kort": "spørrepartikkel (nøytral tone)"
+    },
+    {
+      "begrep": "nǐ hǎo → ní hǎo",
+      "kort": "tonesandhi: to 3. toner etter hverandre"
+    },
+    {
+      "begrep": "bù → bú",
+      "kort": "不 uttales bú foran en 4. tone"
+    },
+    {
+      "begrep": "谢谢 xièxie",
+      "kort": "takk"
+    },
+    {
+      "begrep": "中国 Zhōngguó",
+      "kort": "kina"
+    },
+    {
+      "begrep": "人 rén",
+      "kort": "menneske"
+    },
+    {
+      "begrep": "再见 zàijiàn",
+      "kort": "ha det"
+    }
+  ]
 }

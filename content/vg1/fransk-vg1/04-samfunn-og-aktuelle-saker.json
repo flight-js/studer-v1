@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la République française",
+      "kort": "den franske republikken"
+    },
+    {
+      "begrep": "le président",
+      "kort": "presidenten, valgt direkte for fem år"
+    },
+    {
+      "begrep": "l'Assemblée nationale",
+      "kort": "nasjonalforsamlingen"
+    },
+    {
+      "begrep": "Liberté, Égalité, Fraternité",
+      "kort": "Frihet, likhet, brorskap – Frankrikes motto"
+    },
+    {
+      "begrep": "la laïcité",
+      "kort": "atskillelse av religion og stat (lov fra 1905)"
+    },
+    {
+      "begrep": "la manifestation",
+      "kort": "demonstrasjonen"
+    },
+    {
+      "begrep": "la grève",
+      "kort": "streiken"
+    },
+    {
+      "begrep": "les gilets jaunes",
+      "kort": "de gule vestene – protestbevegelse fra 2018"
+    },
+    {
+      "begrep": "la francophonie",
+      "kort": "den fransktalende verden"
+    },
+    {
+      "begrep": "le Québec",
+      "kort": "fransktalende provins i Canada"
+    },
+    {
+      "begrep": "À mon avis …",
+      "kort": "etter min mening …"
+    },
+    {
+      "begrep": "Je suis contre …",
+      "kort": "jeg er mot …"
+    },
+    {
+      "begrep": "qui / que",
+      "kort": "relativpronomen for subjekt / objekt"
+    },
+    {
+      "begrep": "où",
+      "kort": "relativpronomen om sted eller tid"
+    },
+    {
+      "begrep": "dont",
+      "kort": "relativpronomen som erstatter de + ord"
+    }
+  ]
 }
