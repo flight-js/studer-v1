@@ -389,7 +389,8 @@
         "kriterier": [
           "Setter f(x) = x² og a = 2 inn i definisjonen og forenkler uttrykket til 4 + h.",
           "Finner f′(2) = 4."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s06",
@@ -418,6 +419,112 @@
           "Sier at delingen framhever ledd med potenser av 1/x.",
           "Forklarer at slike ledd går mot 0 når x → ∞, slik at grenseverdien blir tydeligere."
         ]
+      },
+      {
+        "id": "n01",
+        "text": "Bestem limₓ→₃ (x² − 9)/(x² − 2x − 3). Vis faktoriseringen.",
+        "fasit": "x² − 9 = (x − 3)(x + 3) og x² − 2x − 3 = (x − 3)(x + 1). Etter forkorting er uttrykket (x + 3)/(x + 1), så grenseverdien er 6/4 = 3/2.",
+        "kriterier": [
+          "Faktoriserer teller og nevner med felles faktor x − 3.",
+          "Forkorter og får grenseverdien 3/2."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n02",
+        "text": "Bestem limₓ→∞ (4x² − x + 2)/(2x² + 5). Forklar framgangsmåten.",
+        "fasit": "Vi deler teller og nevner med x²: (4 − 1/x + 2/x²)/(2 + 5/x²). Når x → ∞, går leddene med x i nevneren mot 0, så grenseverdien er 4/2 = 2.",
+        "kriterier": [
+          "Deler teller og nevner med x² (eller begrunner med de høyeste potensene).",
+          "Får grenseverdien 2."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n03",
+        "text": "Funksjonen f(x) = (x² + x − 6)/(x − 2) er ikke definert for x = 2. Bestem limₓ→₂ f(x), og forklar hvordan grafen ser ut ved x = 2.",
+        "fasit": "x² + x − 6 = (x − 2)(x + 3), så f(x) = x + 3 for x ≠ 2. Grenseverdien er 5. Grafen er linjen y = x + 3 med et hull i punktet (2, 5).",
+        "kriterier": [
+          "Faktoriserer og forkorter til x + 3, og får grenseverdien 5.",
+          "Forklarer at grafen har et hull (et punkt som mangler) i (2, 5), ikke en asymptote."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n04",
+        "text": "Bestem limₓ→₀ (√(x + 4) − 2)/x ved å gange teller og nevner med √(x + 4) + 2.",
+        "fasit": "Telleren blir (x + 4) − 4 = x, så uttrykket blir x/(x(√(x + 4) + 2)) = 1/(√(x + 4) + 2). Når x → 0, får vi 1/(2 + 2) = 1/4.",
+        "kriterier": [
+          "Ganger med den konjugerte og får x i telleren.",
+          "Forkorter og får grenseverdien 1/4."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n05",
+        "text": "Konsentrasjonen av et stoff i en tank er K(t) = 30t/(t + 5) gram per liter, der t er tiden i minutter.\na) Bestem limₜ→∞ K(t), og forklar hva svaret betyr.\nb) Når er konsentrasjonen 20 g/L?",
+        "fasit": "a) Deler med t: 30/(1 + 5/t) → 30. Konsentrasjonen nærmer seg 30 g/L, men når aldri dit.\nb) 30t/(t + 5) = 20 gir 30t = 20t + 100, så t = 10 minutter.",
+        "kriterier": [
+          "Finner grenseverdien 30 og tolker den som en øvre grense konsentrasjonen nærmer seg.",
+          "Løser likningen og får t = 10 minutter."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "v01",
+        "text": "Funksjonen f er gitt ved f(x) = (x² − 4)/(x² − x − 2).\na) Bestem limₓ→₂ f(x).\nb) Bestem limₓ→∞ f(x).\nc) Bestem eventuelle asymptoter til grafen. Begrunn svaret.",
+        "fasit": "x² − 4 = (x − 2)(x + 2) og x² − x − 2 = (x − 2)(x + 1), så f(x) = (x + 2)/(x + 1) for x ≠ 2.\na) 4/3.\nb) 1, siden teller og nevner har samme grad og ledende koeffisient 1.\nc) Loddrett asymptote x = −1 (nevneren blir 0, telleren blir 1). Vannrett asymptote y = 1. I x = 2 har grafen et hull, ikke en asymptote, fordi grenseverdien finnes.",
+        "kriterier": [
+          "Faktoriserer og finner limₓ→₂ f(x) = 4/3.",
+          "Finner limₓ→∞ f(x) = 1 og den vannrette asymptoten y = 1.",
+          "Finner den loddrette asymptoten x = −1 med begrunnelse.",
+          "Forklarer at x = 2 gir et hull og ikke en asymptote."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v02",
+        "text": "Bestem konstanten k slik at limₓ→₁ (x² + kx − 3)/(x − 1) eksisterer, og finn grenseverdien. Begrunn hvorfor k må ha akkurat denne verdien.",
+        "fasit": "Nevneren går mot 0. Skal grenseverdien finnes, må også telleren bli 0 for x = 1: 1 + k − 3 = 0, så k = 2. Da er x² + 2x − 3 = (x − 1)(x + 3), og grenseverdien er 1 + 3 = 4.",
+        "kriterier": [
+          "Begrunner at telleren må være 0 i x = 1 fordi nevneren går mot 0.",
+          "Finner k = 2.",
+          "Faktoriserer og finner grenseverdien 4."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v03",
+        "text": "Bruk definisjonen av den deriverte til å finne f′(x) når f(x) = 1/x. Vis alle stegene.",
+        "fasit": "(f(x + h) − f(x))/h = (1/(x + h) − 1/x)/h = (x − (x + h))/(h · x(x + h)) = −h/(h · x(x + h)) = −1/(x(x + h)). Når h → 0, får vi f′(x) = −1/x².",
+        "kriterier": [
+          "Setter opp differansebrøken med 1/(x + h) − 1/x.",
+          "Skriver på felles brøkstrek og forkorter h.",
+          "Lar h → 0 og får −1/x²."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v04",
+        "text": "Bestem limₓ→∞ (√(x² + 6x) − x). Vis framgangsmåten.",
+        "fasit": "Vi ganger med den konjugerte: (x² + 6x − x²)/(√(x² + 6x) + x) = 6x/(√(x² + 6x) + x). Deler med x: 6/(√(1 + 6/x) + 1) → 6/(1 + 1) = 3.",
+        "kriterier": [
+          "Ganger teller og nevner med √(x² + 6x) + x.",
+          "Forenkler til 6x/(√(x² + 6x) + x) og deler med x.",
+          "Får grenseverdien 3."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v05",
+        "text": "La f(x) = (2x² − 2)/(x² − 3x + 2).\na) Forkort uttrykket, og bestem limₓ→₁ f(x).\nb) Bestem limₓ→₂⁻ f(x) og limₓ→₂⁺ f(x). Hva forteller svarene om grafen?",
+        "fasit": "2x² − 2 = 2(x − 1)(x + 1) og x² − 3x + 2 = (x − 1)(x − 2), så f(x) = 2(x + 1)/(x − 2) for x ≠ 1.\na) 2 · 2/(1 − 2) = −4.\nb) Telleren går mot 6. Fra venstre er x − 2 < 0, så f(x) → −∞. Fra høyre er x − 2 > 0, så f(x) → +∞. Grafen har en loddrett asymptote x = 2.",
+        "kriterier": [
+          "Faktoriserer og forkorter, og finner limₓ→₁ f(x) = −4.",
+          "Finner −∞ fra venstre og +∞ fra høyre med begrunnelse i fortegnet til nevneren.",
+          "Konkluderer med loddrett asymptote x = 2."
+        ],
+        "vanskelighet": "vanskelig"
       }
     ]
   },

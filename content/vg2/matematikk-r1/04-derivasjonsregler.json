@@ -452,7 +452,8 @@
         "kriterier": [
           "Identifiserer 3x + 2 som kjernen og finner den deriverte 3.",
           "Ganger den ytre deriverte 1/(3x + 2) med kjernens deriverte og får 3/(3x + 2)."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s06",
@@ -461,7 +462,8 @@
         "kriterier": [
           "Bruker produktregelen med de deriverte av x og eˣ riktig.",
           "Forenkler til eˣ(1 + x)."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s07",
@@ -480,6 +482,101 @@
           "Forklarer at CAS-resultatet sammenlignes med den deriverte som er regnet ut for hånd.",
           "Forklarer at numerisk kontroll i ett punkt sammenligner verdier der, og at reglene fortsatt må beherskes uten hjelpemidler."
         ]
+      },
+      {
+        "id": "n01",
+        "text": "Deriver f(x) = (2x + 1)/(x − 3), og skriv svaret så enkelt som mulig.",
+        "fasit": "Kvotientregelen: f′(x) = (2(x − 3) − (2x + 1) · 1)/(x − 3)² = (2x − 6 − 2x − 1)/(x − 3)² = −7/(x − 3)².",
+        "kriterier": [
+          "Bruker kvotientregelen riktig.",
+          "Forenkler telleren til −7."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n02",
+        "text": "Deriver g(x) = (x² + 1)⁵. Vis hvordan du bruker kjerneregelen.",
+        "fasit": "Kjernen er u = x² + 1 med u′ = 2x. g′(x) = 5(x² + 1)⁴ · 2x = 10x(x² + 1)⁴.",
+        "kriterier": [
+          "Peker ut kjernen x² + 1 og deriverer den.",
+          "Får 10x(x² + 1)⁴."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n03",
+        "text": "Deriver h(x) = x² · ln x, og skriv svaret på faktorisert form.",
+        "fasit": "Produktregelen: h′(x) = 2x · ln x + x² · (1/x) = 2x ln x + x = x(2 ln x + 1).",
+        "kriterier": [
+          "Bruker produktregelen med (ln x)′ = 1/x.",
+          "Forenkler til x(2 ln x + 1)."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n04",
+        "text": "Deriver f(x) = e^(3x² − x).",
+        "fasit": "Kjerneregelen med u = 3x² − x og u′ = 6x − 1: f′(x) = (6x − 1)e^(3x² − x).",
+        "kriterier": [
+          "Deriverer eksponenten til 6x − 1.",
+          "Får (6x − 1)e^(3x² − x)."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "v01",
+        "text": "Funksjonen f er gitt ved f(x) = x² · e⁻ˣ.\na) Vis at f′(x) = x(2 − x)e⁻ˣ.\nb) Bestem likningen for tangenten i punktet der x = 1.",
+        "fasit": "a) Produktregelen og kjerneregelen: f′(x) = 2x · e⁻ˣ + x² · (−e⁻ˣ) = (2x − x²)e⁻ˣ = x(2 − x)e⁻ˣ.\nb) f(1) = e⁻¹ = 1/e og f′(1) = 1 · 1 · e⁻¹ = 1/e. Tangenten: y − 1/e = (1/e)(x − 1), altså y = x/e.",
+        "kriterier": [
+          "Bruker produktregelen og deriverer e⁻ˣ til −e⁻ˣ.",
+          "Faktoriserer til x(2 − x)e⁻ˣ.",
+          "Finner f(1) = 1/e og f′(1) = 1/e, og tangenten y = x/e."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v02",
+        "text": "Deriver f(x) = ln(x² + 1)/x, og forenkle svaret.",
+        "fasit": "Kvotientregelen med (ln(x² + 1))′ = 2x/(x² + 1): f′(x) = ((2x/(x² + 1)) · x − ln(x² + 1))/x² = 2/(x² + 1) − ln(x² + 1)/x².",
+        "kriterier": [
+          "Deriverer ln(x² + 1) med kjerneregelen.",
+          "Bruker kvotientregelen riktig.",
+          "Forenkler til 2/(x² + 1) − ln(x² + 1)/x² (eller tilsvarende)."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v03",
+        "text": "La f(x) = √(x² + 9).\na) Vis at f′(x) = x/√(x² + 9).\nb) Bestem punktet på grafen der tangenten har stigningstall 4/5.",
+        "fasit": "a) f(x) = (x² + 9)^(1/2). Kjerneregelen: f′(x) = ½(x² + 9)^(−1/2) · 2x = x/√(x² + 9).\nb) x/√(x² + 9) = 4/5. x må være positiv. Kvadrering: 25x² = 16(x² + 9), 9x² = 144, x = 4. f(4) = 5, så punktet er (4, 5).",
+        "kriterier": [
+          "Bruker kjerneregelen på (x² + 9)^(1/2).",
+          "Løser likningen og begrunner at x > 0.",
+          "Finner punktet (4, 5)."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v04",
+        "text": "La f(x) = (ln x)² for x > 0.\na) Finn f′(x).\nb) Bestem hvor f′(x) = 0, og avgjør hva slags punkt grafen har der.",
+        "fasit": "a) Kjerneregelen: f′(x) = 2 ln x · (1/x) = 2 ln x/x.\nb) f′(x) = 0 når ln x = 0, altså x = 1. For 0 < x < 1 er ln x < 0, så f′ < 0. For x > 1 er f′ > 0. Grafen har et bunnpunkt i (1, 0).",
+        "kriterier": [
+          "Deriverer til 2 ln x/x med kjerneregelen.",
+          "Finner x = 1.",
+          "Bruker fortegnet til f′ og konkluderer med bunnpunkt (1, 0)."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v05",
+        "text": "La f(x) = x · e^(kx), der k er en konstant.\na) Vis at f′(x) = (1 + kx)e^(kx).\nb) Bestem k slik at grafen har et ekstremalpunkt i x = 2, og avgjør om det er et topp- eller bunnpunkt.",
+        "fasit": "a) Produktregelen: f′(x) = 1 · e^(kx) + x · k e^(kx) = (1 + kx)e^(kx).\nb) f′(2) = 0 gir 1 + 2k = 0, så k = −1/2. Da er f′(x) = (1 − x/2)e^(−x/2), som er positiv for x < 2 og negativ for x > 2. Det er et toppunkt.",
+        "kriterier": [
+          "Bruker produktregelen og kjerneregelen riktig.",
+          "Løser 1 + 2k = 0 og får k = −1/2.",
+          "Bruker fortegnsskiftet til å vise at det er et toppunkt."
+        ],
+        "vanskelighet": "vanskelig"
       }
     ]
   },

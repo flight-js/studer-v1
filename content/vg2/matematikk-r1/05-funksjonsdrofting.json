@@ -375,7 +375,8 @@
         "kriterier": [
           "Finner nullpunktene x = −2 og x = 1 og deler tallinja ved dem.",
           "Får riktig fortegn og knytter positivt fortegn til voksende og negativt fortegn til avtakende."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s05",
@@ -393,7 +394,8 @@
         "kriterier": [
           "Sammenligner funksjonsverdiene i begge endepunktene og det indre ekstremalpunktet.",
           "Konkluderer med at globalt toppunkt er (0, 5)."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s07",
@@ -412,6 +414,101 @@
           "Oppgir at f′ skifter fra positiv til negativ ved a.",
           "Knytter skiftet fra voksende til avtakende til et toppunkt."
         ]
+      },
+      {
+        "id": "n01",
+        "text": "Finn topp- og bunnpunktene til f(x) = x³ − 3x² − 9x + 2. Bruk en fortegnslinje for f′.",
+        "fasit": "f′(x) = 3x² − 6x − 9 = 3(x − 3)(x + 1). f′ er positiv for x < −1, negativ mellom −1 og 3 og positiv for x > 3. Toppunkt: f(−1) = 7, altså (−1, 7). Bunnpunkt: f(3) = −25, altså (3, −25).",
+        "kriterier": [
+          "Deriverer og faktoriserer f′(x) = 3(x − 3)(x + 1).",
+          "Bruker fortegnslinja og finner toppunkt (−1, 7) og bunnpunkt (3, −25)."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n02",
+        "text": "Finn vendepunktet til grafen til f(x) = x³ − 6x² + 4.",
+        "fasit": "f′(x) = 3x² − 12x og f″(x) = 6x − 12. f″(x) = 0 gir x = 2, og f″ skifter fortegn der. f(2) = 8 − 24 + 4 = −12. Vendepunktet er (2, −12).",
+        "kriterier": [
+          "Finner f″(x) = 6x − 12 og x = 2.",
+          "Finner vendepunktet (2, −12) og nevner fortegnsskiftet."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n03",
+        "text": "Finn den største og den minste verdien til f(x) = x² − 4x + 1 på intervallet [0, 5].",
+        "fasit": "f′(x) = 2x − 4 = 0 gir x = 2, f(2) = −3. Endepunktene: f(0) = 1 og f(5) = 6. Største verdi er 6 (i x = 5), minste er −3 (i x = 2).",
+        "kriterier": [
+          "Finner det stasjonære punktet x = 2 med f(2) = −3.",
+          "Sjekker endepunktene og finner største verdi 6 og minste −3."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n04",
+        "text": "Bestem hvor f(x) = x⁴ − 2x² er voksende og hvor den er avtakende.",
+        "fasit": "f′(x) = 4x³ − 4x = 4x(x − 1)(x + 1). Fortegnslinja gir f′ < 0 for x < −1 og 0 < x < 1, og f′ > 0 for −1 < x < 0 og x > 1. f er avtakende på ⟨←, −1] og [0, 1], og voksende på [−1, 0] og [1, →⟩.",
+        "kriterier": [
+          "Faktoriserer f′(x) = 4x(x − 1)(x + 1).",
+          "Bruker fortegnslinja og angir riktige intervaller."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "v01",
+        "text": "Funksjonen f er gitt ved f(x) = x · e⁻ˣ.\na) Bestem eventuelle topp- og bunnpunkter.\nb) Bestem vendepunktet.\nc) Bestem limₓ→∞ f(x), og beskriv hvordan grafen oppfører seg for store x.",
+        "fasit": "a) f′(x) = e⁻ˣ − xe⁻ˣ = (1 − x)e⁻ˣ. f′ > 0 for x < 1 og f′ < 0 for x > 1, så toppunktet er (1, 1/e).\nb) f″(x) = −e⁻ˣ − (1 − x)e⁻ˣ = (x − 2)e⁻ˣ, som skifter fortegn i x = 2. Vendepunktet er (2, 2/e²).\nc) eˣ vokser mye raskere enn x, så x/eˣ → 0. Grafen nærmer seg x-aksen (y = 0 er en vannrett asymptote).",
+        "kriterier": [
+          "Finner f′(x) = (1 − x)e⁻ˣ og toppunktet (1, 1/e).",
+          "Finner f″(x) = (x − 2)e⁻ˣ og vendepunktet (2, 2/e²).",
+          "Begrunner at grenseverdien er 0 og tolker den som en vannrett asymptote."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v02",
+        "text": "Funksjonen f(x) = x³ + ax² + bx har et toppunkt i x = −1 og et bunnpunkt i x = 3. Bestem a og b, og vis at punktene virkelig er topp- og bunnpunkt.",
+        "fasit": "f′(x) = 3x² + 2ax + b må ha nullpunktene −1 og 3, altså f′(x) = 3(x + 1)(x − 3) = 3x² − 6x − 9. Da er 2a = −6, så a = −3, og b = −9. f″(x) = 6x − 6: f″(−1) = −12 < 0 (toppunkt) og f″(3) = 12 > 0 (bunnpunkt).",
+        "kriterier": [
+          "Bruker at f′(−1) = 0 og f′(3) = 0.",
+          "Finner a = −3 og b = −9.",
+          "Bekrefter topp- og bunnpunkt med f″ eller fortegnslinje."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v03",
+        "text": "La f(x) = ln x/x for x > 0.\na) Vis at f′(x) = (1 − ln x)/x².\nb) Bestem toppunktet.\nc) Bruk resultatet til å avgjøre hvilket tall som er størst av eᵖⁱ og πᵉ (eᵖⁱ betyr e opphøyd i π).",
+        "fasit": "a) Kvotientregelen: ((1/x) · x − ln x · 1)/x² = (1 − ln x)/x².\nb) f′ = 0 når ln x = 1, altså x = e. f′ > 0 for x < e og f′ < 0 for x > e, så toppunktet er (e, 1/e).\nc) Siden toppunktet er globalt og π ≠ e, er ln π/π < 1/e. Det gir e · ln π < π, altså ln(πᵉ) < ln(eᵖⁱ), og dermed πᵉ < eᵖⁱ. Tallet eᵖⁱ er størst.",
+        "kriterier": [
+          "Viser f′(x) med kvotientregelen.",
+          "Finner toppunktet (e, 1/e) med begrunnelse.",
+          "Bruker ulikheten ln π/π < 1/e til å vise at eᵖⁱ er størst."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v04",
+        "text": "La f(x) = x⁴ − 4x³.\na) Bestem eventuelle topp-, bunn- og terrassepunkter.\nb) Bestem vendepunktene.",
+        "fasit": "a) f′(x) = 4x³ − 12x² = 4x²(x − 3). I x = 0 skifter ikke f′ fortegn (negativ på begge sider), så (0, 0) er et terrassepunkt. I x = 3 går f′ fra negativ til positiv: bunnpunkt (3, −27).\nb) f″(x) = 12x² − 24x = 12x(x − 2), som skifter fortegn i x = 0 og x = 2. Vendepunktene er (0, 0) og (2, −16).",
+        "kriterier": [
+          "Faktoriserer f′(x) = 4x²(x − 3).",
+          "Finner terrassepunkt i (0, 0) og bunnpunkt (3, −27) med begrunnelse i fortegnet.",
+          "Finner vendepunktene (0, 0) og (2, −16)."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v05",
+        "text": "En bedrift har overskuddet O(x) = −0,02x³ + 3x² − 60x − 400 kroner per dag når den lager x enheter, der 0 ≤ x ≤ 120. Hvor mange enheter gir størst overskudd, og hvor stort blir det? Begrunn at svaret er det største overskuddet på hele intervallet.",
+        "fasit": "O′(x) = −0,06x² + 6x − 60 = 0 gir x² − 100x + 1000 = 0, så x ≈ 11,3 eller x ≈ 88,7. O′ skifter fra positiv til negativ i 88,7, som gir et toppunkt. Hele enheter: O(89) ≈ 3924 kr (O(88) ≈ 3923 kr). Endepunktene gir O(0) = −400 og O(120) = 1040, så 89 enheter gir størst overskudd, ca. 3920 kr.",
+        "kriterier": [
+          "Deriverer og løser O′(x) = 0 (x ≈ 11,3 og x ≈ 88,7).",
+          "Identifiserer toppunktet ved x ≈ 89 og finner overskuddet ca. 3920 kr.",
+          "Sammenligner med endepunktene for å vise at det er globalt maksimum."
+        ],
+        "vanskelighet": "vanskelig"
       }
     ]
   },

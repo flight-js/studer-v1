@@ -397,7 +397,8 @@
           "Finner riktig intervall etter første halvering, [1, 2].",
           "Finner [1, 1,5] og regner ut bredden 0,5."
         ],
-        "niva": "eksempel"
+        "niva": "eksempel",
+        "vanskelighet": "middels"
       },
       {
         "id": "s06",
@@ -426,6 +427,101 @@
           "Får med at sammensetningen også er kontinuerlig."
         ],
         "niva": "over-niva"
+      },
+      {
+        "id": "n01",
+        "text": "Funksjonen f er gitt ved f(x) = x² − 1 for x < 2 og f(x) = 2x + a for x ≥ 2. Bestem a slik at f blir kontinuerlig i x = 2.",
+        "fasit": "Fra venstre går f(x) mot 2² − 1 = 3. Fra høyre og i punktet er verdien 4 + a. Kontinuitet krever 4 + a = 3, så a = −1.",
+        "kriterier": [
+          "Setter grenseverdien fra venstre lik funksjonsverdien i x = 2.",
+          "Finner a = −1."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n02",
+        "text": "Vis at likningen x³ + x − 3 = 0 har en løsning mellom x = 1 og x = 2. Begrunn med skjæringssetningen.",
+        "fasit": "La f(x) = x³ + x − 3. f(1) = −1 < 0 og f(2) = 7 > 0. f er et polynom og derfor kontinuerlig, så ifølge skjæringssetningen har f et nullpunkt mellom 1 og 2.",
+        "kriterier": [
+          "Regner ut f(1) og f(2) og ser at de har motsatt fortegn.",
+          "Begrunner med at f er kontinuerlig (polynom) og bruker skjæringssetningen."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n03",
+        "text": "La f(x) = (x² − 9)/(x − 3) for x ≠ 3. Hvilken verdi må f(3) få for at f skal bli kontinuerlig i x = 3? Begrunn svaret.",
+        "fasit": "For x ≠ 3 er f(x) = (x − 3)(x + 3)/(x − 3) = x + 3, så limₓ→₃ f(x) = 6. Setter vi f(3) = 6, er grenseverdien lik funksjonsverdien, og f blir kontinuerlig.",
+        "kriterier": [
+          "Finner grenseverdien 6 ved faktorisering.",
+          "Forklarer at f(3) må være lik grenseverdien."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n04",
+        "text": "Er f(x) = |x − 2| kontinuerlig i x = 2? Er den deriverbar der? Begrunn begge svarene.",
+        "fasit": "Kontinuerlig: både fra venstre og høyre går f(x) mot 0 = f(2). Ikke deriverbar: til venstre er f(x) = 2 − x med stigningstall −1, til høyre er f(x) = x − 2 med stigningstall 1. Grafen har en knekk, så den deriverte finnes ikke.",
+        "kriterier": [
+          "Viser kontinuitet med grenseverdier fra begge sider lik f(2) = 0.",
+          "Viser at stigningstallet er −1 fra venstre og 1 fra høyre, så f ikke er deriverbar."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "v01",
+        "text": "Funksjonen f er gitt ved f(x) = ax² + 1 for x ≤ 1 og f(x) = 3x + b for x > 1.\na) Finn en sammenheng mellom a og b som gjør f kontinuerlig i x = 1.\nb) Bestem a og b slik at f også er deriverbar i x = 1.",
+        "fasit": "a) Venstre: a + 1. Høyre: 3 + b. Kontinuitet: a + 1 = 3 + b, altså b = a − 2.\nb) Den deriverte fra venstre er 2ax = 2a i x = 1, fra høyre 3. Da må 2a = 3, så a = 3/2 og b = 3/2 − 2 = −1/2.",
+        "kriterier": [
+          "Setter grenseverdiene fra begge sider like og får b = a − 2.",
+          "Setter de deriverte fra begge sider like: 2a = 3.",
+          "Finner a = 3/2 og b = −1/2."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v02",
+        "text": "Vis at likningen eˣ = 3 − x har nøyaktig én løsning. Bruk skjæringssetningen for å vise at det finnes en løsning, og derivasjon for å vise at det bare finnes én.",
+        "fasit": "La g(x) = eˣ + x − 3, som er kontinuerlig. g(0) = 1 − 3 = −2 < 0 og g(1) = e − 2 ≈ 0,72 > 0, så g har et nullpunkt mellom 0 og 1. g′(x) = eˣ + 1 > 0 for alle x, så g er strengt voksende og kan bare krysse x-aksen én gang. Likningen har derfor nøyaktig én løsning.",
+        "kriterier": [
+          "Skriver om til g(x) = eˣ + x − 3 = 0 og finner fortegnsskifte, for eksempel mellom 0 og 1.",
+          "Bruker skjæringssetningen med begrunnelse i at g er kontinuerlig.",
+          "Viser at g′(x) > 0, så g er strengt voksende og har høyst ett nullpunkt."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v03",
+        "text": "Funksjonen f er gitt ved f(x) = x² + kx for x < 1 og f(x) = 2kx − 1 for x ≥ 1.\na) Bestem k slik at f er kontinuerlig i x = 1.\nb) Undersøk om f da er deriverbar i x = 1.",
+        "fasit": "a) Fra venstre: 1 + k. I punktet: 2k − 1. 1 + k = 2k − 1 gir k = 2.\nb) Med k = 2 er den deriverte fra venstre 2x + 2 = 4 i x = 1, og fra høyre 2k = 4. De er like, så f er deriverbar i x = 1 med f′(1) = 4.",
+        "kriterier": [
+          "Setter opp 1 + k = 2k − 1 og finner k = 2.",
+          "Finner den deriverte fra venstre (4) og fra høyre (4).",
+          "Konkluderer med at f er deriverbar fordi de to er like."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v04",
+        "text": "Funksjonen f(x) = x³ − 2x − 5 har ett nullpunkt mellom 2 og 3. Bruk halveringsmetoden tre ganger, og oppgi intervallet nullpunktet ligger i. Vis fortegnene du bruker.",
+        "fasit": "f(2) = −1 < 0 og f(3) = 16 > 0. Midtpunkt 2,5: f(2,5) ≈ 5,63 > 0, nytt intervall [2; 2,5]. Midtpunkt 2,25: f(2,25) ≈ 1,89 > 0, nytt intervall [2; 2,25]. Midtpunkt 2,125: f(2,125) ≈ 0,35 > 0, nytt intervall [2; 2,125]. Nullpunktet ligger mellom 2 og 2,125.",
+        "kriterier": [
+          "Bruker fortegnet i midtpunktet til å velge riktig halvdel hver gang.",
+          "Regner ut f(2,5), f(2,25) og f(2,125) riktig (alle positive).",
+          "Ender med intervallet [2; 2,125]."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v05",
+        "text": "Gi et eksempel på en funksjon som er kontinuerlig i x = 0, men ikke deriverbar der, og et eksempel på en funksjon som er definert i x = 0, men ikke kontinuerlig der. Begrunn begge eksemplene med grenseverdier.",
+        "fasit": "f(x) = |x| er kontinuerlig i 0 fordi grenseverdien fra begge sider er 0 = f(0), men stigningstallet er −1 fra venstre og 1 fra høyre, så den er ikke deriverbar. g(x) = 0 for x < 0 og g(x) = 1 for x ≥ 0 er definert i 0, men grenseverdien fra venstre er 0 og fra høyre 1, så grenseverdien finnes ikke, og g er ikke kontinuerlig.",
+        "kriterier": [
+          "Gir et riktig eksempel på kontinuerlig, men ikke deriverbar funksjon (for eksempel |x|).",
+          "Begrunner med ulike stigningstall (deriverte) fra venstre og høyre.",
+          "Gir et riktig eksempel på en diskontinuerlig funksjon og begrunner med ulike grenseverdier fra hver side."
+        ],
+        "vanskelighet": "vanskelig"
       }
     ]
   },

@@ -460,7 +460,8 @@
         "kriterier": [
           "Knytter lg a og lg b til eksponentialform med grunntall 10.",
           "Bruker at produktet av potenser med samme grunntall får summen av eksponentene."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s06",
@@ -489,6 +490,101 @@
           "Sier at intensiteten blir ti ganger så stor."
         ],
         "niva": "eksempel"
+      },
+      {
+        "id": "n01",
+        "text": "Løs likningen 3 · 2ˣ = 48.",
+        "fasit": "2ˣ = 16 = 2⁴, så x = 4.",
+        "kriterier": [
+          "Deler med 3 og får 2ˣ = 16.",
+          "Finner x = 4."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n02",
+        "text": "Løs likningen lg(x + 3) + lg x = 1.",
+        "fasit": "lg(x(x + 3)) = 1 gir x² + 3x = 10, altså x² + 3x − 10 = 0, så x = 2 eller x = −5. lg x krever x > 0, så x = 2.",
+        "kriterier": [
+          "Slår sammen logaritmene og får x² + 3x − 10 = 0.",
+          "Forkaster x = −5 og svarer x = 2."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n03",
+        "text": "Løs likningen e²ˣ − 5eˣ + 6 = 0.",
+        "fasit": "Med u = eˣ blir likningen u² − 5u + 6 = 0, så u = 2 eller u = 3. eˣ = 2 gir x = ln 2, og eˣ = 3 gir x = ln 3.",
+        "kriterier": [
+          "Setter u = eˣ og løser andregradslikningen.",
+          "Finner x = ln 2 og x = ln 3."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n04",
+        "text": "Forenkle uttrykket (a² · b⁻³)² / (a³ · b⁻⁴).",
+        "fasit": "Telleren blir a⁴b⁻⁶. Divisjon gir a^(4 − 3) · b^(−6 + 4) = a · b⁻² = a/b².",
+        "kriterier": [
+          "Bruker potensregelen for potens av potens.",
+          "Får a/b²."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "v01",
+        "text": "Løs likningen (ln x)² − ln x³ = 4.",
+        "fasit": "ln x³ = 3 ln x. Med u = ln x: u² − 3u − 4 = 0, så u = 4 eller u = −1. Det gir x = e⁴ eller x = e⁻¹ = 1/e. Begge er positive og gyldige.",
+        "kriterier": [
+          "Skriver om ln x³ til 3 ln x.",
+          "Løser u² − 3u − 4 = 0.",
+          "Finner x = e⁴ og x = 1/e."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v02",
+        "text": "Løs ulikheten 2 · 3ˣ > 5 · 2ˣ. Oppgi svaret eksakt og med to desimaler.",
+        "fasit": "Deler med 2 · 2ˣ (positivt): (3/2)ˣ > 5/2. Tar ln (voksende): x · ln 1,5 > ln 2,5. Siden ln 1,5 > 0, blir x > ln 2,5/ln 1,5 ≈ 2,26.",
+        "kriterier": [
+          "Samler potensene til (3/2)ˣ > 5/2.",
+          "Tar logaritmen og begrunner at ulikhetstegnet beholdes.",
+          "Får x > ln 2,5/ln 1,5 ≈ 2,26."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v03",
+        "text": "Løs likningen lg(2x + 4) − lg(x − 1) = 1.",
+        "fasit": "lg((2x + 4)/(x − 1)) = 1 gir (2x + 4)/(x − 1) = 10, altså 2x + 4 = 10x − 10, 8x = 14 og x = 7/4. Kontroll: x − 1 = 3/4 > 0 og 2x + 4 > 0, så x = 7/4 er gyldig.",
+        "kriterier": [
+          "Bruker regelen for differansen av logaritmer.",
+          "Løser og får x = 7/4.",
+          "Kontrollerer at argumentene er positive."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v04",
+        "text": "Vis at lg(a/b) = lg a − lg b for positive a og b. Bruk at a = 10ᵖ og b = 10^q.",
+        "fasit": "Med lg a = p og lg b = q er a = 10ᵖ og b = 10^q. Da er a/b = 10ᵖ/10^q = 10^(p − q). Altså er lg(a/b) = p − q = lg a − lg b.",
+        "kriterier": [
+          "Skriver a og b som tierpotenser.",
+          "Bruker potensregelen for divisjon.",
+          "Konkluderer med lg(a/b) = lg a − lg b."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v05",
+        "text": "Løs likningen 4ˣ − 2ˣ⁺¹ − 8 = 0.",
+        "fasit": "4ˣ = (2ˣ)² og 2ˣ⁺¹ = 2 · 2ˣ. Med u = 2ˣ: u² − 2u − 8 = 0, så u = 4 eller u = −2. 2ˣ kan ikke være negativ, så 2ˣ = 4 og x = 2.",
+        "kriterier": [
+          "Skriver om til en andregradslikning i u = 2ˣ.",
+          "Løser og forkaster den negative løsningen.",
+          "Får x = 2."
+        ],
+        "vanskelighet": "vanskelig"
       }
     ]
   },

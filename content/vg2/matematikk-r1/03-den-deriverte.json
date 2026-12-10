@@ -379,7 +379,8 @@
         "kriterier": [
           "Setter f(x) = x² og a = 2 inn i differansebrøken og forenkler den riktig.",
           "Bruker at h går mot 0 til å få f′(2) = 4."
-        ]
+        ],
+        "vanskelighet": "middels"
       },
       {
         "id": "s04",
@@ -389,7 +390,8 @@
           "Bruker den symmetriske differansen med nevneren 2h.",
           "Regner ut estimatet 4."
         ],
-        "niva": "eksempel"
+        "niva": "eksempel",
+        "vanskelighet": "middels"
       },
       {
         "id": "s05",
@@ -429,6 +431,101 @@
           "Forklarer at en loddrett tangent gir uendelig stigningstall."
         ],
         "niva": "eksempel"
+      },
+      {
+        "id": "n01",
+        "text": "Finn likningen for tangenten til grafen til f(x) = x² − 3x i punktet (4, f(4)).",
+        "fasit": "f(4) = 16 − 12 = 4 og f′(x) = 2x − 3, så f′(4) = 5. Tangenten: y − 4 = 5(x − 4), altså y = 5x − 16.",
+        "kriterier": [
+          "Finner punktet (4, 4) og stigningstallet f′(4) = 5.",
+          "Setter opp tangentlikningen y = 5x − 16."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n02",
+        "text": "Finn den gjennomsnittlige vekstfarten til f(x) = x³ fra x = 1 til x = 3, og sammenlign med den momentane vekstfarten i x = 2.",
+        "fasit": "Gjennomsnittlig vekstfart: (f(3) − f(1))/(3 − 1) = (27 − 1)/2 = 13. Momentan vekstfart i x = 2: f′(x) = 3x², så f′(2) = 12. Den gjennomsnittlige er litt større enn den momentane i midtpunktet.",
+        "kriterier": [
+          "Regner ut gjennomsnittlig vekstfart 13.",
+          "Regner ut f′(2) = 12 og sammenligner."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n03",
+        "text": "Bruk definisjonen av den deriverte til å finne f′(x) når f(x) = 3x² + 1. Vis stegene.",
+        "fasit": "(f(x + h) − f(x))/h = (3(x + h)² + 1 − 3x² − 1)/h = (6xh + 3h²)/h = 6x + 3h. Når h → 0, får vi f′(x) = 6x.",
+        "kriterier": [
+          "Setter inn i differansebrøken og utvider (x + h)².",
+          "Forkorter h og lar h → 0, og får 6x."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "n04",
+        "text": "Posisjonen til en bil er s(t) = 2t² + 3t meter etter t sekunder. Finn farten etter 4 sekunder, og forklar hva den deriverte betyr her.",
+        "fasit": "s′(t) = 4t + 3, så s′(4) = 19. Farten etter 4 sekunder er 19 m/s. Den deriverte av posisjonen er den momentane farten – hvor mange meter bilen beveger seg per sekund akkurat da.",
+        "kriterier": [
+          "Deriverer og finner s′(4) = 19 m/s.",
+          "Tolker den deriverte som momentan fart med riktig enhet."
+        ],
+        "vanskelighet": "middels"
+      },
+      {
+        "id": "v01",
+        "text": "Grafen til f(x) = x² har tangenter som går gjennom punktet (1, −3), som ikke ligger på grafen. Bestem tangeringspunktene og likningene for tangentene.",
+        "fasit": "Tangenten i x = a har stigningstall 2a og går gjennom (a, a²): y = 2ax − a². Den skal gå gjennom (1, −3): −3 = 2a − a², altså a² − 2a − 3 = 0, som gir a = 3 eller a = −1. Tangentene er y = 6x − 9 (tangerer i (3, 9)) og y = −2x − 1 (tangerer i (−1, 1)).",
+        "kriterier": [
+          "Setter opp en generell tangent i x = a: y = 2ax − a².",
+          "Setter inn (1, −3) og løser a² − 2a − 3 = 0.",
+          "Finner begge tangentene y = 6x − 9 og y = −2x − 1."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v02",
+        "text": "Bestem alle tangentene til grafen til f(x) = x³ − 3x som er parallelle med linjen y = 9x + 1.",
+        "fasit": "Parallell betyr stigningstall 9: f′(x) = 3x² − 3 = 9 gir x² = 4, så x = 2 eller x = −2. f(2) = 2 gir y = 9x − 16. f(−2) = −2 gir y = 9x + 16.",
+        "kriterier": [
+          "Setter f′(x) = 9 og finner x = ±2.",
+          "Finner funksjonsverdiene i begge punktene.",
+          "Setter opp begge tangentene y = 9x − 16 og y = 9x + 16."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v03",
+        "text": "Bruk definisjonen av den deriverte til å vise at f′(x) = 1/(2√x) når f(x) = √x og x > 0.",
+        "fasit": "(√(x + h) − √x)/h. Vi ganger med √(x + h) + √x: ((x + h) − x)/(h(√(x + h) + √x)) = 1/(√(x + h) + √x). Når h → 0, får vi 1/(2√x).",
+        "kriterier": [
+          "Setter opp differansebrøken for √x.",
+          "Ganger med den konjugerte og forkorter h.",
+          "Lar h → 0 og får 1/(2√x)."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v04",
+        "text": "Funksjonen f(x) = x² + bx + c har en tangent i x = 1 med likningen y = 4x − 3. Bestem b og c.",
+        "fasit": "Stigningstallet: f′(1) = 2 + b = 4, så b = 2. Tangenten og grafen har samme verdi i x = 1: f(1) = 1 + 2 + c = 4 − 3 = 1, så c = −2. f(x) = x² + 2x − 2.",
+        "kriterier": [
+          "Bruker f′(1) = 4 og finner b = 2.",
+          "Bruker at f(1) er lik tangentens verdi i x = 1.",
+          "Finner c = −2."
+        ],
+        "vanskelighet": "vanskelig"
+      },
+      {
+        "id": "v05",
+        "text": "Vannmengden i en tank er V(t) = 200 + 30t − t² liter, der t er tiden i minutter.\na) Finn den gjennomsnittlige endringen de første 10 minuttene.\nb) Når er vannmengden størst, og hvor stor er den da?\nc) Når er tanken tom?",
+        "fasit": "a) V(0) = 200 og V(10) = 400, så (400 − 200)/10 = 20 liter per minutt.\nb) V′(t) = 30 − 2t = 0 gir t = 15. V′ skifter fra positiv til negativ, så V(15) = 425 liter er størst.\nc) −t² + 30t + 200 = 0 gir t = (30 + √1700)/2 ≈ 35,6 minutter (den negative løsningen forkastes).",
+        "kriterier": [
+          "Finner gjennomsnittlig endring 20 L/min.",
+          "Finner maksimum V(15) = 425 L med derivasjon og begrunnelse.",
+          "Løser andregradslikningen og får t ≈ 35,6 min."
+        ],
+        "vanskelighet": "vanskelig"
       }
     ]
   },
