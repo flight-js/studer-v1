@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det du endrer i et forsøk"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det du måler i et forsøk"
+    },
+    {
+      "begrep": "Måleusikkerhet",
+      "kort": "hvor nøyaktig en måling er, angitt med ±"
+    },
+    {
+      "begrep": "Tilfeldig feil",
+      "kort": "avvik som varierer fra måling til måling og reduseres ved å ta gjennomsnitt"
+    },
+    {
+      "begrep": "Systematisk feil",
+      "kort": "avvik som påvirker alle målinger likt, som en vekt som ikke er nullstilt"
+    },
+    {
+      "begrep": "Relativ usikkerhet",
+      "kort": "den absolutte unøyaktigheten delt på måleverdien, ofte oppgitt i prosent"
+    },
+    {
+      "begrep": "Gjeldende siffer",
+      "kort": "sifrene som sier noe om nøyaktigheten i et tall, som tre i 2,50"
+    },
+    {
+      "begrep": "SI-grunnenheter",
+      "kort": "blant annet meter, kilogram, sekund, ampere og kelvin"
+    },
+    {
+      "begrep": "Newton (N)",
+      "kort": "kg·m/s²"
+    },
+    {
+      "begrep": "Joule (J)",
+      "kort": "N·m"
+    },
+    {
+      "begrep": "Regresjon",
+      "kort": "å finne funksjonen som passer best til måledata"
+    },
+    {
+      "begrep": "Linearisere",
+      "kort": "å velge akser slik at sammenhengen blir en rett linje"
+    },
+    {
+      "begrep": "Modell",
+      "kort": "forenklet beskrivelse som kan forklare og forutsi"
+    },
+    {
+      "begrep": "Gyldighetsområde",
+      "kort": "situasjonene der modellen gir gode resultater"
+    },
+    {
+      "begrep": "Standardform",
+      "kort": "a · 10ⁿ med 1 ≤ a < 10"
+    }
+  ]
 }

@@ -494,5 +494,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Elementærladning e",
+      "kort": "1,60 · 10⁻¹⁹ C"
+    },
+    {
+      "begrep": "Coulomb (C)",
+      "kort": "enhet for elektrisk ladning"
+    },
+    {
+      "begrep": "Strøm",
+      "kort": "I = Q / t, målt i ampere"
+    },
+    {
+      "begrep": "Spenning",
+      "kort": "U = W / Q, energi per ladning, målt i volt"
+    },
+    {
+      "begrep": "Resistans",
+      "kort": "hvor mye en komponent hindrer strømmen, målt i ohm"
+    },
+    {
+      "begrep": "Ohms lov",
+      "kort": "U = R · I"
+    },
+    {
+      "begrep": "Resistivitet",
+      "kort": "materialegenskap i R = ρL / A"
+    },
+    {
+      "begrep": "Seriekobling",
+      "kort": "samme strøm; R = R₁ + R₂"
+    },
+    {
+      "begrep": "Parallellkobling",
+      "kort": "samme spenning; 1/R = 1/R₁ + 1/R₂"
+    },
+    {
+      "begrep": "Kirchhoffs strømlov",
+      "kort": "summen av I inn i et knutepunkt er lik summen ut"
+    },
+    {
+      "begrep": "Kirchhoffs spenningslov",
+      "kort": "rundt en lukket sløyfe er økningene i U lik fallene i U"
+    },
+    {
+      "begrep": "Elektrisk effekt",
+      "kort": "P = U · I"
+    },
+    {
+      "begrep": "Kilowattime",
+      "kort": "1 kWh = 3,6 MJ"
+    },
+    {
+      "begrep": "Amperemeter",
+      "kort": "kobles i serie, liten resistans"
+    },
+    {
+      "begrep": "Voltmeter",
+      "kort": "kobles i parallell, stor resistans"
+    },
+    {
+      "begrep": "Jordfeilbryter",
+      "kort": "sikring som kutter kretsen når strøm lekker ut, for eksempel gjennom en person"
+    }
+  ]
 }

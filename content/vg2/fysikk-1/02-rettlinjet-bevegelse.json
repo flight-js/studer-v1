@@ -460,5 +460,51 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Forflytning",
+      "kort": "endring i posisjon, Δs – kan være negativ"
+    },
+    {
+      "begrep": "Gjennomsnittsfart",
+      "kort": "Δs / Δt"
+    },
+    {
+      "begrep": "Akselerasjon",
+      "kort": "a = Δv / Δt, enhet m/s²"
+    },
+    {
+      "begrep": "Stigningstall i s-t-graf",
+      "kort": "farten"
+    },
+    {
+      "begrep": "Stigningstall i v-t-graf",
+      "kort": "akselerasjonen"
+    },
+    {
+      "begrep": "Areal under v-t-graf",
+      "kort": "forflytningen"
+    },
+    {
+      "begrep": "g",
+      "kort": "tyngdeakselerasjonen nær jordoverflaten, rundt 9,81 m/s²"
+    },
+    {
+      "begrep": "Fritt fall",
+      "kort": "bevegelse der bare tyngdekraften virker, med konstant akselerasjon g"
+    },
+    {
+      "begrep": "Toppunkt i loddrett kast",
+      "kort": "farten er null, men akselerasjonen er fortsatt −g"
+    },
+    {
+      "begrep": "Positiv retning",
+      "kort": "den veien vi definerer som pluss for fart og akselerasjon"
+    },
+    {
+      "begrep": "Konstant akselerasjon",
+      "kort": "forutsetningen for bevegelseslikningene"
+    }
+  ]
 }

@@ -493,5 +493,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Thomsons modell",
+      "kort": "elektroner i en jevnt fordelt positiv masse – rosinbollemodellen (1897)"
+    },
+    {
+      "begrep": "Rutherfords gullfolieforsøk",
+      "kort": "viste at atomet har en liten, tung, positiv kjerne (1911)"
+    },
+    {
+      "begrep": "Bohrs atommodell",
+      "kort": "elektroner i bestemte energinivåer (1913)"
+    },
+    {
+      "begrep": "Kvantemekanisk modell",
+      "kort": "elektroner som sannsynlighetsskyer (orbitaler)"
+    },
+    {
+      "begrep": "Foton",
+      "kort": "energipakke av lys med E = hf"
+    },
+    {
+      "begrep": "Plancks konstant h",
+      "kort": "6,63 · 10⁻³⁴ J·s"
+    },
+    {
+      "begrep": "Fotoelektrisk effekt",
+      "kort": "lys slår løs ladde partikler fra metall bare over en viss frekvens; Einstein 1905"
+    },
+    {
+      "begrep": "Emisjonsspekter",
+      "kort": "lyse linjer fra elektroner som faller til lavere energinivå"
+    },
+    {
+      "begrep": "Absorpsjonsspekter",
+      "kort": "mørke linjer der kald gass har tatt opp bestemte bølgelengder"
+    },
+    {
+      "begrep": "Hydrogenets energinivåer",
+      "kort": "Eₙ = −B / n², B = 2,18 · 10⁻¹⁸ J"
+    },
+    {
+      "begrep": "Fusjon",
+      "kort": "lette kjerner smelter sammen til tyngre og frigjør energi"
+    },
+    {
+      "begrep": "Jern",
+      "kort": "grensen for energigivende fusjon i stjerner"
+    },
+    {
+      "begrep": "Supernova",
+      "kort": "eksploderende stjerne der tunge grunnstoffer dannes"
+    },
+    {
+      "begrep": "Nøytronstjernekollisjon",
+      "kort": "danner tunge grunnstoffer som gull – observert i 2017"
+    },
+    {
+      "begrep": "Fisjon",
+      "kort": "en tung kjerne spaltes i to lettere kjerner, og massedifferansen blir til energi"
+    },
+    {
+      "begrep": "Bindingsenergi per nukleon",
+      "kort": "arbeidet for å splitte en kjerne, delt på antall kjernepartikler; størst ved jern"
+    }
+  ]
 }

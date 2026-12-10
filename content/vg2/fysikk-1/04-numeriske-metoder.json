@@ -455,5 +455,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Numerisk metode",
+      "kort": "å løse et problem steg for steg med små tidssteg"
+    },
+    {
+      "begrep": "Eulers metode",
+      "kort": "oppdaterer fart og posisjon med v + aΔt og s + vΔt"
+    },
+    {
+      "begrep": "Tidssteg Δt",
+      "kort": "den lille tiden vi antar at a og v er konstante i"
+    },
+    {
+      "begrep": "Ikke-konstant akselerasjon",
+      "kort": "når kreftene endrer seg underveis – krever numeriske metoder"
+    },
+    {
+      "begrep": "Luftmotstand kv²",
+      "kort": "modell der bremsekraften fra lufta øker med kvadratet av farten"
+    },
+    {
+      "begrep": "Luftmotstandskonstant k",
+      "kort": "avhenger av form, areal og luftens tetthet"
+    },
+    {
+      "begrep": "Terminalfart",
+      "kort": "konstant fart når luftmotstanden er like stor som tyngden"
+    },
+    {
+      "begrep": "Løkke (while)",
+      "kort": "gjentar beregningene til en betingelse ikke lenger er oppfylt"
+    },
+    {
+      "begrep": "Mindre tidssteg",
+      "kort": "mer nøyaktig, men flere beregninger"
+    },
+    {
+      "begrep": "Halvere Δt",
+      "kort": "test av om tidssteget er lite nok"
+    },
+    {
+      "begrep": "Plotte resultater",
+      "kort": "lagre t, s og v i lister og tegne grafer"
+    },
+    {
+      "begrep": "Fallskjermhopper",
+      "kort": "klassisk eksempel på bevegelse med ikke-konstant akselerasjon"
+    }
+  ]
 }

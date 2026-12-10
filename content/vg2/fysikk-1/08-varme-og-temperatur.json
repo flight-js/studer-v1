@@ -454,5 +454,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Temperatur",
+      "kort": "mål på partiklenes gjennomsnittlige kinetiske energi"
+    },
+    {
+      "begrep": "Kelvin",
+      "kort": "T = t + 273,15"
+    },
+    {
+      "begrep": "Absolutt nullpunkt",
+      "kort": "0 K = −273,15 °C, laveste mulige temperatur"
+    },
+    {
+      "begrep": "Indre energi",
+      "kort": "den totale bevegelses- og bindingsenergien til alle partiklene i et stoff"
+    },
+    {
+      "begrep": "Varme",
+      "kort": "energi som overføres på grunn av temperaturforskjell"
+    },
+    {
+      "begrep": "Termodynamikkens 1. lov",
+      "kort": "ΔU = Q + W"
+    },
+    {
+      "begrep": "Spesifikk varmekapasitet",
+      "kort": "energi per kg og kelvin for å øke temperaturen; Q = cmΔT"
+    },
+    {
+      "begrep": "c for vann",
+      "kort": "omtrent 4180 J/(kg·K)"
+    },
+    {
+      "begrep": "Spesifikk smeltevarme for is",
+      "kort": "omtrent 334 kJ/kg"
+    },
+    {
+      "begrep": "Spesifikk fordampningsvarme for vann",
+      "kort": "omtrent 2,26 MJ/kg"
+    },
+    {
+      "begrep": "Faseovergang",
+      "kort": "temperaturen er konstant mens stoffet smelter eller fordamper"
+    },
+    {
+      "begrep": "Varmeledning",
+      "kort": "energioverføring ved at partikler støter mot hverandre"
+    },
+    {
+      "begrep": "Konveksjon",
+      "kort": "varm væske eller gass strømmer og fører energi med seg"
+    },
+    {
+      "begrep": "Varmestråling",
+      "kort": "elektromagnetiske bølger som alle legemer sender ut, mer jo høyere temperatur"
+    },
+    {
+      "begrep": "Termodynamikkens 2. lov",
+      "kort": "varme går av seg selv bare fra varmt til kaldt"
+    },
+    {
+      "begrep": "Varmepumpe",
+      "kort": "flytter termisk energi fra kaldt til varmt sted ved hjelp av arbeid"
+    }
+  ]
 }

@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Svart legeme",
+      "kort": "idealisert gjenstand som absorberer all stråling som treffer den"
+    },
+    {
+      "begrep": "Wiens forskyvningslov",
+      "kort": "λ_maks · T = 2,90 · 10⁻³ m·K"
+    },
+    {
+      "begrep": "Stefan–Boltzmanns lov",
+      "kort": "I = σT⁴"
+    },
+    {
+      "begrep": "σ",
+      "kort": "5,67 · 10⁻⁸ W/(m²·K⁴)"
+    },
+    {
+      "begrep": "Solas strålingstopp",
+      "kort": "rundt 500 nm – synlig lys"
+    },
+    {
+      "begrep": "Jordas strålingstopp",
+      "kort": "rundt 10 µm, i det infrarøde området"
+    },
+    {
+      "begrep": "Solarkonstanten",
+      "kort": "omtrent 1361 W/m² utenfor atmosfæren"
+    },
+    {
+      "begrep": "Albedo",
+      "kort": "andelen sollys som reflekteres – for jorda rundt 30 %"
+    },
+    {
+      "begrep": "Absorbert solstråling i snitt",
+      "kort": "omtrent 238 W/m²"
+    },
+    {
+      "begrep": "Jorda uten drivhuseffekt",
+      "kort": "rundt 255 K, altså −18 °C"
+    },
+    {
+      "begrep": "Drivhuseffekten",
+      "kort": "gasser i atmosfæren absorberer infrarød stråling og sender noe tilbake mot bakken"
+    },
+    {
+      "begrep": "Drivhusgasser",
+      "kort": "vanndamp, CO₂ og metan med flere"
+    },
+    {
+      "begrep": "Tilbakekobling",
+      "kort": "prosess som forsterker eller demper en endring, som is–albedo"
+    },
+    {
+      "begrep": "IPCC",
+      "kort": "FNs klimapanel, som sammenstiller klimaforskningen"
+    },
+    {
+      "begrep": "Vær og klima",
+      "kort": "det første er kortsiktig; det andre er gjennomsnittet over minst 30 år"
+    }
+  ]
 }

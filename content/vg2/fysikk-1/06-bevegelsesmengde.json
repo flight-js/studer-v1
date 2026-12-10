@@ -444,5 +444,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bevegelsesmengde",
+      "kort": "p = m · v, enhet kg·m/s"
+    },
+    {
+      "begrep": "Impuls",
+      "kort": "I = F · Δt, enhet N·s"
+    },
+    {
+      "begrep": "Impulsloven",
+      "kort": "kraft ganget med tid er lik endringen i bevegelsesmengde: FΔt = Δp"
+    },
+    {
+      "begrep": "Isolert system",
+      "kort": "samling av legemer der ytre krefter kan ses bort fra, så p er bevart"
+    },
+    {
+      "begrep": "Bevaring av bevegelsesmengde",
+      "kort": "samlet p er lik før og etter i et isolert system"
+    },
+    {
+      "begrep": "Fullstendig elastisk støt",
+      "kort": "både p og kinetisk energi er bevart"
+    },
+    {
+      "begrep": "Uelastisk støt",
+      "kort": "p er bevart, men noe Eₖ går tapt til andre former"
+    },
+    {
+      "begrep": "Fullstendig uelastisk støt",
+      "kort": "legemene henger sammen etter kollisjonen, og mye kinetisk energi går tapt"
+    },
+    {
+      "begrep": "Rekyl",
+      "kort": "bakoverbevegelse når noe skytes ut forover"
+    },
+    {
+      "begrep": "Kollisjonspute",
+      "kort": "øker tiden for stansen og reduserer kraften"
+    },
+    {
+      "begrep": "Rakettprinsippet",
+      "kort": "gass skytes bakover, og fartøyet får like stor bevegelsesmengde framover"
+    },
+    {
+      "begrep": "Vektor",
+      "kort": "størrelse med både tallverdi og retning"
+    },
+    {
+      "begrep": "Sammenheng med Newtons 3. lov",
+      "kort": "like store, motsatte impulser mellom legemene"
+    },
+    {
+      "begrep": "N·s",
+      "kort": "samme enhet som kg·m/s"
+    }
+  ]
 }

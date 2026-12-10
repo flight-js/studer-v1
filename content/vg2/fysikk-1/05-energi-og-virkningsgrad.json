@@ -476,5 +476,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arbeid",
+      "kort": "W = F · s · cos α, målt i joule"
+    },
+    {
+      "begrep": "Kinetisk energi",
+      "kort": "Eₖ = ½mv²"
+    },
+    {
+      "begrep": "Potensiell energi",
+      "kort": "Eₚ = mgh"
+    },
+    {
+      "begrep": "Nullnivå",
+      "kort": "høyden vi velger at Eₚ = 0"
+    },
+    {
+      "begrep": "Mekanisk energi",
+      "kort": "E = Eₖ + Eₚ"
+    },
+    {
+      "begrep": "Bevaring av mekanisk energi",
+      "kort": "gjelder når bare tyngdekraften gjør arbeid"
+    },
+    {
+      "begrep": "Arbeid–energi-setningen",
+      "kort": "ΣF·s = ΔEₖ: kraftsummen ganget med strekningen gir endringen i bevegelsesenergi"
+    },
+    {
+      "begrep": "Indre energi",
+      "kort": "partiklenes samlede bevegelses- og bindingsenergi i et stoff; øker ved friksjon"
+    },
+    {
+      "begrep": "Effekt",
+      "kort": "P = W / t, målt i watt"
+    },
+    {
+      "begrep": "Watt",
+      "kort": "J/s"
+    },
+    {
+      "begrep": "Energiprinsippet",
+      "kort": "den totale mengden kan verken skapes eller forsvinne, bare omformes"
+    },
+    {
+      "begrep": "Energikvalitet",
+      "kort": "hvor nyttig og lett omformbar den er; elektrisitet høy, spillvarme lav"
+    },
+    {
+      "begrep": "Virkningsgrad",
+      "kort": "η = nyttig energi / tilført energi"
+    },
+    {
+      "begrep": "Fart etter fall fra høyden h",
+      "kort": "v = √(2gh) uten luftmotstand"
+    },
+    {
+      "begrep": "Negativt arbeid",
+      "kort": "når kraften virker mot bevegelsen, som friksjon"
+    }
+  ]
 }

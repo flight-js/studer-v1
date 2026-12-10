@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kraft",
+      "kort": "påvirkning som kan endre bevegelse eller form, målt i newton"
+    },
+    {
+      "begrep": "Newtons 1. lov",
+      "kort": "ΣF = 0 gir ro eller konstant fart i rett linje"
+    },
+    {
+      "begrep": "Newtons 2. lov",
+      "kort": "ΣF = m · a"
+    },
+    {
+      "begrep": "Newtons 3. lov",
+      "kort": "kraft og motkraft er like store, motsatt rettet og virker på hvert sitt legeme"
+    },
+    {
+      "begrep": "Tyngdekraft",
+      "kort": "G = m · g"
+    },
+    {
+      "begrep": "Normalkraft",
+      "kort": "trykket fra underlaget, som virker vinkelrett på flaten"
+    },
+    {
+      "begrep": "Friksjon",
+      "kort": "R = μ · N – motvirker bevegelse langs underlaget"
+    },
+    {
+      "begrep": "Friksjonstall μ",
+      "kort": "forholdet R/N som beskriver hvor ru to flater er mot hverandre"
+    },
+    {
+      "begrep": "Luftmotstand",
+      "kort": "øker med farten, ofte L = k · v²"
+    },
+    {
+      "begrep": "Snordrag",
+      "kort": "kraft fra en snor eller et tau"
+    },
+    {
+      "begrep": "Kraftdiagram",
+      "kort": "figur som viser alle kreftene som virker på et legeme"
+    },
+    {
+      "begrep": "Skråplan: langs planet",
+      "kort": "G · sin α"
+    },
+    {
+      "begrep": "Skråplan: vinkelrett på planet",
+      "kort": "G · cos α"
+    },
+    {
+      "begrep": "Heis som akselererer opp",
+      "kort": "N = m(g + a) – man føler seg tyngre"
+    },
+    {
+      "begrep": "Vektløshet",
+      "kort": "normalkraften er null, som i fritt fall eller i bane rundt jorda"
+    }
+  ]
 }
