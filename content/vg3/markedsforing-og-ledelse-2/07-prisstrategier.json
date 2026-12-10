@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dekningsbidrag",
+      "kort": "pris minus variable kostnader per enhet"
+    },
+    {
+      "begrep": "Priselastisitet",
+      "kort": "hvor følsom etterspørselen er for endringer i hva varen koster"
+    },
+    {
+      "begrep": "Elastisk etterspørsel",
+      "kort": "prisøkning gir stort salgsfall"
+    },
+    {
+      "begrep": "Uelastisk etterspørsel",
+      "kort": "kundene kjøper omtrent like mye selv om prisen stiger"
+    },
+    {
+      "begrep": "Kostnadsbasert prising",
+      "kort": "utgiftene per enhet pluss et fast påslag"
+    },
+    {
+      "begrep": "Konkurransebasert prising",
+      "kort": "prisen settes ut fra hva rivalene tar"
+    },
+    {
+      "begrep": "Verdibasert prising",
+      "kort": "prisen settes ut fra nytten kunden opplever"
+    },
+    {
+      "begrep": "Skumming",
+      "kort": "høy lanseringspris som senkes etter hvert"
+    },
+    {
+      "begrep": "Penetrasjon",
+      "kort": "lav lanseringspris for å vinne markedsandel"
+    },
+    {
+      "begrep": "Prestisjepris",
+      "kort": "høy pris som signaliserer kvalitet og status"
+    },
+    {
+      "begrep": "Psykologisk pris",
+      "kort": "for eksempel 199 i stedet for 200 kr"
+    },
+    {
+      "begrep": "Prisdifferensiering",
+      "kort": "ulike priser for ulike kunder, tider eller steder"
+    },
+    {
+      "begrep": "Dynamisk prising",
+      "kort": "prisen endres automatisk etter etterspørsel"
+    },
+    {
+      "begrep": "Bundling",
+      "kort": "flere produkter sammen til lavere samlet pris"
+    },
+    {
+      "begrep": "Freemium",
+      "kort": "gratis grunnversjon, betaling for ekstra"
+    }
+  ]
 }

@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Segmentering",
+      "kort": "å dele markedet i grupper med like behov"
+    },
+    {
+      "begrep": "Targeting",
+      "kort": "å velge hvilke segmenter man satser på"
+    },
+    {
+      "begrep": "Demografisk segmentering",
+      "kort": "etter alder, kjønn, inntekt, utdanning og livsfase"
+    },
+    {
+      "begrep": "Psykografisk segmentering",
+      "kort": "etter livsstil, verdier og interesser"
+    },
+    {
+      "begrep": "Atferdsbasert segmentering",
+      "kort": "etter bruksmengde, lojalitet og søkte fordeler"
+    },
+    {
+      "begrep": "Krav til segmenter",
+      "kort": "målbart, stort nok, tilgjengelig, forskjellig og stabilt"
+    },
+    {
+      "begrep": "Udifferensiert markedsføring",
+      "kort": "samme tilbud og budskap til alle kjøpere"
+    },
+    {
+      "begrep": "Differensiert markedsføring",
+      "kort": "ulike tilbud til flere segmenter"
+    },
+    {
+      "begrep": "Konsentrert markedsføring",
+      "kort": "satsing på ett segment, en nisje"
+    },
+    {
+      "begrep": "Individuell markedsføring",
+      "kort": "tilbud tilpasset hver enkelt kunde"
+    },
+    {
+      "begrep": "Primærmålgruppe",
+      "kort": "de viktigste kundene"
+    },
+    {
+      "begrep": "Sekundærmålgruppe",
+      "kort": "for eksempel de som påvirker kjøpet"
+    },
+    {
+      "begrep": "Nisje",
+      "kort": "lite, avgrenset segment"
+    },
+    {
+      "begrep": "Datadrevet segmentering",
+      "kort": "inndeling av kunder ut fra søk, klikk og kjøp"
+    },
+    {
+      "begrep": "Sårbare grupper",
+      "kort": "barn, eldre eller syke som lett kan utnyttes av målrettet reklame"
+    }
+  ]
 }

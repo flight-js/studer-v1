@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsstrategi",
+      "kort": "overordnet plan for hvilke kunder man velger og hvordan man vinner dem"
+    },
+    {
+      "begrep": "Markedsplan",
+      "kort": "dokument med analyse, mål, strategi, 4P, budsjett og kontroll"
+    },
+    {
+      "begrep": "Helhetlig strategi",
+      "kort": "alle deler henger sammen og støtter hverandre"
+    },
+    {
+      "begrep": "Konsistens",
+      "kort": "alle konkurransemidler sender samme signal"
+    },
+    {
+      "begrep": "Begrunnelse",
+      "kort": "forklaring av valg ut fra analyse og mål"
+    },
+    {
+      "begrep": "Konsekvensetikk",
+      "kort": "handlingen vurderes ut fra følgene"
+    },
+    {
+      "begrep": "Pliktetikk",
+      "kort": "noen handlinger er rette eller gale uansett følger"
+    },
+    {
+      "begrep": "God markedsføringsskikk",
+      "kort": "reklame skal ikke være støtende, nedsettende eller skadelig"
+    },
+    {
+      "begrep": "Villedende markedsføring",
+      "kort": "uriktige eller skjulte opplysninger om pris, egenskaper eller vilkår"
+    },
+    {
+      "begrep": "Aggressiv markedsføring",
+      "kort": "press, trakassering eller tvang"
+    },
+    {
+      "begrep": "Grønnvasking",
+      "kort": "å framstille seg som mer miljøvennlig enn man er"
+    },
+    {
+      "begrep": "Planlagt foreldelse",
+      "kort": "produkter som lages for å gå i stykker"
+    },
+    {
+      "begrep": "Manipulerende design",
+      "kort": "nettsider som lurer brukeren, for eksempel med skjulte knapper"
+    },
+    {
+      "begrep": "Kroppspress",
+      "kort": "forventning om å se ut på en bestemt måte, forsterket av reklame"
+    },
+    {
+      "begrep": "Forbrukertilsynet",
+      "kort": "statlig etat som håndhever markedsføringsloven"
+    }
+  ]
 }

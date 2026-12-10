@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Direkte distribusjon",
+      "kort": "produsenten selger rett til forbrukeren"
+    },
+    {
+      "begrep": "Indirekte distribusjon",
+      "kort": "produktet går gjennom mellomledd"
+    },
+    {
+      "begrep": "Grossist",
+      "kort": "kjøper store mengder og selger videre til butikker"
+    },
+    {
+      "begrep": "Intensiv distribusjon",
+      "kort": "produktet selges overalt – for rutinekjøp"
+    },
+    {
+      "begrep": "Selektiv distribusjon",
+      "kort": "produktet selges hos utvalgte forhandlere"
+    },
+    {
+      "begrep": "Eksklusiv distribusjon",
+      "kort": "bare én forhandler i et område – for luksusvarer"
+    },
+    {
+      "begrep": "Omnikanal",
+      "kort": "sømløs kundeopplevelse på tvers av nett, app og fysisk butikk"
+    },
+    {
+      "begrep": "Klikk og hent",
+      "kort": "kunden handler på nett og plukker opp varen i butikk"
+    },
+    {
+      "begrep": "Verdikjede",
+      "kort": "alle ledd fra råvare til sluttkunde"
+    },
+    {
+      "begrep": "Forhandlingsmakt",
+      "kort": "evnen til å presse fram gode betingelser"
+    },
+    {
+      "begrep": "Hylleplass",
+      "kort": "posisjonen i butikkhyllen, viktig for synlighet og salg"
+    },
+    {
+      "begrep": "Dagligvaretilsynet",
+      "kort": "statlig organ som passer på god handelsskikk mellom kjedene og leverandørene"
+    },
+    {
+      "begrep": "Vertikal integrasjon",
+      "kort": "Én aktør eier flere ledd i verdikjeden"
+    },
+    {
+      "begrep": "Push-strategi",
+      "kort": "produsenten skyver varen gjennom kanalen via forhandlerne"
+    },
+    {
+      "begrep": "Pull-strategi",
+      "kort": "etterspørsel hos forbrukerne trekker varen gjennom kanalen"
+    }
+  ]
 }

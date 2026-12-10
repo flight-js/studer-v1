@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Merkevare",
+      "kort": "summen av inntrykk, følelser og forventninger kundene har til produktet"
+    },
+    {
+      "begrep": "Merkekapital",
+      "kort": "verdien navnet og logoen tilfører produktet, utover selve varen"
+    },
+    {
+      "begrep": "Aakers fire kilder",
+      "kort": "kjennskap, kvalitetsoppfatning, assosiasjoner og lojalitet"
+    },
+    {
+      "begrep": "Produsentmerke",
+      "kort": "varemerke som eies av den som lager varen, som Freia"
+    },
+    {
+      "begrep": "EMV",
+      "kort": "egne merkevarer som eies av kjeden"
+    },
+    {
+      "begrep": "Paraplymerke",
+      "kort": "samme navn på mange produkter"
+    },
+    {
+      "begrep": "Individuelle merker",
+      "kort": "hvert produkt har sitt eget navn"
+    },
+    {
+      "begrep": "Linjeutvidelse",
+      "kort": "nye varianter i samme kategori"
+    },
+    {
+      "begrep": "Merkeutvidelse",
+      "kort": "et kjent navn brukes i en ny kategori, som Tine iskaffe"
+    },
+    {
+      "begrep": "Co-branding",
+      "kort": "to merker samarbeider om et produkt"
+    },
+    {
+      "begrep": "Posisjonering",
+      "kort": "hvordan man ønsker å bli oppfattet sammenlignet med konkurrentene"
+    },
+    {
+      "begrep": "Likhetspunkter",
+      "kort": "egenskaper merket må ha for å være med i kategorien"
+    },
+    {
+      "begrep": "Forskjellspunkter",
+      "kort": "egenskaper som gjør merket unikt"
+    },
+    {
+      "begrep": "Posisjoneringskart",
+      "kort": "viser merker langs to dimensjoner"
+    },
+    {
+      "begrep": "Reposisjonering",
+      "kort": "å endre hvordan merket oppfattes"
+    }
+  ]
 }

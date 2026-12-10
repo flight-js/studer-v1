@@ -416,5 +416,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Offensiv strategi",
+      "kort": "bruke styrker til å utnytte muligheter"
+    },
+    {
+      "begrep": "Defensiv strategi",
+      "kort": "redusere risiko når svakheter møter trusler"
+    },
+    {
+      "begrep": "Porters fem krefter",
+      "kort": "rivalisering, nye aktører, substitutter, kunders og leverandørers makt"
+    },
+    {
+      "begrep": "Etableringsbarriere",
+      "kort": "hindring for nye aktører, som store investeringer"
+    },
+    {
+      "begrep": "Substitutt",
+      "kort": "produkt som dekker samme behov på en annen måte"
+    },
+    {
+      "begrep": "Oligopol",
+      "kort": "få store aktører"
+    },
+    {
+      "begrep": "Monopolistisk konkurranse",
+      "kort": "mange tilbydere med differensierte produkter"
+    },
+    {
+      "begrep": "Kostnadsledelse",
+      "kort": "konkurransefortrinn gjennom lavest mulige utgifter i bransjen, som Rema 1000"
+    },
+    {
+      "begrep": "Differensiering",
+      "kort": "unike egenskaper kunden vil betale mer for"
+    },
+    {
+      "begrep": "Fokusstrategi",
+      "kort": "lavpris eller unikhet rettet mot en nisje"
+    },
+    {
+      "begrep": "Stuck in the middle",
+      "kort": "verken billigst eller best"
+    },
+    {
+      "begrep": "Markedspenetrasjon",
+      "kort": "å selge mer av eksisterende produkter til dagens kundegrupper"
+    },
+    {
+      "begrep": "Diversifisering",
+      "kort": "nye produkter i nye markeder – høyest risiko"
+    },
+    {
+      "begrep": "Melkeku",
+      "kort": "lav vekst, høy markedsandel – gir overskudd"
+    },
+    {
+      "begrep": "Spørsmålstegn",
+      "kort": "høy vekst, lav markedsandel"
+    }
+  ]
 }

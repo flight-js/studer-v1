@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "å dekke dagens behov uten å ødelegge for kommende generasjoner"
+    },
+    {
+      "begrep": "Trippel bunnlinje",
+      "kort": "resultat målt i penger, mennesker og miljø"
+    },
+    {
+      "begrep": "FNs bærekraftsmål",
+      "kort": "17 felles globale mål for 2030 mot fattigdom, ulikhet og klimaendringer"
+    },
+    {
+      "begrep": "Lineær økonomi",
+      "kort": "produsere, bruke og kaste"
+    },
+    {
+      "begrep": "Sirkulær økonomi",
+      "kort": "ressurser holdes i bruk gjennom reparasjon, gjenbruk og resirkulering"
+    },
+    {
+      "begrep": "Ombruk",
+      "kort": "brukte produkter tas i bruk igjen"
+    },
+    {
+      "begrep": "Livsløpsvurdering",
+      "kort": "miljøbelastning gjennom hele produktets liv"
+    },
+    {
+      "begrep": "Svanemerket",
+      "kort": "nordisk miljømerke"
+    },
+    {
+      "begrep": "Fairtrade",
+      "kort": "merke for rettferdig handel"
+    },
+    {
+      "begrep": "Miljøfyrtårn",
+      "kort": "norsk sertifisering for virksomheter som jobber systematisk med bærekraft"
+    },
+    {
+      "begrep": "ISO 14001",
+      "kort": "internasjonal standard for miljøledelse"
+    },
+    {
+      "begrep": "Grønnvasking",
+      "kort": "å framstille noe som mer miljøvennlig enn det er"
+    },
+    {
+      "begrep": "Dokumentasjonskrav",
+      "kort": "grønne påstander i reklame må kunne bevises"
+    },
+    {
+      "begrep": "Holdning–handling-gap",
+      "kort": "kunder sier de vil kjøpe bærekraftig, men velger ofte billigst"
+    },
+    {
+      "begrep": "Reelle kostnader",
+      "kort": "prisen dekker også miljø- og samfunnskostnader"
+    }
+  ]
 }

@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Lederfunksjoner",
+      "kort": "planlegge, organisere, lede og kontrollere"
+    },
+    {
+      "begrep": "Strategisk nivå",
+      "kort": "toppledelsen: visjon, mål og de store veivalgene"
+    },
+    {
+      "begrep": "Taktisk nivå",
+      "kort": "mellomledere: planer for avdelingene"
+    },
+    {
+      "begrep": "Operativt nivå",
+      "kort": "førstelinjeledere: det daglige arbeidet"
+    },
+    {
+      "begrep": "Autoritær lederstil",
+      "kort": "sjefen tar beslutningene alene og gir ordre"
+    },
+    {
+      "begrep": "Demokratisk lederstil",
+      "kort": "medarbeiderne tas med i beslutninger"
+    },
+    {
+      "begrep": "Laissez-faire",
+      "kort": "lederen gir stor frihet"
+    },
+    {
+      "begrep": "Situasjonsbestemt ledelse",
+      "kort": "lederstilen tilpasses den ansattes kompetanse og motivasjon"
+    },
+    {
+      "begrep": "Transformasjonsledelse",
+      "kort": "inspirere gjennom visjon og være et forbilde"
+    },
+    {
+      "begrep": "Forankring",
+      "kort": "å få ansatte til å forstå og støtte strategien"
+    },
+    {
+      "begrep": "Endringsledelse",
+      "kort": "å styre omstillinger og håndtere motstand blant de ansatte"
+    },
+    {
+      "begrep": "Internmarkedsføring",
+      "kort": "å se de ansatte som første kundegruppe"
+    },
+    {
+      "begrep": "Deltidsmarkedsførere",
+      "kort": "ansatte som møter kundene og påvirker opplevelsen"
+    },
+    {
+      "begrep": "Tjenestetrekanten",
+      "kort": "ekstern, intern og interaktiv markedsføring"
+    },
+    {
+      "begrep": "Employer branding",
+      "kort": "å bygge et attraktivt arbeidsgivermerke"
+    }
+  ]
 }

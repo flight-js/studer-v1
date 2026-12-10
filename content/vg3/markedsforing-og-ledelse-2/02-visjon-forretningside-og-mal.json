@@ -418,5 +418,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Visjon",
+      "kort": "langsiktig og inspirerende beskrivelse av hva virksomheten vil oppnå"
+    },
+    {
+      "begrep": "Virksomhetsidé",
+      "kort": "hvorfor bedriften finnes og hvilket behov den dekker"
+    },
+    {
+      "begrep": "Forretningsidé",
+      "kort": "hvilke behov, hvilke produkter, hvem kundene er og hvordan man skiller seg ut"
+    },
+    {
+      "begrep": "Kundefordel",
+      "kort": "nytten kjøperen får av produktet, som tid spart eller status"
+    },
+    {
+      "begrep": "Konkurransefortrinn",
+      "kort": "det som gjør virksomheten bedre eller annerledes enn rivalene"
+    },
+    {
+      "begrep": "Verdier",
+      "kort": "hva virksomheten står for og hvordan ansatte skal opptre"
+    },
+    {
+      "begrep": "Hovedmål",
+      "kort": "overordnet mål på lang sikt"
+    },
+    {
+      "begrep": "Delmål",
+      "kort": "mål for avdelinger og perioder som bidrar til hovedmålet"
+    },
+    {
+      "begrep": "Handlingsplan",
+      "kort": "konkrete tiltak for å nå målene"
+    },
+    {
+      "begrep": "SMART",
+      "kort": "spesifikt, målbart, akseptert, realistisk, tidsbestemt"
+    },
+    {
+      "begrep": "Markedsmål",
+      "kort": "konkret ambisjon om andel av salget, antall kjøpere eller kjennskap"
+    },
+    {
+      "begrep": "Målkonflikt",
+      "kort": "at mål trekker i ulike retninger"
+    },
+    {
+      "begrep": "Balansert målstyring",
+      "kort": "Økonomi, kunder, interne prosesser og læring"
+    },
+    {
+      "begrep": "Målhierarki",
+      "kort": "visjon, hovedmål, delmål og tiltak henger sammen"
+    },
+    {
+      "begrep": "Troverdige verdier",
+      "kort": "idealer bedriften faktisk etterlever i praksis, ikke bare skriver om"
+    }
+  ]
 }

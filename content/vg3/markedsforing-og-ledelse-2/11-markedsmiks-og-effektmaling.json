@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsmiks",
+      "kort": "kombinasjonen av konkurransemidlene"
+    },
+    {
+      "begrep": "Helhetlig markedsmiks",
+      "kort": "tilpasset målgruppe, posisjonering, livsfase og ressurser"
+    },
+    {
+      "begrep": "KPI",
+      "kort": "nøkkeltall som viser om målene nås"
+    },
+    {
+      "begrep": "Spontan kjennskap",
+      "kort": "kunden nevner merket selv"
+    },
+    {
+      "begrep": "Hjulpet kjennskap",
+      "kort": "personen gjenkjenner navnet når det vises på en liste"
+    },
+    {
+      "begrep": "Klikkrate (CTR)",
+      "kort": "andelen av dem som ser annonsen, som trykker på den"
+    },
+    {
+      "begrep": "Konverteringsrate",
+      "kort": "andelen som gjennomfører ønsket handling"
+    },
+    {
+      "begrep": "CPA",
+      "kort": "kostnad per anskaffelse"
+    },
+    {
+      "begrep": "Før- og ettermåling",
+      "kort": "undersøkelser både i forkant og når kampanjen er over, for å se virkningen"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "personer som ikke får kampanjen, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "A/B-testing",
+      "kort": "sammenligning av to versjoner for å se hva som virker best"
+    },
+    {
+      "begrep": "NPS",
+      "kort": "Net Promoter Score: sannsynligheten for at kunden anbefaler virksomheten"
+    },
+    {
+      "begrep": "ROI",
+      "kort": "avkastning sammenlignet med kostnaden"
+    },
+    {
+      "begrep": "ROAS",
+      "kort": "inntekter per krone brukt på annonser"
+    },
+    {
+      "begrep": "Attribusjon",
+      "kort": "hvilken kanal som får æren for et kjøp"
+    }
+  ]
 }

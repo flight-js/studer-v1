@@ -416,5 +416,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Samfunnsansvar (CSR)",
+      "kort": "virksomhetens plikt til å ta hensyn til mennesker, miljø og omgivelser"
+    },
+    {
+      "begrep": "Carrolls pyramide",
+      "kort": "Økonomisk, juridisk, etisk og filantropisk ansvar"
+    },
+    {
+      "begrep": "Filantropisk ansvar",
+      "kort": "frivillige bidrag som sponsing og gaver"
+    },
+    {
+      "begrep": "Interessenter",
+      "kort": "grupper som påvirkes av eller kan påvirke virksomheten"
+    },
+    {
+      "begrep": "Åpenhetsloven",
+      "kort": "krav om aktsomhetsvurderinger i leverandørkjeden – fra 2022"
+    },
+    {
+      "begrep": "Aktsomhetsvurdering",
+      "kort": "kartlegging av risiko for brudd på menneskerettigheter og arbeidsforhold"
+    },
+    {
+      "begrep": "Delt verdiskaping",
+      "kort": "Porter og Kramer: lønnsomhet gjennom å løse problemer i samfunnet"
+    },
+    {
+      "begrep": "Omdømme",
+      "kort": "summen av interessentenes oppfatninger over tid"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "hvordan virksomheten ser på seg selv"
+    },
+    {
+      "begrep": "Profil",
+      "kort": "hvordan virksomheten ønsker å bli sett"
+    },
+    {
+      "begrep": "Omdømmegap",
+      "kort": "forskjell mellom profil og faktisk atferd"
+    },
+    {
+      "begrep": "Krisehåndtering",
+      "kort": "raskt, ærlig, ta ansvar og rette opp"
+    },
+    {
+      "begrep": "Leverandørkjede",
+      "kort": "alle ledd fra råvare til butikk som er med på å lage en vare"
+    },
+    {
+      "begrep": "Handlingsrom",
+      "kort": "frihet et godt omdømme gir i vanskelige situasjoner"
+    },
+    {
+      "begrep": "Kritikk av CSR",
+      "kort": "at samfunnsansvar kan være ren markedsføring"
+    }
+  ]
 }

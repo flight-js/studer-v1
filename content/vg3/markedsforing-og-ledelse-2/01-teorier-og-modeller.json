@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Teori",
+      "kort": "forklarer sammenhenger"
+    },
+    {
+      "begrep": "Modell",
+      "kort": "en forenkling som hjelper oss å strukturere en analyse"
+    },
+    {
+      "begrep": "SWOT",
+      "kort": "styrker, svakheter, muligheter og trusler"
+    },
+    {
+      "begrep": "PESTEL",
+      "kort": "analyse av makroomgivelsene"
+    },
+    {
+      "begrep": "Porters fem krefter",
+      "kort": "analyse av konkurransen i en bransje"
+    },
+    {
+      "begrep": "Ansoffs matrise",
+      "kort": "valg av vekststrategi ut fra produkt og marked"
+    },
+    {
+      "begrep": "BCG-matrisen",
+      "kort": "prioritering av produkter ut fra markedsvekst og markedsandel"
+    },
+    {
+      "begrep": "STP",
+      "kort": "segmentering, målgruppevalg og posisjonering"
+    },
+    {
+      "begrep": "7P",
+      "kort": "4P pluss personale, prosesser og fysiske omgivelser"
+    },
+    {
+      "begrep": "AIDA",
+      "kort": "attention, interest, desire, action"
+    },
+    {
+      "begrep": "Primærdata",
+      "kort": "data man samler inn selv"
+    },
+    {
+      "begrep": "Sekundærdata",
+      "kort": "data som allerede finnes, som statistikk og rapporter"
+    },
+    {
+      "begrep": "Årsrapport",
+      "kort": "bedriftens oversikt over drift og resultater, skrevet for å gi et godt inntrykk"
+    },
+    {
+      "begrep": "Modellens begrensning",
+      "kort": "forenkling som ikke alltid passer virkeligheten"
+    },
+    {
+      "begrep": "Anvende teori",
+      "kort": "å bruke en modell på en konkret case, ikke bare gjengi den"
+    }
+  ]
 }

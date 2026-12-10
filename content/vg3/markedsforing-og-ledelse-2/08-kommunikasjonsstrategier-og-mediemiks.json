@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kommunikasjonsstrategi",
+      "kort": "plan for hva, til hvem, hvordan og hvor budskapet skal nå fram"
+    },
+    {
+      "begrep": "Kognitive mål",
+      "kort": "kjennskap og kunnskap"
+    },
+    {
+      "begrep": "Affektive mål",
+      "kort": "positive holdninger og preferanse"
+    },
+    {
+      "begrep": "Konative mål",
+      "kort": "få kunden til å handle"
+    },
+    {
+      "begrep": "Rasjonell appell",
+      "kort": "budskap basert på fakta og argumenter"
+    },
+    {
+      "begrep": "Emosjonell appell",
+      "kort": "budskap som spiller på følelser"
+    },
+    {
+      "begrep": "Integrert markedskommunikasjon",
+      "kort": "konsistent budskap i alle kanaler"
+    },
+    {
+      "begrep": "PESO",
+      "kort": "paid, earned, shared og owned media"
+    },
+    {
+      "begrep": "Earned media",
+      "kort": "fortjent omtale, anmeldelser og deling"
+    },
+    {
+      "begrep": "Owned media",
+      "kort": "egne kanaler som nettside og nyhetsbrev"
+    },
+    {
+      "begrep": "Programmatisk annonsering",
+      "kort": "automatisk kjøp av reklameplass mot bestemte brukerprofiler"
+    },
+    {
+      "begrep": "Dekning",
+      "kort": "andelen av målgruppen som ser budskapet minst én gang"
+    },
+    {
+      "begrep": "Frekvens",
+      "kort": "hvor mange ganger hver person i snitt ser budskapet"
+    },
+    {
+      "begrep": "CPM",
+      "kort": "kostnad per tusen kontakter"
+    },
+    {
+      "begrep": "Mediemiks",
+      "kort": "sammensetningen av kanaler en virksomhet bruker, som TV, nett og plakater"
+    }
+  ]
 }
