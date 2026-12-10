@@ -454,5 +454,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Empire Windrush",
+      "kort": "ship that brought Caribbean migrants to Britain in 1948"
+    },
+    {
+      "begrep": "Brexit",
+      "kort": "the UK's departure from the EU, decided in a 2016 referendum"
+    },
+    {
+      "begrep": "Segregation",
+      "kort": "separation of people based on race"
+    },
+    {
+      "begrep": "Civil rights movement",
+      "kort": "the struggle for equality for African Americans in the 1950s and 1960s"
+    },
+    {
+      "begrep": "Rosa Parks",
+      "kort": "refused to give up her bus seat to a white passenger in 1955"
+    },
+    {
+      "begrep": "Civil Rights Act",
+      "kort": "US law from 1964 that banned discrimination based on race, colour, religion or sex"
+    },
+    {
+      "begrep": "Black Lives Matter",
+      "kort": "movement against racism and police violence"
+    },
+    {
+      "begrep": "Stolen Generations",
+      "kort": "Aboriginal children forcibly removed from their families in Australia"
+    },
+    {
+      "begrep": "Treaty of Waitangi",
+      "kort": "agreement from 1840 between the British Crown and Māori chiefs"
+    },
+    {
+      "begrep": "Residential schools",
+      "kort": "Canadian boarding institutions that tried to assimilate Indigenous children"
+    },
+    {
+      "begrep": "Apartheid",
+      "kort": "system of racial segregation in South Africa from 1948 to 1994"
+    },
+    {
+      "begrep": "Nelson Mandela",
+      "kort": "South Africa's first democratically elected president (1994)"
+    },
+    {
+      "begrep": "The danger of a single story",
+      "kort": "Adichie's warning against seeing a people through only one narrative"
+    },
+    {
+      "begrep": "Stereotype",
+      "kort": "a simplified and fixed image of a group"
+    }
+  ]
 }

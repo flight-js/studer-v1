@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "If I understand you correctly, …",
+      "kort": "used to summarise someone's argument before you respond"
+    },
+    {
+      "begrep": "I'd like to add to what … said",
+      "kort": "used to build on someone else's point"
+    },
+    {
+      "begrep": "I see your point, but …",
+      "kort": "used to disagree politely while showing respect"
+    },
+    {
+      "begrep": "Could you elaborate on that?",
+      "kort": "used to ask someone for more detail or explanation"
+    },
+    {
+      "begrep": "Paraphrase",
+      "kort": "describing something in other words when you lack the exact word"
+    },
+    {
+      "begrep": "Filler",
+      "kort": "words like well or let me think that buy you time"
+    },
+    {
+      "begrep": "Signposting in presentations",
+      "kort": "phrases like First, I will … that guide the audience"
+    },
+    {
+      "begrep": "th sounds",
+      "kort": "/θ/ in think and /ð/ in this, with the tongue between the teeth"
+    },
+    {
+      "begrep": "v and w",
+      "kort": "in very well, w is made with rounded lips, not the teeth"
+    },
+    {
+      "begrep": "z sound",
+      "kort": "a buzzing voiced consonant in is, was and zoo, not /s/"
+    },
+    {
+      "begrep": "Silent letters",
+      "kort": "written but not pronounced, like the k in knife and the s in island"
+    },
+    {
+      "begrep": "-ed endings",
+      "kort": "/t/ in worked, /d/ in played, /ɪd/ in wanted"
+    },
+    {
+      "begrep": "Word stress",
+      "kort": "which syllable is pronounced strongest: PHOtograph, phoTOgrapher"
+    },
+    {
+      "begrep": "Schwa /ə/",
+      "kort": "the most common vowel sound in English, found in unstressed syllables"
+    },
+    {
+      "begrep": "Shadowing",
+      "kort": "repeating right after a speaker to practise pronunciation and rhythm"
+    }
+  ]
 }

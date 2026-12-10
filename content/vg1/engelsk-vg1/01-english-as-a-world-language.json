@@ -450,5 +450,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Old English",
+      "kort": "the Germanic language of the Anglo-Saxons, spoken from around the fifth century"
+    },
+    {
+      "begrep": "Anglo-Saxons",
+      "kort": "Germanic tribes who settled in Britain in the fifth century and brought their language"
+    },
+    {
+      "begrep": "Old Norse influence",
+      "kort": "Viking loanwords in English, such as sky, egg, window and they"
+    },
+    {
+      "begrep": "Middle English",
+      "kort": "the language from about 1100 to 1500, shaped by French, used by Chaucer"
+    },
+    {
+      "begrep": "William Caxton",
+      "kort": "brought the printing press to England in 1476 and helped standardise spelling"
+    },
+    {
+      "begrep": "Shakespeare",
+      "kort": "playwright (1564–1616) who coined or popularised many English words and expressions"
+    },
+    {
+      "begrep": "Noah Webster",
+      "kort": "wrote an American dictionary (1828) that shaped American spelling, like color"
+    },
+    {
+      "begrep": "Lingua franca",
+      "kort": "a shared language used between people with different first languages"
+    },
+    {
+      "begrep": "Inner circle",
+      "kort": "countries where English is the main native language, like the UK"
+    },
+    {
+      "begrep": "Outer circle",
+      "kort": "countries where English is an official or second language, such as India"
+    },
+    {
+      "begrep": "Expanding circle",
+      "kort": "countries where English is learned as a foreign language, such as Norway"
+    },
+    {
+      "begrep": "World Englishes",
+      "kort": "the many different varieties of the language spoken across the globe"
+    },
+    {
+      "begrep": "False friends",
+      "kort": "words that look similar in two languages but mean different things"
+    },
+    {
+      "begrep": "eventually",
+      "kort": "means «til slutt» in Norwegian – a classic false friend"
+    }
+  ]
 }

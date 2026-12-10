@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Form, content and effect",
+      "kort": "how it is made, what it is about, and how it affects the audience"
+    },
+    {
+      "begrep": "Establishing shot",
+      "kort": "a wide image that shows where and when a scene takes place"
+    },
+    {
+      "begrep": "Close-up",
+      "kort": "a tight frame of a face that shows emotions"
+    },
+    {
+      "begrep": "High angle",
+      "kort": "camera looks down, so the character seems small or weak"
+    },
+    {
+      "begrep": "Low angle",
+      "kort": "camera looks up, so the character seems powerful"
+    },
+    {
+      "begrep": "Tracking shot",
+      "kort": "the camera moves along with the action"
+    },
+    {
+      "begrep": "Low-key lighting",
+      "kort": "strong shadows and contrasts that create tension or mystery"
+    },
+    {
+      "begrep": "Diegetic sound",
+      "kort": "audio that exists in the story world, heard by the characters"
+    },
+    {
+      "begrep": "Non-diegetic sound",
+      "kort": "audio added for the audience only, like background music"
+    },
+    {
+      "begrep": "Montage",
+      "kort": "many short shots edited together to compress time"
+    },
+    {
+      "begrep": "Cross-cutting",
+      "kort": "switching between two scenes happening at the same time"
+    },
+    {
+      "begrep": "Mise-en-scène",
+      "kort": "everything placed in front of the camera: set, props, costume, lighting"
+    },
+    {
+      "begrep": "Protest song",
+      "kort": "a piece of music that criticises society and supports a cause"
+    },
+    {
+      "begrep": "Player agency",
+      "kort": "the gamer's ability to make meaningful choices that affect the game"
+    },
+    {
+      "begrep": "World-building",
+      "kort": "creating a detailed fictional universe in a game or story"
+    }
+  ]
 }

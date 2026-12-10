@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Register",
+      "kort": "the level of formality in language, adapted to situation and audience"
+    },
+    {
+      "begrep": "Academic language",
+      "kort": "precise, objective and formal style used in essays, reports and research"
+    },
+    {
+      "begrep": "Contraction",
+      "kort": "a shortened form like don't or it's, avoided in formal writing"
+    },
+    {
+      "begrep": "Hedging",
+      "kort": "cautious language that avoids claiming too much, such as may or suggests"
+    },
+    {
+      "begrep": "Nominalisation",
+      "kort": "turning verbs or adjectives into nouns, as in decide → decision"
+    },
+    {
+      "begrep": "Passive voice",
+      "kort": "a structure that focuses on the action, not the doer: the survey was conducted"
+    },
+    {
+      "begrep": "Signposting",
+      "kort": "phrases that guide the reader through a text, like Firstly or In conclusion"
+    },
+    {
+      "begrep": "obtain",
+      "kort": "formal word for get"
+    },
+    {
+      "begrep": "considerable",
+      "kort": "formal word for a lot of or large"
+    },
+    {
+      "begrep": "Idiom",
+      "kort": "a fixed expression whose meaning cannot be worked out from the individual words"
+    },
+    {
+      "begrep": "the tip of the iceberg",
+      "kort": "a small visible part of a much bigger problem"
+    },
+    {
+      "begrep": "a double-edged sword",
+      "kort": "something with both advantages and disadvantages"
+    },
+    {
+      "begrep": "Complex sentence",
+      "kort": "a construction with a main clause and at least one subordinate clause"
+    },
+    {
+      "begrep": "Fronting",
+      "kort": "starting a sentence with a phrase other than the subject, for emphasis"
+    },
+    {
+      "begrep": "Purpose, audience, situation",
+      "kort": "the three factors that decide how you should write or speak"
+    }
+  ]
 }

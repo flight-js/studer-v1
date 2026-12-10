@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Past simple",
+      "kort": "tense for a completed action at a specific time: I moved in 2020"
+    },
+    {
+      "begrep": "Present perfect",
+      "kort": "connects the past to now: I have lived here since 2020"
+    },
+    {
+      "begrep": "for vs. since",
+      "kort": "the first is used with a period, the second with a point in time"
+    },
+    {
+      "begrep": "Uncountable nouns",
+      "kort": "words like information, advice and news that take no plural -s"
+    },
+    {
+      "begrep": "a piece of advice",
+      "kort": "how to count an uncountable noun"
+    },
+    {
+      "begrep": "people",
+      "kort": "plural noun that always takes are, not is"
+    },
+    {
+      "begrep": "The number of … is",
+      "kort": "takes a singular verb because it refers to one total figure"
+    },
+    {
+      "begrep": "A number of … are",
+      "kort": "takes a plural verb because it means several"
+    },
+    {
+      "begrep": "Defining relative clause",
+      "kort": "tells us which one is meant; no commas; who, which or that"
+    },
+    {
+      "begrep": "Non-defining relative clause",
+      "kort": "adds extra information between commas; never uses that"
+    },
+    {
+      "begrep": "Second conditional",
+      "kort": "imagined present or future: If I had more money, I would travel"
+    },
+    {
+      "begrep": "Third conditional",
+      "kort": "imagined past: If I had studied, I would have passed"
+    },
+    {
+      "begrep": "Adverb with -ly",
+      "kort": "describes a verb, as in she sings beautifully"
+    },
+    {
+      "begrep": "Topic sentence",
+      "kort": "the opening line that presents the main idea of a paragraph"
+    },
+    {
+      "begrep": "Cohesion",
+      "kort": "the links that make sentences and paragraphs hang together, like linking words"
+    }
+  ]
 }

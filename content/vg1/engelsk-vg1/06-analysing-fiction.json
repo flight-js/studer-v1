@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Plot",
+      "kort": "the sequence of events in a story, often driven by conflict"
+    },
+    {
+      "begrep": "Climax",
+      "kort": "the turning point or moment of greatest tension"
+    },
+    {
+      "begrep": "Setting",
+      "kort": "the time and place of a story"
+    },
+    {
+      "begrep": "Direct characterisation",
+      "kort": "the narrator states outright what a person in the story is like"
+    },
+    {
+      "begrep": "Indirect characterisation",
+      "kort": "personality is shown through actions, speech and thoughts"
+    },
+    {
+      "begrep": "Round character",
+      "kort": "a complex figure with many, sometimes contradictory, traits"
+    },
+    {
+      "begrep": "Dynamic character",
+      "kort": "a figure who changes or develops during the story"
+    },
+    {
+      "begrep": "Internal conflict",
+      "kort": "a struggle within a character's own mind"
+    },
+    {
+      "begrep": "Omniscient narrator",
+      "kort": "a third-person voice who knows everything about all characters"
+    },
+    {
+      "begrep": "Unreliable narrator",
+      "kort": "a storyteller who cannot be fully trusted"
+    },
+    {
+      "begrep": "Theme",
+      "kort": "the underlying idea or message of a text"
+    },
+    {
+      "begrep": "Symbol",
+      "kort": "something concrete that stands for an abstract idea"
+    },
+    {
+      "begrep": "Dramatic irony",
+      "kort": "the reader knows something the characters do not"
+    },
+    {
+      "begrep": "Foreshadowing",
+      "kort": "hints about what will happen later in the story"
+    },
+    {
+      "begrep": "Literary present",
+      "kort": "writing about events in a text as if they are happening now"
+    }
+  ]
 }

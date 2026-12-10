@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Purpose",
+      "kort": "what the text should do: describe, discuss, argue, explain or reflect"
+    },
+    {
+      "begrep": "Audience",
+      "kort": "the people who will read or listen to the text"
+    },
+    {
+      "begrep": "Argumentative essay",
+      "kort": "takes a clear position and supports it with reasons and evidence"
+    },
+    {
+      "begrep": "Discussion essay",
+      "kort": "presents both sides fairly before reaching a balanced conclusion"
+    },
+    {
+      "begrep": "Reflective text",
+      "kort": "explores your own thoughts and connects them to broader ideas"
+    },
+    {
+      "begrep": "Lead",
+      "kort": "the engaging opening paragraph of an article that hooks the reader"
+    },
+    {
+      "begrep": "Yours faithfully",
+      "kort": "British closing after Dear Sir or Madam"
+    },
+    {
+      "begrep": "Yours sincerely",
+      "kort": "British closing after a greeting with the person's name"
+    },
+    {
+      "begrep": "Report",
+      "kort": "objective text with headings such as Findings and Recommendations"
+    },
+    {
+      "begrep": "Multimodal text",
+      "kort": "a message that combines writing, images, sound or video"
+    },
+    {
+      "begrep": "Outline",
+      "kort": "a plan for the structure of a text"
+    },
+    {
+      "begrep": "Revise",
+      "kort": "improve the content, structure and argumentation of a draft"
+    },
+    {
+      "begrep": "Proofread",
+      "kort": "check grammar, spelling and punctuation before submitting"
+    },
+    {
+      "begrep": "Thesaurus",
+      "kort": "a dictionary of synonyms"
+    },
+    {
+      "begrep": "Assessment criteria",
+      "kort": "descriptions of what a good text should contain"
+    }
+  ]
 }

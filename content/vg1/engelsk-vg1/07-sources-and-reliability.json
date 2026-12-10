@@ -443,5 +443,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Framing",
+      "kort": "the way a story is presented, which influences how readers understand it"
+    },
+    {
+      "begrep": "Fact",
+      "kort": "a statement that can be checked and proved true or false"
+    },
+    {
+      "begrep": "Opinion",
+      "kort": "a statement that expresses a personal view"
+    },
+    {
+      "begrep": "Bias",
+      "kort": "a one-sided presentation that favours one view"
+    },
+    {
+      "begrep": "Misinformation",
+      "kort": "false claims spread by mistake, without intent to mislead"
+    },
+    {
+      "begrep": "Disinformation",
+      "kort": "false claims spread on purpose to mislead"
+    },
+    {
+      "begrep": "CRAAP",
+      "kort": "Currency, Relevance, Authority, Accuracy, Purpose – a checklist"
+    },
+    {
+      "begrep": "Lateral reading",
+      "kort": "checking what other sources say about a website or claim"
+    },
+    {
+      "begrep": "Primary source",
+      "kort": "a first-hand account, such as an interview, diary or statistics"
+    },
+    {
+      "begrep": "Secondary source",
+      "kort": "a text that interprets or discusses first-hand material"
+    },
+    {
+      "begrep": "Quotation",
+      "kort": "the exact words of a source, placed in inverted commas"
+    },
+    {
+      "begrep": "Paraphrase",
+      "kort": "the idea of a source in your own words, with a reference"
+    },
+    {
+      "begrep": "Reference list",
+      "kort": "an alphabetical overview of all sources at the end of a text"
+    },
+    {
+      "begrep": "Plagiarism",
+      "kort": "presenting other people's words or ideas as your own"
+    }
+  ]
 }
