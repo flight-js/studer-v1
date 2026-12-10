@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Seksuell helse",
+      "kort": "å trives med egen kropp og egne grenser, ta trygge valg og bli respektert"
+    },
+    {
+      "begrep": "Reproduktiv helse",
+      "kort": "å kunne velge om og når man får barn, og beskytte seg mot sykdom"
+    },
+    {
+      "begrep": "Pubertet",
+      "kort": "perioden der kroppen utvikles til en voksen kropp, styrt av kjønnshormoner"
+    },
+    {
+      "begrep": "Eggløsning",
+      "kort": "når et modent egg slippes ut fra eggstokken, omtrent én gang i måneden"
+    },
+    {
+      "begrep": "Befruktning",
+      "kort": "når en sædcelle og et egg smelter sammen"
+    },
+    {
+      "begrep": "Menstruasjon",
+      "kort": "livmorslimhinnen støtes ut når egget ikke er befruktet"
+    },
+    {
+      "begrep": "Menstruasjonssyklus",
+      "kort": "ofte rundt 28 dager, men varierer, særlig de første årene"
+    },
+    {
+      "begrep": "Prevensjon",
+      "kort": "metoder som hindrer befruktning eller graviditet"
+    },
+    {
+      "begrep": "Kondom",
+      "kort": "beskytter både mot graviditet og mot seksuelt overførbare infeksjoner"
+    },
+    {
+      "begrep": "Hormonell prevensjon",
+      "kort": "p-piller, p-stav og spiral med gestagen som blant annet hindrer eggløsning"
+    },
+    {
+      "begrep": "SOI",
+      "kort": "seksuelt overførbare infeksjoner, som klamydia, gonoré, herpes, HPV og hiv"
+    },
+    {
+      "begrep": "Klamydia",
+      "kort": "en av de vanligste SOI blant unge, som ofte ikke gir symptomer"
+    },
+    {
+      "begrep": "HPV-vaksine",
+      "kort": "beskytter mot humant papillomavirus og er del av barnevaksinasjonsprogrammet"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "at alle involverte frivillig sier ja, og kan ombestemme seg når som helst"
+    },
+    {
+      "begrep": "Seksuell lavalder",
+      "kort": "16 år i Norge"
+    }
+  ]
 }

@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sentralnervesystemet",
+      "kort": "hjernen og ryggmargen, som tolker inntrykk og styrer kroppen"
+    },
+    {
+      "begrep": "Perifere nervesystem",
+      "kort": "alle banene utenfor hjernen og ryggmargen, ut til muskler, hud og organer"
+    },
+    {
+      "begrep": "Nervecelle (nevron)",
+      "kort": "spesialisert byggestein som leder elektriske impulser, med dendritter og et langt akson"
+    },
+    {
+      "begrep": "Synapse",
+      "kort": "den lille spalten mellom to nerveceller der signalstoffer overfører beskjeden"
+    },
+    {
+      "begrep": "Signalstoff (nevrotransmitter)",
+      "kort": "kjemisk budbringer som overfører beskjeden i synapsen, som dopamin og serotonin"
+    },
+    {
+      "begrep": "Sanseceller",
+      "kort": "spesialiserte mottakere som registrerer lys, lyd, trykk og smak"
+    },
+    {
+      "begrep": "Refleks",
+      "kort": "en rask, automatisk reaksjon der signalet går via ryggmargen uten at hjernen bestemmer"
+    },
+    {
+      "begrep": "Hormon",
+      "kort": "kjemisk signalstoff som lages i kjertler og fraktes med blodet"
+    },
+    {
+      "begrep": "Reseptor",
+      "kort": "mottaker på cellen som bare passer til bestemte signalstoffer eller hormoner"
+    },
+    {
+      "begrep": "Hypofysen",
+      "kort": "kjertel i hjernen som styrer mange andre kjertler"
+    },
+    {
+      "begrep": "Insulin",
+      "kort": "hormon fra bukspyttkjertelen som senker blodsukkeret"
+    },
+    {
+      "begrep": "Adrenalin",
+      "kort": "hormon fra binyrene som gjør kroppen klar til kamp eller flukt"
+    },
+    {
+      "begrep": "Østrogen og testosteron",
+      "kort": "kjønnshormoner som styrer puberteten og utviklingen av kjønnskarakterer"
+    },
+    {
+      "begrep": "Nerve vs. hormon",
+      "kort": "elektriske impulser virker raskt og kort; blodbårne budbringere virker sakte og lenge"
+    },
+    {
+      "begrep": "Tilbakekobling",
+      "kort": "regulering der en endring stopper sin egen årsak, som insulin og blodsukker"
+    }
+  ]
 }

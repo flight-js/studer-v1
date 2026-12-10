@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Modell",
+      "kort": "en forenklet framstilling av virkeligheten som hjelper oss å forklare og forutsi"
+    },
+    {
+      "begrep": "Fysisk modell",
+      "kort": "noe man kan ta på, som en globus eller en molekylmodell"
+    },
+    {
+      "begrep": "Begrepsmodell",
+      "kort": "beskriver sammenhenger med ord og fagbegreper, som partikkelmodellen"
+    },
+    {
+      "begrep": "Matematisk modell",
+      "kort": "sammenheng uttrykt med formler, som s = v · t"
+    },
+    {
+      "begrep": "Datamodell",
+      "kort": "dataprogram som simulerer et komplekst system, som klimaet"
+    },
+    {
+      "begrep": "Forutsi",
+      "kort": "bruke en modell til å si hva som vil skje"
+    },
+    {
+      "begrep": "Modellens styrker",
+      "kort": "gjør noe komplisert forståelig og gir mulighet for forutsigelser"
+    },
+    {
+      "begrep": "Modellens begrensninger",
+      "kort": "det framstillingen ikke viser eller forenkler bort"
+    },
+    {
+      "begrep": "Partikkelmodellen",
+      "kort": "alt stoff består av små byggesteiner i bevegelse, tett pakket i faste stoffer"
+    },
+    {
+      "begrep": "Dalton",
+      "kort": "så atomer som små, udelelige kuler tidlig på 1800-tallet"
+    },
+    {
+      "begrep": "Thomson",
+      "kort": "oppdaget elektronet i 1897 og lagde «rosinbollemodellen»"
+    },
+    {
+      "begrep": "Rutherford",
+      "kort": "viste i 1911 at atomet har en liten, tett kjerne"
+    },
+    {
+      "begrep": "Bohr",
+      "kort": "plasserte elektronene i bestemte skall rundt kjernen i 1913"
+    },
+    {
+      "begrep": "Modeller endres",
+      "kort": "når nye observasjoner ikke passer, må framstillingen forbedres – eventuelt byttes ut"
+    },
+    {
+      "begrep": "Globus",
+      "kort": "viser jordas form og kontinenter, men ikke høyder eller at jorda er litt flattrykt"
+    }
+  ]
 }

@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "andre eksperter gransker en forskningsartikkel før den publiseres"
+    },
+    {
+      "begrep": "Replikasjon",
+      "kort": "å gjenta et forsøk for å se om man får samme resultat"
+    },
+    {
+      "begrep": "Konsensus",
+      "kort": "bred enighet blant forskere, basert på mange uavhengige undersøkelser"
+    },
+    {
+      "begrep": "Vitenskapelig tidsskrift",
+      "kort": "publikasjon der forskningsresultater gjøres kjent for andre forskere"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "statistisk samvariasjon mellom to variabler, uten at den ene må forårsake den andre"
+    },
+    {
+      "begrep": "Årsakssammenheng",
+      "kort": "at én ting faktisk forårsaker en annen"
+    },
+    {
+      "begrep": "Korrelasjon ≠ årsak",
+      "kort": "is-salg og drukninger øker samtidig fordi begge skyldes varmt vær"
+    },
+    {
+      "begrep": "Interessekonflikt",
+      "kort": "når forskeren eller finansieringskilden kan tjene på et bestemt resultat"
+    },
+    {
+      "begrep": "mRNA-vaksiner",
+      "kort": "gir cellene oppskrift på et virusprotein; Nobelpris i medisin 2023"
+    },
+    {
+      "begrep": "CRISPR",
+      "kort": "metode for presis genredigering, belønnet med Nobelprisen i kjemi 2020"
+    },
+    {
+      "begrep": "James Webb-teleskopet",
+      "kort": "romteleskop skutt opp i 2021 som studerer de tidligste galaksene"
+    },
+    {
+      "begrep": "CERN",
+      "kort": "stort europeisk forskningssenter for partikkelfysikk med forskere fra mange land"
+    },
+    {
+      "begrep": "Kritisk tilnærming",
+      "kort": "å vurdere metoder, data og konklusjoner nøye, også sine egne"
+    },
+    {
+      "begrep": "Kunnskap i endring",
+      "kort": "at forskere endrer syn ved nye data er en styrke ved naturvitenskapen"
+    },
+    {
+      "begrep": "Utvalgsstørrelse",
+      "kort": "mange og representative deltakere gir sikrere konklusjoner enn få forsøk"
+    }
+  ]
 }

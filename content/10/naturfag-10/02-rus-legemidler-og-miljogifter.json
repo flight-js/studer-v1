@@ -422,5 +422,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rusmiddel",
+      "kort": "stoff som påvirker hjernen og endrer tanker, følelser og atferd"
+    },
+    {
+      "begrep": "Belønningssystemet",
+      "kort": "del av hjernen som gir velvære via dopamin og påvirkes av mange rusmidler"
+    },
+    {
+      "begrep": "Alkohol",
+      "kort": "demper sentralnervesystemet og svekker dømmekraft og reaksjonsevne"
+    },
+    {
+      "begrep": "Nikotin",
+      "kort": "sterkt avhengighetsskapende stoff i snus, sigaretter og e-sigaretter"
+    },
+    {
+      "begrep": "Toleranse",
+      "kort": "at man trenger mer av et stoff for å få samme effekt"
+    },
+    {
+      "begrep": "Avhengighet",
+      "kort": "sterk trang til et stoff, og vansker med å slutte"
+    },
+    {
+      "begrep": "Abstinenser",
+      "kort": "ubehagelige symptomer når man slutter med et stoff man er avhengig av"
+    },
+    {
+      "begrep": "Hjernens utvikling",
+      "kort": "modnes til rundt 25 års alder, så unge er ekstra sårbare for rus"
+    },
+    {
+      "begrep": "Legemiddel",
+      "kort": "stoff som brukes til å forebygge, lindre eller kurere sykdom"
+    },
+    {
+      "begrep": "Antibiotika",
+      "kort": "legemidler som virker mot bakterier, men ikke mot virus"
+    },
+    {
+      "begrep": "Bivirkning",
+      "kort": "uønsket effekt av et legemiddel i tillegg til den tilsiktede"
+    },
+    {
+      "begrep": "Miljøgift",
+      "kort": "giftig stoff som brytes langsomt ned og hoper seg opp i organismer"
+    },
+    {
+      "begrep": "Biomagnifisering",
+      "kort": "at konsentrasjonen av miljøgifter øker for hvert ledd i næringskjeden"
+    },
+    {
+      "begrep": "Hormonforstyrrende stoffer",
+      "kort": "kjemikalier som etterligner kroppens signalstoffer og kan påvirke vekst og forplantning"
+    },
+    {
+      "begrep": "Anabole steroider",
+      "kort": "dopingmiddel som ligner testosteron og øker muskelmassen, men gir alvorlige bivirkninger"
+    }
+  ]
 }

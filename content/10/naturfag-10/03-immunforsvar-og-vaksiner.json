@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Patogen",
+      "kort": "mikroorganisme som kan gi sykdom, som enkelte bakterier og virus"
+    },
+    {
+      "begrep": "Bakterie",
+      "kort": "levende encellet organisme som kan formere seg selv"
+    },
+    {
+      "begrep": "Virus",
+      "kort": "svært liten smittepartikkel som må inn i kroppens celler for å formere seg"
+    },
+    {
+      "begrep": "Første forsvarslinje",
+      "kort": "hud, slimhinner, flimmerhår, magesyre, tårer og spytt"
+    },
+    {
+      "begrep": "Betennelse",
+      "kort": "rødme, varme og hevelse når kroppen bekjemper mikrober i et område"
+    },
+    {
+      "begrep": "Eteceller (fagocytter)",
+      "kort": "hvite blodceller som spiser opp mikrober"
+    },
+    {
+      "begrep": "Antigen",
+      "kort": "kjennetegn på overflaten av et smittestoff"
+    },
+    {
+      "begrep": "B-celler",
+      "kort": "hvite blodceller som lager antistoffer"
+    },
+    {
+      "begrep": "Antistoff",
+      "kort": "protein som passer til et bestemt antigen og uskadeliggjør smittestoffet"
+    },
+    {
+      "begrep": "T-celler",
+      "kort": "hvite blodlegemer som styrer forsvaret og dreper virusinfiserte kroppsceller"
+    },
+    {
+      "begrep": "Hukommelsesceller",
+      "kort": "lymfocytter som husker smittestoffet og gir raskere reaksjon neste gang"
+    },
+    {
+      "begrep": "Immun",
+      "kort": "beskyttet mot en sykdom fordi kroppen husker smittestoffet"
+    },
+    {
+      "begrep": "Vaksine",
+      "kort": "lærer immunforsvaret å kjenne igjen et smittestoff uten at man blir syk"
+    },
+    {
+      "begrep": "Flokkimmunitet",
+      "kort": "når mange nok er vaksinert, sprer smitten seg dårlig, og også uvaksinerte beskyttes"
+    },
+    {
+      "begrep": "Kopper",
+      "kort": "dødelig sykdom som ble erklært utryddet i 1980 takket være vaksinasjon"
+    }
+  ]
 }
