@@ -450,5 +450,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el desayuno",
+      "kort": "frokosten"
+    },
+    {
+      "begrep": "la comida / el almuerzo",
+      "kort": "dagens største måltid, midt på dagen"
+    },
+    {
+      "begrep": "la merienda",
+      "kort": "mellommåltid på ettermiddagen"
+    },
+    {
+      "begrep": "la cena",
+      "kort": "kveldsmaten"
+    },
+    {
+      "begrep": "el pan",
+      "kort": "brødet"
+    },
+    {
+      "begrep": "el queso",
+      "kort": "osten"
+    },
+    {
+      "begrep": "las verduras",
+      "kort": "grønnsakene"
+    },
+    {
+      "begrep": "la fruta",
+      "kort": "frukten"
+    },
+    {
+      "begrep": "el pollo",
+      "kort": "kyllingen"
+    },
+    {
+      "begrep": "el agua",
+      "kort": "vannet"
+    },
+    {
+      "begrep": "Tengo hambre. / Tengo sed.",
+      "kort": "jeg er sulten. / Jeg er tørst"
+    },
+    {
+      "begrep": "quiero",
+      "kort": "jeg vil ha (av querer)"
+    },
+    {
+      "begrep": "Quisiera …",
+      "kort": "jeg vil gjerne ha … (høflig)"
+    },
+    {
+      "begrep": "la carta",
+      "kort": "menyen"
+    },
+    {
+      "begrep": "La cuenta, por favor.",
+      "kort": "regningen, takk"
+    },
+    {
+      "begrep": "el menú del día",
+      "kort": "dagens meny til fast pris"
+    },
+    {
+      "begrep": "¡Buen provecho!",
+      "kort": "god appetitt!"
+    }
+  ]
 }

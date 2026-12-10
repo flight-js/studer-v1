@@ -437,5 +437,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el pretérito indefinido",
+      "kort": "fortidsform for avsluttede handlinger på et bestemt tidspunkt"
+    },
+    {
+      "begrep": "hablé",
+      "kort": "jeg snakket"
+    },
+    {
+      "begrep": "comí",
+      "kort": "jeg spiste"
+    },
+    {
+      "begrep": "viví",
+      "kort": "jeg bodde"
+    },
+    {
+      "begrep": "fui",
+      "kort": "jeg dro (ir) / jeg var (ser)"
+    },
+    {
+      "begrep": "hice",
+      "kort": "jeg gjorde (hacer)"
+    },
+    {
+      "begrep": "tuve",
+      "kort": "jeg hadde (tener)"
+    },
+    {
+      "begrep": "vi",
+      "kort": "jeg så (ver)"
+    },
+    {
+      "begrep": "¿Qué hiciste?",
+      "kort": "hva gjorde du?"
+    },
+    {
+      "begrep": "Lo pasé muy bien.",
+      "kort": "jeg hadde det veldig gøy"
+    },
+    {
+      "begrep": "Fue genial.",
+      "kort": "det var kjempebra"
+    },
+    {
+      "begrep": "he comido",
+      "kort": "jeg har spist (pretérito perfecto)"
+    },
+    {
+      "begrep": "ayer",
+      "kort": "i går"
+    },
+    {
+      "begrep": "el fin de semana pasado",
+      "kort": "forrige helg"
+    },
+    {
+      "begrep": "hace dos días",
+      "kort": "for to dager siden"
+    },
+    {
+      "begrep": "hoy, esta semana",
+      "kort": "i dag, denne uken – brukes ofte med pretérito perfecto"
+    }
+  ]
 }

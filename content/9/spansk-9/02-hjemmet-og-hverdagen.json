@@ -443,5 +443,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el piso",
+      "kort": "leiligheten (i Spania)"
+    },
+    {
+      "begrep": "la habitación",
+      "kort": "soverommet, rommet"
+    },
+    {
+      "begrep": "la cocina",
+      "kort": "kjøkkenet"
+    },
+    {
+      "begrep": "el salón",
+      "kort": "stua"
+    },
+    {
+      "begrep": "el cuarto de baño",
+      "kort": "badet"
+    },
+    {
+      "begrep": "la cama",
+      "kort": "senga"
+    },
+    {
+      "begrep": "el armario",
+      "kort": "skapet"
+    },
+    {
+      "begrep": "el escritorio",
+      "kort": "skrivebordet"
+    },
+    {
+      "begrep": "hay",
+      "kort": "det er, det finnes"
+    },
+    {
+      "begrep": "me levanto",
+      "kort": "jeg står opp"
+    },
+    {
+      "begrep": "me ducho",
+      "kort": "jeg dusjer"
+    },
+    {
+      "begrep": "me acuesto",
+      "kort": "jeg legger meg"
+    },
+    {
+      "begrep": "ir: voy",
+      "kort": "å gå, dra: jeg går, drar"
+    },
+    {
+      "begrep": "hacer los deberes",
+      "kort": "å gjøre lekser"
+    },
+    {
+      "begrep": "ordenar mi habitación",
+      "kort": "å rydde rommet mitt"
+    },
+    {
+      "begrep": "primero, luego, por último",
+      "kort": "først, så, til slutt"
+    }
+  ]
 }

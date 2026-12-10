@@ -440,5 +440,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la estación de tren",
+      "kort": "jernbanestasjonen"
+    },
+    {
+      "begrep": "la parada de autobús",
+      "kort": "bussholdeplassen"
+    },
+    {
+      "begrep": "la farmacia",
+      "kort": "apoteket"
+    },
+    {
+      "begrep": "la biblioteca",
+      "kort": "stedet der man låner bøker"
+    },
+    {
+      "begrep": "el ayuntamiento",
+      "kort": "rådhuset"
+    },
+    {
+      "begrep": "el semáforo",
+      "kort": "trafikklyset"
+    },
+    {
+      "begrep": "la esquina",
+      "kort": "hjørnet"
+    },
+    {
+      "begrep": "todo recto",
+      "kort": "rett fram"
+    },
+    {
+      "begrep": "a la izquierda / a la derecha",
+      "kort": "til venstre / til høyre"
+    },
+    {
+      "begrep": "Gire a la izquierda.",
+      "kort": "ta til venstre"
+    },
+    {
+      "begrep": "enfrente de",
+      "kort": "overfor"
+    },
+    {
+      "begrep": "¿Cómo se va al …?",
+      "kort": "hvordan kommer jeg til …?"
+    },
+    {
+      "begrep": "al / del",
+      "kort": "a + el / de + el"
+    },
+    {
+      "begrep": "a pie",
+      "kort": "til fots"
+    },
+    {
+      "begrep": "en metro",
+      "kort": "med T-banen"
+    },
+    {
+      "begrep": "¿Puede repetir, por favor?",
+      "kort": "kan De gjenta?"
+    }
+  ]
 }

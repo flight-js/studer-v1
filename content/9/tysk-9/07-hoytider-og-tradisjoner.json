@@ -455,5 +455,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Weihnachten",
+      "kort": "jul"
+    },
+    {
+      "begrep": "Heiligabend",
+      "kort": "julaften, 24. desember"
+    },
+    {
+      "begrep": "der Adventskranz",
+      "kort": "krans med fire lys som tennes søndagene før jul"
+    },
+    {
+      "begrep": "der Nikolaustag",
+      "kort": "6. desember, da barna får godteri i skoene"
+    },
+    {
+      "begrep": "der Weihnachtsmarkt",
+      "kort": "julemarkedet"
+    },
+    {
+      "begrep": "Frohe Weihnachten!",
+      "kort": "god jul!"
+    },
+    {
+      "begrep": "Silvester",
+      "kort": "nyttårsaften"
+    },
+    {
+      "begrep": "Guten Rutsch!",
+      "kort": "godt nytt år! (sagt før nyttår)"
+    },
+    {
+      "begrep": "Ostern",
+      "kort": "påske"
+    },
+    {
+      "begrep": "der Osterhase",
+      "kort": "påskeharen, som gjemmer egg"
+    },
+    {
+      "begrep": "Fasching / Karneval",
+      "kort": "fest med utkledning og opptog før fasten"
+    },
+    {
+      "begrep": "Rosenmontag",
+      "kort": "høydepunktet i karnevalet, med store parader"
+    },
+    {
+      "begrep": "Sankt Martin",
+      "kort": "11. november, da barna går i lyktetog"
+    },
+    {
+      "begrep": "Tag der Deutschen Einheit",
+      "kort": "Tysklands nasjonaldag, 3. oktober"
+    },
+    {
+      "begrep": "die Schultüte",
+      "kort": "kjegle med godteri og gaver på første skoledag"
+    },
+    {
+      "begrep": "Alles Gute zum Geburtstag!",
+      "kort": "gratulerer med dagen!"
+    }
+  ]
 }

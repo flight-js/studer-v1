@@ -420,5 +420,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Nominativ",
+      "kort": "subjektet i setningen: Der Hund schläft"
+    },
+    {
+      "begrep": "Akkusativ",
+      "kort": "direkte objekt; hankjønn endres: der → den, ein → einen"
+    },
+    {
+      "begrep": "Dativ",
+      "kort": "indirekte objekt og etter visse preposisjoner; artikkelen blir dem, der eller den"
+    },
+    {
+      "begrep": "Genitiv",
+      "kort": "eieform: das Auto des Vaters"
+    },
+    {
+      "begrep": "durch, für, gegen, ohne, um",
+      "kort": "preposisjoner som alltid tar akkusativ"
+    },
+    {
+      "begrep": "aus, bei, mit, nach, seit, von, zu",
+      "kort": "preposisjoner som alltid tar dativ"
+    },
+    {
+      "begrep": "Vekselpreposisjoner",
+      "kort": "an, auf, in, über m.fl.: akkusativ ved bevegelse (Wohin?), dativ ved plassering (Wo?)"
+    },
+    {
+      "begrep": "Wohin?",
+      "kort": "hvor hen? Bevegelse mot et sted gir akkusativ: in die Stadt"
+    },
+    {
+      "begrep": "Wo?",
+      "kort": "hvor? Plassering gir dativ: in der Stadt"
+    },
+    {
+      "begrep": "zum / zur",
+      "kort": "zu dem / zu der: zum Bahnhof, zur Schule"
+    },
+    {
+      "begrep": "im / ins",
+      "kort": "in dem (Wo?) / in das (Wohin?): im Kino, ins Kino"
+    },
+    {
+      "begrep": "mich / mir",
+      "kort": "meg som direkte og indirekte objekt: han ser meg, han hjelper meg"
+    },
+    {
+      "begrep": "helfen",
+      "kort": "å hjelpe – styrer dativ, som i «jeg hjelper deg»"
+    },
+    {
+      "begrep": "gehören",
+      "kort": "å tilhøre – styrer dativ: «det er mitt»"
+    },
+    {
+      "begrep": "gefallen",
+      "kort": "å like, behage – styrer dativ: «det liker jeg»"
+    }
+  ]
 }

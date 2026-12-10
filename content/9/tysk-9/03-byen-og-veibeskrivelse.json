@@ -442,5 +442,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Bahnhof",
+      "kort": "jernbanestasjonen"
+    },
+    {
+      "begrep": "die Bushaltestelle",
+      "kort": "bussholdeplassen"
+    },
+    {
+      "begrep": "die Apotheke",
+      "kort": "apoteket"
+    },
+    {
+      "begrep": "die Bibliothek",
+      "kort": "stedet der man låner bøker"
+    },
+    {
+      "begrep": "das Rathaus",
+      "kort": "rådhuset"
+    },
+    {
+      "begrep": "die Ampel",
+      "kort": "trafikklyset"
+    },
+    {
+      "begrep": "die Kreuzung",
+      "kort": "krysset"
+    },
+    {
+      "begrep": "geradeaus",
+      "kort": "rett fram"
+    },
+    {
+      "begrep": "links / rechts",
+      "kort": "til venstre / til høyre"
+    },
+    {
+      "begrep": "Biegen Sie links ab.",
+      "kort": "ta til venstre"
+    },
+    {
+      "begrep": "gegenüber",
+      "kort": "overfor"
+    },
+    {
+      "begrep": "Wie komme ich zum …?",
+      "kort": "hvordan finner jeg veien til …?"
+    },
+    {
+      "begrep": "zum / zur",
+      "kort": "til (zu + dem / zu + der)"
+    },
+    {
+      "begrep": "zu Fuß",
+      "kort": "til fots"
+    },
+    {
+      "begrep": "mit der U-Bahn",
+      "kort": "med T-banen"
+    },
+    {
+      "begrep": "Können Sie das bitte wiederholen?",
+      "kort": "kan De gjenta det?"
+    }
+  ]
 }

@@ -448,5 +448,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la ropa",
+      "kort": "klærne"
+    },
+    {
+      "begrep": "los pantalones",
+      "kort": "buksa"
+    },
+    {
+      "begrep": "la falda",
+      "kort": "skjørtet"
+    },
+    {
+      "begrep": "el vestido",
+      "kort": "kjolen"
+    },
+    {
+      "begrep": "la chaqueta",
+      "kort": "jakka"
+    },
+    {
+      "begrep": "la camiseta",
+      "kort": "t-skjorta"
+    },
+    {
+      "begrep": "los zapatos",
+      "kort": "skoene"
+    },
+    {
+      "begrep": "las zapatillas",
+      "kort": "joggeskoene"
+    },
+    {
+      "begrep": "rojo, azul, negro",
+      "kort": "rød, blå, svart"
+    },
+    {
+      "begrep": "la talla",
+      "kort": "størrelsen"
+    },
+    {
+      "begrep": "probarse",
+      "kort": "å prøve på (klær)"
+    },
+    {
+      "begrep": "Es demasiado caro.",
+      "kort": "det er for dyrt"
+    },
+    {
+      "begrep": "¿Cuánto cuesta?",
+      "kort": "hva koster det?"
+    },
+    {
+      "begrep": "barato / caro",
+      "kort": "billig / dyr"
+    },
+    {
+      "begrep": "las rebajas",
+      "kort": "utsalget"
+    },
+    {
+      "begrep": "Me lo llevo.",
+      "kort": "jeg tar den (om et hankjønnsord)"
+    },
+    {
+      "begrep": "este / esta / estos / estas",
+      "kort": "denne, dette / denne / disse / disse"
+    }
+  ]
 }

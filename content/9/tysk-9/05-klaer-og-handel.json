@@ -437,5 +437,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die Kleidung",
+      "kort": "klærne"
+    },
+    {
+      "begrep": "die Hose",
+      "kort": "buksa"
+    },
+    {
+      "begrep": "der Rock",
+      "kort": "skjørtet"
+    },
+    {
+      "begrep": "das Kleid",
+      "kort": "kjolen"
+    },
+    {
+      "begrep": "die Jacke",
+      "kort": "jakka"
+    },
+    {
+      "begrep": "der Pullover",
+      "kort": "genseren"
+    },
+    {
+      "begrep": "die Schuhe",
+      "kort": "skoene"
+    },
+    {
+      "begrep": "die Mütze",
+      "kort": "lua"
+    },
+    {
+      "begrep": "rot, blau, schwarz",
+      "kort": "rød, blå, svart"
+    },
+    {
+      "begrep": "die Größe",
+      "kort": "størrelsen"
+    },
+    {
+      "begrep": "anprobieren",
+      "kort": "å prøve på (klær)"
+    },
+    {
+      "begrep": "Das ist zu teuer.",
+      "kort": "det er for dyrt"
+    },
+    {
+      "begrep": "Wie viel kostet das?",
+      "kort": "hvor mye må jeg betale for det?"
+    },
+    {
+      "begrep": "billig / teuer",
+      "kort": "rimelig / dyr"
+    },
+    {
+      "begrep": "Ich nehme ihn.",
+      "kort": "jeg tar den (om et hankjønnsord)"
+    },
+    {
+      "begrep": "die Umkleidekabine",
+      "kort": "prøverommet"
+    }
+  ]
 }

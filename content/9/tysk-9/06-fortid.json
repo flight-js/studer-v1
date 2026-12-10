@@ -441,5 +441,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "das Perfekt",
+      "kort": "sammensatt fortid med haben/sein, den vanligste formen i muntlig tysk"
+    },
+    {
+      "begrep": "ich habe gespielt",
+      "kort": "jeg har spilt / jeg spilte"
+    },
+    {
+      "begrep": "ich habe gemacht",
+      "kort": "jeg har gjort / jeg gjorde"
+    },
+    {
+      "begrep": "ich habe gegessen",
+      "kort": "jeg har spist / jeg spiste"
+    },
+    {
+      "begrep": "ich habe getrunken",
+      "kort": "jeg har drukket / jeg drakk"
+    },
+    {
+      "begrep": "ich habe gesehen",
+      "kort": "jeg har sett / jeg så"
+    },
+    {
+      "begrep": "ich bin gegangen",
+      "kort": "jeg har gått / jeg gikk"
+    },
+    {
+      "begrep": "ich bin gefahren",
+      "kort": "jeg har reist, kjørt / jeg reiste, kjørte"
+    },
+    {
+      "begrep": "ich bin gekommen",
+      "kort": "jeg ankom (perfektum med sein)"
+    },
+    {
+      "begrep": "ich bin geblieben",
+      "kort": "jeg har blitt / jeg ble (værende)"
+    },
+    {
+      "begrep": "ich war",
+      "kort": "jeg var"
+    },
+    {
+      "begrep": "ich hatte",
+      "kort": "jeg hadde"
+    },
+    {
+      "begrep": "gestern",
+      "kort": "i går"
+    },
+    {
+      "begrep": "letztes Wochenende",
+      "kort": "forrige helg"
+    },
+    {
+      "begrep": "vor zwei Tagen",
+      "kort": "for to dager siden"
+    },
+    {
+      "begrep": "Partisippet står sist",
+      "kort": "ich habe gestern Fußball gespielt"
+    }
+  ]
 }

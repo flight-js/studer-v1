@@ -465,5 +465,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la Navidad",
+      "kort": "jul"
+    },
+    {
+      "begrep": "la Nochebuena",
+      "kort": "julaften"
+    },
+    {
+      "begrep": "el turrón",
+      "kort": "søtt nougatlignende julegodteri"
+    },
+    {
+      "begrep": "el belén",
+      "kort": "julekrybbe med figurer"
+    },
+    {
+      "begrep": "la Nochevieja",
+      "kort": "nyttårsaften"
+    },
+    {
+      "begrep": "las doce uvas",
+      "kort": "tolv druer som spises ved midnatt på nyttårsaften"
+    },
+    {
+      "begrep": "los Reyes Magos",
+      "kort": "de tre vise menn, som gir barna gaver 6. januar"
+    },
+    {
+      "begrep": "el roscón de Reyes",
+      "kort": "kranseformet kake som spises 6. januar"
+    },
+    {
+      "begrep": "la Semana Santa",
+      "kort": "påskeuken, med store prosesjoner"
+    },
+    {
+      "begrep": "las Fallas",
+      "kort": "fest i Valencia der store figurer brennes"
+    },
+    {
+      "begrep": "San Fermín",
+      "kort": "fest i Pamplona med oksefløp"
+    },
+    {
+      "begrep": "el Día de Muertos",
+      "kort": "de dødes dag i Mexico, 1.–2. november"
+    },
+    {
+      "begrep": "la ofrenda",
+      "kort": "fargerikt alter til minne om de døde"
+    },
+    {
+      "begrep": "la quinceañera",
+      "kort": "stor fest når en jente fyller 15 år"
+    },
+    {
+      "begrep": "¡Feliz Navidad!",
+      "kort": "god jul!"
+    },
+    {
+      "begrep": "¡Feliz cumpleaños!",
+      "kort": "gratulerer med dagen!"
+    }
+  ]
 }

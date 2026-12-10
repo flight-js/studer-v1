@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die Wohnung",
+      "kort": "leiligheten"
+    },
+    {
+      "begrep": "das Zimmer",
+      "kort": "rommet"
+    },
+    {
+      "begrep": "die Küche",
+      "kort": "kjøkkenet"
+    },
+    {
+      "begrep": "das Wohnzimmer",
+      "kort": "stua"
+    },
+    {
+      "begrep": "das Schlafzimmer",
+      "kort": "soverommet"
+    },
+    {
+      "begrep": "das Badezimmer",
+      "kort": "badet"
+    },
+    {
+      "begrep": "der Schrank",
+      "kort": "skapet"
+    },
+    {
+      "begrep": "der Schreibtisch",
+      "kort": "skrivebordet"
+    },
+    {
+      "begrep": "gemütlich",
+      "kort": "koselig"
+    },
+    {
+      "begrep": "aufstehen – Ich stehe auf.",
+      "kort": "å stå opp – jeg står opp"
+    },
+    {
+      "begrep": "fernsehen – Ich sehe fern.",
+      "kort": "å se på TV – jeg ser på TV"
+    },
+    {
+      "begrep": "aufräumen",
+      "kort": "å rydde"
+    },
+    {
+      "begrep": "sich duschen – Ich dusche mich.",
+      "kort": "å dusje – jeg dusjer"
+    },
+    {
+      "begrep": "Hausaufgaben machen",
+      "kort": "å gjøre lekser"
+    },
+    {
+      "begrep": "zuerst, dann, danach",
+      "kort": "først, så, etterpå"
+    }
+  ]
 }

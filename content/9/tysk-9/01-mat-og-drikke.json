@@ -444,5 +444,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "das Frühstück",
+      "kort": "frokosten"
+    },
+    {
+      "begrep": "das Mittagessen",
+      "kort": "måltidet midt på dagen"
+    },
+    {
+      "begrep": "das Abendbrot",
+      "kort": "kveldsmaten, ofte brød med pålegg"
+    },
+    {
+      "begrep": "das Brötchen",
+      "kort": "rundstykket"
+    },
+    {
+      "begrep": "der Käse",
+      "kort": "osten"
+    },
+    {
+      "begrep": "die Wurst",
+      "kort": "pølsa, også pølsepålegg"
+    },
+    {
+      "begrep": "das Obst",
+      "kort": "frukt"
+    },
+    {
+      "begrep": "das Gemüse",
+      "kort": "grønnsaker"
+    },
+    {
+      "begrep": "das Hähnchen",
+      "kort": "kyllingen"
+    },
+    {
+      "begrep": "der Saft",
+      "kort": "juicen"
+    },
+    {
+      "begrep": "Ich habe Hunger.",
+      "kort": "jeg er sulten"
+    },
+    {
+      "begrep": "Ich möchte …",
+      "kort": "jeg vil gjerne ha …"
+    },
+    {
+      "begrep": "die Speisekarte",
+      "kort": "menyen"
+    },
+    {
+      "begrep": "Die Rechnung, bitte!",
+      "kort": "regningen, takk!"
+    },
+    {
+      "begrep": "Guten Appetit!",
+      "kort": "ønske om et godt måltid før man spiser"
+    },
+    {
+      "begrep": "essen: du isst, er isst",
+      "kort": "å spise – uregelrett i entall"
+    }
+  ]
 }
