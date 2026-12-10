@@ -420,5 +420,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "f′(x) > 0",
+      "kort": "f er voksende"
+    },
+    {
+      "begrep": "f′(x) < 0",
+      "kort": "f er avtakende"
+    },
+    {
+      "begrep": "Fortegnslinje",
+      "kort": "viser hvor et uttrykk er positivt og negativt"
+    },
+    {
+      "begrep": "Toppunkt",
+      "kort": "f′ skifter fra + til −"
+    },
+    {
+      "begrep": "Bunnpunkt",
+      "kort": "f′ skifter fra − til +"
+    },
+    {
+      "begrep": "Terrassepunkt",
+      "kort": "f′ = 0 uten fortegnsskifte, som x³ i 0"
+    },
+    {
+      "begrep": "f″(x) > 0",
+      "kort": "grafen krummer oppover (konveks)"
+    },
+    {
+      "begrep": "f″(x) < 0",
+      "kort": "grafen krummer nedover (konkav)"
+    },
+    {
+      "begrep": "Vendepunkt",
+      "kort": "der f″ skifter fortegn"
+    },
+    {
+      "begrep": "Andrederiverttesten",
+      "kort": "f′(a) = 0 og f″(a) < 0 gir toppunkt; f″(a) > 0 gir bunnpunkt"
+    },
+    {
+      "begrep": "Globalt toppunkt",
+      "kort": "høyeste verdi i hele definisjonsmengden"
+    },
+    {
+      "begrep": "Lukket intervall",
+      "kort": "sjekk også endepunktene"
+    },
+    {
+      "begrep": "Vendepunkt i en modell",
+      "kort": "der veksten er raskest eller langsomst"
+    }
+  ]
 }

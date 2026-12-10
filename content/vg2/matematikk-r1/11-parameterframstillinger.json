@@ -468,5 +468,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Parameterframstilling av linje",
+      "kort": "x = x₀ + at, y = y₀ + bt"
+    },
+    {
+      "begrep": "Retningsvektor",
+      "kort": "pil som angir hvilken vei linja går, som [a, b]"
+    },
+    {
+      "begrep": "Parameter",
+      "kort": "tallet t som gir ett punkt på linjen for hver verdi"
+    },
+    {
+      "begrep": "Linjen gjennom A(1, 2) og B(4, 6)",
+      "kort": "x = 1 + 3t, y = 2 + 4t"
+    },
+    {
+      "begrep": "Ligger punktet på linjen?",
+      "kort": "samme t må passe i begge likningene"
+    },
+    {
+      "begrep": "Skjæringspunkt mellom linjer",
+      "kort": "bruk ulike parametere og sett koordinatene like"
+    },
+    {
+      "begrep": "Parallelle linjer",
+      "kort": "har retningsvektorer som er multipler av hverandre"
+    },
+    {
+      "begrep": "Stigningstall fra [a, b]",
+      "kort": "b/a"
+    },
+    {
+      "begrep": "Posisjonsvektor",
+      "kort": "r⃗(t) = [x(t), y(t)]"
+    },
+    {
+      "begrep": "Fartsvektor",
+      "kort": "v⃗(t) = r⃗′(t)"
+    },
+    {
+      "begrep": "Banefart",
+      "kort": "|v⃗(t)|"
+    },
+    {
+      "begrep": "Skrått kast, x(t)",
+      "kort": "v₀ cos α · t"
+    },
+    {
+      "begrep": "Skrått kast, y(t)",
+      "kort": "v₀ sin α · t − ½gt²"
+    },
+    {
+      "begrep": "Sirkel med parameter",
+      "kort": "x = r cos t, y = r sin t"
+    },
+    {
+      "begrep": "Kollisjon",
+      "kort": "samme sted ved samme t"
+    }
+  ]
 }

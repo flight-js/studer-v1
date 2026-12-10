@@ -426,5 +426,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Grenseverdi",
+      "kort": "tallet f(x) nærmer seg når x nærmer seg a"
+    },
+    {
+      "begrep": "Venstre grenseverdi",
+      "kort": "det f(x) nærmer seg når x går mot a fra mindre tall"
+    },
+    {
+      "begrep": "Høyre grenseverdi",
+      "kort": "det f(x) nærmer seg når x går mot a fra større tall"
+    },
+    {
+      "begrep": "Når eksisterer grenseverdien?",
+      "kort": "når f(x) nærmer seg samme tall fra begge sider av a"
+    },
+    {
+      "begrep": "«0/0»",
+      "kort": "ubestemt form – uttrykket må omformes"
+    },
+    {
+      "begrep": "Faktorisering og forkorting",
+      "kort": "strategi når innsetting gir 0/0"
+    },
+    {
+      "begrep": "Høyeste potens",
+      "kort": "del teller og nevner med den ved grenser mot uendelig"
+    },
+    {
+      "begrep": "lim ₓ→∞ 1/x",
+      "kort": "0"
+    },
+    {
+      "begrep": "Vannrett asymptote",
+      "kort": "y = L når f(x) → L når x → ±∞"
+    },
+    {
+      "begrep": "Loddrett asymptote",
+      "kort": "x = a når f(x) → ±∞ når x → a"
+    },
+    {
+      "begrep": "Tallet e",
+      "kort": "grenseverdien av (1 + 1/n)ⁿ, omtrent 2,718"
+    },
+    {
+      "begrep": "Den deriverte som grenseverdi",
+      "kort": "f′(a) = lim ₕ→₀ (f(a + h) − f(a))/h"
+    },
+    {
+      "begrep": "Tabellmetoden",
+      "kort": "gir en antakelse om grenseverdien, men ikke et bevis"
+    },
+    {
+      "begrep": "lim ₓ→₂ (x² − 4)/(x − 2)",
+      "kort": "4"
+    }
+  ]
 }

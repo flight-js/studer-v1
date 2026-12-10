@@ -437,5 +437,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Gjennomsnittlig vekstfart",
+      "kort": "(f(a + h) − f(a))/h – stigningstallet til sekanten"
+    },
+    {
+      "begrep": "Momentan vekstfart",
+      "kort": "den deriverte – stigningstallet til tangenten"
+    },
+    {
+      "begrep": "Definisjonen av f′(a)",
+      "kort": "lim ₕ→₀ (f(a + h) − f(a))/h"
+    },
+    {
+      "begrep": "Deriverbar i a",
+      "kort": "grenseverdien som definerer f′(a), finnes"
+    },
+    {
+      "begrep": "Geometrisk tolkning",
+      "kort": "f′(a) er stigningstallet til tangenten i (a, f(a))"
+    },
+    {
+      "begrep": "Numerisk derivasjon",
+      "kort": "regn ut differansebrøken med en liten h"
+    },
+    {
+      "begrep": "Symmetrisk differanse",
+      "kort": "(f(a + h) − f(a − h))/(2h)"
+    },
+    {
+      "begrep": "Tangentlikningen",
+      "kort": "y − f(a) = f′(a)(x − a)"
+    },
+    {
+      "begrep": "s′(t)",
+      "kort": "fart, når s er posisjon"
+    },
+    {
+      "begrep": "Grensekostnad",
+      "kort": "K′(x), omtrent hva én ekstra enhet koster å lage"
+    },
+    {
+      "begrep": "Knekk",
+      "kort": "punkt der funksjonen ikke er deriverbar, som |x| i 0"
+    },
+    {
+      "begrep": "Loddrett tangent",
+      "kort": "stigningstallet blir uendelig, som for ∛x i 0"
+    },
+    {
+      "begrep": "Enheten til f′",
+      "kort": "benevning på y delt på benevning på x, som m/s"
+    }
+  ]
 }

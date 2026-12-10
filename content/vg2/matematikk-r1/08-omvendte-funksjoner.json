@@ -470,5 +470,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Omvendt funksjon",
+      "kort": "f⁻¹ går motsatt vei: f(a) = b ⇔ f⁻¹(b) = a"
+    },
+    {
+      "begrep": "f⁻¹(f(x))",
+      "kort": "x"
+    },
+    {
+      "begrep": "f⁻¹ og 1/f",
+      "kort": "ikke det samme"
+    },
+    {
+      "begrep": "Én-entydig funksjon",
+      "kort": "hver y-verdi kommer fra nøyaktig én x-verdi"
+    },
+    {
+      "begrep": "Strengt monoton",
+      "kort": "hele tiden voksende eller hele tiden avtakende, og har derfor en omvendt funksjon"
+    },
+    {
+      "begrep": "x² for x ≥ 0",
+      "kort": "har den omvendte funksjonen √x"
+    },
+    {
+      "begrep": "D(f⁻¹)",
+      "kort": "V(f)"
+    },
+    {
+      "begrep": "V(f⁻¹)",
+      "kort": "D(f)"
+    },
+    {
+      "begrep": "Finne f⁻¹",
+      "kort": "løs y = f(x) med hensyn på x og bytt navn på variablene"
+    },
+    {
+      "begrep": "Grafen til f⁻¹",
+      "kort": "kurven til f speilet om linja y = x"
+    },
+    {
+      "begrep": "eˣ og ln x",
+      "kort": "omvendte funksjoner av hverandre"
+    },
+    {
+      "begrep": "(f⁻¹)′(y₀)",
+      "kort": "1 / f′(x₀), der y₀ = f(x₀)"
+    },
+    {
+      "begrep": "Celsius fra fahrenheit",
+      "kort": "C = (F − 32)/1,8"
+    }
+  ]
 }

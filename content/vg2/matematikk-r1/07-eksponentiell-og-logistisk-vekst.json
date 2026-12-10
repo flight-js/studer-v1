@@ -466,5 +466,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Eksponentiell modell",
+      "kort": "f(t) = a · bᵗ"
+    },
+    {
+      "begrep": "Vekstfaktor",
+      "kort": "b = 1 + p ved økning og 1 − p ved nedgang"
+    },
+    {
+      "begrep": "Modell med e",
+      "kort": "f(t) = a · eᵏᵗ, der k = ln b"
+    },
+    {
+      "begrep": "Doblingstid",
+      "kort": "T = ln 2 / ln b"
+    },
+    {
+      "begrep": "Doblingstid ved 5 % vekst",
+      "kort": "omtrent 14,2 år"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden det tar før mengden er redusert til 50 %"
+    },
+    {
+      "begrep": "Logistisk modell",
+      "kort": "N(t) = K / (1 + a · e⁻ᵏᵗ)"
+    },
+    {
+      "begrep": "Bæreevne K",
+      "kort": "verdien den logistiske modellen nærmer seg"
+    },
+    {
+      "begrep": "N(0) i logistisk modell",
+      "kort": "K / (1 + a)"
+    },
+    {
+      "begrep": "Vendepunkt i logistisk vekst",
+      "kort": "N = K/2, der økningen per tidsenhet er størst"
+    },
+    {
+      "begrep": "S-kurve",
+      "kort": "formen på grafen ved logistisk vekst"
+    },
+    {
+      "begrep": "RegLogist",
+      "kort": "GeoGebra-kommando som tilpasser en S-formet modell til data"
+    },
+    {
+      "begrep": "Ekstrapolering",
+      "kort": "å bruke modellen utenfor dataområdet, noe som kan gi gale svar"
+    }
+  ]
 }

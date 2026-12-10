@@ -497,5 +497,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "aᵐ · aⁿ",
+      "kort": "aᵐ⁺ⁿ"
+    },
+    {
+      "begrep": "(aᵐ)ⁿ",
+      "kort": "aᵐ·ⁿ"
+    },
+    {
+      "begrep": "a⁻ⁿ",
+      "kort": "1/aⁿ"
+    },
+    {
+      "begrep": "a^(1/n)",
+      "kort": "ⁿ√a"
+    },
+    {
+      "begrep": "lg 1000",
+      "kort": "3"
+    },
+    {
+      "begrep": "ln e",
+      "kort": "1"
+    },
+    {
+      "begrep": "lg(a · b)",
+      "kort": "lg a + lg b"
+    },
+    {
+      "begrep": "lg(a / b)",
+      "kort": "lg a − lg b"
+    },
+    {
+      "begrep": "lg(aⁿ)",
+      "kort": "n · lg a"
+    },
+    {
+      "begrep": "e^(ln x)",
+      "kort": "x"
+    },
+    {
+      "begrep": "Logaritmens definisjonsmengde",
+      "kort": "x > 0"
+    },
+    {
+      "begrep": "pH",
+      "kort": "−lg[H₃O⁺]"
+    }
+  ]
 }

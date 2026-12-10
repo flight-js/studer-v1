@@ -488,5 +488,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "(xⁿ)′",
+      "kort": "n · xⁿ⁻¹"
+    },
+    {
+      "begrep": "(k)′",
+      "kort": "0"
+    },
+    {
+      "begrep": "(eˣ)′",
+      "kort": "eˣ"
+    },
+    {
+      "begrep": "(aˣ)′",
+      "kort": "aˣ · ln a"
+    },
+    {
+      "begrep": "(ln x)′",
+      "kort": "1/x"
+    },
+    {
+      "begrep": "(√x)′",
+      "kort": "1/(2√x)"
+    },
+    {
+      "begrep": "(1/x)′",
+      "kort": "−1/x²"
+    },
+    {
+      "begrep": "Produktregelen",
+      "kort": "(u · v)′ = u′v + uv′"
+    },
+    {
+      "begrep": "Kvotientregelen",
+      "kort": "(u/v)′ = (u′v − uv′)/v²"
+    },
+    {
+      "begrep": "Kjerneregelen",
+      "kort": "(g(u))′ = g′(u) · u′"
+    },
+    {
+      "begrep": "(x² · eˣ)′",
+      "kort": "eˣ(x² + 2x)"
+    },
+    {
+      "begrep": "((2x + 1)⁵)′",
+      "kort": "10(2x + 1)⁴"
+    },
+    {
+      "begrep": "(e³ˣ)′",
+      "kort": "3e³ˣ"
+    },
+    {
+      "begrep": "(ln(x² + 1))′",
+      "kort": "2x/(x² + 1)"
+    },
+    {
+      "begrep": "(ln x / x)′",
+      "kort": "(1 − ln x)/x²"
+    }
+  ]
 }

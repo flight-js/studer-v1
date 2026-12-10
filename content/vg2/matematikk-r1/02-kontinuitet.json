@@ -434,5 +434,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kontinuerlig (intuitivt)",
+      "kort": "grafen kan tegnes uten å løfte blyanten"
+    },
+    {
+      "begrep": "Krav 1 for kontinuitet i a",
+      "kort": "f(a) er definert"
+    },
+    {
+      "begrep": "Krav 2 for kontinuitet i a",
+      "kort": "lim ₓ→ₐ f(x) eksisterer"
+    },
+    {
+      "begrep": "Krav 3 for kontinuitet i a",
+      "kort": "lim ₓ→ₐ f(x) = f(a)"
+    },
+    {
+      "begrep": "Diskontinuitet",
+      "kort": "et punkt der minst ett av kravene svikter"
+    },
+    {
+      "begrep": "Sprang",
+      "kort": "venstre og høyre grenseverdi er ulike"
+    },
+    {
+      "begrep": "Delt definert funksjon",
+      "kort": "uttrykk med ulike formler på ulike intervaller, som trinnskatt"
+    },
+    {
+      "begrep": "Skjøt",
+      "kort": "punktet der delene i en delt funksjon møtes"
+    },
+    {
+      "begrep": "Kontinuerlige funksjonstyper",
+      "kort": "polynomer, eksponential- og logaritmefunksjoner i sin definisjonsmengde"
+    },
+    {
+      "begrep": "Deriverbar ⇒ kontinuerlig",
+      "kort": "gjelder alltid, men ikke omvendt"
+    },
+    {
+      "begrep": "Skjæringssetningen",
+      "kort": "kontinuerlig f med fortegnsskifte på [a, b] har et nullpunkt der"
+    },
+    {
+      "begrep": "Halveringsmetoden",
+      "kort": "numerisk framgangsmåte som deler intervallet i to der fortegnet skifter"
+    },
+    {
+      "begrep": "Parkeringsavgift per påbegynt time",
+      "kort": "eksempel på en diskontinuerlig funksjon"
+    },
+    {
+      "begrep": "Trinnskatt",
+      "kort": "satsen for ekstra inntekt hopper ved hver grense, et eksempel på diskontinuitet"
+    }
+  ]
 }

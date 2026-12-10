@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Problemstilling",
+      "kort": "hva arbeidet skal finne ut"
+    },
+    {
+      "begrep": "Pålitelig kilde",
+      "kort": "for eksempel SSB, Meteorologisk institutt eller forskningsinstitusjoner"
+    },
+    {
+      "begrep": "Regresjon",
+      "kort": "å finne modellen som passer best til dataene"
+    },
+    {
+      "begrep": "Residual",
+      "kort": "avviket mellom datapunkt og modell"
+    },
+    {
+      "begrep": "Mønster i residualene",
+      "kort": "tegn på at modelltypen passer dårlig"
+    },
+    {
+      "begrep": "Polynom av høy grad",
+      "kort": "kan passe dataene perfekt, men oppføre seg urimelig utenfor dem"
+    },
+    {
+      "begrep": "f′(t) i en modell",
+      "kort": "vekstfarten, med enhet per tidsenhet"
+    },
+    {
+      "begrep": "Vendepunkt i en modell",
+      "kort": "når endringen er raskest"
+    },
+    {
+      "begrep": "Optimering",
+      "kort": "å finne størst eller minst verdi, ofte med derivasjon"
+    },
+    {
+      "begrep": "Steg 1 i optimering",
+      "kort": "skriv størrelsen som skal bli størst eller minst, som en funksjon av én variabel"
+    },
+    {
+      "begrep": "Definisjonsmengde i optimering",
+      "kort": "bestemmes av situasjonen, for eksempel 0 < x < 15"
+    },
+    {
+      "begrep": "Eske av 30 cm-plate",
+      "kort": "største volum 2000 cm³ ved x = 5 cm"
+    },
+    {
+      "begrep": "Innhegning med 100 m gjerde mot vegg",
+      "kort": "største areal 1250 m² ved x = 25 m"
+    },
+    {
+      "begrep": "Sjekk endepunktene",
+      "kort": "største eller minste verdi kan ligge i ytterkantene av intervallet"
+    },
+    {
+      "begrep": "Forutsetninger",
+      "kort": "det modellen bygger på – må vurderes"
+    }
+  ]
 }

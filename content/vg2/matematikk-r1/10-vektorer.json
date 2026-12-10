@@ -465,5 +465,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vektor",
+      "kort": "størrelse med både lengde og retning"
+    },
+    {
+      "begrep": "Skalar",
+      "kort": "størrelse med bare tallverdi, som masse"
+    },
+    {
+      "begrep": "AB⃗ på koordinatform",
+      "kort": "sluttpunkt minus startpunkt"
+    },
+    {
+      "begrep": "Fra A(1, 2) til B(4, 6)",
+      "kort": "[3, 4]"
+    },
+    {
+      "begrep": "Vektorsum",
+      "kort": "[a, b] + [c, d] = [a + c, b + d]"
+    },
+    {
+      "begrep": "t · [a, b]",
+      "kort": "[ta, tb]"
+    },
+    {
+      "begrep": "Lengden av [a, b]",
+      "kort": "√(a² + b²)"
+    },
+    {
+      "begrep": "|[3, 4]|",
+      "kort": "5"
+    },
+    {
+      "begrep": "Parallelle vektorer",
+      "kort": "u⃗ = t · v⃗ for et tall t"
+    },
+    {
+      "begrep": "Skalarprodukt",
+      "kort": "u⃗ · v⃗ = |u⃗| · |v⃗| · cos θ"
+    },
+    {
+      "begrep": "Skalarprodukt på koordinatform",
+      "kort": "[a, b] · [c, d] = ac + bd"
+    },
+    {
+      "begrep": "Vinkel mellom [1, 0] og [1, 1]",
+      "kort": "45°"
+    },
+    {
+      "begrep": "Arbeid som skalarprodukt",
+      "kort": "W = F⃗ · s⃗"
+    },
+    {
+      "begrep": "Nullvektoren",
+      "kort": "[0, 0]"
+    }
+  ]
 }
