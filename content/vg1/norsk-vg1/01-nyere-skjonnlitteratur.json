@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Autofiksjon",
+      "kort": "litteratur som blander forfatterens eget liv med oppdiktede elementer"
+    },
+    {
+      "begrep": "Kortprosa",
+      "kort": "svært korte fortellende tekster som ofte fanger ett bilde eller én situasjon"
+    },
+    {
+      "begrep": "Fritt vers",
+      "kort": "lyrikk uten fast rim, rytme eller strofeform"
+    },
+    {
+      "begrep": "Førstepersonsforteller",
+      "kort": "en av skikkelsene i teksten formidler handlingen og sier «jeg»"
+    },
+    {
+      "begrep": "Allvitende forteller",
+      "kort": "stemme utenfor handlingen som kjenner alle personenes tanker og følelser"
+    },
+    {
+      "begrep": "Personal forteller",
+      "kort": "tredjepersonsstemme som følger tankene og opplevelsene til én skikkelse"
+    },
+    {
+      "begrep": "Upålitelig forteller",
+      "kort": "stemme som gir et skjevt og uriktig bilde av hendelsene, ofte ubevisst"
+    },
+    {
+      "begrep": "In medias res",
+      "kort": "når en fortelling starter midt i handlingen uten innledning"
+    },
+    {
+      "begrep": "Frampek",
+      "kort": "hint om noe som skal skje senere i teksten, som bygger spenning"
+    },
+    {
+      "begrep": "Indirekte karakteristikk",
+      "kort": "personskildring der leseren slutter seg til egenskaper ut fra handlinger og replikker"
+    },
+    {
+      "begrep": "Symbol",
+      "kort": "noe konkret som står for noe mer abstrakt, som en due for fred"
+    },
+    {
+      "begrep": "Lyrisk jeg",
+      "kort": "stemmen som taler i et dikt, ikke nødvendigvis lik dikteren"
+    },
+    {
+      "begrep": "Motiv",
+      "kort": "den konkrete situasjonen eller handlingen en tekst skildrer"
+    },
+    {
+      "begrep": "Tema",
+      "kort": "det teksten handler om på et allment nivå, for eksempel ensomhet"
+    },
+    {
+      "begrep": "Tolkning",
+      "kort": "en begrunnet forståelse av hva teksten betyr, støttet av eksempler"
+    }
+  ]
 }
