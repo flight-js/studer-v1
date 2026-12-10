@@ -450,5 +450,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jordskorpa",
+      "kort": "jordas tynne, harde ytterlag"
+    },
+    {
+      "begrep": "Mantelen",
+      "kort": "tykt lag med varm stein som beveger seg svært langsomt"
+    },
+    {
+      "begrep": "Kjernen",
+      "kort": "jordas indre, mest av jern og nikkel; flytende ytre del og fast indre del"
+    },
+    {
+      "begrep": "Litosfæren",
+      "kort": "jordskorpa og den stive øverste delen av mantelen, delt i plater"
+    },
+    {
+      "begrep": "Platetektonikk",
+      "kort": "teorien om at litosfæreplatene beveger seg og former jordoverflaten"
+    },
+    {
+      "begrep": "Konveksjonsstrømmer",
+      "kort": "sirkulasjon i mantelen der varm stein stiger og kald synker, og som driver platene"
+    },
+    {
+      "begrep": "Alfred Wegener",
+      "kort": "tysk forsker som i 1912 foreslo teorien om kontinentaldrift"
+    },
+    {
+      "begrep": "Pangea",
+      "kort": "superkontinentet der alle kontinentene en gang var samlet"
+    },
+    {
+      "begrep": "Divergerende grense",
+      "kort": "platene beveger seg fra hverandre, og ny havbunn dannes"
+    },
+    {
+      "begrep": "Konvergerende grense",
+      "kort": "platene beveger seg mot hverandre og danner fjellkjeder, dyphavsgroper og vulkaner"
+    },
+    {
+      "begrep": "Transformgrense",
+      "kort": "platene glir forbi hverandre sidelengs, som ved San Andreas-forkastningen"
+    },
+    {
+      "begrep": "Subduksjon",
+      "kort": "en plate skyves ned under en annen plate"
+    },
+    {
+      "begrep": "Midtatlanterhavsryggen",
+      "kort": "divergerende plategrense midt i havet mellom Europa og Amerika; Island ligger på den"
+    },
+    {
+      "begrep": "Bevis for platetektonikk",
+      "kort": "kystlinjer som passer, like fossiler, havbunnens alder, magnetiske striper og GPS"
+    },
+    {
+      "begrep": "Platenes fart",
+      "kort": "noen få centimeter i året, omtrent like raskt som negler vokser"
+    }
+  ]
 }

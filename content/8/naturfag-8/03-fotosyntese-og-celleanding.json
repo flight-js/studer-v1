@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fotosyntese",
+      "kort": "planter bruker lysenergi til å lage glukose og oksygen av CO₂ og vann"
+    },
+    {
+      "begrep": "Fotosyntesens likning",
+      "kort": "6CO₂ + 6H₂O + lysenergi → C₆H₁₂O₆ + 6O₂"
+    },
+    {
+      "begrep": "Celleånding",
+      "kort": "prosessen der glukose og oksygen gir energi, CO₂ og vann"
+    },
+    {
+      "begrep": "Celleåndingens likning",
+      "kort": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energi"
+    },
+    {
+      "begrep": "Glukose",
+      "kort": "et sukker (C₆H₁₂O₆) som lagrer energi"
+    },
+    {
+      "begrep": "Kloroplast",
+      "kort": "cellebiten der fotosyntesen skjer"
+    },
+    {
+      "begrep": "Mitokondrie",
+      "kort": "cellebiten der celleåndingen skjer"
+    },
+    {
+      "begrep": "Klorofyll",
+      "kort": "grønt stoff som fanger lysenergi"
+    },
+    {
+      "begrep": "Produsent",
+      "kort": "organisme som lager sin egen næring ved fotosyntese, som planter og alger"
+    },
+    {
+      "begrep": "Karbonkretsløpet",
+      "kort": "vandringen av grunnstoffet C mellom luft, levende organismer, jord og hav"
+    },
+    {
+      "begrep": "Nedbrytere",
+      "kort": "sopp og bakterier som løser opp dødt materiale og frigjør næringsstoffer og CO₂"
+    },
+    {
+      "begrep": "Fossile brensler",
+      "kort": "kull, olje og gass, dannet av planter og dyr for millioner av år siden"
+    },
+    {
+      "begrep": "Stivelse",
+      "kort": "lagringsform for glukose i planter, for eksempel i poteter"
+    },
+    {
+      "begrep": "Planter om natta",
+      "kort": "driver bare celleånding, fordi fotosyntesen trenger lys"
+    },
+    {
+      "begrep": "Fotosyntese og celleånding",
+      "kort": "motsatte prosesser: produktene i den ene er utgangsstoffer i den andre"
+    }
+  ]
 }

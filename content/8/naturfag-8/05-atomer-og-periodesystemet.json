@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Atom",
+      "kort": "den minste enheten av et grunnstoff, bygd opp av kjerne og elektroner"
+    },
+    {
+      "begrep": "Proton",
+      "kort": "positivt ladd partikkel i atomkjernen"
+    },
+    {
+      "begrep": "Nøytron",
+      "kort": "uladd partikkel i atomkjernen, omtrent like tung som et proton"
+    },
+    {
+      "begrep": "Elektron",
+      "kort": "negativt ladd partikkel som beveger seg i skall rundt kjernen"
+    },
+    {
+      "begrep": "Atomnummer",
+      "kort": "antall protoner i kjernen, som bestemmer hvilket grunnstoff atomet er"
+    },
+    {
+      "begrep": "Grunnstoff",
+      "kort": "materie som består av bare én type atomer, som gull eller oksygen"
+    },
+    {
+      "begrep": "Kjemisk forbindelse",
+      "kort": "stoff dannet av atomer fra ulike grunnstoffer, som vann (H₂O)"
+    },
+    {
+      "begrep": "Molekyl",
+      "kort": "en gruppe atomer som er bundet sammen, som H₂O eller CO₂"
+    },
+    {
+      "begrep": "Periodesystemet",
+      "kort": "oversikt over grunnstoffene ordnet etter atomnummer"
+    },
+    {
+      "begrep": "Periode",
+      "kort": "en vannrett rad i tabellen over grunnstoffene, som viser antall elektronskall"
+    },
+    {
+      "begrep": "Gruppe",
+      "kort": "en loddrett kolonne der stoffene har like mange elektroner i ytterste skall"
+    },
+    {
+      "begrep": "Alkalimetaller",
+      "kort": "gruppe 1: myke, svært reaktive grunnstoffer som natrium og kalium"
+    },
+    {
+      "begrep": "Edelgasser",
+      "kort": "gruppe 18: nesten ureaktive stoffer med fullt ytterskall, som helium og neon"
+    },
+    {
+      "begrep": "Mendelejev",
+      "kort": "russisk kjemiker som lagde et tidlig periodesystem i 1869"
+    },
+    {
+      "begrep": "Atommodell",
+      "kort": "en forenklet framstilling av atomet som hjelper oss å forstå og forutsi"
+    }
+  ]
 }

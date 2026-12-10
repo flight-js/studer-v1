@@ -508,5 +508,87 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fysisk endring",
+      "kort": "stoffet endrer form, men er det samme stoffet, som når is smelter"
+    },
+    {
+      "begrep": "Kjemisk reaksjon",
+      "kort": "nye stoffer med nye egenskaper dannes ved at atomene omorganiseres"
+    },
+    {
+      "begrep": "Tegn på kjemisk reaksjon",
+      "kort": "gass, fargeendring, varme eller kulde, lys og bunnfall"
+    },
+    {
+      "begrep": "Reaktanter",
+      "kort": "stoffene man starter med i en reaksjon"
+    },
+    {
+      "begrep": "Produkter",
+      "kort": "stoffene som dannes i en reaksjon"
+    },
+    {
+      "begrep": "Reaksjonslikning",
+      "kort": "framstilling med kjemiske formler av hva som skjer, som 2H₂ + O₂ → 2H₂O"
+    },
+    {
+      "begrep": "Koeffisient",
+      "kort": "tallet foran en formel i en reaksjonslikning"
+    },
+    {
+      "begrep": "Loven om massebevaring",
+      "kort": "i en lukket reaksjon går ingen atomer tapt: produktene veier like mye som reaktantene"
+    },
+    {
+      "begrep": "Lavoisier",
+      "kort": "fransk kjemiker som viste massebevaring på 1700-tallet"
+    },
+    {
+      "begrep": "Balansert likning",
+      "kort": "like mange atomer av hvert grunnstoff på begge sider av pilen"
+    },
+    {
+      "begrep": "Forbrenning",
+      "kort": "et stoff reagerer med oksygen og avgir varme og lys"
+    },
+    {
+      "begrep": "Branntrekanten",
+      "kort": "brensel, oksygen og høy nok temperatur; fjernes én av dem, slokner ilden"
+    },
+    {
+      "begrep": "Fullstendig forbrenning",
+      "kort": "gir CO₂ og vann når det er nok oksygen"
+    },
+    {
+      "begrep": "Ufullstendig forbrenning",
+      "kort": "for lite oksygen, som kan gi sot og giftig karbonmonoksid (CO)"
+    },
+    {
+      "begrep": "Bunnfall",
+      "kort": "et fast stoff som dannes i en væske ved en reaksjon"
+    },
+    {
+      "begrep": "Syre",
+      "kort": "stoff som gir pH under 7 og smaker surt, som sitronsyre og eddiksyre"
+    },
+    {
+      "begrep": "Base",
+      "kort": "stoff som gir pH over 7, for eksempel såpe og natronlut"
+    },
+    {
+      "begrep": "pH-skalaen",
+      "kort": "tallinje fra 0 til 14 for surhet; under 7 er surt, over 7 basisk"
+    },
+    {
+      "begrep": "Indikator",
+      "kort": "stoff som skifter farge etter pH, for eksempel rødkålsaft eller pH-papir"
+    },
+    {
+      "begrep": "Nøytralisering",
+      "kort": "reaksjon der en syre og en base reagerer og danner vann og et salt"
+    }
+  ]
 }

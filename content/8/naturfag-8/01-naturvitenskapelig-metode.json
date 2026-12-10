@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Naturvitenskapelig metode",
+      "kort": "framgangsmåten forskere bruker: spørsmål, hypotese, forsøk, analyse og konklusjon"
+    },
+    {
+      "begrep": "Observasjon",
+      "kort": "noe du legger merke til med sansene eller måleinstrumenter"
+    },
+    {
+      "begrep": "Hypotese",
+      "kort": "en mulig forklaring som kan testes med forsøk eller observasjoner"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det du selv endrer i et forsøk"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det du måler for å se virkningen av endringen"
+    },
+    {
+      "begrep": "Kontrollerte variabler",
+      "kort": "faktorer som holdes like, slik at bare én ting endres om gangen"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "del av forsøket som ikke får behandlingen, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "Data",
+      "kort": "målinger og observasjoner som samles inn under et forsøk"
+    },
+    {
+      "begrep": "Konklusjon",
+      "kort": "svaret forsøket gir: støtter eller svekker resultatene hypotesen?"
+    },
+    {
+      "begrep": "Pålitelighet",
+      "kort": "hvor mye vi kan stole på resultatene; øker når gjentatte forsøk gir samme svar"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "noe som kan ha påvirket resultatet, som unøyaktig utstyr"
+    },
+    {
+      "begrep": "Rapport",
+      "kort": "en beskrivelse av forsøket slik at andre kan kontrollere og gjenta det"
+    },
+    {
+      "begrep": "Risikovurdering",
+      "kort": "å kartlegge hva som kan gå galt i et forsøk, og hvordan det unngås"
+    },
+    {
+      "begrep": "Faresymbol",
+      "kort": "merke på kjemikalier som varsler om fare, for eksempel brannfarlig eller etsende"
+    },
+    {
+      "begrep": "Vernebriller",
+      "kort": "beskytter øynene mot sprut og splinter under forsøk"
+    }
+  ]
 }

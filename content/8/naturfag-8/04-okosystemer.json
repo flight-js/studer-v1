@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Økosystem",
+      "kort": "et område der organismer og omgivelsene påvirker hverandre, som en skog eller en innsjø"
+    },
+    {
+      "begrep": "Populasjon",
+      "kort": "alle individer av samme art i et område"
+    },
+    {
+      "begrep": "Biotiske faktorer",
+      "kort": "levende deler av økosystemet: planter, dyr, sopp og bakterier"
+    },
+    {
+      "begrep": "Abiotiske faktorer",
+      "kort": "ikke-levende deler: lys, temperatur, vann, jord og næringsstoffer"
+    },
+    {
+      "begrep": "Produsent",
+      "kort": "organisme som lager egen næring ved fotosyntese"
+    },
+    {
+      "begrep": "Konsument",
+      "kort": "organisme som spiser andre organismer"
+    },
+    {
+      "begrep": "Primærkonsument",
+      "kort": "planteeter, som spiser produsenter"
+    },
+    {
+      "begrep": "Rovdyr",
+      "kort": "dyr som spiser andre dyr"
+    },
+    {
+      "begrep": "Nedbryter",
+      "kort": "sopp, bakterier og smådyr som omdanner døde organismer til næringsstoffer"
+    },
+    {
+      "begrep": "Næringskjede",
+      "kort": "viser hvem som spiser hvem: gress → hare → rev"
+    },
+    {
+      "begrep": "Næringsnett",
+      "kort": "mange sammenvevde kjeder av hvem som spiser hvem i et økosystem"
+    },
+    {
+      "begrep": "Energiflyt",
+      "kort": "solenergien går én vei via produsenter til konsumenter, og tapes underveis som varme"
+    },
+    {
+      "begrep": "En tidel",
+      "kort": "omtrent så mye av energien går videre til neste trinn i næringskjeden"
+    },
+    {
+      "begrep": "Kretsløp av materie",
+      "kort": "stoffer som karbon, nitrogen og vann sirkulerer og brukes om igjen"
+    },
+    {
+      "begrep": "Fremmed art",
+      "kort": "en art som er innført til et område der den ikke hører naturlig hjemme"
+    }
+  ]
 }

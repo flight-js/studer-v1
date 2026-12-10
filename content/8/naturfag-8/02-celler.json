@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Celle",
+      "kort": "den minste enheten som kan leve selvstendig; alle organismer er bygd av dem"
+    },
+    {
+      "begrep": "Cellemembran",
+      "kort": "tynn, halvgjennomtrengelig hinne som styrer hva som slipper inn og ut"
+    },
+    {
+      "begrep": "Cytoplasma",
+      "kort": "geléaktig væske i cellen der mange prosesser skjer"
+    },
+    {
+      "begrep": "Cellekjerne",
+      "kort": "styringssenteret som rommer arvestoffet (DNA) og styrer alt som skjer"
+    },
+    {
+      "begrep": "DNA",
+      "kort": "arvestoffet, som inneholder oppskriften på cellen og organismen"
+    },
+    {
+      "begrep": "Mitokondrie",
+      "kort": "cellens «kraftverk», der energi frigjøres ved celleånding"
+    },
+    {
+      "begrep": "Cellevegg",
+      "kort": "stiv vegg utenfor membranen hos planter, sopp og bakterier"
+    },
+    {
+      "begrep": "Kloroplast",
+      "kort": "grønn cellebit i planteceller der fotosyntesen skjer"
+    },
+    {
+      "begrep": "Klorofyll",
+      "kort": "grønt fargestoff i plantecellene som fanger opp lysenergi til fotosyntesen"
+    },
+    {
+      "begrep": "Vakuole",
+      "kort": "stort væskefylt rom i planteceller som lagrer vann"
+    },
+    {
+      "begrep": "Prokaryot celle",
+      "kort": "enkel livsform uten kjerne, der arvestoffet ligger fritt, som bakterier"
+    },
+    {
+      "begrep": "Eukaryot celle",
+      "kort": "byggestein med kjerne og organeller, som hos dyr, planter og sopp"
+    },
+    {
+      "begrep": "Spesialiserte celler",
+      "kort": "byggesteiner med form og innhold tilpasset en bestemt oppgave, som nerve- og muskelceller"
+    },
+    {
+      "begrep": "Vev",
+      "kort": "en gruppe like celler som samarbeider om en oppgave"
+    },
+    {
+      "begrep": "Celle → vev → organ → organsystem",
+      "kort": "oppbygningen i flercellede livsformer, fra minste til største nivå"
+    }
+  ]
 }
