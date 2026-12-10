@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sammensatt tekst",
+      "kort": "budskap som kombinerer flere uttrykksformer, som skrift, bilde, lyd og layout"
+    },
+    {
+      "begrep": "Uttrykksform (modalitet)",
+      "kort": "en måte å formidle på: skrift, bilde, lyd, farge, bevegelse"
+    },
+    {
+      "begrep": "Forsterke",
+      "kort": "når bilde og tekst sier det samme og styrker budskapet"
+    },
+    {
+      "begrep": "Utfylle",
+      "kort": "når bilde og tekst gir hver sin del av informasjonen"
+    },
+    {
+      "begrep": "Kontrast mellom bilde og tekst",
+      "kort": "når det visuelle og det skrevne spiller mot hverandre, ofte for humor eller ironi"
+    },
+    {
+      "begrep": "Nærbilde",
+      "kort": "viser detaljer og følelser, for eksempel et ansikt"
+    },
+    {
+      "begrep": "Totalbilde",
+      "kort": "viser hele miljøet og sammenhengen"
+    },
+    {
+      "begrep": "Froskeperspektiv",
+      "kort": "motivet sett nedenfra, som får det til å virke stort og mektig"
+    },
+    {
+      "begrep": "Fugleperspektiv",
+      "kort": "motivet sett ovenfra, som får det til å virke lite eller sårbart"
+    },
+    {
+      "begrep": "Blikkfang",
+      "kort": "det som først fanger leserens oppmerksomhet"
+    },
+    {
+      "begrep": "Layout",
+      "kort": "hvordan tekst, bilder og luft er plassert på en side eller skjerm"
+    },
+    {
+      "begrep": "Typografi",
+      "kort": "valg av skrifttype, størrelse og stil"
+    },
+    {
+      "begrep": "Slagord (slogan)",
+      "kort": "en kort, fengende setning i reklame som skal huskes"
+    },
+    {
+      "begrep": "Komposisjon",
+      "kort": "hvordan elementene i et bilde er plassert i forhold til hverandre"
+    },
+    {
+      "begrep": "Begrunne valg",
+      "kort": "forklare hvorfor du brukte bilder, farger og skrift, og hvordan de støtter budskapet"
+    }
+  ]
 }

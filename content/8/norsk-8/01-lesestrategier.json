@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Lesestrategi",
+      "kort": "en bevisst måte å lese på for å forstå og huske bedre"
+    },
+    {
+      "begrep": "Formål med lesingen",
+      "kort": "hvorfor du leser: for å oppleve, lære, finne informasjon eller vurdere"
+    },
+    {
+      "begrep": "Skumlese",
+      "kort": "lese raskt over tittel, mellomtitler, bilder og uthevet tekst for å få overblikk"
+    },
+    {
+      "begrep": "Søkelese",
+      "kort": "lete raskt etter en bestemt opplysning, for eksempel et årstall eller navn"
+    },
+    {
+      "begrep": "Nærlese",
+      "kort": "lese nøye og grundig, ofte flere ganger, for å forstå detaljer"
+    },
+    {
+      "begrep": "Forkunnskaper",
+      "kort": "det du allerede vet om et tema, som hjelper deg å forstå nytt stoff"
+    },
+    {
+      "begrep": "Førlesing",
+      "kort": "forberedelse før du leser: skumme, tenke over hva du vet og stille spørsmål"
+    },
+    {
+      "begrep": "Oppsummere",
+      "kort": "gjengi hovedinnholdet kort med egne ord"
+    },
+    {
+      "begrep": "Nøkkelord",
+      "kort": "de viktigste ordene i en tekst, som bærer hovedinnholdet"
+    },
+    {
+      "begrep": "Tankekart",
+      "kort": "en tegning som viser et tema i midten og hvordan underpunktene henger sammen"
+    },
+    {
+      "begrep": "Skjønnlitteratur",
+      "kort": "oppdiktede tekster, som noveller, romaner og dikt"
+    },
+    {
+      "begrep": "Sakprosa",
+      "kort": "tekster om virkeligheten, som fagtekster, artikler og nyheter"
+    },
+    {
+      "begrep": "Ingress",
+      "kort": "innledningen i en artikkel, ofte i fet skrift, som oppsummerer det viktigste"
+    },
+    {
+      "begrep": "Sjekke forståelsen",
+      "kort": "stoppe opp og spørre seg om man kan forklare det man nettopp har lest"
+    },
+    {
+      "begrep": "Reflektere over lesing",
+      "kort": "vurdere hvilke strategier som fungerte, og hva du kan gjøre annerledes"
+    }
+  ]
 }

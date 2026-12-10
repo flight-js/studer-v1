@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Novelle",
+      "kort": "kort skjønnlitterær fortelling med få personer, brå start og ofte åpen slutt"
+    },
+    {
+      "begrep": "In medias res",
+      "kort": "at fortellingen starter midt i handlingen, uten lang innledning"
+    },
+    {
+      "begrep": "Vendepunkt",
+      "kort": "øyeblikket der noe avgjørende endrer seg for hovedpersonen"
+    },
+    {
+      "begrep": "Åpen slutt",
+      "kort": "avslutning der ikke alt blir forklart, slik at leseren må tolke selv"
+    },
+    {
+      "begrep": "Spenningskurve",
+      "kort": "innledning, konflikt, opptrapping, klimaks og avslutning"
+    },
+    {
+      "begrep": "Klimaks",
+      "kort": "høydepunktet i handlingen, der spenningen er størst"
+    },
+    {
+      "begrep": "Tilbakeblikk",
+      "kort": "når fortellingen hopper bakover i tid og viser noe som skjedde tidligere"
+    },
+    {
+      "begrep": "Frampek",
+      "kort": "et hint om noe som skal skje senere i fortellingen"
+    },
+    {
+      "begrep": "Førstepersonsforteller",
+      "kort": "en karakter i historien er den som ser og sier «jeg»"
+    },
+    {
+      "begrep": "Allvitende forteller",
+      "kort": "en tredjepersonsforteller som kan se inn i tankene til alle personene"
+    },
+    {
+      "begrep": "Personal forteller",
+      "kort": "stemme som bruker han/hun og følger én karakter tett, sett fra dennes ståsted"
+    },
+    {
+      "begrep": "Direkte karakteristikk",
+      "kort": "fortelleren sier rett ut hvordan en person er"
+    },
+    {
+      "begrep": "Indirekte karakteristikk",
+      "kort": "vi forstår hvordan en person er gjennom handlinger, replikker og tanker"
+    },
+    {
+      "begrep": "Tema",
+      "kort": "det teksten handler om på et overordnet plan, som vennskap eller ensomhet"
+    },
+    {
+      "begrep": "Budskap",
+      "kort": "det teksten vil si om temaet, altså tekstens «poeng»"
+    }
+  ]
 }

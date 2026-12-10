@@ -452,5 +452,67 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ordklasse",
+      "kort": "en gruppe ord med samme funksjon og bøyningsmåte, for eksempel substantiv eller verb"
+    },
+    {
+      "begrep": "Substantiv",
+      "kort": "navn på ting, personer, steder og begreper; bøyes i kjønn, tall og bestemthet"
+    },
+    {
+      "begrep": "Egennavn",
+      "kort": "substantiv som er navn på en bestemt person eller et sted, med stor forbokstav"
+    },
+    {
+      "begrep": "Verb",
+      "kort": "ord for handling eller hendelse, som bøyes i tid: kaster, kastet, har kastet"
+    },
+    {
+      "begrep": "Infinitiv",
+      "kort": "verbets grunnform, ofte med «å» foran: å løpe"
+    },
+    {
+      "begrep": "Imperativ",
+      "kort": "verbets bydeform: Løp! Kast!"
+    },
+    {
+      "begrep": "Adjektiv",
+      "kort": "beskriver substantiv. Kan gradbøyes: stor – større – størst"
+    },
+    {
+      "begrep": "Pronomen",
+      "kort": "står i stedet for substantiv: jeg, du, han, hun, den, vi, dere, de"
+    },
+    {
+      "begrep": "Determinativ",
+      "kort": "bestemmer substantivet nærmere: min, denne, tre, alle, noen"
+    },
+    {
+      "begrep": "Adverb",
+      "kort": "sier noe om hvordan, hvor eller når: fort, her, i dag, ikke"
+    },
+    {
+      "begrep": "Preposisjon",
+      "kort": "viser forhold mellom ord, ofte sted eller tid: på, i, under, etter"
+    },
+    {
+      "begrep": "Konjunksjon",
+      "kort": "binder sammen likeverdige ord og setninger: og, men, eller, for, så"
+    },
+    {
+      "begrep": "Subjunksjon",
+      "kort": "innleder leddsetninger: at, fordi, hvis, når, som, om"
+    },
+    {
+      "begrep": "Interjeksjon",
+      "kort": "utrop og lydord: au, hei, uff, pang"
+    },
+    {
+      "begrep": "Infinitivsmerke",
+      "kort": "«å» foran et verb i grunnform, ofte regnet som en egen liten ordklasse"
+    }
+  ]
 }

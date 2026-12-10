@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "eg",
+      "kort": "nynorsk for «jeg»"
+    },
+    {
+      "begrep": "ikkje",
+      "kort": "nynorsk for «ikke»"
+    },
+    {
+      "begrep": "ho",
+      "kort": "nynorsk for «hun»; objektsform henne eller ho"
+    },
+    {
+      "begrep": "dei",
+      "kort": "nynorsk for «de/dem» i tredje person flertall"
+    },
+    {
+      "begrep": "dykk",
+      "kort": "nynorsk objektsform av «de» i andre person flertall (bokmål: dere)"
+    },
+    {
+      "begrep": "kva, kven, kvar",
+      "kort": "nynorsk for hva, hvem og hvor"
+    },
+    {
+      "begrep": "korleis og kvifor",
+      "kort": "nynorsk for hvordan og hvorfor"
+    },
+    {
+      "begrep": "berre og mykje",
+      "kort": "nynorsk for bare og mye"
+    },
+    {
+      "begrep": "ein, ei, eit",
+      "kort": "ubestemte artikler i hankjønn, hokjønn og inkjekjønn"
+    },
+    {
+      "begrep": "Hankjønn",
+      "kort": "ein gut – guten – gutar – gutane"
+    },
+    {
+      "begrep": "Hokjønn",
+      "kort": "ei jente – jenta – jenter – jentene"
+    },
+    {
+      "begrep": "Inkjekjønn",
+      "kort": "eit hus – huset – hus – husa"
+    },
+    {
+      "begrep": "a-verb",
+      "kort": "å kaste – kastar – kasta – har kasta"
+    },
+    {
+      "begrep": "e-verb",
+      "kort": "å kjøpe – kjøper – kjøpte – har kjøpt"
+    },
+    {
+      "begrep": "e- eller a-infinitiv",
+      "kort": "du kan skrive «å kaste» og «å kasta», men må være konsekvent"
+    }
+  ]
 }

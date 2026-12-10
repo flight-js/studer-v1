@@ -419,5 +419,63 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Aktiv lytting",
+      "kort": "å vise at du følger med: øyekontakt, la andre snakke ferdig og still spørsmål"
+    },
+    {
+      "begrep": "Oppfølgingsspørsmål",
+      "kort": "det du spør om for å bygge videre på det den andre nettopp sa"
+    },
+    {
+      "begrep": "Faglig samtale",
+      "kort": "drøfting der deltakerne bygger videre på hverandres innspill og bruker fagbegreper"
+    },
+    {
+      "begrep": "Diskusjon",
+      "kort": "samtale der deltakerne har ulike meninger og prøver å overbevise hverandre med argumenter"
+    },
+    {
+      "begrep": "Saklig argumentasjon",
+      "kort": "å begrunne meningene sine med fakta og eksempler uten å angripe personer"
+    },
+    {
+      "begrep": "Ordstyrer",
+      "kort": "person som fordeler ordet og passer på at diskusjonen holder seg til temaet"
+    },
+    {
+      "begrep": "Disposisjon",
+      "kort": "plan for innholdet: innledning, hoveddel og avslutning"
+    },
+    {
+      "begrep": "Stikkord",
+      "kort": "korte ord som minner deg på hva du skal si, i stedet for manus"
+    },
+    {
+      "begrep": "Innledning",
+      "kort": "første del av presentasjonen, som fanger interessen og sier hva du skal snakke om"
+    },
+    {
+      "begrep": "Avslutning",
+      "kort": "siste del av presentasjonen, som oppsummerer og runder av"
+    },
+    {
+      "begrep": "Blikkontakt",
+      "kort": "å se på publikum mens du snakker"
+    },
+    {
+      "begrep": "Kroppsspråk",
+      "kort": "det du kommuniserer med holdning, ansiktsuttrykk og bevegelser"
+    },
+    {
+      "begrep": "Tonefall",
+      "kort": "hvordan stemmen går opp og ned; variasjon gjør det lettere å lytte"
+    },
+    {
+      "begrep": "Formål, mottaker og situasjon",
+      "kort": "det du må tilpasse språket ditt etter når du snakker og skriver"
+    }
+  ]
 }

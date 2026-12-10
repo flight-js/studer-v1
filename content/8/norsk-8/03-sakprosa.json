@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sakprosa",
+      "kort": "tekster om virkeligheten som skal informere, forklare, argumentere eller påvirke"
+    },
+    {
+      "begrep": "Skjønnlitteratur",
+      "kort": "oppdiktede tekster, som noveller, romaner og dikt"
+    },
+    {
+      "begrep": "Nyhetsartikkel",
+      "kort": "sakprosasjanger som informerer om noe nytt og viktig, med det viktigste først"
+    },
+    {
+      "begrep": "Reportasje",
+      "kort": "tar leseren med til et sted eller en hendelse med beskrivelser og intervjuer"
+    },
+    {
+      "begrep": "Fagtekst",
+      "kort": "sakprosa som forklarer et emne grundig og saklig, for eksempel i lærebøker"
+    },
+    {
+      "begrep": "Kåseri",
+      "kort": "en humoristisk og personlig tekst om et hverdagslig emne"
+    },
+    {
+      "begrep": "Debattinnlegg",
+      "kort": "en tekst som argumenterer for en mening i en sak"
+    },
+    {
+      "begrep": "Nyhetstrekanten",
+      "kort": "oppbygning der det viktigste kommer først og detaljene til slutt"
+    },
+    {
+      "begrep": "Hv-spørsmål",
+      "kort": "hva, hvem, hvor, når, hvorfor og hvordan; ingressen svarer ofte på dem"
+    },
+    {
+      "begrep": "Temasetning",
+      "kort": "innledende utsagn, ofte først i avsnittet, som sier hva resten handler om"
+    },
+    {
+      "begrep": "Avsnitt",
+      "kort": "en del av teksten med én hovedtanke, markert med ny linje eller innrykk"
+    },
+    {
+      "begrep": "Fagord",
+      "kort": "ord som hører til et bestemt fag, og som bør forklares for leseren"
+    },
+    {
+      "begrep": "Fakta",
+      "kort": "opplysninger som kan sjekkes og bekreftes"
+    },
+    {
+      "begrep": "Mening",
+      "kort": "det noen synes eller mener, og som ikke kan bevises"
+    },
+    {
+      "begrep": "Mottaker",
+      "kort": "den teksten er skrevet for; innhold og språk bør tilpasses denne"
+    }
+  ]
 }

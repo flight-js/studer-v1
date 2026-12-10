@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Å",
+      "kort": "infinitivsmerke foran verb: Jeg liker å lese"
+    },
+    {
+      "begrep": "Og",
+      "kort": "konjunksjon som binder sammen ord og setninger: brød og smør"
+    },
+    {
+      "begrep": "De",
+      "kort": "subjektsform, som i «De spiller fotball»; test om «vi» passer"
+    },
+    {
+      "begrep": "Dem",
+      "kort": "objektsform og etter preposisjon, som i «jeg så dem»; test om «oss» passer"
+    },
+    {
+      "begrep": "Dobbel konsonant",
+      "kort": "etter kort vokal skrives ofte to like medlyder: takk, katt, hopp"
+    },
+    {
+      "begrep": "Enkel konsonant",
+      "kort": "etter lang vokal skrives én medlyd: tak, mat, ris"
+    },
+    {
+      "begrep": "Aldri dobbel m til slutt",
+      "kort": "ord ender ikke på -mm: dum, rom, hvem"
+    },
+    {
+      "begrep": "Stum h",
+      "kort": "hv- og hj- i ord som hva, hvem, hjem og hjelp"
+    },
+    {
+      "begrep": "Særskriving",
+      "kort": "feil der sammensatte ord deles i to. Riktig: fotballtrening, ikke fotball trening"
+    },
+    {
+      "begrep": "Liten forbokstav",
+      "kort": "dager, måneder, språk og nasjonaliteter: mandag, mai, norsk, nordmann"
+    },
+    {
+      "begrep": "Komma mellom helsetninger",
+      "kort": "foran og/men/eller/for/så når de binder to hovedsetninger: Det regnet, men vi gikk"
+    },
+    {
+      "begrep": "Komma etter leddsetning først",
+      "kort": "når det regner, blir vi inne"
+    },
+    {
+      "begrep": "Innskutt leddsetning",
+      "kort": "bisetning med komma på begge sider: Boka, som jeg fikk, var god"
+    },
+    {
+      "begrep": "Oppramsing",
+      "kort": "komma mellom ledd, men ikke foran det siste «og»: epler, pærer og bananer"
+    },
+    {
+      "begrep": "Ikke komma foran «at»",
+      "kort": "når at-setningen kommer etter hovedsetningen: Jeg tror at det blir fint"
+    }
+  ]
 }
