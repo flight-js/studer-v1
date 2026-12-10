@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mikrokontroller",
+      "kort": "liten datamaskin på én brikke som styrer noe"
+    },
+    {
+      "begrep": "Arduino Uno",
+      "kort": "kort med 14 digitale pinner og 6 analoge innganger"
+    },
+    {
+      "begrep": "micro:bit",
+      "kort": "kort med innebygde knapper, lysdioder og sensorer"
+    },
+    {
+      "begrep": "Inngang",
+      "kort": "leser signaler, for eksempel fra en sensor"
+    },
+    {
+      "begrep": "Utgang",
+      "kort": "påvirker omgivelsene, for eksempel en lysdiode eller motor"
+    },
+    {
+      "begrep": "setup()",
+      "kort": "kjøres én gang ved oppstart"
+    },
+    {
+      "begrep": "loop()",
+      "kort": "gjentas så lenge kortet har strøm"
+    },
+    {
+      "begrep": "pinMode",
+      "kort": "bestemmer om en pinne er inngang eller utgang"
+    },
+    {
+      "begrep": "digitalWrite",
+      "kort": "Arduino-funksjon som setter en utgang HIGH eller LOW"
+    },
+    {
+      "begrep": "analogRead",
+      "kort": "Arduino-funksjon som returnerer en verdi fra 0 til 1023 fra en inngang"
+    },
+    {
+      "begrep": "Terskelverdi",
+      "kort": "grense programmet sammenligner målingen med"
+    },
+    {
+      "begrep": "Koblingsbrett",
+      "kort": "plate med hull for å sette sammen kretser uten lodding"
+    },
+    {
+      "begrep": "Formotstand",
+      "kort": "resistor i serie som begrenser strømmen gjennom en lysdiode"
+    },
+    {
+      "begrep": "Transistor",
+      "kort": "brukes til å styre større strømmer, som motorer"
+    },
+    {
+      "begrep": "Seriell monitor",
+      "kort": "viser verdier fra mikrokontrolleren på datamaskinen"
+    }
+  ]
 }

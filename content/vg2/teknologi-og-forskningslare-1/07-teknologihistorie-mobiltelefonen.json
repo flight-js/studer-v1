@@ -452,5 +452,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "NMT",
+      "kort": "nordisk analogt mobilnett fra 1981"
+    },
+    {
+      "begrep": "GSM (2G)",
+      "kort": "digitalt mobilnett fra 1990-tallet, med SMS"
+    },
+    {
+      "begrep": "4G",
+      "kort": "rask mobilforbindelse for video og strømming"
+    },
+    {
+      "begrep": "5G",
+      "kort": "høy hastighet og kort forsinkelse"
+    },
+    {
+      "begrep": "Celle",
+      "kort": "område som dekkes av én basestasjon"
+    },
+    {
+      "begrep": "Basestasjon",
+      "kort": "mast som kommuniserer med telefonene via radiobølger"
+    },
+    {
+      "begrep": "Overlevering",
+      "kort": "samtalen flyttes fra én celle til neste"
+    },
+    {
+      "begrep": "Digitalisering av stemmen",
+      "kort": "lyden gjøres om til tall, komprimeres og sendes"
+    },
+    {
+      "begrep": "SIM-kort",
+      "kort": "identifiserer abonnementet"
+    },
+    {
+      "begrep": "Kapasitiv berøringsskjerm",
+      "kort": "registrerer fingerens påvirkning på et strømførende lag"
+    },
+    {
+      "begrep": "Litium-ion-batteri",
+      "kort": "lagrer mye energi i forhold til vekten"
+    },
+    {
+      "begrep": "Konfliktmineraler",
+      "kort": "metaller utvunnet under vanskelige forhold, for eksempel kobolt"
+    },
+    {
+      "begrep": "Elektronisk avfall",
+      "kort": "kasserte telefoner og datautstyr som inneholder metaller og miljøgifter"
+    }
+  ]
 }

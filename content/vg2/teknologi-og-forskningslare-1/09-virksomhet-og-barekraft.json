@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Virksomhet",
+      "kort": "bedrift, offentlig etat eller forskningsinstitusjon"
+    },
+    {
+      "begrep": "FoU",
+      "kort": "forskning og utvikling"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "maskiner og roboter overtar oppgaver"
+    },
+    {
+      "begrep": "Forutsigende vedlikehold",
+      "kort": "sensorer og data varsler når maskiner trenger service før de svikter"
+    },
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "dekke dagens behov uten å ødelegge framtidige generasjoners muligheter"
+    },
+    {
+      "begrep": "Miljødimensjonen",
+      "kort": "utslipp, energi, avfall og naturmangfold"
+    },
+    {
+      "begrep": "Sosial dimensjon",
+      "kort": "arbeidsforhold, helse, likestilling og menneskerettigheter"
+    },
+    {
+      "begrep": "Økonomisk dimensjon",
+      "kort": "lønnsomhet og verdiskaping over tid"
+    },
+    {
+      "begrep": "Livsløpsanalyse (LCA)",
+      "kort": "miljøbelastning fra råvare til avfall"
+    },
+    {
+      "begrep": "Klimaregnskap",
+      "kort": "oversikt over utslipp fra drift og verdikjede"
+    },
+    {
+      "begrep": "Sirkulær økonomi",
+      "kort": "ressurser holdes i kretsløpet gjennom reparasjon, gjenbruk og gjenvinning"
+    },
+    {
+      "begrep": "Miljøfyrtårn",
+      "kort": "norsk sertifisering for virksomheter som jobber systematisk med bærekraft"
+    },
+    {
+      "begrep": "Åpenhetsloven",
+      "kort": "pålegger større virksomheter å kartlegge menneskerettighetsrisiko hos leverandører"
+    },
+    {
+      "begrep": "Rebound-effekt",
+      "kort": "en mer energisparende løsning fører til at vi bruker mer"
+    },
+    {
+      "begrep": "Leverandørkjede",
+      "kort": "alle ledd fra råvare til butikk som er med på å lage en vare"
+    }
+  ]
 }

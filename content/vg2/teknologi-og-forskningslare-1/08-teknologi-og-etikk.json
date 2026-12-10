@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Etikk",
+      "kort": "læren om rett og galt og hvordan vi bør handle"
+    },
+    {
+      "begrep": "Konsekvensetikk",
+      "kort": "riktig handling gir de beste følgene for flest"
+    },
+    {
+      "begrep": "Pliktetikk",
+      "kort": "noen handlinger er riktige eller gale i seg selv"
+    },
+    {
+      "begrep": "Dydsetikk",
+      "kort": "hva ville en god person gjort?"
+    },
+    {
+      "begrep": "Føre var-prinsippet",
+      "kort": "vær forsiktig ved mulig alvorlig skade og usikker kunnskap"
+    },
+    {
+      "begrep": "Collingridge-dilemmaet",
+      "kort": "tidlig er en teknologi lett å endre, men da vet vi lite om virkningene"
+    },
+    {
+      "begrep": "Ansvar",
+      "kort": "spørsmålet om hvem som må svare for det når teknologien gjør skade"
+    },
+    {
+      "begrep": "Rettferdighet",
+      "kort": "rimelig fordeling av fordeler og ulemper"
+    },
+    {
+      "begrep": "Autonomi",
+      "kort": "retten til å bestemme selv med god informasjon"
+    },
+    {
+      "begrep": "Selvkjørende biler",
+      "kort": "reiser spørsmål om valg i ulykker og ansvar"
+    },
+    {
+      "begrep": "CRISPR",
+      "kort": "metode for genredigering"
+    },
+    {
+      "begrep": "Tingenes internett",
+      "kort": "hverdagsgjenstander koblet til nettet"
+    },
+    {
+      "begrep": "Teknologirådet",
+      "kort": "uavhengig organ som gir Stortinget råd om nye oppfinnelser og deres følger"
+    },
+    {
+      "begrep": "Forskningsetiske komiteer",
+      "kort": "nasjonale organer som gir retningslinjer for moralsk forsvarlige studier"
+    },
+    {
+      "begrep": "Teknologi er ikke nøytral",
+      "kort": "den påvirker og fordeler makt, risiko og nytte"
+    }
+  ]
 }

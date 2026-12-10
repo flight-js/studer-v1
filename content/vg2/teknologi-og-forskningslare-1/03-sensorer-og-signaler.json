@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sensor",
+      "kort": "gjør en fysisk størrelse om til et elektrisk signal"
+    },
+    {
+      "begrep": "Analogt signal",
+      "kort": "kan ha alle verdier innenfor et område"
+    },
+    {
+      "begrep": "Digitalt signal",
+      "kort": "har bestemte verdier, ofte HØY og LAV"
+    },
+    {
+      "begrep": "AD-omformer",
+      "kort": "gjør analog spenning om til et heltall"
+    },
+    {
+      "begrep": "10-biters AD-omformer",
+      "kort": "gir verdier fra 0 til 1023"
+    },
+    {
+      "begrep": "Omregning fra verdi til spenning",
+      "kort": "U = analogRead-tallet · 5,0 / 1023"
+    },
+    {
+      "begrep": "Oppløsning",
+      "kort": "minste endring som kan registreres"
+    },
+    {
+      "begrep": "TMP36",
+      "kort": "T = (U − 0,5) · 100"
+    },
+    {
+      "begrep": "LDR",
+      "kort": "fotoresistor med lavere resistans i sterkere lys"
+    },
+    {
+      "begrep": "Spenningsdeler",
+      "kort": "to resistorer i serie der utgangen tas mellom dem"
+    },
+    {
+      "begrep": "Ultralydsensor",
+      "kort": "avstand = tid · lydfart / 2"
+    },
+    {
+      "begrep": "Akselerometer",
+      "kort": "sensor som registrerer fartsendring i tre retninger"
+    },
+    {
+      "begrep": "PIR-sensor",
+      "kort": "oppdager varme kropper som beveger seg"
+    },
+    {
+      "begrep": "Kalibrering",
+      "kort": "sammenligne med kjent referanse og justere"
+    },
+    {
+      "begrep": "Responstid",
+      "kort": "hvor raskt sensoren reagerer"
+    }
+  ]
 }

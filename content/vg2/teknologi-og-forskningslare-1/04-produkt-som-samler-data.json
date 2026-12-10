@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Empiriske data",
+      "kort": "informasjon fra målinger og observasjoner"
+    },
+    {
+      "begrep": "Datalogger",
+      "kort": "måler automatisk og lagrer målinger over tid"
+    },
+    {
+      "begrep": "Tidsstempel",
+      "kort": "tidspunktet som hører til hver måling"
+    },
+    {
+      "begrep": "SD-kort",
+      "kort": "minnekort for lagring av målinger"
+    },
+    {
+      "begrep": "Målefrekvens",
+      "kort": "hvor ofte det måles"
+    },
+    {
+      "begrep": "Tommelfingerregel for målefrekvens",
+      "kort": "mål minst dobbelt så ofte som de raskeste endringene"
+    },
+    {
+      "begrep": "For høy målefrekvens",
+      "kort": "enorme datamengder og høyt strømforbruk"
+    },
+    {
+      "begrep": "CSV med enheter",
+      "kort": "overskriftsrad som tid_s, temperatur_C"
+    },
+    {
+      "begrep": "Prøvelogging",
+      "kort": "kort test før den store målingen"
+    },
+    {
+      "begrep": "Kalibrert instrument",
+      "kort": "referanse loggeren kan sammenlignes med"
+    },
+    {
+      "begrep": "Kabinett",
+      "kort": "beskytter elektronikken uten å påvirke målingen"
+    },
+    {
+      "begrep": "Feilmåling",
+      "kort": "åpenbart gal verdi som bare fjernes med dokumentasjon"
+    },
+    {
+      "begrep": "Koblingsskjema",
+      "kort": "tegning som viser hvordan komponentene er koblet"
+    },
+    {
+      "begrep": "CO₂ i ppm",
+      "kort": "mål for luftkvalitet innendørs"
+    },
+    {
+      "begrep": "Vurdering",
+      "kort": "usikkerhet, feilkilder og forslag til forbedring"
+    }
+  ]
 }

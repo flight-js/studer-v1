@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Måleusikkerhet",
+      "kort": "anslag over hvor mye målingen kan avvike fra den sanne verdien"
+    },
+    {
+      "begrep": "Tilfeldig feil",
+      "kort": "varierer fra måling til måling og jevner seg ut over mange målinger"
+    },
+    {
+      "begrep": "Systematisk feil",
+      "kort": "gir samme skjevhet hver gang – oppdages ved kalibrering"
+    },
+    {
+      "begrep": "Gjennomsnitt",
+      "kort": "summen av målingene delt på antallet"
+    },
+    {
+      "begrep": "Median",
+      "kort": "den midterste verdien – lite følsom for ekstreme verdier"
+    },
+    {
+      "begrep": "Variasjonsbredde",
+      "kort": "største minus minste verdi"
+    },
+    {
+      "begrep": "Standardavvik",
+      "kort": "typisk spredning rundt gjennomsnittet"
+    },
+    {
+      "begrep": "STDAV",
+      "kort": "regnearkfunksjon for standardavvik"
+    },
+    {
+      "begrep": "Relativ usikkerhet",
+      "kort": "den absolutte unøyaktigheten delt på måleverdien, ofte i prosent"
+    },
+    {
+      "begrep": "Uteligger",
+      "kort": "måling som skiller seg kraftig fra resten"
+    },
+    {
+      "begrep": "Glidende gjennomsnitt",
+      "kort": "enkelt filter som jevner ut støy"
+    },
+    {
+      "begrep": "Feilstolper",
+      "kort": "viser usikkerheten i hvert datapunkt"
+    },
+    {
+      "begrep": "Støy",
+      "kort": "tilfeldige variasjoner i signalet"
+    },
+    {
+      "begrep": "Gjeldende siffer",
+      "kort": "svaret skal ikke ha flere sifre enn de minst nøyaktige målingene"
+    },
+    {
+      "begrep": "Teste et tiltak",
+      "kort": "sammenlign standardavviket før og etter"
+    }
+  ]
 }

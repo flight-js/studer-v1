@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "bygger på tall og målinger som kan behandles med statistikk"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "bygger på beskrivelser, intervjuer og observasjoner"
+    },
+    {
+      "begrep": "Hypotese",
+      "kort": "testbar påstand"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det du endrer"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det du måler"
+    },
+    {
+      "begrep": "Kontrollerte variabler",
+      "kort": "det som holdes likt"
+    },
+    {
+      "begrep": "Kontrollert forsøk",
+      "kort": "bare én variabel endres om gangen"
+    },
+    {
+      "begrep": "Referanse / kontrollgruppe",
+      "kort": "sammenligningsgrunnlag uten behandling"
+    },
+    {
+      "begrep": "Reliabilitet",
+      "kort": "hvor pålitelige og stabile målingene er"
+    },
+    {
+      "begrep": "Validitet",
+      "kort": "om vi faktisk måler det vi tror vi måler"
+    },
+    {
+      "begrep": "Repeterbarhet",
+      "kort": "samme person og utstyr gir samme resultat"
+    },
+    {
+      "begrep": "Reproduserbarhet",
+      "kort": "andre kan gjenta forsøket og få samme resultat"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "deltakere som ligner helheten undersøkelsen skal si noe om"
+    },
+    {
+      "begrep": "Reliabel, men ikke valid",
+      "kort": "stabile målinger som er systematisk feil"
+    },
+    {
+      "begrep": "Forskningsjuks",
+      "kort": "fabrikkering eller forfalsking av data"
+    }
+  ]
 }

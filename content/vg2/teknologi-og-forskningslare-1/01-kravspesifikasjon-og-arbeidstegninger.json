@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Iterativ utvikling",
+      "kort": "faser som gjentas: prototype, test og forbedring"
+    },
+    {
+      "begrep": "Kravspesifikasjon",
+      "kort": "beskriver hva produktet skal gjøre og hvilke begrensninger det har"
+    },
+    {
+      "begrep": "Målbart krav",
+      "kort": "spesifikasjon som kan kontrolleres med en test, som «minst 300 lux»"
+    },
+    {
+      "begrep": "Funksjonelt krav",
+      "kort": "hva produktet gjør"
+    },
+    {
+      "begrep": "Ikke-funksjonelt krav",
+      "kort": "egenskaper som pris, vekt, sikkerhet og levetid"
+    },
+    {
+      "begrep": "Må-krav og bør-krav",
+      "kort": "det produktet skal klare, og det som er ønskelig hvis mulig"
+    },
+    {
+      "begrep": "Arbeidstegning",
+      "kort": "målsatt figur som gjør det mulig å lage produktet nøyaktig"
+    },
+    {
+      "begrep": "Projeksjoner",
+      "kort": "riss forfra, ovenfra og fra siden"
+    },
+    {
+      "begrep": "Europeisk projeksjonsmetode",
+      "kort": "plassering av riss med sideriss og grunnriss slik det gjøres i Norge"
+    },
+    {
+      "begrep": "Målestokk 1 : 2",
+      "kort": "tegningen er halvparten så stor som virkeligheten"
+    },
+    {
+      "begrep": "Tegningshode",
+      "kort": "felt med navn, dato, materiale og målestokk"
+    },
+    {
+      "begrep": "DAK",
+      "kort": "dataassistert konstruksjon"
+    },
+    {
+      "begrep": "Prototype",
+      "kort": "tidlig versjon av produktet for testing"
+    },
+    {
+      "begrep": "Testplan",
+      "kort": "oversikt over tester knyttet til hvert krav"
+    },
+    {
+      "begrep": "Prosjektlogg",
+      "kort": "dokumentasjon av valg, problemer og resultater"
+    }
+  ]
 }
