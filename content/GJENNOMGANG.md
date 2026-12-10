@@ -16,7 +16,7 @@ Læreplan: [ARB01-03](https://www.udir.no/lk20/arb01-03/kompetansemaal-og-vurder
 - 🟡 **Yrkesfag og veien videre** – utkast (397 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1067 ord · 24 kort (15 kjerne) · 14 quiz · 20 i miniprøve · 25 noder i tankekart)
 
-## Engelsk (10) – 8 av 8 temaer ferdig
+## Engelsk (10) – 9 av 9 temaer ferdig
 
 Læreplan: [ENG01-06](https://www.udir.no/lk20/eng01-06/kompetansemaal-og-vurdering/kv1033)
 
@@ -27,7 +27,8 @@ Læreplan: [ENG01-06](https://www.udir.no/lk20/eng01-06/kompetansemaal-og-vurder
 - 🟡 **Young adult literature** – utkast (413 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Film, music and media** – utkast (423 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Australia, New Zealand and Canada** – utkast (421 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1491 ord · 20 kort (13 kjerne) · 15 quiz · 20 i miniprøve · 28 noder i tankekart)
+- 🟡 **Democracy and citizenship** – utkast (472 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 28 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1578 ord · 22 kort (15 kjerne) · 15 quiz · 20 i miniprøve · 33 noder i tankekart)
 
 ## Engelsk fordypning (10) – 6 av 6 temaer ferdig
 
@@ -52,7 +53,7 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Miljø og samfunn** – utkast (365 ord · 16 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1348 ord · 18 kort (13 kjerne) · 13 quiz · 19 i miniprøve · 25 noder i tankekart)
 
-## KRLE (10) – 8 av 8 temaer ferdig
+## KRLE (10) – 9 av 9 temaer ferdig
 
 Læreplan: [RLE01-04](https://www.udir.no/lk20/rle01-04/kompetansemaal-og-vurdering/kv1145)
 
@@ -62,9 +63,10 @@ Læreplan: [RLE01-04](https://www.udir.no/lk20/rle01-04/kompetansemaal-og-vurder
 - 🟡 **Eksistensielle spørsmål** – utkast (466 ord · 15 kort (5 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Etikk, kommunikasjon og uenighet** – utkast (473 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Filosofer og aktuelle etiske spørsmål** – utkast (451 ord · 15 kort (3 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
+- 🟡 **Liv og død: etiske spørsmål og døden i religionene** – utkast (446 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 26 noder i tankekart)
 - 🟡 **Menneskerettigheter, bærekraft og fattigdom** – utkast (483 ord · 15 kort (7 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Kilder, perspektiver og fagbegreper** – utkast (434 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 25 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1244 ord · 23 kort (15 kjerne) · 14 quiz · 20 i miniprøve · 31 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1324 ord · 25 kort (17 kjerne) · 14 quiz · 20 i miniprøve · 36 noder i tankekart)
 
 ## Matematikk (10) – 10 av 10 temaer ferdig
 
@@ -107,7 +109,7 @@ Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurder
 - 🟡 **Nynorsk: skriv betre** – utkast (370 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1226 ord · 21 kort (19 kjerne) · 14 quiz · 20 i miniprøve · 29 noder i tankekart)
 
-## Samfunnsfag (10) – 8 av 8 temaer ferdig
+## Samfunnsfag (10) – 9 av 9 temaer ferdig
 
 Læreplan: [SAF01-05](https://www.udir.no/lk20/saf01-05/kompetansemaal-og-vurdering/kv1151)
 
@@ -115,10 +117,11 @@ Læreplan: [SAF01-05](https://www.udir.no/lk20/saf01-05/kompetansemaal-og-vurder
 - 🟡 **Konflikter i vår tid** – utkast (470 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Terror og ekstremisme** – utkast (413 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Bærekraftig utvikling** – utkast (404 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Globalisering og internasjonalt samarbeid** – utkast (431 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Velferdsstaten og det politiske systemet** – utkast (361 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 26 noder i tankekart)
 - 🟡 **Mangfold, fordommer og framstillinger** – utkast (438 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Makt, medier og digital debatt** – utkast (382 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 27 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1337 ord · 22 kort (21 kjerne) · 14 quiz · 20 i miniprøve · 30 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1409 ord · 24 kort (23 kjerne) · 14 quiz · 20 i miniprøve · 35 noder i tankekart)
 
 ## Spansk (10) – 7 av 7 temaer ferdig
 
@@ -164,17 +167,18 @@ Læreplan: [ARB01-03](https://www.udir.no/lk20/arb01-03/kompetansemaal-og-vurder
 - 🟡 **Kvalitet, levering og kundeservice** – utkast (356 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1087 ord · 22 kort (21 kjerne) · 12 quiz · 19 i miniprøve · 25 noder i tankekart)
 
-## Engelsk (8) – 7 av 7 temaer ferdig
+## Engelsk (8) – 8 av 8 temaer ferdig
 
 Læreplan: [ENG01-06](https://www.udir.no/lk20/eng01-06/kompetansemaal-og-vurdering/kv1033)
 
 - 🟡 **Word classes and sentence structure** – utkast (397 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
 - 🟡 **Verb tenses** – utkast (433 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 17 noder i tankekart)
+- 🟡 **Adjectives and adverbs** – utkast (472 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Learning strategies and vocabulary** – utkast (390 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Writing narratives** – utkast (372 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **English around the world** – utkast (409 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **The United Kingdom** – utkast (421 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1256 ord · 25 kort (24 kjerne) · 13 quiz · 19 i miniprøve · 30 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1334 ord · 25 kort (24 kjerne) · 13 quiz · 19 i miniprøve · 35 noder i tankekart)
 
 ## Engelsk fordypning (8) – 6 av 6 temaer ferdig
 
@@ -192,7 +196,7 @@ Læreplan: [ENG03-02](https://www.udir.no/lk20/eng03-02/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv965)
 
 - 🟡 **Hilsener og presentasjon** – utkast (390 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Tall, dager og klokka** – utkast (395 ord · 17 kort (17 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Tall, dager og klokka** – utkast (484 ord · 21 kort (21 kjerne) · 12 quiz · 15 i miniprøve · 28 noder i tankekart)
 - 🟡 **Familie og venner** – utkast (393 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Skole og fritid** – utkast (360 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Grammatikk – grunnlaget** – utkast (408 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
@@ -234,11 +238,11 @@ Læreplan: [NAT01-05](https://www.udir.no/lk20/nat01-05/kompetansemaal-og-vurder
 - 🟡 **Fotosyntese, celleånding og karbonkretsløpet** – utkast (328 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Økosystemer** – utkast (339 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
 - 🟡 **Atomer og periodesystemet** – utkast (360 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Kjemiske reaksjoner og forbrenning** – utkast (361 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Kjemiske reaksjoner og forbrenning** – utkast (465 ord · 20 kort (19 kjerne) · 13 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Platetektonikk og jordas utvikling** – utkast (372 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1092 ord · 21 kort (21 kjerne) · 14 quiz · 20 i miniprøve · 29 noder i tankekart)
 
-## Norsk (8) – 8 av 8 temaer ferdig
+## Norsk (8) – 9 av 9 temaer ferdig
 
 Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurdering/kv1110)
 
@@ -249,8 +253,9 @@ Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurder
   - Sjekk: Antall ordklasser varierer mellom framstillinger (ti, eventuelt med infinitivsmerke som egen klasse). Sjekk mot læreverket skolen bruker.
 - 🟡 **Rettskriving og tegnsetting** – utkast (374 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Sammensatte tekster** – utkast (339 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
+- 🟡 **Muntlig kommunikasjon og presentasjon** – utkast (389 ord · 14 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Nynorsk: grunnkurs** – utkast (385 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1074 ord · 25 kort (25 kjerne) · 14 quiz · 20 i miniprøve · 33 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1134 ord · 25 kort (25 kjerne) · 14 quiz · 20 i miniprøve · 38 noder i tankekart)
 
 ## Samfunnsfag (8) – 11 av 11 temaer ferdig
 
@@ -274,7 +279,7 @@ Læreplan: [SAF01-05](https://www.udir.no/lk20/saf01-05/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv965)
 
 - 🟡 **Hilsener og presentasjon** – utkast (382 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
-- 🟡 **Tall, dager og klokka** – utkast (378 ord · 17 kort (17 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
+- 🟡 **Tall, dager og klokka** – utkast (466 ord · 21 kort (21 kjerne) · 12 quiz · 15 i miniprøve · 27 noder i tankekart)
 - 🟡 **Familie og venner** – utkast (393 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Skole og fritid** – utkast (360 ord · 17 kort (17 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Grammatikk – grunnlaget** – utkast (359 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
@@ -286,10 +291,10 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv965)
 
 - 🟡 **Hilsener og presentasjon** – utkast (368 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Tall, dager og klokka** – utkast (387 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Tall, dager og klokka** – utkast (466 ord · 20 kort (20 kjerne) · 12 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Familie og venner** – utkast (356 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Skole og fritid** – utkast (316 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Grammatikk – grunnlaget** – utkast (365 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
+- 🟡 **Grammatikk – grunnlaget** – utkast (463 ord · 20 kort (19 kjerne) · 12 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Tyskspråklige land og kultur** – utkast (336 ord · 15 kort (5 kjerne) · 10 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1111 ord · 21 kort (20 kjerne) · 14 quiz · 20 i miniprøve · 26 noder i tankekart)
 
@@ -364,7 +369,7 @@ Læreplan: [MAT01-06](https://www.udir.no/lk20/mat01-06/kompetansemaal-og-vurder
 - 🟡 **Simulering med programmering** – utkast (390 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1312 ord · 20 kort (20 kjerne) · 12 quiz · 20 i miniprøve · 29 noder i tankekart)
 
-## Naturfag (9) – 8 av 8 temaer ferdig
+## Naturfag (9) – 9 av 9 temaer ferdig
 
 Læreplan: [NAT01-05](https://www.udir.no/lk20/nat01-05/kompetansemaal-og-vurdering/kv1078)
 
@@ -373,9 +378,10 @@ Læreplan: [NAT01-05](https://www.udir.no/lk20/nat01-05/kompetansemaal-og-vurder
 - 🟡 **Energi: former, bevaring og kvalitet** – utkast (382 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Energiproduksjon og miljø** – utkast (318 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Drivhuseffekten og klimaendringer** – utkast (378 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Elektrisitet og strømkretser** – utkast (449 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Teknologi: sender og mottaker** – utkast (370 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Programmering i naturfag** – utkast (350 ord · 15 kort (10 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1049 ord · 22 kort (20 kjerne) · 14 quiz · 20 i miniprøve · 30 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1135 ord · 24 kort (22 kjerne) · 14 quiz · 20 i miniprøve · 35 noder i tankekart)
 
 ## Norsk (9) – 8 av 8 temaer ferdig
 
@@ -416,17 +422,18 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Høytider og tradisjoner** – utkast (384 ord · 16 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1264 ord · 20 kort (17 kjerne) · 12 quiz · 18 i miniprøve · 27 noder i tankekart)
 
-## Tysk (9) – 7 av 7 temaer ferdig
+## Tysk (9) – 8 av 8 temaer ferdig
 
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv965)
 
 - 🟡 **Mat og drikke** – utkast (372 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Hjemmet og hverdagen** – utkast (350 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Byen og veibeskrivelse** – utkast (372 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Kasus og preposisjoner** – utkast (381 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Klær og handel** – utkast (381 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Å fortelle om fortiden – Perfekt** – utkast (362 ord · 16 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Høytider og tradisjoner** – utkast (348 ord · 16 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Repetisjon av hele faget** – utkast (1254 ord · 19 kort (16 kjerne) · 12 quiz · 18 i miniprøve · 26 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1324 ord · 21 kort (18 kjerne) · 12 quiz · 18 i miniprøve · 30 noder i tankekart)
 
 ## Utdanningsvalg (9) – 5 av 5 temaer ferdig
 
@@ -741,7 +748,7 @@ Læreplan: [FYS01-02](https://www.udir.no/lk20/fys01-02/kompetansemaal-og-vurder
 - 🟡 **Elektrisitet og kretser** – utkast (446 ord · 16 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Varme, temperatur og indre energi** – utkast (432 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Stråling, strålingsbalanse og klima** – utkast (440 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Atommodeller, spektre og fusjon** – utkast (486 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Atommodeller, spektre og fusjon** – utkast (559 ord · 17 kort (16 kjerne) · 11 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1350 ord · 20 kort (20 kjerne) · 12 quiz · 20 i miniprøve · 31 noder i tankekart)
 
 ## Geofag 1 (vg2) – 11 av 11 temaer ferdig
@@ -751,7 +758,7 @@ Læreplan: [GFG01-03](https://www.udir.no/lk20/gfg01-03/kompetansemaal-og-vurder
 - 🟡 **Jordsystemene og samspillet mellom dem** – utkast (420 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Jordas indre og platetektonikk** – utkast (424 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Mineraler, bergarter og sedimenter** – utkast (405 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Geologisk tid og datering** – utkast (487 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Geologisk tid og datering** – utkast (579 ord · 18 kort (16 kjerne) · 12 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Lokal geologi og feltarbeid** – utkast (436 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Landformer og landskapsprosesser** – utkast (393 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Det hydrologiske kretsløpet** – utkast (421 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
@@ -767,12 +774,12 @@ Læreplan: [HIF01-04](https://www.udir.no/lk20/hif01-04/kompetansemaal-og-vurder
 - 🟡 **Filosofisk samtale og argumentasjon** – utkast (454 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Kilder og hva vi kan vite om fortiden** – utkast (454 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Makt, frihet og demokrati i antikken** – utkast (447 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
-- 🟡 **Makt og statsdanning fra middelalder til enevelde** – utkast (513 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Makt og statsdanning fra middelalder til enevelde** – utkast (599 ord · 18 kort (14 kjerne) · 12 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Opplysningstid, revolusjoner og demokrati** – utkast (456 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Antikkens filosofi** – utkast (495 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Metafysikk og erkjennelsesteori** – utkast (462 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
 - 🟡 **Etiske teorier** – utkast (506 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Religion, filosofi og makt** – utkast (459 ord · 15 kort (7 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Religion, filosofi og makt** – utkast (540 ord · 16 kort (8 kjerne) · 11 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Fortellinger og historiesyn** – utkast (488 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Teknologi, vitenskap og samfunnsendring** – utkast (418 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Natur, miljø og virkelighetsoppfatninger** – utkast (501 ord · 15 kort (3 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
@@ -940,7 +947,7 @@ Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurder
 - 🟡 **Språksituasjonen i Norge og språkstriden** – utkast (430 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1156 ord · 20 kort (18 kjerne) · 13 quiz · 20 i miniprøve · 32 noder i tankekart)
 
-## Økonomistyring (vg2) – 12 av 12 temaer ferdig
+## Økonomistyring (vg2) – 13 av 13 temaer ferdig
 
 Læreplan: [NOK02-04](https://www.udir.no/lk20/nok02-04/kompetansemaal-og-vurdering/kv1002)
 
@@ -959,6 +966,7 @@ Læreplan: [NOK02-04](https://www.udir.no/lk20/nok02-04/kompetansemaal-og-vurder
 - 🟡 **Budsjettkontroll og avviksanalyse** – utkast (326 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 16 noder i tankekart)
 - 🟡 **Teknologi, innovasjon og bærekraftige forretningsmodeller** – utkast (334 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 16 noder i tankekart)
 - 🟡 **Interessegrupper og samfunnsansvar** – utkast (310 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
+- 🟡 **Repetisjon av hele faget** – utkast (1194 ord · 20 kort (20 kjerne) · 14 quiz · 20 i miniprøve · 49 noder i tankekart)
 
 ## Politikk og menneskerettigheter (vg2) – 13 av 13 temaer ferdig
 
@@ -975,7 +983,7 @@ Læreplan: [POS05-02](https://www.udir.no/lk20/pos05-02/kompetansemaal-og-vurder
 - 🟡 **Folkeretten** – utkast (465 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Overvåking og håndhevelse av menneskerettighetene** – utkast (429 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Krig, fred og internasjonalt samarbeid** – utkast (438 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Utfordringer for det norske demokratiet** – utkast (462 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Utfordringer for det norske demokratiet** – utkast (539 ord · 17 kort (13 kjerne) · 11 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1411 ord · 14 kort (14 kjerne) · 12 quiz · 19 i miniprøve · 27 noder i tankekart)
 
 ## Psykologi 1 (vg2) – 16 av 16 temaer ferdig
