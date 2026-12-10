@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Naturfare",
+      "kort": "geologisk eller værrelatert prosess som kan skade mennesker og samfunn"
+    },
+    {
+      "begrep": "Steinsprang",
+      "kort": "enkeltsteiner som løsner fra bratte fjellsider"
+    },
+    {
+      "begrep": "Fjellskred",
+      "kort": "store bergpartier som raser ut og kan gi flodbølger"
+    },
+    {
+      "begrep": "Tafjord 1934",
+      "kort": "fjellskred og flodbølge der 40 omkom"
+    },
+    {
+      "begrep": "Åknes",
+      "kort": "ustabilt fjellparti i Storfjorden som overvåkes døgnet rundt"
+    },
+    {
+      "begrep": "Kvikkleire",
+      "kort": "marin avsetning med utvasket salt som kan bli flytende"
+    },
+    {
+      "begrep": "Gjerdrum 2020",
+      "kort": "kvikkleireskred som krevde 11 liv"
+    },
+    {
+      "begrep": "Stormflo",
+      "kort": "høy vannstand på grunn av vind og lavtrykk"
+    },
+    {
+      "begrep": "Tsunami",
+      "kort": "flodbølge når havbunnen forskyves eller vann fortrenges"
+    },
+    {
+      "begrep": "Risiko",
+      "kort": "sannsynlighet × konsekvens"
+    },
+    {
+      "begrep": "Sårbarhet",
+      "kort": "hvor utsatt et samfunn er for skade"
+    },
+    {
+      "begrep": "Aktsomhetskart",
+      "kort": "viser områder der en fare kan finnes"
+    },
+    {
+      "begrep": "Faresonekart",
+      "kort": "detaljert kart med sannsynlighet for hendelser"
+    },
+    {
+      "begrep": "Utløpslengde",
+      "kort": "hvor langt et skred kan gå"
+    },
+    {
+      "begrep": "varsom.no",
+      "kort": "nettsted med varsler om skred og flom"
+    }
+  ]
 }

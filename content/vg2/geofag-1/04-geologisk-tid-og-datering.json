@@ -496,5 +496,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jordas alder",
+      "kort": "omtrent 4,6 milliarder år"
+    },
+    {
+      "begrep": "Relativ datering",
+      "kort": "hva som er eldst og yngst, uten alder i år"
+    },
+    {
+      "begrep": "Absolutt datering",
+      "kort": "alder i år"
+    },
+    {
+      "begrep": "Superposisjon",
+      "kort": "de nederste lagene er eldst"
+    },
+    {
+      "begrep": "Gjennomskjæring",
+      "kort": "en gang eller forkastning som krysser andre lag, er yngre enn dem"
+    },
+    {
+      "begrep": "Inneslutninger",
+      "kort": "biter inne i en bergart er eldre enn bergarten rundt"
+    },
+    {
+      "begrep": "Ledefossil",
+      "kort": "rest av en kortlivet, utbredt art som brukes til å datere og korrelere lag"
+    },
+    {
+      "begrep": "Diskordans",
+      "kort": "brudd i lagrekka som viser erosjon og et hull i historien"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden det tar før halvparten av en radioaktiv isotop er brutt ned"
+    },
+    {
+      "begrep": "Uran–bly-datering",
+      "kort": "brukes på svært gamle bergarter, ofte i zirkon"
+    },
+    {
+      "begrep": "Karbon-14",
+      "kort": "halveringstid rundt 5730 år, for organisk materiale"
+    },
+    {
+      "begrep": "Varv",
+      "kort": "Årlige lag i innsjøsedimenter"
+    },
+    {
+      "begrep": "Prekambrium",
+      "kort": "fra jordas dannelse til for rundt 540 millioner år siden"
+    },
+    {
+      "begrep": "Kenozoikum",
+      "kort": "pattedyrenes tid, de siste 66 millioner år"
+    },
+    {
+      "begrep": "Masseutryddelse",
+      "kort": "når svært mange arter dør ut på kort geologisk tid"
+    },
+    {
+      "begrep": "Grunnfjellet",
+      "kort": "Norges eldste berggrunn fra prekambrium, noe nesten 3 milliarder år gammelt"
+    },
+    {
+      "begrep": "Den kaledonske fjellkjeden",
+      "kort": "dannet da Baltika og Laurentia kolliderte for rundt 430–400 millioner år siden"
+    },
+    {
+      "begrep": "Oslofeltet",
+      "kort": "område der jordskorpa revnet i perm, med vulkanisme og bergarter som larvikitt"
+    }
+  ]
 }

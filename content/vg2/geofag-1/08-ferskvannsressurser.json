@@ -446,5 +446,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jordbrukets andel av vannuttaket",
+      "kort": "rundt 70 % på verdensbasis"
+    },
+    {
+      "begrep": "Overflatevann",
+      "kort": "vann i innsjøer og elver – hovedkilden til drikkevann i Norge"
+    },
+    {
+      "begrep": "Vannkraft i Norge",
+      "kort": "omtrent 90 % av strømproduksjonen"
+    },
+    {
+      "begrep": "Vannstress",
+      "kort": "når et land bruker en stor del av det fornybare vannet sitt"
+    },
+    {
+      "begrep": "Aralsjøen",
+      "kort": "sjø som krympet dramatisk på grunn av vanning av bomull"
+    },
+    {
+      "begrep": "Overpumping av grunnvann",
+      "kort": "uttak raskere enn påfyll, så vannspeilet og bakken kan synke"
+    },
+    {
+      "begrep": "Setninger",
+      "kort": "at bakken synker, for eksempel når grunnvann tas ut"
+    },
+    {
+      "begrep": "Grenseoverskridende vassdrag",
+      "kort": "elver som renner gjennom flere land, som Nilen"
+    },
+    {
+      "begrep": "Virtuelt vann",
+      "kort": "mengden H₂O som er brukt til å produsere en vare"
+    },
+    {
+      "begrep": "1 kg storfekjøtt",
+      "kort": "krever rundt 15 000 liter vann"
+    },
+    {
+      "begrep": "Dryppvanning",
+      "kort": "tilførsel av vann dråpevis direkte til røttene med lite tap"
+    },
+    {
+      "begrep": "Avsalting",
+      "kort": "å fjerne salt fra sjøvann, noe som krever mye energi"
+    },
+    {
+      "begrep": "Vannforskriften",
+      "kort": "norsk regelverk for god tilstand i vann"
+    },
+    {
+      "begrep": "Bærekraftsmål 6",
+      "kort": "rent vann og gode sanitærforhold for alle"
+    },
+    {
+      "begrep": "Lekkasje i ledningsnett",
+      "kort": "stort vanntap mange steder i Norge"
+    }
+  ]
 }

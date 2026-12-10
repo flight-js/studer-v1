@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Havbunnsskorpe",
+      "kort": "tynt ytterlag under havene, 5–10 km, mest basalt"
+    },
+    {
+      "begrep": "Kontinental skorpe",
+      "kort": "tykt ytterlag under landmassene, 30–70 km, mye granitt"
+    },
+    {
+      "begrep": "Mantelen",
+      "kort": "varm, fast bergart som flyter svært langsomt"
+    },
+    {
+      "begrep": "Ytre kjerne",
+      "kort": "flytende jern og nikkel som skaper magnetfeltet"
+    },
+    {
+      "begrep": "Litosfæren",
+      "kort": "stiv skorpe og øverste mantel, delt i plater"
+    },
+    {
+      "begrep": "Astenosfæren",
+      "kort": "plastisk lag i mantelen under litosfæren"
+    },
+    {
+      "begrep": "Alfred Wegener",
+      "kort": "foreslo kontinentaldrift i 1912"
+    },
+    {
+      "begrep": "Pangea",
+      "kort": "superkontinentet der alle landmassene var samlet for rundt 300 millioner år siden"
+    },
+    {
+      "begrep": "Magnetiske striper",
+      "kort": "speilvendte bånd i havbunnen på hver side av midthavsryggene, bevis for havbunnsspredning"
+    },
+    {
+      "begrep": "Divergent grense",
+      "kort": "plater beveger seg fra hverandre, ny skorpe dannes"
+    },
+    {
+      "begrep": "Konvergent grense",
+      "kort": "plater beveger seg mot hverandre"
+    },
+    {
+      "begrep": "Subduksjon",
+      "kort": "en tung plate dykker ned under en annen"
+    },
+    {
+      "begrep": "Transform grense",
+      "kort": "plater glir forbi hverandre"
+    },
+    {
+      "begrep": "Varm flekk",
+      "kort": "hett område i mantelen som gir vulkaner midt på plater, som Hawaii"
+    },
+    {
+      "begrep": "Den kaledonske fjellkjeden",
+      "kort": "dannet ved kollisjon mellom Baltika og Laurentia"
+    }
+  ]
 }

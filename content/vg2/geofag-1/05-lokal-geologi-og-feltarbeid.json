@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Berggrunn",
+      "kort": "det faste fjellet"
+    },
+    {
+      "begrep": "Løsmasser",
+      "kort": "løst materiale over berggrunnen, som sand, grus og leire"
+    },
+    {
+      "begrep": "Morene",
+      "kort": "usortert materiale avsatt direkte av isbreen"
+    },
+    {
+      "begrep": "Breelvavsetning",
+      "kort": "sortert, lagdelt sand og grus fra smeltevann"
+    },
+    {
+      "begrep": "Havavsetning",
+      "kort": "finkornet materiale avsatt i havet, som marin leire"
+    },
+    {
+      "begrep": "Marin grense",
+      "kort": "det høyeste nivået havet nådde etter istida"
+    },
+    {
+      "begrep": "Kvikkleire",
+      "kort": "marin avsetning som kan bli flytende når den forstyrres"
+    },
+    {
+      "begrep": "Podsol",
+      "kort": "jordsmonn i barskog med blekt, utvasket lag"
+    },
+    {
+      "begrep": "Skuringsstriper",
+      "kort": "skrammer i berget som viser hvilken vei isen beveget seg"
+    },
+    {
+      "begrep": "Morenerygg",
+      "kort": "viser hvor brefronten sto"
+    },
+    {
+      "begrep": "Skjellbanker høyt over havet",
+      "kort": "tegn på landheving"
+    },
+    {
+      "begrep": "NGU",
+      "kort": "Norges geologiske undersøkelse, som lager geologiske kart"
+    },
+    {
+      "begrep": "Kornfordeling",
+      "kort": "andelen av ulike partikkelstørrelser i en prøve, ofte målt ved sikting"
+    },
+    {
+      "begrep": "Feltbok",
+      "kort": "notatbok for observasjoner ute i terrenget"
+    },
+    {
+      "begrep": "Bilde med målestokk",
+      "kort": "foto med noe av kjent størrelse for å vise dimensjoner"
+    }
+  ]
 }

@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Andel saltvann",
+      "kort": "omtrent 97,5 % av alt vann på jorda"
+    },
+    {
+      "begrep": "Andel ferskvann",
+      "kort": "rundt 2,5 %, mest i is og grunnvann"
+    },
+    {
+      "begrep": "Evapotranspirasjon",
+      "kort": "fordamping fra bakken pluss vanndamp som planter avgir gjennom bladene"
+    },
+    {
+      "begrep": "Infiltrasjon",
+      "kort": "vann siver ned i jorda"
+    },
+    {
+      "begrep": "Perkolasjon",
+      "kort": "vann siver videre ned til grunnvannet"
+    },
+    {
+      "begrep": "Avrenning",
+      "kort": "vann som renner på overflaten og i elver"
+    },
+    {
+      "begrep": "Oppholdstid",
+      "kort": "hvor lenge vannet blir i et magasin"
+    },
+    {
+      "begrep": "Nedbørfelt",
+      "kort": "området som drenerer til et punkt i en elv"
+    },
+    {
+      "begrep": "Vannskille",
+      "kort": "grensen mellom to nedbørfelt"
+    },
+    {
+      "begrep": "Vannbalanse",
+      "kort": "N = F + A + ΔM"
+    },
+    {
+      "begrep": "Grunnvannsspeil",
+      "kort": "overflaten av det vannmettede laget i bakken"
+    },
+    {
+      "begrep": "Akvifer",
+      "kort": "grunnvannsmagasin vi kan hente vann fra"
+    },
+    {
+      "begrep": "Permeabilitet",
+      "kort": "hvor lett vann strømmer gjennom et materiale"
+    },
+    {
+      "begrep": "Overvannsflom",
+      "kort": "flom i byer når regnet ikke kan infiltreres"
+    },
+    {
+      "begrep": "Blågrønne løsninger",
+      "kort": "vegetasjonstak, regnbed og åpne bekker som håndterer overvann lokalt"
+    }
+  ]
 }

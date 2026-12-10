@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Endogene krefter",
+      "kort": "indre prosesser som bygger opp landskapet, som platebevegelser og vulkanisme"
+    },
+    {
+      "begrep": "Eksogene krefter",
+      "kort": "ytre prosesser som bryter ned landskapet, som vann, vind og is"
+    },
+    {
+      "begrep": "Mekanisk forvitring",
+      "kort": "knusing av fjell uten kjemisk endring, som frostsprengning"
+    },
+    {
+      "begrep": "Kjemisk forvitring",
+      "kort": "oppløsning eller endring av mineraler"
+    },
+    {
+      "begrep": "Karst",
+      "kort": "landskap med grotter og slukhull i kalkstein"
+    },
+    {
+      "begrep": "U-dal",
+      "kort": "dal med bratte sider og flat bunn, gravd ut av is"
+    },
+    {
+      "begrep": "Fjord",
+      "kort": "U-dal fylt av havet"
+    },
+    {
+      "begrep": "Botn",
+      "kort": "skålformet forsenkning gravd ut av en liten bre"
+    },
+    {
+      "begrep": "Egg og horn",
+      "kort": "skarpe rygger og spisse topper mellom botner"
+    },
+    {
+      "begrep": "Esker",
+      "kort": "lang grusrygg avsatt av smeltevann under isen"
+    },
+    {
+      "begrep": "V-dal",
+      "kort": "dal med trange, skrå sider gravd ut av en elv"
+    },
+    {
+      "begrep": "Meander",
+      "kort": "elveslynge som eroderer i yttersvingen og avsetter i innersvingen"
+    },
+    {
+      "begrep": "Delta",
+      "kort": "avsetning der en elv munner ut i innsjø eller hav"
+    },
+    {
+      "begrep": "Strandflaten",
+      "kort": "lav, flat bremme langs norskekysten med mange øyer og skjær"
+    },
+    {
+      "begrep": "Ra-trinnet",
+      "kort": "stor endemorene i Sør-Norge"
+    }
+  ]
 }

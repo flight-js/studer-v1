@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Geosfæren",
+      "kort": "den faste jorda – bergarter, løsmasser og jordas indre"
+    },
+    {
+      "begrep": "Hydrosfæren",
+      "kort": "alt vannet på jorda"
+    },
+    {
+      "begrep": "Kryosfæren",
+      "kort": "vann i fast form: is, snø og permafrost"
+    },
+    {
+      "begrep": "Atmosfæren",
+      "kort": "lufta rundt jorda"
+    },
+    {
+      "begrep": "Biosfæren",
+      "kort": "alt liv på jorda"
+    },
+    {
+      "begrep": "Jordas indre varme",
+      "kort": "driver platebevegelser, vulkanisme og jordskjelv"
+    },
+    {
+      "begrep": "Solenergi",
+      "kort": "driver vær, havstrømmer og vannets kretsløp"
+    },
+    {
+      "begrep": "Forvitring",
+      "kort": "nedbryting av bergarter der de ligger, uten at materialet fraktes bort"
+    },
+    {
+      "begrep": "Frostsprengning",
+      "kort": "vann fryser i sprekker, utvider seg og bryter løs biter av fjellet"
+    },
+    {
+      "begrep": "Erosjon",
+      "kort": "materiale løsnes og fraktes bort av vann, is eller vind"
+    },
+    {
+      "begrep": "Jordsmonn",
+      "kort": "øverste lag der geosfæren og biosfæren møtes"
+    },
+    {
+      "begrep": "Isostatisk landheving",
+      "kort": "landet stiger etter at en tung iskappe har smeltet"
+    },
+    {
+      "begrep": "Tilbakekobling",
+      "kort": "endring som forsterker eller demper seg selv via andre systemer"
+    },
+    {
+      "begrep": "Karbonets kretsløp",
+      "kort": "C flyttes mellom atmosfære, hav, levende organismer og bergarter"
+    },
+    {
+      "begrep": "Antropocen",
+      "kort": "foreslått epoke der mennesket er en geologisk kraft"
+    }
+  ]
 }

@@ -432,5 +432,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mineral",
+      "kort": "naturlig, fast, uorganisk stoff med bestemt sammensetning og krystallstruktur"
+    },
+    {
+      "begrep": "Silikater",
+      "kort": "mineraler av silisium og oksygen – det meste av jordskorpa"
+    },
+    {
+      "begrep": "Mohs skala",
+      "kort": "hardhetsskala fra 1 (talk) til 10 (diamant)"
+    },
+    {
+      "begrep": "Strekfarge",
+      "kort": "kulør på pulveret når mineralet gnis mot uglasert porselen"
+    },
+    {
+      "begrep": "Syretest",
+      "kort": "kalkspat bruser i fortynnet saltsyre"
+    },
+    {
+      "begrep": "Dypbergart",
+      "kort": "magmatisk stein som størkner langsomt dypt nede og får store krystaller"
+    },
+    {
+      "begrep": "Dagbergart",
+      "kort": "magmatisk stein som størkner raskt på overflaten og blir finkornet"
+    },
+    {
+      "begrep": "Granitt",
+      "kort": "lys dypbergart av kvarts, feltspat og glimmer"
+    },
+    {
+      "begrep": "Basalt",
+      "kort": "mørk, finkornet dagbergart"
+    },
+    {
+      "begrep": "Larvikitt",
+      "kort": "Norges nasjonalbergart, en dypbergart med blågrønt skimmer"
+    },
+    {
+      "begrep": "Sedimentær bergart",
+      "kort": "stein dannet av avsatte korn i lag, ofte med fossiler"
+    },
+    {
+      "begrep": "Metamorf bergart",
+      "kort": "omdannet av trykk og temperatur uten å smelte"
+    },
+    {
+      "begrep": "Gneis",
+      "kort": "båndet metamorf bergart, svært vanlig i Norge"
+    },
+    {
+      "begrep": "Sand",
+      "kort": "kornstørrelse 0,06–2 mm"
+    },
+    {
+      "begrep": "Leire",
+      "kort": "kornstørrelse under 0,002 mm"
+    },
+    {
+      "begrep": "Bergartssyklusen",
+      "kort": "kretsløpet der magmatisk, sedimentær og metamorf stein omdannes til hverandre"
+    }
+  ]
 }

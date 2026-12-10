@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Malm",
+      "kort": "bergart med nok metall til at det lønner seg å utvinne"
+    },
+    {
+      "begrep": "Industrimineraler",
+      "kort": "kalk, kvarts og olivin brukt som råstoff i produksjon"
+    },
+    {
+      "begrep": "Byggeråstoffer",
+      "kort": "sand, grus og pukk, den største ressursen målt i tonn"
+    },
+    {
+      "begrep": "Hydrotermale løsninger",
+      "kort": "varme væsker som feller ut metaller i sprekker"
+    },
+    {
+      "begrep": "Reservoarbergart",
+      "kort": "porøs stein der olje og gass samles, som sandstein"
+    },
+    {
+      "begrep": "Takbergart",
+      "kort": "tett stein som hindrer olje og gass i å lekke opp"
+    },
+    {
+      "begrep": "Felle",
+      "kort": "struktur der olje og gass fanges"
+    },
+    {
+      "begrep": "Oljevinduet",
+      "kort": "omtrent 60–120 °C, der organisk materiale blir til olje"
+    },
+    {
+      "begrep": "Seismikk",
+      "kort": "lydbølger som kartlegger lagene i undergrunnen"
+    },
+    {
+      "begrep": "Kjerneprøve",
+      "kort": "borekjerne som viser hva som finnes i dypet"
+    },
+    {
+      "begrep": "Dagbrudd",
+      "kort": "utvinning i en åpen grop på overflaten"
+    },
+    {
+      "begrep": "Oppredning",
+      "kort": "å skille verdifulle mineraler fra resten av malmen"
+    },
+    {
+      "begrep": "Sjeldne jordartsmetaller",
+      "kort": "grunnstoffer til magneter i vindturbiner og elbiler, funnet blant annet i Fensfeltet"
+    },
+    {
+      "begrep": "Sjødeponi",
+      "kort": "plassering av gruveavfall i sjøen – ofte omstridt"
+    },
+    {
+      "begrep": "Sirkulærøkonomi",
+      "kort": "gjenbruk og gjenvinning av materialer"
+    }
+  ]
 }
