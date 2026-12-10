@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Majoritetsperspektiv",
+      "kort": "religion sett fra flertallets ståsted"
+    },
+    {
+      "begrep": "Minoritetsperspektiv",
+      "kort": "religion sett fra en mindre gruppes ståsted"
+    },
+    {
+      "begrep": "Urfolksperspektiv",
+      "kort": "å se religion fra de opprinnelige folkenes ståsted, i Norge samene"
+    },
+    {
+      "begrep": "Besjelet natur",
+      "kort": "fjell, innsjøer og dyr har ånder og kraft"
+    },
+    {
+      "begrep": "Sieidi",
+      "kort": "hellig sted i samisk religion, ofte en stein eller et fjell"
+    },
+    {
+      "begrep": "Beaivi",
+      "kort": "sola – en viktig guddom i samisk religion"
+    },
+    {
+      "begrep": "Máttaráhkká",
+      "kort": "kvinnelig guddom som beskyttet fødsler og barn"
+    },
+    {
+      "begrep": "Noaide",
+      "kort": "samisk religiøs spesialist som kunne reise til åndeverdenen"
+    },
+    {
+      "begrep": "Runebomme",
+      "kort": "samisk tromme med tegninger av verden"
+    },
+    {
+      "begrep": "Joik",
+      "kort": "samisk sangform som gjør noe eller noen nærværende"
+    },
+    {
+      "begrep": "Thomas von Westen",
+      "kort": "ledet misjonen blant samene på 1700-tallet"
+    },
+    {
+      "begrep": "Læstadianismen",
+      "kort": "vekkelse fra 1840-tallet med stor oppslutning blant samer og kvener"
+    },
+    {
+      "begrep": "Lars Levi Læstadius",
+      "kort": "prest som startet en streng vekkelsesbevegelse blant samer og kvener på 1840-tallet"
+    },
+    {
+      "begrep": "Fornorsking",
+      "kort": "statlig politikk for å assimilere samer og kvener i språk og kultur"
+    },
+    {
+      "begrep": "Revitalisering",
+      "kort": "gjenoppliving av kultur og religion"
+    }
+  ]
 }

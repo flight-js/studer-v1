@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Menneskeverd",
+      "kort": "at alle har samme ukrenkelige verdi, uansett egenskaper"
+    },
+    {
+      "begrep": "Egenverdi",
+      "kort": "betydning i seg selv, uavhengig av hvor nyttig noe er"
+    },
+    {
+      "begrep": "Antroposentrisk syn",
+      "kort": "bare mennesket har egenverdi, og naturen er verdifull fordi vi trenger den"
+    },
+    {
+      "begrep": "Biosentrisk syn",
+      "kort": "alt levende har egenverdi"
+    },
+    {
+      "begrep": "Økosentrisk syn",
+      "kort": "økosystemer og hele naturen har egenverdi"
+    },
+    {
+      "begrep": "Arne Næss",
+      "kort": "norsk filosof som grunnla dypøkologien"
+    },
+    {
+      "begrep": "Dypøkologi",
+      "kort": "Næss: alt liv har egenverdi, og mennesket er en del av naturen"
+    },
+    {
+      "begrep": "Peter Singer",
+      "kort": "mente at dyrs evne til å lide gir dem moralsk betydning"
+    },
+    {
+      "begrep": "Artsdiskriminering",
+      "kort": "å behandle dyr dårligere bare fordi de ikke er mennesker"
+    },
+    {
+      "begrep": "Fosterdiagnostikk",
+      "kort": "medisinske tester av barnet i magen, som ultralyd og blodprøver"
+    },
+    {
+      "begrep": "Sorteringssamfunn",
+      "kort": "frykten for at mennesker velges bort før fødselen på grunn av egenskaper"
+    },
+    {
+      "begrep": "CRISPR",
+      "kort": "teknologi for genredigering"
+    },
+    {
+      "begrep": "Designerbabyer",
+      "kort": "barn med genetisk valgte egenskaper – etisk omstridt"
+    },
+    {
+      "begrep": "Autonome våpen",
+      "kort": "droner og roboter som selv velger mål og avgjør over liv og død"
+    },
+    {
+      "begrep": "Føre var-prinsippet",
+      "kort": "å være forsiktig når konsekvensene er usikre og alvorlige"
+    }
+  ]
 }

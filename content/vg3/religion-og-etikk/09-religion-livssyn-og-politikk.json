@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Religionsfrihet",
+      "kort": "rett til å tro eller ikke tro, skifte tro og praktisere den"
+    },
+    {
+      "begrep": "Tros- og livssynsloven",
+      "kort": "lov fra 2021 om statsstøtte og registrering av religiøse og humanistiske samfunn"
+    },
+    {
+      "begrep": "Statsreligion",
+      "kort": "myndighetene har én offisiell tro, som Den norske kirke før 2012"
+    },
+    {
+      "begrep": "Laïcité",
+      "kort": "fransk streng sekularisme med religiøse symboler forbudt i offentlige skoler"
+    },
+    {
+      "begrep": "Livssynsnøytralitet",
+      "kort": "at myndighetene ikke favoriserer én tro eller overbevisning"
+    },
+    {
+      "begrep": "KRLE",
+      "kort": "skolefaget som skal være objektivt, kritisk og pluralistisk"
+    },
+    {
+      "begrep": "Pluralistisk",
+      "kort": "at mange ulike syn får plass"
+    },
+    {
+      "begrep": "Religiøse plagg",
+      "kort": "for eksempel hijab, kors og turban – omdiskutert i offentlige yrker"
+    },
+    {
+      "begrep": "Kristelig Folkeparti",
+      "kort": "politisk organisasjon som bygger programmet på verdier fra Bibelen"
+    },
+    {
+      "begrep": "Hindunasjonalisme",
+      "kort": "bevegelse som vil gjøre India til en stat bygd på majoritetens tro, som BJP"
+    },
+    {
+      "begrep": "Religion og konflikt",
+      "kort": "tro er sjelden eneste årsak, men kan forsterke strid om land og makt"
+    },
+    {
+      "begrep": "Særstilling",
+      "kort": "den norske kirkes spesielle plass i Grunnloven"
+    },
+    {
+      "begrep": "Verdikonflikt",
+      "kort": "når gode idealer står mot hverandre, som ytringsfrihet og vern mot krenkelse"
+    },
+    {
+      "begrep": "Menneskerettsloven",
+      "kort": "gjør sentrale internasjonale konvensjoner til norsk lov med forrang"
+    },
+    {
+      "begrep": "Skolegudstjeneste",
+      "kort": "kirkebesøk i undervisningstiden, ofte før jul, som er omdiskutert"
+    }
+  ]
 }

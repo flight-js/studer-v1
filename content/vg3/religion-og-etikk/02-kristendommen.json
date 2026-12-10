@@ -419,5 +419,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jesus fra Nasaret",
+      "kort": "den kristne tro ser ham som Messias og Guds sønn"
+    },
+    {
+      "begrep": "Messias",
+      "kort": "den lovede frelseren i de jødiske skriftene"
+    },
+    {
+      "begrep": "Paulus",
+      "kort": "spredte kristendommen til ikke-jøder i Romerriket"
+    },
+    {
+      "begrep": "Evangeliene",
+      "kort": "de fire bøkene i Det nye testamentet om Jesu liv"
+    },
+    {
+      "begrep": "Treenigheten",
+      "kort": "Én Gud i tre personer: Far, Sønn og Hellig Ånd"
+    },
+    {
+      "begrep": "Inkarnasjonen",
+      "kort": "troen på at Gud ble menneske i Jesus"
+    },
+    {
+      "begrep": "Nåde",
+      "kort": "at frelsen er en gave fra Gud"
+    },
+    {
+      "begrep": "Den katolske kirke",
+      "kort": "verdens største kristne trossamfunn, ledet av paven i Roma"
+    },
+    {
+      "begrep": "Ortodokse kirker",
+      "kort": "østlige trossamfunn med vekt på ikoner og høytidelig liturgi"
+    },
+    {
+      "begrep": "Reformasjonen",
+      "kort": "Luthers opprør på 1500-tallet som førte til protestantiske kirker"
+    },
+    {
+      "begrep": "Pinsebevegelsen",
+      "kort": "karismatisk retning med vekt på Den hellige ånd, som vokser raskt i sør"
+    },
+    {
+      "begrep": "Dåp",
+      "kort": "ritual som tar mennesket inn i det kristne fellesskapet"
+    },
+    {
+      "begrep": "Nattverd",
+      "kort": "minnemåltid med brød og vin"
+    },
+    {
+      "begrep": "Nestekjærlighet",
+      "kort": "budet om å elske andre som seg selv, kjernen i kristen etikk"
+    },
+    {
+      "begrep": "Økumenikk",
+      "kort": "samarbeid mellom kirkesamfunn"
+    }
+  ]
 }

@@ -432,5 +432,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Islam",
+      "kort": "betyr underkastelse under Gud"
+    },
+    {
+      "begrep": "Muhammad",
+      "kort": "Guds siste profet ifølge islam, levde ca. 570–632"
+    },
+    {
+      "begrep": "Hijra",
+      "kort": "utvandringen til Medina i 622 – starten på den muslimske tidsregningen"
+    },
+    {
+      "begrep": "Koranen",
+      "kort": "Guds eget ord for muslimer, åpenbart på arabisk"
+    },
+    {
+      "begrep": "Sunna",
+      "kort": "Muhammads eksempel, fortalt i hadith"
+    },
+    {
+      "begrep": "Tawhid",
+      "kort": "læren om Guds enhet"
+    },
+    {
+      "begrep": "Isa",
+      "kort": "Jesus i islam: en stor profet, men ikke Guds sønn"
+    },
+    {
+      "begrep": "De fem søylene",
+      "kort": "trosbekjennelse, bønn, almisse, faste og pilegrimsreise"
+    },
+    {
+      "begrep": "Ramadan",
+      "kort": "fastemåneden, der muslimer faster fra soloppgang til solnedgang"
+    },
+    {
+      "begrep": "Hajj",
+      "kort": "pilegrimsreisen til Mekka"
+    },
+    {
+      "begrep": "Sunnimuslimer",
+      "kort": "det store flertallet av troende i islam, rundt 85–90 %"
+    },
+    {
+      "begrep": "Sjiamuslimer",
+      "kort": "minoritet som mener lederskapet tilhørte Ali og hans etterkommere"
+    },
+    {
+      "begrep": "Sufisme",
+      "kort": "mystisk retning i islam"
+    },
+    {
+      "begrep": "Sharia",
+      "kort": "«Veien» – Guds vilje for menneskenes liv, som tolkes av lærde"
+    },
+    {
+      "begrep": "Id al-fitr",
+      "kort": "høytiden som avslutter ramadan"
+    },
+    {
+      "begrep": "Islamisme",
+      "kort": "politiske bevegelser som vil bygge stat og lover på en tolkning av Koranen"
+    }
+  ]
 }

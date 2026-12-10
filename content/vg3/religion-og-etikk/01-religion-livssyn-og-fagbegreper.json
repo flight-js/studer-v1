@@ -430,5 +430,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Substansiell definisjon",
+      "kort": "sier hva religion er, for eksempel tro på noe overnaturlig"
+    },
+    {
+      "begrep": "Funksjonell definisjon",
+      "kort": "sier hva religion gjør, for eksempel gir mening og fellesskap"
+    },
+    {
+      "begrep": "Livssyn",
+      "kort": "grunnleggende oppfatning av virkeligheten, mennesket og hva som er viktig"
+    },
+    {
+      "begrep": "Ninian Smart",
+      "kort": "religionsforsker som beskrev sju dimensjoner ved tro, som ritualer, myter og etikk"
+    },
+    {
+      "begrep": "Innenfraperspektiv",
+      "kort": "hvordan de troende selv forstår sin religion"
+    },
+    {
+      "begrep": "Utenfraperspektiv",
+      "kort": "hvordan forskere og andre beskriver religionen"
+    },
+    {
+      "begrep": "Religionsvitenskap",
+      "kort": "nøytral studie av trosretninger, uten å ta stilling til om de er sanne"
+    },
+    {
+      "begrep": "Monoteisme",
+      "kort": "tro på én gud"
+    },
+    {
+      "begrep": "Polyteisme",
+      "kort": "tro på mange guder"
+    },
+    {
+      "begrep": "Panteisme",
+      "kort": "troen på at Gud er i alt"
+    },
+    {
+      "begrep": "Ateisme",
+      "kort": "tro på at det ikke finnes noen gud"
+    },
+    {
+      "begrep": "Agnostisisme",
+      "kort": "synet at vi ikke kan vite om det finnes en gud"
+    },
+    {
+      "begrep": "Sekularisering",
+      "kort": "at religion får mindre betydning i samfunnet"
+    },
+    {
+      "begrep": "Fundamentalisme",
+      "kort": "bokstavelig lesning av hellige tekster og motstand mot moderne tolkninger"
+    },
+    {
+      "begrep": "Etikk og moral",
+      "kort": "det første er refleksjon over rett og galt, det andre de faktiske normene"
+    },
+    {
+      "begrep": "Metafysikk",
+      "kort": "filosofisk tenkning om virkelighetens grunnleggende natur"
+    }
+  ]
 }

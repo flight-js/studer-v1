@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Religionskritikk",
+      "kort": "argumenterte innvendinger mot trospåstander, praksiser eller institusjoner"
+    },
+    {
+      "begrep": "Gudsbevis",
+      "kort": "filosofiske argumenter for at Gud finnes"
+    },
+    {
+      "begrep": "Teodiceproblemet",
+      "kort": "hvorfor finnes ondskap hvis Gud er allmektig og god?"
+    },
+    {
+      "begrep": "Vitenskapelig religionskritikk",
+      "kort": "påstanden om at overnaturlige forklaringer av verden er i strid med forskning"
+    },
+    {
+      "begrep": "Moralsk religionskritikk",
+      "kort": "innvending om at tro kan føre til skadelige handlinger, som undertrykkelse"
+    },
+    {
+      "begrep": "Ludwig Feuerbach",
+      "kort": "mente at Gud er en projeksjon av menneskets idealer"
+    },
+    {
+      "begrep": "Opium for folket",
+      "kort": "Marx' betegnelse på religion"
+    },
+    {
+      "begrep": "Freuds religionskritikk",
+      "kort": "troen er en illusjon som springer ut av behovet for en beskyttende far"
+    },
+    {
+      "begrep": "«Gud er død»",
+      "kort": "Nietzsches berømte utsagn"
+    },
+    {
+      "begrep": "Slavemoral",
+      "kort": "Nietzsche: kristen etikk hyller svakhet, ydmykhet og medlidenhet"
+    },
+    {
+      "begrep": "Feministisk religionskritikk",
+      "kort": "innvendinger mot mannlige gudsbilder og begrensninger på kvinners frihet"
+    },
+    {
+      "begrep": "Intern kritikk",
+      "kort": "innvendinger reist av troende selv mot egen tradisjon"
+    },
+    {
+      "begrep": "Livssynskritikk",
+      "kort": "granskning også av sekulære overbevisninger, som humanismen"
+    },
+    {
+      "begrep": "Blasfemiparagrafen",
+      "kort": "straffebestemmelse mot gudsbespottelse, opphevet i 2015"
+    },
+    {
+      "begrep": "Hatefulle ytringer",
+      "kort": "grov hets mot personer på grunn av for eksempel religion, forbudt i straffeloven"
+    }
+  ]
 }

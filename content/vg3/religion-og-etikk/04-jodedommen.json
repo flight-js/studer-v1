@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Abrahamittiske religioner",
+      "kort": "jødedom, kristendom og islam"
+    },
+    {
+      "begrep": "Pakten",
+      "kort": "forholdet mellom Gud og det jødiske folket"
+    },
+    {
+      "begrep": "Toraen",
+      "kort": "de fem Mosebøkene – den viktigste delen av de hellige skriftene"
+    },
+    {
+      "begrep": "Tanakh",
+      "kort": "den hebraiske bibelen: Toraen, Profetene og Skriftene"
+    },
+    {
+      "begrep": "Talmud",
+      "kort": "samling av rabbinernes diskusjoner og tolkninger av loven"
+    },
+    {
+      "begrep": "Sjema",
+      "kort": "bønnen «Hør, Israel! Herren er vår Gud, Herren er én.»"
+    },
+    {
+      "begrep": "Kosher",
+      "kort": "regler for hva som er tillatt å spise"
+    },
+    {
+      "begrep": "Synagoge",
+      "kort": "sted for bønn, lesning og undervisning"
+    },
+    {
+      "begrep": "Rabbiner",
+      "kort": "jødisk lærer og leder"
+    },
+    {
+      "begrep": "Sabbat",
+      "kort": "hviledagen fra fredag kveld til lørdag kveld"
+    },
+    {
+      "begrep": "Pesach",
+      "kort": "høytid som minner om utferden fra Egypt"
+    },
+    {
+      "begrep": "Jom kippur",
+      "kort": "forsoningsdagen med faste og bønn"
+    },
+    {
+      "begrep": "Bar og bat mitsva",
+      "kort": "overgangsrite der gutter og jenter blir religiøst myndige"
+    },
+    {
+      "begrep": "Diaspora",
+      "kort": "at jødene spredte seg over verden etter år 70"
+    },
+    {
+      "begrep": "Reformjødedom",
+      "kort": "retning som tilpasser tradisjonen til moderne tid"
+    }
+  ]
 }

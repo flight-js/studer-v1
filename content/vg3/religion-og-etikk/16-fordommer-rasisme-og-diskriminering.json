@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet bilde av en gruppe"
+    },
+    {
+      "begrep": "Fordom",
+      "kort": "negativ holdning til en person fordi hen tilhører en gruppe"
+    },
+    {
+      "begrep": "Gruppebaserte fordommer",
+      "kort": "negative holdninger til noen på grunn av etnisitet, religion, kjønn eller legning"
+    },
+    {
+      "begrep": "Diskriminering",
+      "kort": "at noen behandles dårligere på grunn av gruppetilhørighet"
+    },
+    {
+      "begrep": "Rasisme",
+      "kort": "forestillingen om at folkegrupper har ulik verdi"
+    },
+    {
+      "begrep": "Biologisk rasisme",
+      "kort": "påstand om at menneskeraser finnes og har ulik verdi"
+    },
+    {
+      "begrep": "Kulturell rasisme",
+      "kort": "påstand om at noen tradisjoner eller trosretninger er mindreverdige"
+    },
+    {
+      "begrep": "Strukturell rasisme",
+      "kort": "systemer og regler som rammer noen grupper"
+    },
+    {
+      "begrep": "Antisemittisme",
+      "kort": "fordommer og hat mot jøder"
+    },
+    {
+      "begrep": "Muslimhat",
+      "kort": "fiendtlighet og fordommer rettet mot tilhengere av islam"
+    },
+    {
+      "begrep": "Antisamisk rasisme",
+      "kort": "nedvurdering og hets av samer"
+    },
+    {
+      "begrep": "Inngruppe og utgruppe",
+      "kort": "«vi» og «dem», der ens egen flokk ses som bedre"
+    },
+    {
+      "begrep": "Syndebukk",
+      "kort": "en gruppe som får skylden for problemer"
+    },
+    {
+      "begrep": "Indirekte diskriminering",
+      "kort": "en tilsynelatende nøytral regel rammer noen grupper hardere"
+    },
+    {
+      "begrep": "Likestillings- og diskrimineringsloven",
+      "kort": "forbyr usaklig forskjellsbehandling på grunn av kjønn, etnisitet, religion og mer"
+    },
+    {
+      "begrep": "Hatkriminalitet",
+      "kort": "straffbare handlinger motivert av hat mot en gruppe"
+    }
+  ]
 }

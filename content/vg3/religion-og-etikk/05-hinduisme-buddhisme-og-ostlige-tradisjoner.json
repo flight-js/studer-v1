@@ -432,5 +432,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hinduisme",
+      "kort": "samlebetegnelse på mange tradisjoner fra India uten én grunnlegger"
+    },
+    {
+      "begrep": "Vedaene",
+      "kort": "hinduismens eldste hellige skrifter"
+    },
+    {
+      "begrep": "Bhagavadgita",
+      "kort": "en av de mest leste hinduistiske tekstene"
+    },
+    {
+      "begrep": "Brahman og atman",
+      "kort": "den altomfattende virkeligheten og menneskets innerste selv"
+    },
+    {
+      "begrep": "Samsara",
+      "kort": "kretsløpet av fødsel, død og gjenfødelse"
+    },
+    {
+      "begrep": "Karma",
+      "kort": "loven om at handlinger får konsekvenser for det neste livet"
+    },
+    {
+      "begrep": "Moksha",
+      "kort": "frigjøring fra kretsløpet av gjenfødsler i hinduismen"
+    },
+    {
+      "begrep": "Dharma",
+      "kort": "plikten og den rette måten å leve på"
+    },
+    {
+      "begrep": "Buddha",
+      "kort": "«Den oppvåknede» – Siddharta Gautama"
+    },
+    {
+      "begrep": "De fire edle sannhetene",
+      "kort": "lidelse, årsaken til lidelse, opphør av lidelse og veien dit"
+    },
+    {
+      "begrep": "Den åttedelte veien",
+      "kort": "buddhismens vei ut av lidelsen"
+    },
+    {
+      "begrep": "Anatta",
+      "kort": "læren om at det ikke finnes et fast selv"
+    },
+    {
+      "begrep": "Nirvana",
+      "kort": "at lidelsen og gjenfødslene opphører"
+    },
+    {
+      "begrep": "Guru Nanak",
+      "kort": "grunnla sikhismen rundt år 1500"
+    },
+    {
+      "begrep": "Langar",
+      "kort": "gratis fellesmåltid i sikhenes tempel"
+    },
+    {
+      "begrep": "Yin og yang",
+      "kort": "daoistisk symbol for motsetninger som utfyller hverandre"
+    }
+  ]
 }

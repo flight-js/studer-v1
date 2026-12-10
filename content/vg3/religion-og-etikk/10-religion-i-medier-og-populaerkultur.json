@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mediefremstilling",
+      "kort": "hvordan nyheter og serier framstiller en gruppe eller et tema"
+    },
+    {
+      "begrep": "Nyhetskriterier",
+      "kort": "konflikt, sensasjon, aktualitet og nærhet"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet bilde av en hel gruppe"
+    },
+    {
+      "begrep": "Vinkling",
+      "kort": "hvilken side av en sak mediene velger å legge vekt på"
+    },
+    {
+      "begrep": "Troende påvirker",
+      "kort": "person som deler religiøst hverdagsliv i sosiale medier"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "når vi mest møter synspunkter vi er enige i"
+    },
+    {
+      "begrep": "Algoritme",
+      "kort": "program som bestemmer hva vi ser i sosiale medier"
+    },
+    {
+      "begrep": "Populærkultur",
+      "kort": "underholdning for et bredt publikum, som film, musikk og spill"
+    },
+    {
+      "begrep": "Sana i Skam",
+      "kort": "muslimsk hovedperson i den norske NRK-serien om ungdom på Hartvig Nissen"
+    },
+    {
+      "begrep": "Mytologi",
+      "kort": "fortellinger om guder og helter, som norrøne myter"
+    },
+    {
+      "begrep": "Populærkultur som religion",
+      "kort": "når fans har nesten hellige ritualer og hengivenhet, som rundt fotballklubber"
+    },
+    {
+      "begrep": "Religiøse symboler i reklame",
+      "kort": "kan skape kontroverser"
+    },
+    {
+      "begrep": "Mediekritikk",
+      "kort": "å vurdere med et skeptisk blikk hvordan journalister og plattformer framstiller virkeligheten"
+    },
+    {
+      "begrep": "Propaganda",
+      "kort": "ensidig informasjon for å påvirke folk"
+    },
+    {
+      "begrep": "Hverdagsreligiøsitet",
+      "kort": "hvordan tro leves i vanlige vaner, som bordbønn eller å tenne lys"
+    }
+  ]
 }

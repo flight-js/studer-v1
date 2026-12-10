@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Menneskesyn",
+      "kort": "grunnsyn på hva en person er, hva som driver oss og vår verdi"
+    },
+    {
+      "begrep": "Dualisme",
+      "kort": "synet at mennesket består av to deler: sjel og kropp"
+    },
+    {
+      "begrep": "Platon",
+      "kort": "mente at den udødelige sjelen hører hjemme i idéverdenen"
+    },
+    {
+      "begrep": "Aristoteles",
+      "kort": "så mennesket som et fornuftig og sosialt vesen"
+    },
+    {
+      "begrep": "Skapt i Guds bilde",
+      "kort": "kristent syn på menneskets ukrenkelige verdi"
+    },
+    {
+      "begrep": "Immanuel Kant",
+      "kort": "mennesket er et fornuftsvesen som skal behandles som mål i seg selv"
+    },
+    {
+      "begrep": "Autonomi",
+      "kort": "Kant: evnen til å gi seg selv moralske lover gjennom fornuften"
+    },
+    {
+      "begrep": "Thomas Hobbes",
+      "kort": "mente at mennesket i naturtilstanden er egoistisk"
+    },
+    {
+      "begrep": "Naturtilstanden",
+      "kort": "Hobbes og Locke: tenkt situasjon uten stat og lover"
+    },
+    {
+      "begrep": "Jean-Jacques Rousseau",
+      "kort": "mente at mennesket er godt av natur, men ødelegges av samfunnet"
+    },
+    {
+      "begrep": "Fremmedgjøring",
+      "kort": "Marx: arbeideren mister kontakt med produktet og seg selv"
+    },
+    {
+      "begrep": "Naturalistisk menneskesyn",
+      "kort": "vi er en del av dyreriket, formet av evolusjon"
+    },
+    {
+      "begrep": "Relasjonelt menneskesyn",
+      "kort": "vi blir til gjennom forholdet til andre, som i konfutsianismen"
+    },
+    {
+      "begrep": "Ubuntu",
+      "kort": "afrikansk tradisjon: «jeg er fordi vi er»"
+    },
+    {
+      "begrep": "Individ og fellesskap",
+      "kort": "to hensyn som ulike menneskesyn vekter ulikt"
+    }
+  ]
 }

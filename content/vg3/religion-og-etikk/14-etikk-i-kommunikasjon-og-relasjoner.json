@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Konsekvensetikk",
+      "kort": "riktig handling gir de beste følgene for flest"
+    },
+    {
+      "begrep": "Utilitarisme",
+      "kort": "mest mulig lykke for flest mulig – Bentham og Mill"
+    },
+    {
+      "begrep": "Pliktetikk",
+      "kort": "noen handlinger er riktige eller gale i seg selv"
+    },
+    {
+      "begrep": "Det kategoriske imperativ",
+      "kort": "Kants krav om å handle slik at regelen kunne blitt allmenn lov"
+    },
+    {
+      "begrep": "Dydsetikk",
+      "kort": "Aristoteles: spør hva slags person vi bør være, ikke bare hva vi bør gjøre"
+    },
+    {
+      "begrep": "Den gylne middelvei",
+      "kort": "Aristoteles' dyd mellom to ytterpunkter"
+    },
+    {
+      "begrep": "Nærhetsetikk",
+      "kort": "møtet med den andre gir oss ansvar"
+    },
+    {
+      "begrep": "K.E. Løgstrup",
+      "kort": "dansk filosof: vi holder noe av et annet menneskes liv i våre hender"
+    },
+    {
+      "begrep": "Hvit løgn",
+      "kort": "usannhet som skal skåne noen, som å rose en gave du ikke liker"
+    },
+    {
+      "begrep": "Netthets",
+      "kort": "trakassering og hatefulle ytringer på nett"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "frivillig og informert ja som kan trekkes tilbake"
+    },
+    {
+      "begrep": "Psykisk vold",
+      "kort": "kontroll, trusler og nedverdigelse i en relasjon"
+    },
+    {
+      "begrep": "Perspektivtaking",
+      "kort": "å prøve å forstå hvorfor andre mener det de mener"
+    },
+    {
+      "begrep": "Meningsbrytning",
+      "kort": "saklig uenighet mellom ulike synspunkter"
+    },
+    {
+      "begrep": "Personangrep",
+      "kort": "å gå løs på motdebattanten i stedet for argumentene"
+    }
+  ]
 }
