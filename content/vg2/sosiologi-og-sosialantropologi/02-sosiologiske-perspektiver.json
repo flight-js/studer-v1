@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Teori",
+      "kort": "begreper og antakelser som forklarer sosiale fenomener"
+    },
+    {
+      "begrep": "Strukturperspektiv",
+      "kort": "samfunnets rammer former menneskers valg"
+    },
+    {
+      "begrep": "Aktørperspektiv",
+      "kort": "mennesker handler, velger og kan endre samfunnet"
+    },
+    {
+      "begrep": "Anthony Giddens",
+      "kort": "struktur og aktør påvirker hverandre"
+    },
+    {
+      "begrep": "Makronivå",
+      "kort": "samfunnet som helhet"
+    },
+    {
+      "begrep": "Mikronivå",
+      "kort": "samhandling mellom enkeltmennesker og små grupper"
+    },
+    {
+      "begrep": "Funksjonalisme",
+      "kort": "hver del av samfunnet har en oppgave som bidrar til stabilitet, som skolen"
+    },
+    {
+      "begrep": "Émile Durkheim",
+      "kort": "opptatt av sosial integrasjon; studerte selvmord (1897)"
+    },
+    {
+      "begrep": "Konfliktperspektiv",
+      "kort": "samfunnet preges av motstridende interesser og maktkamp"
+    },
+    {
+      "begrep": "Karl Marx",
+      "kort": "klassekamp mellom borgerskap og arbeiderklasse"
+    },
+    {
+      "begrep": "Samhandlingsperspektiv",
+      "kort": "mennesker skaper mening og roller i møte med hverandre"
+    },
+    {
+      "begrep": "George Herbert Mead",
+      "kort": "identitet utvikles i samspill med andre"
+    },
+    {
+      "begrep": "Erving Goffman",
+      "kort": "så hverdagslivet som teater med scene og bakscene"
+    },
+    {
+      "begrep": "Max Weber",
+      "kort": "forstå meningen bak handlinger; byråkrati og makt"
+    },
+    {
+      "begrep": "Formålsrasjonell handling",
+      "kort": "Weber: valg av effektive midler for å nå et bestemt mål"
+    }
+  ]
 }

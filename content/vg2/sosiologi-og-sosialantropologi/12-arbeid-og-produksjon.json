@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Marie Jahoda",
+      "kort": "studerte arbeidsledige og beskrev arbeidets skjulte funksjoner"
+    },
+    {
+      "begrep": "Arbeidets skjulte funksjoner",
+      "kort": "tidsstruktur, sosial kontakt, mening, status og aktivitet"
+    },
+    {
+      "begrep": "Arbeidsdeling",
+      "kort": "at ulike personer eller grupper utfører ulike oppgaver"
+    },
+    {
+      "begrep": "Adam Smith",
+      "kort": "beskrev arbeidsdeling i en knappenålsfabrikk (1776)"
+    },
+    {
+      "begrep": "Mekanisk solidaritet",
+      "kort": "Durkheim: samhold fordi folk er like"
+    },
+    {
+      "begrep": "Organisk solidaritet",
+      "kort": "Durkheim: samhold fordi folk er avhengige av hverandre"
+    },
+    {
+      "begrep": "Global arbeidsdeling",
+      "kort": "produksjonen spres mellom land, som design i USA og søm i Asia"
+    },
+    {
+      "begrep": "Taylorisme",
+      "kort": "arbeid delt i enkle, tidsmålte operasjoner"
+    },
+    {
+      "begrep": "Fordisme",
+      "kort": "masseproduksjon ved samlebånd, fra 1913"
+    },
+    {
+      "begrep": "Postfordisme",
+      "kort": "fleksibel og kunnskapsbasert produksjon"
+    },
+    {
+      "begrep": "Fremmedgjøring",
+      "kort": "Marx: arbeideren mister kontakt med produktet og seg selv"
+    },
+    {
+      "begrep": "Trepartssamarbeid",
+      "kort": "samspillet mellom bedriftene, fagbevegelsen og staten om lønn og politikk"
+    },
+    {
+      "begrep": "Plattformarbeid",
+      "kort": "oppdrag via apper, fleksibelt, men ofte uten faste rettigheter"
+    },
+    {
+      "begrep": "Rana Plaza",
+      "kort": "fabrikkollaps i Bangladesh i 2013 der over 1100 omkom"
+    },
+    {
+      "begrep": "Tjenesteytende næringer",
+      "kort": "sysselsetter over tre av fire i Norge"
+    }
+  ]
 }

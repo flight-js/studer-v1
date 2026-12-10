@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Marginalisering",
+      "kort": "prosess der personer skyves ut i utkanten og får mindre tilgang til goder"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "å ikke være med i viktige fellesskap som jobb og utdanning"
+    },
+    {
+      "begrep": "Inkludering",
+      "kort": "at alle kan delta på like vilkår og blir anerkjent"
+    },
+    {
+      "begrep": "NEET",
+      "kort": "unge som verken er i arbeid, utdanning eller opplæring"
+    },
+    {
+      "begrep": "Sosialt utenforskap",
+      "kort": "ensomhet og mangel på nettverk"
+    },
+    {
+      "begrep": "Frafall",
+      "kort": "å ikke fullføre videregående opplæring"
+    },
+    {
+      "begrep": "Diskriminering i arbeidslivet",
+      "kort": "søkere med utenlandskklingende navn kalles inn til færre intervjuer"
+    },
+    {
+      "begrep": "Stigma",
+      "kort": "negative fordommer knyttet til en egenskap eller gruppe"
+    },
+    {
+      "begrep": "Ond sirkel",
+      "kort": "årsaker som forsterker hverandre"
+    },
+    {
+      "begrep": "Tidlig innsats",
+      "kort": "hjelp så snart problemer oppdages, for å forebygge at de vokser"
+    },
+    {
+      "begrep": "NAV",
+      "kort": "Arbeids- og velferdsforvaltningen med arbeidsrettede tiltak"
+    },
+    {
+      "begrep": "Individuell jobbstøtte (IPS)",
+      "kort": "hjelp til ordinært arbeid med tett oppfølging"
+    },
+    {
+      "begrep": "Likestillings- og diskrimineringsloven",
+      "kort": "forbyr usaklig forskjellsbehandling på grunn av blant annet etnisitet og kjønn"
+    },
+    {
+      "begrep": "Frivillige organisasjoner",
+      "kort": "viktige arenaer for fellesskap og inkludering"
+    },
+    {
+      "begrep": "Strukturelle tiltak",
+      "kort": "endringer i samfunnets rammer, ikke bare hjelp til enkeltpersoner"
+    }
+  ]
 }

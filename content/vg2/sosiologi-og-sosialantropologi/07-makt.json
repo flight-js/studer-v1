@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Makt (Weber)",
+      "kort": "sjansen til å få gjennomført sin vilje, også mot motstand"
+    },
+    {
+      "begrep": "Autoritet",
+      "kort": "makt som oppfattes som legitim"
+    },
+    {
+      "begrep": "Tradisjonell autoritet",
+      "kort": "bygger på skikk og vane"
+    },
+    {
+      "begrep": "Karismatisk autoritet",
+      "kort": "bygger på lederens personlige egenskaper"
+    },
+    {
+      "begrep": "Legal-rasjonell autoritet",
+      "kort": "bygger på lover og regler"
+    },
+    {
+      "begrep": "Steven Lukes",
+      "kort": "beskrev maktens tre dimensjoner"
+    },
+    {
+      "begrep": "Åpen makt",
+      "kort": "hvem vinner i en synlig konflikt"
+    },
+    {
+      "begrep": "Skjult makt",
+      "kort": "evnen til å avgjøre hvilke saker som kommer på dagsordenen"
+    },
+    {
+      "begrep": "Ideologisk makt",
+      "kort": "evnen til å forme hva folk ønsker og oppfatter som naturlig"
+    },
+    {
+      "begrep": "Disiplinmakt (Foucault)",
+      "kort": "makt gjennom overvåking og normalisering"
+    },
+    {
+      "begrep": "Panoptikon",
+      "kort": "fengsel der fangene aldri vet om de blir sett"
+    },
+    {
+      "begrep": "Kulturell kapital",
+      "kort": "Bourdieu: utdanning, kunnskap, språk og smak"
+    },
+    {
+      "begrep": "Sosial kapital",
+      "kort": "nettverk og kontakter"
+    },
+    {
+      "begrep": "Mediemakt",
+      "kort": "makten til å sette dagsorden og vinkle saker"
+    },
+    {
+      "begrep": "Sivil ulydighet",
+      "kort": "åpent og ikkevoldelig lovbrudd for å påvirke"
+    }
+  ]
 }

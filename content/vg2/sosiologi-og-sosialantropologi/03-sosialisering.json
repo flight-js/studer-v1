@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosialisering",
+      "kort": "prosessen der vi lærer normer, verdier og ferdigheter for å fungere i samfunnet"
+    },
+    {
+      "begrep": "Primærsosialisering",
+      "kort": "den første oppdragelsen i barndommen, mest i familien"
+    },
+    {
+      "begrep": "Sekundærsosialisering",
+      "kort": "senere læring av normer gjennom skole, venner, jobb og medier"
+    },
+    {
+      "begrep": "Tertiær sosialisering",
+      "kort": "når voksne lærer nye normer, for eksempel etter flytting"
+    },
+    {
+      "begrep": "Sosialiseringsagent",
+      "kort": "person eller institusjon som former oss, som familie og medier"
+    },
+    {
+      "begrep": "Norm",
+      "kort": "regel for hvordan vi bør oppføre oss"
+    },
+    {
+      "begrep": "Rolle",
+      "kort": "forventninger knyttet til en posisjon"
+    },
+    {
+      "begrep": "Rollekonflikt",
+      "kort": "når forventningene i ulike posisjoner kolliderer, som elev og deltidsansatt"
+    },
+    {
+      "begrep": "Positiv sanksjon",
+      "kort": "ros eller belønning"
+    },
+    {
+      "begrep": "Uformell sanksjon",
+      "kort": "reaksjon fra folk rundt oss, som et blikk eller utestenging"
+    },
+    {
+      "begrep": "Signifikante andre",
+      "kort": "nære personer barnet speiler seg i"
+    },
+    {
+      "begrep": "Den generaliserte andre",
+      "kort": "samfunnets forventninger slik vi har tatt dem opp i oss"
+    },
+    {
+      "begrep": "«Jeg» og «meg» hos Mead",
+      "kort": "den spontane siden og den innlærte siden av selvet"
+    },
+    {
+      "begrep": "Inntrykksstyring",
+      "kort": "Goffman: å kontrollere hvordan andre oppfatter oss"
+    },
+    {
+      "begrep": "Resosialisering",
+      "kort": "å lære helt nye normer, for eksempel etter soning"
+    }
+  ]
 }

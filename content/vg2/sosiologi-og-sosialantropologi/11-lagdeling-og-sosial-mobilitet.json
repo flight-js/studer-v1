@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosial lagdeling",
+      "kort": "samfunnet er delt i lag med ulik tilgang til goder"
+    },
+    {
+      "begrep": "Lukket lagdelingssystem",
+      "kort": "posisjonen bestemmes ved fødselen, som i kastesystemet"
+    },
+    {
+      "begrep": "Produksjonsmidler",
+      "kort": "fabrikker, jord og maskiner: grunnlaget for Marx' klassebegrep"
+    },
+    {
+      "begrep": "Weber: klasse",
+      "kort": "økonomisk posisjon på markedet"
+    },
+    {
+      "begrep": "Weber: stand",
+      "kort": "status og anseelse"
+    },
+    {
+      "begrep": "Weber: parti",
+      "kort": "politisk makt og innflytelse"
+    },
+    {
+      "begrep": "Habitus",
+      "kort": "Bourdieu: vaner, smak og tenkemåter fra oppveksten"
+    },
+    {
+      "begrep": "Reproduksjon av ulikhet",
+      "kort": "at forskjeller i utdanning og inntekt går i arv fra foreldre til barn"
+    },
+    {
+      "begrep": "Gini-koeffisient",
+      "kort": "mål på ulikhet fra 0 (lik) til 1 (maksimal ulikhet)"
+    },
+    {
+      "begrep": "Intergenerasjonell mobilitet",
+      "kort": "forskjell mellom foreldres og barns posisjon"
+    },
+    {
+      "begrep": "Intragenerasjonell mobilitet",
+      "kort": "endring i løpet av én persons liv"
+    },
+    {
+      "begrep": "Vertikal mobilitet",
+      "kort": "bevegelse opp eller ned i samfunnet"
+    },
+    {
+      "begrep": "Great Gatsby-kurven",
+      "kort": "land med stor ulikhet har ofte lav mobilitet"
+    },
+    {
+      "begrep": "Sosial arv",
+      "kort": "at barn får lignende posisjon som foreldrene"
+    },
+    {
+      "begrep": "Meritokrati",
+      "kort": "samfunn der posisjon skal bygge på innsats og evner"
+    }
+  ]
 }

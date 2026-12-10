@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosialt avvik",
+      "kort": "atferd som bryter med normene i en gruppe eller et samfunn"
+    },
+    {
+      "begrep": "Avvik er relativt",
+      "kort": "hva som regnes som normbrudd, varierer med tid og sted"
+    },
+    {
+      "begrep": "Anomi",
+      "kort": "tilstand med uklare eller svekkede normer (Durkheim)"
+    },
+    {
+      "begrep": "Pressteori",
+      "kort": "avvik oppstår når mål ikke kan nås med lovlige midler (Merton)"
+    },
+    {
+      "begrep": "Innovasjon (Merton)",
+      "kort": "godtar målet, men bruker ulovlige midler"
+    },
+    {
+      "begrep": "Ritualisme (Merton)",
+      "kort": "gir opp målet, men følger reglene"
+    },
+    {
+      "begrep": "Sosialt lært avvik",
+      "kort": "normbrudd læres i grupper med egne regler, som i en gjeng"
+    },
+    {
+      "begrep": "Stemplingsteori",
+      "kort": "Becker: normbrudd blir til når andre setter merkelapp på noen"
+    },
+    {
+      "begrep": "Primæravvik",
+      "kort": "det første normbruddet"
+    },
+    {
+      "begrep": "Sekundæravvik",
+      "kort": "normbrudd som følger av at man har fått en negativ merkelapp"
+    },
+    {
+      "begrep": "Selvoppfyllende profeti",
+      "kort": "en forventning som gjør seg selv sann"
+    },
+    {
+      "begrep": "Sosial kontroll-teori",
+      "kort": "bånd til andre hindrer de fleste i å bryte normer"
+    },
+    {
+      "begrep": "Formell sosial kontroll",
+      "kort": "regler, politi, domstoler og straff"
+    },
+    {
+      "begrep": "Moralsk panikk",
+      "kort": "Cohen: overdreven reaksjon på en oppfattet trussel"
+    },
+    {
+      "begrep": "Rehabilitering",
+      "kort": "å hjelpe lovbrytere tilbake til et liv uten kriminalitet"
+    }
+  ]
 }

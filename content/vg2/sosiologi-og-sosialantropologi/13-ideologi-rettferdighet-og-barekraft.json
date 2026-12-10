@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ideologi",
+      "kort": "sammenhengende ideer om hvordan samfunnet er og bør være"
+    },
+    {
+      "begrep": "Liberalisme",
+      "kort": "individets frihet, fritt marked og begrenset stat"
+    },
+    {
+      "begrep": "Sosialisme / sosialdemokrati",
+      "kort": "likhet, fellesskap og omfordeling gjennom skatt og velferd"
+    },
+    {
+      "begrep": "Konservatisme",
+      "kort": "tradisjon, stabilitet og gradvis endring"
+    },
+    {
+      "begrep": "Grønn ideologi",
+      "kort": "naturens tålegrenser og framtidige generasjoner"
+    },
+    {
+      "begrep": "Behovsprinsippet",
+      "kort": "de som trenger mest, får mest"
+    },
+    {
+      "begrep": "Fortjenesteprinsippet",
+      "kort": "de som yter mest, får mest"
+    },
+    {
+      "begrep": "Like muligheter",
+      "kort": "alle skal ha samme start, men resultatet kan bli ulikt"
+    },
+    {
+      "begrep": "Uvitenhetens slør",
+      "kort": "tankeeksperiment der vi ikke vet vår egen posisjon (Rawls)"
+    },
+    {
+      "begrep": "Forskjellsprinsippet",
+      "kort": "ulikhet godtas bare hvis den kommer de dårligst stilte til gode"
+    },
+    {
+      "begrep": "Robert Nozick",
+      "kort": "rettferdig fordeling er resultat av frivillige, rettmessige handlinger"
+    },
+    {
+      "begrep": "Sosial helsegradient",
+      "kort": "jo høyere utdanning og inntekt, desto bedre sunnhet og levealder i snitt"
+    },
+    {
+      "begrep": "Wilkinson og Pickett",
+      "kort": "hevdet at land med mindre ulikhet har færre sosiale problemer"
+    },
+    {
+      "begrep": "Sosial bærekraft",
+      "kort": "rettferdig fordeling, inkludering og tillit"
+    },
+    {
+      "begrep": "Rettferdig omstilling",
+      "kort": "byrdene ved klimakutt fordeles slik at de svakeste ikke betaler mest"
+    }
+  ]
 }

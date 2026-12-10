@@ -436,5 +436,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Massemedier",
+      "kort": "aviser, radio og TV: kommunikasjon fra få til mange"
+    },
+    {
+      "begrep": "Portvokter",
+      "kort": "redaksjon som bestemmer hva som blir nyheter"
+    },
+    {
+      "begrep": "Fra mange til mange",
+      "kort": "kommunikasjon i sosiale medier der alle kan publisere"
+    },
+    {
+      "begrep": "Nettverkssamfunnet",
+      "kort": "Castells: en tid der makt, jobb og fellesskap organiseres gjennom digitale forbindelser"
+    },
+    {
+      "begrep": "Asynkron kommunikasjon",
+      "kort": "meldinger som besvares senere"
+    },
+    {
+      "begrep": "Inntrykksstyring på nett",
+      "kort": "å vise fram en redigert versjon av seg selv"
+    },
+    {
+      "begrep": "Parasosial relasjon",
+      "kort": "ensidig følelse av nærhet til en kjendis eller influenser"
+    },
+    {
+      "begrep": "Influenser",
+      "kort": "person med stor påvirkning og mange følgere i sosiale medier"
+    },
+    {
+      "begrep": "Algoritme (medier)",
+      "kort": "velger innhold ut fra hva vi har likt og sett"
+    },
+    {
+      "begrep": "Filterboble",
+      "kort": "at vi mest ser innhold som passer våre interesser"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "at vi mest møter synspunkter som bekrefter våre egne"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at grupper beveger seg lenger fra hverandre"
+    },
+    {
+      "begrep": "Netthets",
+      "kort": "trakassering og hets på nett"
+    },
+    {
+      "begrep": "Digital dømmekraft",
+      "kort": "evnen til å opptre ansvarlig og kritisk på nett"
+    }
+  ]
 }

@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Innovasjon (kultur)",
+      "kort": "nye ideer og praksiser som oppstår innenfra"
+    },
+    {
+      "begrep": "Diffusjon",
+      "kort": "spredning av kulturelle elementer mellom kulturer"
+    },
+    {
+      "begrep": "Globalisering",
+      "kort": "handel, medier og internett knytter verden tettere sammen"
+    },
+    {
+      "begrep": "Homogenisering",
+      "kort": "at kulturer blir likere hverandre"
+    },
+    {
+      "begrep": "Hybridisering / kreolisering",
+      "kort": "blanding av kulturelle elementer til noe nytt"
+    },
+    {
+      "begrep": "Glokalisering",
+      "kort": "verdensomspennende produkter tilpasses smaken der de selges, som McDonald's-menyer"
+    },
+    {
+      "begrep": "Nasjonale minoriteter",
+      "kort": "blant annet kvener, skogfinner, jøder, romer og romanifolk"
+    },
+    {
+      "begrep": "Assimilering",
+      "kort": "minoriteten gir opp egen kultur og blir lik majoriteten"
+    },
+    {
+      "begrep": "Fornorskning",
+      "kort": "statlig assimileringspolitikk overfor samer og kvener"
+    },
+    {
+      "begrep": "Integrering",
+      "kort": "deltakelse i felles samfunn mens man beholder deler av egen kultur"
+    },
+    {
+      "begrep": "Segregering",
+      "kort": "grupper lever atskilt"
+    },
+    {
+      "begrep": "Multikulturalisme",
+      "kort": "ulike etniske grupper anerkjennes og lever side om side"
+    },
+    {
+      "begrep": "Interkulturell kompetanse",
+      "kort": "evnen til god samhandling med mennesker med annen bakgrunn"
+    },
+    {
+      "begrep": "Verdikonflikt",
+      "kort": "uenighet om grunnleggende idealer, som religion eller likestilling"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at grupper beveger seg lenger fra hverandre i synspunkter"
+    }
+  ]
 }

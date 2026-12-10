@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Finkultur",
+      "kort": "kunst, litteratur og klassisk musikk: det humanistiske synet"
+    },
+    {
+      "begrep": "Det beskrivende kulturbegrepet",
+      "kort": "den komplekse helheten av kunnskap, tro, skikker og vaner i et samfunn"
+    },
+    {
+      "begrep": "Edward B. Tylor",
+      "kort": "definerte kultur som en kompleks helhet i 1871"
+    },
+    {
+      "begrep": "Clifford Geertz",
+      "kort": "kultur som et nett av meninger som må tolkes"
+    },
+    {
+      "begrep": "Kultur som prosess",
+      "kort": "tradisjoner og verdier skapes, forhandles og endres hele tiden"
+    },
+    {
+      "begrep": "Etnosentrisme",
+      "kort": "å vurdere andre kulturer ut fra egen kultur som målestokk"
+    },
+    {
+      "begrep": "Kulturrelativisme",
+      "kort": "å forstå skikker ut fra samfunnet de hører hjemme i"
+    },
+    {
+      "begrep": "Marcel Mauss",
+      "kort": "skrev «Gaven» om gavers forpliktelser (1925)"
+    },
+    {
+      "begrep": "Gavens tre plikter",
+      "kort": "å gi, å ta imot og å gi tilbake"
+    },
+    {
+      "begrep": "Overgangsrite",
+      "kort": "seremoni som markerer skifte fra én status til en annen, som konfirmasjon"
+    },
+    {
+      "begrep": "Arnold van Gennep",
+      "kort": "beskrev overgangsriter med tre faser"
+    },
+    {
+      "begrep": "Liminal fase",
+      "kort": "overgangsfasen «mellom» to statuser"
+    },
+    {
+      "begrep": "Slektskap",
+      "kort": "hvem som regnes som familie, med rettigheter og plikter"
+    },
+    {
+      "begrep": "Subkultur",
+      "kort": "gruppe med egne normer og stil innenfor et større samfunn, som punkere"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet og generaliserende bilde av en gruppe"
+    }
+  ]
 }

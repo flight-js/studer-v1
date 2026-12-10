@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosiologi",
+      "kort": "studerer samfunnet og samspillet mellom mennesker"
+    },
+    {
+      "begrep": "Sosialantropologi",
+      "kort": "fag som studerer kultur og samfunnsliv, ofte gjennom feltarbeid i små lokalsamfunn"
+    },
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "gir tall som kan analyseres statistisk"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "gir dybdekunnskap om meninger og erfaringer"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "deltakere som ligner befolkningen undersøkelsen skal si noe om"
+    },
+    {
+      "begrep": "Registerdata",
+      "kort": "opplysninger fra offentlige databaser, som hos SSB"
+    },
+    {
+      "begrep": "Deltakende observasjon",
+      "kort": "forskeren lever med og tar del i hverdagen til dem som studeres"
+    },
+    {
+      "begrep": "Bronisław Malinowski",
+      "kort": "grunnla moderne feltarbeid på Trobriandøyene"
+    },
+    {
+      "begrep": "Halvstrukturert intervju",
+      "kort": "samtale med temaer bestemt på forhånd, men åpne svar"
+    },
+    {
+      "begrep": "Emisk perspektiv",
+      "kort": "de involvertes egen forståelse"
+    },
+    {
+      "begrep": "Etisk perspektiv (metode)",
+      "kort": "forskerens analytiske blikk utenfra"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "vurdering av hvem som står bak, formål og troverdighet"
+    },
+    {
+      "begrep": "Informert samtykke",
+      "kort": "deltakerne vet hva de deltar i og kan trekke seg"
+    },
+    {
+      "begrep": "Anonymitet",
+      "kort": "deltakerne skal ikke kunne gjenkjennes"
+    },
+    {
+      "begrep": "Generalisere",
+      "kort": "å trekke slutninger fra utvalget til en større gruppe"
+    }
+  ]
 }
