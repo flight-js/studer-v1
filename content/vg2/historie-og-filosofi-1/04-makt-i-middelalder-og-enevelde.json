@@ -499,5 +499,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Føydalisme",
+      "kort": "jord (len) mot troskap og militær hjelp"
+    },
+    {
+      "begrep": "Vasall",
+      "kort": "stormann som fikk len mot å love troskap"
+    },
+    {
+      "begrep": "Livegen",
+      "kort": "bonde bundet til jorda og underlagt godseieren"
+    },
+    {
+      "begrep": "De tre stendene",
+      "kort": "de som ber, de som kjemper og de som arbeider"
+    },
+    {
+      "begrep": "Tienden",
+      "kort": "skatt til kirken, en tidel av avlingen"
+    },
+    {
+      "begrep": "Investiturstriden",
+      "kort": "konflikten på 1000-tallet mellom pave og keiser om hvem som skulle utnevne biskoper"
+    },
+    {
+      "begrep": "Stiklestad 1030",
+      "kort": "Olav Haraldsson falt og ble senere dyrket som helgen"
+    },
+    {
+      "begrep": "Magnus Lagabøtes landslov",
+      "kort": "felles lov for Norge fra 1274"
+    },
+    {
+      "begrep": "Statsdanning",
+      "kort": "en sentral makt får kontroll over et territorium"
+    },
+    {
+      "begrep": "Magna Carta",
+      "kort": "engelsk dokument fra 1215 om at også kongen måtte følge loven"
+    },
+    {
+      "begrep": "Enevelde",
+      "kort": "all makt samlet hos kongen"
+    },
+    {
+      "begrep": "Kongeloven",
+      "kort": "ga monarken i Danmark-Norge all makt (1665)"
+    },
+    {
+      "begrep": "Kongens guddommelige rett",
+      "kort": "ideen om at monarken har makten fra Gud"
+    },
+    {
+      "begrep": "Den westfalske freden",
+      "kort": "1648 – start på systemet med suverene stater"
+    },
+    {
+      "begrep": "Reformasjonen i Danmark-Norge",
+      "kort": "1536/1537 – kongen overtok kirkens jord og makt"
+    },
+    {
+      "begrep": "Renessansen",
+      "kort": "kulturperiode fra 1300-tallet i Italia, der lærde og kunstnere ville gjenoppdage antikken"
+    },
+    {
+      "begrep": "Humanismen",
+      "kort": "retning i renessansen som satte mennesket og evnene våre i sentrum"
+    },
+    {
+      "begrep": "Machiavelli",
+      "kort": "italiensk tenker som skrev «Fyrsten» (1513) om hvordan en hersker vinner og beholder makt"
+    }
+  ]
 }

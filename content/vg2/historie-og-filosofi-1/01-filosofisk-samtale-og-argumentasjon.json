@@ -423,5 +423,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Filosofi",
+      "kort": "kjærlighet til visdom – utforsking av grunnleggende spørsmål"
+    },
+    {
+      "begrep": "Sokratisk samtale",
+      "kort": "spørsmål og svar som prøver ut oppfatninger"
+    },
+    {
+      "begrep": "Begrepsavklaring",
+      "kort": "å gjøre klart hva et ord betyr i samtalen"
+    },
+    {
+      "begrep": "Moteksempel",
+      "kort": "et tilfelle som viser at en påstand ikke alltid gjelder"
+    },
+    {
+      "begrep": "Premiss",
+      "kort": "påstand som gir grunn for konklusjonen"
+    },
+    {
+      "begrep": "Konklusjon",
+      "kort": "påstanden som skal følge av premissene"
+    },
+    {
+      "begrep": "Gyldig argument",
+      "kort": "konklusjonen følger logisk av premissene"
+    },
+    {
+      "begrep": "Holdbart argument",
+      "kort": "gyldig og med sanne premisser"
+    },
+    {
+      "begrep": "Deduksjon",
+      "kort": "fra det generelle til det spesielle – kan gi sikker konklusjon"
+    },
+    {
+      "begrep": "Induksjon",
+      "kort": "fra enkelttilfeller til generell, sannsynlig konklusjon"
+    },
+    {
+      "begrep": "Stråmann",
+      "kort": "å angripe en forvrengt versjon av motpartens syn"
+    },
+    {
+      "begrep": "Ad hominem",
+      "kort": "å angripe personen i stedet for argumentet"
+    },
+    {
+      "begrep": "Falskt dilemma",
+      "kort": "å late som det bare finnes to alternativer"
+    },
+    {
+      "begrep": "Glidebane",
+      "kort": "å påstå at ett steg uunngåelig fører til katastrofe"
+    },
+    {
+      "begrep": "Sirkelargument",
+      "kort": "konklusjonen er forutsatt i premissene"
+    }
+  ]
 }

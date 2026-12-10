@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jordbruksrevolusjonen",
+      "kort": "overgangen til åkerbruk og husdyrhold for rundt 10 000 år siden"
+    },
+    {
+      "begrep": "Den fruktbare halvmåne",
+      "kort": "området i Midtøsten der jordbruket først oppsto"
+    },
+    {
+      "begrep": "Overskudd av mat",
+      "kort": "gjorde spesialisering, byer og stater mulig"
+    },
+    {
+      "begrep": "Johann Gutenberg",
+      "kort": "utviklet trykking med løse typer rundt 1450"
+    },
+    {
+      "begrep": "Boktrykkerkunstens betydning",
+      "kort": "raskere spredning av kunnskap og reformasjonen"
+    },
+    {
+      "begrep": "Den vitenskapelige revolusjonen",
+      "kort": "1500- og 1600-tallets nye syn på naturen"
+    },
+    {
+      "begrep": "Kopernikus",
+      "kort": "satte sola i sentrum (1543)"
+    },
+    {
+      "begrep": "Isaac Newton",
+      "kort": "beskrev bevegelse og tyngdekraft med matematiske lover (1687)"
+    },
+    {
+      "begrep": "Mekanisk verdensbilde",
+      "kort": "naturen som en maskin som følger lover"
+    },
+    {
+      "begrep": "Den industrielle revolusjonen",
+      "kort": "fra slutten av 1700-tallet i Storbritannia – damp, fabrikker og urbanisering"
+    },
+    {
+      "begrep": "Dampmaskinen",
+      "kort": "ga ny energi til fabrikker og transport"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "flytting fra land til by"
+    },
+    {
+      "begrep": "Den digitale revolusjonen",
+      "kort": "datamaskiner, internett, mobil og KI"
+    },
+    {
+      "begrep": "Teknologideterminisme",
+      "kort": "omstridt syn om at maskiner og oppfinnelser alene bestemmer samfunnsutviklingen"
+    },
+    {
+      "begrep": "Vinnere og tapere",
+      "kort": "store endringer rammer grupper ulikt"
+    }
+  ]
 }

@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kilde",
+      "kort": "spor eller fortelling fra fortiden som gir kunnskap om den"
+    },
+    {
+      "begrep": "Primærkilde",
+      "kort": "materiale fra den tiden det handler om, som et brev eller en lov"
+    },
+    {
+      "begrep": "Sekundærkilde",
+      "kort": "senere framstilling, som en lærebok"
+    },
+    {
+      "begrep": "Materiell kilde",
+      "kort": "gjenstand, bygning eller grav"
+    },
+    {
+      "begrep": "Muntlig kilde",
+      "kort": "intervju, sagn eller overlevering fra generasjon til generasjon"
+    },
+    {
+      "begrep": "Beretning",
+      "kort": "kilden brukt for hva den forteller om hendelser"
+    },
+    {
+      "begrep": "Levning",
+      "kort": "kilden brukt for hva den avslører om tiden og opphavspersonen"
+    },
+    {
+      "begrep": "Tendens",
+      "kort": "interesse i å framstille noe på en bestemt måte"
+    },
+    {
+      "begrep": "Førstehåndskilde",
+      "kort": "laget av noen som selv opplevde hendelsen"
+    },
+    {
+      "begrep": "Uavhengige kilder",
+      "kort": "beretninger som ikke bygger på hverandre, og som styrker en påstand når de stemmer"
+    },
+    {
+      "begrep": "Taushet i kildene",
+      "kort": "at noe ikke nevnes, betyr ikke at det ikke fantes"
+    },
+    {
+      "begrep": "Sagaene",
+      "kort": "norrøne fortellinger skrevet ned 200–300 år etter hendelsene"
+    },
+    {
+      "begrep": "Snorre Sturlason",
+      "kort": "skrev kongesagaene rundt 1230"
+    },
+    {
+      "begrep": "Naturvitenskapelige spor",
+      "kort": "pollen, iskjerner, DNA og årringer"
+    },
+    {
+      "begrep": "Historisk fortelling",
+      "kort": "forskerens tolkning av fortiden, bygd på kilder og argumentasjon"
+    }
+  ]
 }

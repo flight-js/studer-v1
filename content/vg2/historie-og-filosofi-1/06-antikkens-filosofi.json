@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Logos",
+      "kort": "fornuft – forklaringer uten myter"
+    },
+    {
+      "begrep": "Førsokratikere",
+      "kort": "naturfilosofer som søkte verdens urstoff"
+    },
+    {
+      "begrep": "Thales",
+      "kort": "mente at alt består av vann"
+    },
+    {
+      "begrep": "Herakleitos",
+      "kort": "«Alt flyter» – verden er i stadig endring"
+    },
+    {
+      "begrep": "Parmenides",
+      "kort": "mente at endring er en illusjon"
+    },
+    {
+      "begrep": "Demokrit",
+      "kort": "alt består av udelelige atomer"
+    },
+    {
+      "begrep": "Sokrates",
+      "kort": "satte etikken i sentrum; «det uransakede livet er ikke verdt å leve»"
+    },
+    {
+      "begrep": "Idélæren",
+      "kort": "bak sanseverdenen finnes en evig idéverden (Platon)"
+    },
+    {
+      "begrep": "Hulelignelsen",
+      "kort": "fanger som tror skyggene er virkeligheten"
+    },
+    {
+      "begrep": "Platons sjelelære",
+      "kort": "fornuft, vilje og begjær, der fornuften skal styre"
+    },
+    {
+      "begrep": "Aristoteles",
+      "kort": "empirisk filosof som grunnla logikken og dydsetikken"
+    },
+    {
+      "begrep": "Eudaimonia",
+      "kort": "et godt, blomstrende liv"
+    },
+    {
+      "begrep": "Den gylne middelvei",
+      "kort": "dyden ligger mellom to ytterpunkter, som mot mellom feighet og dumdristighet"
+    },
+    {
+      "begrep": "Stoisisme",
+      "kort": "sinnsro og skille mellom det vi kan og ikke kan kontrollere"
+    },
+    {
+      "begrep": "Epikureisme",
+      "kort": "lykke er fravær av smerte og indre ro"
+    }
+  ]
 }

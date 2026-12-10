@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Samfunnskontrakt",
+      "kort": "ideen om at folk gir staten makt mot trygghet og rettigheter"
+    },
+    {
+      "begrep": "Thomas Hobbes",
+      "kort": "Leviathan (1651): sterk suveren mot «krig av alle mot alle»"
+    },
+    {
+      "begrep": "Naturtilstanden",
+      "kort": "tenkt situasjon uten stat og lover, før samfunnskontrakten"
+    },
+    {
+      "begrep": "John Locke",
+      "kort": "naturlige rettigheter til liv, frihet og eiendom; rett til opprør"
+    },
+    {
+      "begrep": "Montesquieu",
+      "kort": "maktfordeling mellom lovgivende, utøvende og dømmende makt"
+    },
+    {
+      "begrep": "Jean-Jacques Rousseau",
+      "kort": "Samfunnspakten (1762) og allmennviljen"
+    },
+    {
+      "begrep": "Folkesuverenitet",
+      "kort": "prinsippet om at all legitim makt kommer fra innbyggerne"
+    },
+    {
+      "begrep": "Opplysningstiden",
+      "kort": "1700-tallets tro på fornuft, frihet og framskritt"
+    },
+    {
+      "begrep": "«Ha mot til å bruke din egen forstand»",
+      "kort": "Kants oppfordring om opplysning"
+    },
+    {
+      "begrep": "Uavhengighetserklæringen 1776",
+      "kort": "alle mennesker er skapt like med rett til liv, frihet og lykke"
+    },
+    {
+      "begrep": "Den franske revolusjonen",
+      "kort": "fra 1789 – frihet, likhet, brorskap"
+    },
+    {
+      "begrep": "Olympe de Gouges",
+      "kort": "skrev erklæringen om kvinnens rettigheter i 1791"
+    },
+    {
+      "begrep": "Grunnloven 1814",
+      "kort": "folkesuverenitet, maktfordeling og rettigheter"
+    },
+    {
+      "begrep": "Parlamentarismen",
+      "kort": "fra 1884: regjeringen må ha Stortingets tillit"
+    },
+    {
+      "begrep": "Allmenn stemmerett i Norge",
+      "kort": "menn 1898, kvinner 1913"
+    }
+  ]
 }

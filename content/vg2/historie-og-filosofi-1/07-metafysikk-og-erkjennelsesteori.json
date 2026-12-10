@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Metafysikk",
+      "kort": "læren om hva som finnes og hva virkeligheten er"
+    },
+    {
+      "begrep": "Erkjennelsesteori",
+      "kort": "læren om hva vi kan vite og hvordan kunnskap begrunnes"
+    },
+    {
+      "begrep": "Dualisme",
+      "kort": "mennesket består av kropp og en ikke-fysisk sjel"
+    },
+    {
+      "begrep": "Materialisme",
+      "kort": "synet at alt som finnes, er stoff og fysiske prosesser"
+    },
+    {
+      "begrep": "Determinisme",
+      "kort": "alt som skjer, er bestemt av tidligere årsaker"
+    },
+    {
+      "begrep": "Kompatibilisme",
+      "kort": "fri vilje og determinisme kan forenes"
+    },
+    {
+      "begrep": "Kunnskap (klassisk)",
+      "kort": "sann, begrunnet oppfatning"
+    },
+    {
+      "begrep": "Rasjonalisme",
+      "kort": "fornuften er den sikreste kilden til kunnskap"
+    },
+    {
+      "begrep": "Empirisme",
+      "kort": "all kunnskap kommer fra erfaring"
+    },
+    {
+      "begrep": "«Jeg tenker, altså er jeg»",
+      "kort": "Descartes' sikre utgangspunkt"
+    },
+    {
+      "begrep": "Metodisk tvil",
+      "kort": "Descartes betvilte alt for å finne noe helt sikkert"
+    },
+    {
+      "begrep": "Tabula rasa",
+      "kort": "sinnet som et ubeskrevet blad ved fødselen (Locke)"
+    },
+    {
+      "begrep": "Induksjonsproblemet",
+      "kort": "tidligere erfaring beviser ikke hva som skjer i framtiden (Hume)"
+    },
+    {
+      "begrep": "Fenomen og tingen i seg selv",
+      "kort": "vi kjenner bare verden slik den viser seg for oss (Kant)"
+    },
+    {
+      "begrep": "Kants syntese",
+      "kort": "kunnskap krever både erfaring og fornuftens former"
+    }
+  ]
 }

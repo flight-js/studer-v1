@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Moral",
+      "kort": "oppfatninger og normer folk har om rett og galt"
+    },
+    {
+      "begrep": "Etikk",
+      "kort": "systematisk refleksjon over moralen"
+    },
+    {
+      "begrep": "Dydsetikk",
+      "kort": "moralteori som handler om å utvikle gode karaktertrekk"
+    },
+    {
+      "begrep": "Dyd",
+      "kort": "godt karaktertrekk, som mot og rettferdighet"
+    },
+    {
+      "begrep": "Praktisk klokskap",
+      "kort": "evnen til å se hva som er riktig i den konkrete situasjonen"
+    },
+    {
+      "begrep": "Pliktetikk",
+      "kort": "noen handlinger er riktige eller gale i seg selv"
+    },
+    {
+      "begrep": "Det kategoriske imperativ",
+      "kort": "Kants grunnprinsipp for moral, som skal gjelde alle uten unntak"
+    },
+    {
+      "begrep": "Universaliserbarhet",
+      "kort": "handle bare etter en regel som kan gjelde for alle"
+    },
+    {
+      "begrep": "Menneskeverdsformuleringen",
+      "kort": "behandle aldri personer bare som middel, men også som mål"
+    },
+    {
+      "begrep": "Konsekvensetikk",
+      "kort": "riktig handling er den som gir best resultat for flest"
+    },
+    {
+      "begrep": "Utilitarisme",
+      "kort": "størst mulig lykke for flest mulig"
+    },
+    {
+      "begrep": "Jeremy Bentham",
+      "kort": "grunnla utilitarismen; mente også dyrs lidelse teller"
+    },
+    {
+      "begrep": "John Stuart Mill",
+      "kort": "skilte mellom høyere og lavere gleder"
+    },
+    {
+      "begrep": "Kontraktsetikk",
+      "kort": "moral som regler rasjonelle mennesker ville blitt enige om"
+    },
+    {
+      "begrep": "Etisk dilemma",
+      "kort": "valg der verdier eller plikter står mot hverandre"
+    }
+  ]
 }

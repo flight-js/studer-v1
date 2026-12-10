@@ -457,5 +457,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Den lille istid",
+      "kort": "kalde perioder om lag 1300–1850 med dårlige avlinger"
+    },
+    {
+      "begrep": "Den store akselerasjonen",
+      "kort": "rask vekst i befolkning, produksjon og utslipp etter 1950"
+    },
+    {
+      "begrep": "Antropocen",
+      "kort": "foreslått epoke der mennesket er den viktigste kraften på jorda"
+    },
+    {
+      "begrep": "Antroposentrisme",
+      "kort": "mennesket er målestokken, og naturen har verdi fordi den er nyttig for oss"
+    },
+    {
+      "begrep": "Descartes om dyr",
+      "kort": "så dyr som maskiner uten bevissthet"
+    },
+    {
+      "begrep": "Forvalteransvar",
+      "kort": "å ta vare på skaperverket som Gud har betrodd mennesket"
+    },
+    {
+      "begrep": "Bentham om dyr",
+      "kort": "det avgjørende er om dyr kan lide"
+    },
+    {
+      "begrep": "Peter Singer",
+      "kort": "skrev Animal Liberation (1975)"
+    },
+    {
+      "begrep": "Biosentrisme",
+      "kort": "alt levende har verdi i seg selv"
+    },
+    {
+      "begrep": "Økosentrisme",
+      "kort": "økosystemer og arter som helhet har verdi"
+    },
+    {
+      "begrep": "Dypøkologi",
+      "kort": "Arne Næss' filosofi om at alt liv har egenverdi"
+    },
+    {
+      "begrep": "Ahimsa",
+      "kort": "ikke-vold, et viktig ideal i hinduisme og buddhisme"
+    },
+    {
+      "begrep": "Dao",
+      "kort": "naturens vei i daoismen"
+    },
+    {
+      "begrep": "Samisk naturforståelse",
+      "kort": "mennesket som del av omgivelsene, med gjensidige forpliktelser"
+    },
+    {
+      "begrep": "FNs menneskerettighetserklæring",
+      "kort": "slo fast i 1948 at alle har lik verdi og grunnleggende friheter"
+    }
+  ]
 }

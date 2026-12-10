@@ -423,5 +423,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bystat (polis)",
+      "kort": "selvstendig by med eget styre i antikkens Hellas"
+    },
+    {
+      "begrep": "Kleisthenes",
+      "kort": "innførte demokratiske reformer i Athen rundt 508/507 f.Kr"
+    },
+    {
+      "begrep": "Perikles",
+      "kort": "ledende politiker i Athens demokrati på 400-tallet f.Kr"
+    },
+    {
+      "begrep": "Folkeforsamlingen (ekklesia)",
+      "kort": "møtet der alle borgere i Athen kunne tale og stemme over lover"
+    },
+    {
+      "begrep": "Loddtrekning",
+      "kort": "metode for å fordele embeter i Athen"
+    },
+    {
+      "begrep": "Ostrakisme",
+      "kort": "avstemning om å sende en politiker i eksil i ti år"
+    },
+    {
+      "begrep": "Direkte demokrati",
+      "kort": "borgerne bestemmer selv uten valgte representanter"
+    },
+    {
+      "begrep": "Borgere i Athen",
+      "kort": "frie, voksne menn med foreldre fra bystaten"
+    },
+    {
+      "begrep": "Metøker",
+      "kort": "innflyttere uten politiske rettigheter i Athen"
+    },
+    {
+      "begrep": "Filosofkonge",
+      "kort": "Platons ideal om en hersker med innsikt i det gode"
+    },
+    {
+      "begrep": "Aristoteles' styreformer",
+      "kort": "makt hos én, få eller mange, i gode og dårlige varianter"
+    },
+    {
+      "begrep": "Konsuler",
+      "kort": "to ledere i den romerske republikken, valgt for ett år"
+    },
+    {
+      "begrep": "Senatet",
+      "kort": "rådsforsamling der adelen hadde stor makt i Roma"
+    },
+    {
+      "begrep": "Augustus",
+      "kort": "første romerske keiser fra 27 f.Kr"
+    },
+    {
+      "begrep": "Romersk rett",
+      "kort": "lovverket fra Roma, som fikk stor betydning for europeisk jus"
+    }
+  ]
 }
