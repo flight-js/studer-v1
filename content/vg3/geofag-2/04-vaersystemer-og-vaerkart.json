@@ -422,5 +422,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Luftmasse",
+      "kort": "stort område med luft med lik temperatur og fuktighet"
+    },
+    {
+      "begrep": "Maritim luft",
+      "kort": "fuktig og relativt mild masse dannet over havet, som gir nedbør"
+    },
+    {
+      "begrep": "Kontinental luft",
+      "kort": "tørr masse dannet over et stort landområde, kald om vinteren og varm om sommeren"
+    },
+    {
+      "begrep": "Kaldfront",
+      "kort": "kald luft løfter varm luft bratt – byger og temperaturfall"
+    },
+    {
+      "begrep": "Varmfront",
+      "kort": "varm luft glir over kald luft – jevn, langvarig nedbør"
+    },
+    {
+      "begrep": "Okklusjon",
+      "kort": "kaldfronten tar igjen varmfronten"
+    },
+    {
+      "begrep": "Bergensskolen",
+      "kort": "norske meteorologer som utviklet polarfrontteorien"
+    },
+    {
+      "begrep": "Vilhelm Bjerknes",
+      "kort": "ledet Bergensskolen"
+    },
+    {
+      "begrep": "Ekstratropisk lavtrykk",
+      "kort": "syklon som dannes langs polarfronten og gir vind og nedbør til Norge"
+    },
+    {
+      "begrep": "Tropisk syklon",
+      "kort": "kraftig storm over varmt hav – orkan eller tyfon"
+    },
+    {
+      "begrep": "Monsun",
+      "kort": "vinder som skifter retning med årstidene"
+    },
+    {
+      "begrep": "Sjøbris",
+      "kort": "vind fra sjøen mot land om dagen"
+    },
+    {
+      "begrep": "Fønvind",
+      "kort": "varm og tørr fallvind på lesiden av fjell"
+    },
+    {
+      "begrep": "Kaldfront på kart",
+      "kort": "vises med trekanter"
+    },
+    {
+      "begrep": "Varmfront på kart",
+      "kort": "vises med halvsirkler"
+    }
+  ]
 }

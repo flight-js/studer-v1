@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Problemstilling",
+      "kort": "spørsmålet feltarbeidet skal besvare"
+    },
+    {
+      "begrep": "Hypotese",
+      "kort": "et begrunnet forslag til svar som kan testes"
+    },
+    {
+      "begrep": "Barometer",
+      "kort": "måler lufttrykk"
+    },
+    {
+      "begrep": "Hygrometer",
+      "kort": "måler luftfuktighet"
+    },
+    {
+      "begrep": "Anemometer",
+      "kort": "måler vindfart"
+    },
+    {
+      "begrep": "Byvarmeøy",
+      "kort": "tettsteder er flere grader mildere enn omgivelsene på grunn av asfalt og spillvarme"
+    },
+    {
+      "begrep": "CTD-sonde",
+      "kort": "måler saltholdighet, temperatur og dybde i havet"
+    },
+    {
+      "begrep": "Secchiskive",
+      "kort": "hvit plate som senkes ned for å måle hvor langt man ser i vannet"
+    },
+    {
+      "begrep": "Lagdeling i havet",
+      "kort": "lett, fersk og varm overflate over tungt, kaldt og salt dypvann"
+    },
+    {
+      "begrep": "Snøprofil",
+      "kort": "tverrsnitt av snødekket der lagene undersøkes"
+    },
+    {
+      "begrep": "Svakt lag",
+      "kort": "lag i snøen som kan gi snøskredfare"
+    },
+    {
+      "begrep": "Kalibrering",
+      "kort": "kontroll av at et instrument måler riktig"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "forhold som kan gi feil i målingene"
+    },
+    {
+      "begrep": "Pålitelighet",
+      "kort": "hvor mye vi kan stole på målingene"
+    },
+    {
+      "begrep": "Borgerforskning",
+      "kort": "studier der frivillige samler inn data, som fugletelling eller snømålinger"
+    }
+  ]
 }

@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kortbølget stråling",
+      "kort": "innstråling fra sola, mest synlig lys"
+    },
+    {
+      "begrep": "Langbølget stråling",
+      "kort": "varmestråling fra jorda"
+    },
+    {
+      "begrep": "Albedo",
+      "kort": "andelen sollys som reflekteres – omtrent 30 % for jorda"
+    },
+    {
+      "begrep": "Strålingsbalanse",
+      "kort": "energien inn fra sola og ut fra jorda er omtrent like stor over tid"
+    },
+    {
+      "begrep": "Drivhuseffekt",
+      "kort": "CO₂, metan og vanndamp tar opp varmestråling fra jorda og sender den tilbake"
+    },
+    {
+      "begrep": "Uten drivhuseffekt",
+      "kort": "omtrent −18 °C i stedet for omtrent 15 °C"
+    },
+    {
+      "begrep": "Strålingsoverskudd",
+      "kort": "ved ekvator, der sola står høyt"
+    },
+    {
+      "begrep": "Strålingspådriv",
+      "kort": "ubalanse mellom energi inn og ut, målt i W/m²"
+    },
+    {
+      "begrep": "Aerosoler",
+      "kort": "små partikler som ofte gir negativt pådriv"
+    },
+    {
+      "begrep": "Hadleycellen",
+      "kort": "sirkulasjonscelle mellom ekvator og 30°"
+    },
+    {
+      "begrep": "Passatvinder",
+      "kort": "stabile østlige luftstrømmer som går mot ekvator nær bakken"
+    },
+    {
+      "begrep": "Intertropisk konvergenssone",
+      "kort": "området der passatvindene møtes, med mye regn"
+    },
+    {
+      "begrep": "Ferrelcellen",
+      "kort": "sirkulasjonscelle mellom 30° og 60° med vestavinder"
+    },
+    {
+      "begrep": "Polarfronten",
+      "kort": "skillet mellom kald arktisk luft og mildere luft fra sør"
+    },
+    {
+      "begrep": "Jetstrøm",
+      "kort": "kraftig vestavind i 8–12 km høyde som styrer lavtrykkene"
+    }
+  ]
 }

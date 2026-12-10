@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Havforsuring",
+      "kort": "havet tar opp CO₂ og blir surere"
+    },
+    {
+      "begrep": "Korallbleking",
+      "kort": "polyppene støter ut algene sine i for varmt vann og blir hvite"
+    },
+    {
+      "begrep": "Havnivåstigning",
+      "kort": "økt vannstand i verdenshavene fordi isen smelter og vannet utvider seg"
+    },
+    {
+      "begrep": "Klimamigrasjon",
+      "kort": "folk må flytte på grunn av tørke, flom eller stigende hav"
+    },
+    {
+      "begrep": "Klimarettferdighet",
+      "kort": "at de som slipper ut minst, ofte rammes hardest"
+    },
+    {
+      "begrep": "Mitigasjon",
+      "kort": "utslippskutt for å begrense oppvarmingen"
+    },
+    {
+      "begrep": "Klimatilpasning",
+      "kort": "å forberede samfunnet på endringene som kommer"
+    },
+    {
+      "begrep": "Parisavtalen",
+      "kort": "klimaavtale fra 2015 om å holde oppvarmingen godt under 2 °C"
+    },
+    {
+      "begrep": "1,5-gradersmålet",
+      "kort": "Parisavtalens mål om å tilstrebe 1,5 °C"
+    },
+    {
+      "begrep": "CCS",
+      "kort": "karbonfangst og lagring"
+    },
+    {
+      "begrep": "Karbonprising",
+      "kort": "CO₂-avgift og kvotesystemer som gjør utslipp dyrere"
+    },
+    {
+      "begrep": "Lavutslippssamfunn",
+      "kort": "Norges mål for 2050"
+    },
+    {
+      "begrep": "Overvann",
+      "kort": "regnvann som renner på overflaten i byer"
+    },
+    {
+      "begrep": "Regnbed",
+      "kort": "beplantet område som tar opp regnvann"
+    },
+    {
+      "begrep": "Flomvern",
+      "kort": "tiltak som beskytter mot flom"
+    }
+  ]
 }

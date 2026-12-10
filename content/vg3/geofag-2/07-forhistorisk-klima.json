@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Paleoklimatologi",
+      "kort": "forskning på fortidens temperaturer og nedbør, før instrumentmålinger"
+    },
+    {
+      "begrep": "Klimaarkiv",
+      "kort": "naturlige spor som gjemmer informasjon om tidligere temperaturer, som is og sedimenter"
+    },
+    {
+      "begrep": "Proksydata",
+      "kort": "indirekte data om fortidens klima"
+    },
+    {
+      "begrep": "Iskjerner",
+      "kort": "borekjerner fra isbreer med luftbobler fra fortiden"
+    },
+    {
+      "begrep": "Antarktiske iskjerner",
+      "kort": "går omtrent 800 000 år tilbake"
+    },
+    {
+      "begrep": "Oksygenisotoper",
+      "kort": "forholdet mellom ¹⁸O og ¹⁶O viser temperatur og ismengde"
+    },
+    {
+      "begrep": "Sedimentkjerner",
+      "kort": "borekjerner fra hav- og innsjøbunn som viser klima over lang tid"
+    },
+    {
+      "begrep": "Pollen",
+      "kort": "viser hvilke planter som vokste"
+    },
+    {
+      "begrep": "Holocen",
+      "kort": "dagens mellomistid som begynte for omtrent 11 700 år siden"
+    },
+    {
+      "begrep": "Milanković-sykluser",
+      "kort": "regelmessige endringer i jordbanen som styrer istider"
+    },
+    {
+      "begrep": "Eksentrisitet",
+      "kort": "hvor elliptisk jordbanen er – omtrent 100 000 år"
+    },
+    {
+      "begrep": "Aksehelning",
+      "kort": "variasjon i hvor skjevt jorda står, med periode på omtrent 41 000 år"
+    },
+    {
+      "begrep": "Presesjon",
+      "kort": "endring i jordaksens retning – omtrent 23 000 år"
+    },
+    {
+      "begrep": "Klimafølsomhet",
+      "kort": "hvor mye temperaturen stiger ved dobling av CO₂"
+    },
+    {
+      "begrep": "Den lille istid",
+      "kort": "kaldere periode i nyere tid, mer regional enn dagens oppvarming"
+    }
+  ]
 }

@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Numerisk modell",
+      "kort": "dataprogram som beregner utviklingen i atmosfære, hav eller klima"
+    },
+    {
+      "begrep": "Gitter",
+      "kort": "tredimensjonalt nett av ruter modellen regner i"
+    },
+    {
+      "begrep": "Oppløsning",
+      "kort": "størrelsen på gitterrutene"
+    },
+    {
+      "begrep": "Tidssteg",
+      "kort": "den korte tiden modellen regner fram i hvert steg"
+    },
+    {
+      "begrep": "Parametrisering",
+      "kort": "forenklede formler for prosesser som er mindre enn rutene"
+    },
+    {
+      "begrep": "Startverdier",
+      "kort": "målte temperaturer, vind og trykk som værmodellen regner videre fra"
+    },
+    {
+      "begrep": "Dataassimilering",
+      "kort": "målinger og modell kombineres til best mulige startverdier"
+    },
+    {
+      "begrep": "Kaotisk system",
+      "kort": "små feil i startverdiene kan vokse og gi store forskjeller"
+    },
+    {
+      "begrep": "Sommerfugleffekten",
+      "kort": "Lorenz' bilde på kaos i atmosfæren"
+    },
+    {
+      "begrep": "Ensemblevarsel",
+      "kort": "mange kjøringer med litt ulike startverdier"
+    },
+    {
+      "begrep": "Spredning i ensemble",
+      "kort": "når mange kjøringer med litt ulike startverdier spriker, er varselet usikkert"
+    },
+    {
+      "begrep": "Havmodell",
+      "kort": "beregner strømmer, bølger, temperatur og vannstand"
+    },
+    {
+      "begrep": "Klimamodell",
+      "kort": "dataprogram som kobler atmosfære, hav, is og land og beregner langsiktige tendenser"
+    },
+    {
+      "begrep": "Utslippsscenario",
+      "kort": "tenkt framtidig utvikling i drivhusgasser, brukt som grunnlag for framskrivninger"
+    },
+    {
+      "begrep": "Meteorologisk institutt",
+      "kort": "lager værvarslene i Norge"
+    }
+  ]
 }

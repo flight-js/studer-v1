@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vær",
+      "kort": "tilstanden i atmosfæren på et bestemt sted og tidspunkt"
+    },
+    {
+      "begrep": "Klima",
+      "kort": "gjennomsnittet og variasjonen i været over lang tid"
+    },
+    {
+      "begrep": "Normalperiode",
+      "kort": "30-årsperiode brukt for å beskrive klimaet"
+    },
+    {
+      "begrep": "El Niño",
+      "kort": "varmt havvann i Stillehavet som påvirker været globalt"
+    },
+    {
+      "begrep": "NAO",
+      "kort": "den nordatlantiske oscillasjonen som påvirker vintrene i Norge"
+    },
+    {
+      "begrep": "Positiv NAO",
+      "kort": "milde og våte vintre i Norge"
+    },
+    {
+      "begrep": "Solsyklus",
+      "kort": "variasjon i solaktiviteten på omtrent 11 år"
+    },
+    {
+      "begrep": "CO₂-konsentrasjon",
+      "kort": "økt fra omtrent 280 ppm til over 425 ppm"
+    },
+    {
+      "begrep": "Metan",
+      "kort": "drivhusgass fra husdyr, ris, avfall og olje- og gassproduksjon"
+    },
+    {
+      "begrep": "IPCC",
+      "kort": "FNs klimapanel som vurderer klimaforskningen"
+    },
+    {
+      "begrep": "Global oppvarming",
+      "kort": "rundt 1,4 °C over førindustrielt nivå i 2025"
+    },
+    {
+      "begrep": "Fingeravtrykk",
+      "kort": "varmere nedre atmosfære og kaldere stratosfære tyder på drivhuseffekt"
+    },
+    {
+      "begrep": "Isotoper i CO₂",
+      "kort": "viser at ekstra karbon kommer fra fossilt materiale"
+    },
+    {
+      "begrep": "Attribusjon",
+      "kort": "forskning på hvor mye klimaendringene påvirker enkelthendelser"
+    },
+    {
+      "begrep": "Aerosoler",
+      "kort": "partikler som har dempet noe av oppvarmingen"
+    }
+  ]
 }

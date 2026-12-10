@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Naturfare",
+      "kort": "prosess som ras, flom eller storm som kan skade mennesker, hus eller veier"
+    },
+    {
+      "begrep": "Risiko",
+      "kort": "sannsynlighet × konsekvens"
+    },
+    {
+      "begrep": "Sårbarhet",
+      "kort": "hvor godt samfunnet tåler en hendelse"
+    },
+    {
+      "begrep": "Stormflo",
+      "kort": "ekstra høy vannstand ved lavt trykk, pålandsvind og springflo"
+    },
+    {
+      "begrep": "Snøskred",
+      "kort": "utløses når svake lag i snøen bryter sammen"
+    },
+    {
+      "begrep": "Sørpeskred",
+      "kort": "vannmettet snø som raser"
+    },
+    {
+      "begrep": "Jordskred",
+      "kort": "ras av løsmasser i en skråning, ofte etter intens nedbør"
+    },
+    {
+      "begrep": "Flomskred",
+      "kort": "hurtig ras av vann, stein og løsmasser i bratte bekkeløp"
+    },
+    {
+      "begrep": "Jøkulhlaup",
+      "kort": "plutselig tømming av en bredemt sjø"
+    },
+    {
+      "begrep": "Farevarsel",
+      "kort": "melding fra MET og NVE i gult, oransje eller rødt"
+    },
+    {
+      "begrep": "Rødt farevarsel",
+      "kort": "ekstrem fare, sjelden brukt"
+    },
+    {
+      "begrep": "Varsom.no",
+      "kort": "NVEs nettsted for skred- og flomvarsler"
+    },
+    {
+      "begrep": "Arealplanlegging",
+      "kort": "å unngå å bygge i fare- og flomsoner"
+    },
+    {
+      "begrep": "Fysisk sikring",
+      "kort": "flomvoller, skredvoller, fangnett og snøskjermer"
+    },
+    {
+      "begrep": "Tinende permafrost",
+      "kort": "kan gjøre fjellsider ustabile"
+    }
+  ]
 }

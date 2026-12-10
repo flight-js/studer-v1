@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Lufttrykk",
+      "kort": "vekten av lufta over et punkt"
+    },
+    {
+      "begrep": "Trykkgradientkraft",
+      "kort": "drivkraften som får lufta til å strømme fra høyt mot lavt lufttrykk"
+    },
+    {
+      "begrep": "Isobar",
+      "kort": "linje som binder sammen steder med likt lufttrykk"
+    },
+    {
+      "begrep": "Corioliseffekten",
+      "kort": "avbøyning mot høyre på nordlige og venstre på sørlige halvkule"
+    },
+    {
+      "begrep": "Geostrofisk vind",
+      "kort": "luftstrøm parallelt med isobarene når trykkforskjell og jordrotasjon balanserer"
+    },
+    {
+      "begrep": "Lavtrykk på nordlige halvkule",
+      "kort": "vinden blåser mot klokka og inn mot sentrum"
+    },
+    {
+      "begrep": "Høytrykk på nordlige halvkule",
+      "kort": "vinden blåser med klokka og ut fra sentrum"
+    },
+    {
+      "begrep": "Ekman-transport",
+      "kort": "netto vanntransport omtrent 90° til høyre for vinden på nordlige halvkule"
+    },
+    {
+      "begrep": "Oppstrømning",
+      "kort": "kaldt, næringsrikt vann stiger opp fra dypet langs kysten"
+    },
+    {
+      "begrep": "Havstrømvirvel",
+      "kort": "stort, sirkulært system av overflatevann drevet av vinden, som i Nord-Atlanteren"
+    },
+    {
+      "begrep": "Tetthet i havet",
+      "kort": "avhenger av temperatur og saltholdighet"
+    },
+    {
+      "begrep": "Termohalin sirkulasjon",
+      "kort": "global havsirkulasjon drevet av tetthetsforskjeller"
+    },
+    {
+      "begrep": "Dypvannsdannelse",
+      "kort": "kaldt, salt vann synker i Nord-Atlanteren og rundt Antarktis"
+    },
+    {
+      "begrep": "Golfstrømmen",
+      "kort": "varm havstrøm som gir Norge et mildt klima"
+    },
+    {
+      "begrep": "Omveltningssirkulasjonen",
+      "kort": "den storskala atlantiske transporten av varmt og kaldt vann, som kan svekkes av smeltevann"
+    }
+  ]
 }

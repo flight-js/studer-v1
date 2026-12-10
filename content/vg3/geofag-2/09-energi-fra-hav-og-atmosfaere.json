@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fornybar energi",
+      "kort": "kraft fra kilder som ikke tar slutt, som sol, vind og vann"
+    },
+    {
+      "begrep": "Vindturbin",
+      "kort": "omdanner bevegelsesenergien i vinden til strøm"
+    },
+    {
+      "begrep": "Vindfart og effekt",
+      "kort": "ytelsen øker med farten i tredje potens: dobbel fart gir åtte ganger så mye"
+    },
+    {
+      "begrep": "Landbasert vindkraft",
+      "kort": "billig, men kan gi naturinngrep og arealkonflikter"
+    },
+    {
+      "begrep": "Havvind",
+      "kort": "vindkraft til havs med sterkere og jevnere vind"
+    },
+    {
+      "begrep": "Flytende havvind",
+      "kort": "turbiner som kan brukes på dypt vann"
+    },
+    {
+      "begrep": "Hywind",
+      "kort": "norske prosjekter med flytende havvind"
+    },
+    {
+      "begrep": "Bølgekraft",
+      "kort": "strøm fra havets bevegelser, en umoden teknologi"
+    },
+    {
+      "begrep": "Tidevannskraft",
+      "kort": "strøm fra flo og fjære gjennom trange sund, svært forutsigbar"
+    },
+    {
+      "begrep": "Havstrømkraft",
+      "kort": "propeller under vann drevet av vannmasser som alltid flyter samme vei"
+    },
+    {
+      "begrep": "Osmotisk kraft",
+      "kort": "energi fra møtet mellom ferskvann og saltvann gjennom en membran"
+    },
+    {
+      "begrep": "Solceller",
+      "kort": "omdanner sollys direkte til strøm"
+    },
+    {
+      "begrep": "Reguleringskraft",
+      "kort": "produksjon som raskt skrus opp og ned for å jevne ut sol og vind"
+    },
+    {
+      "begrep": "Tidevann",
+      "kort": "skyldes hovedsakelig månens og solas tiltrekning"
+    },
+    {
+      "begrep": "Urfolksrettigheter",
+      "kort": "hensyn som må vurderes ved utbygging, for eksempel reindrift"
+    }
+  ]
 }

@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Atmosfæren",
+      "kort": "lufta rundt jorda"
+    },
+    {
+      "begrep": "Hydrosfæren",
+      "kort": "alt vann på jorda: hav, innsjøer, elver og grunnvann"
+    },
+    {
+      "begrep": "Kryosfæren",
+      "kort": "is og snø: breer, innlandsis, havis og permafrost"
+    },
+    {
+      "begrep": "Litosfæren",
+      "kort": "jordskorpa og øverste del av mantelen"
+    },
+    {
+      "begrep": "Biosfæren",
+      "kort": "alt liv på jorda"
+    },
+    {
+      "begrep": "Albedo",
+      "kort": "hvor mye av sollyset en overflate reflekterer"
+    },
+    {
+      "begrep": "Is–albedo-effekten",
+      "kort": "smeltende is gir mørkere overflate og mer oppvarming"
+    },
+    {
+      "begrep": "Positiv tilbakekobling",
+      "kort": "forsterker en endring"
+    },
+    {
+      "begrep": "Negativ tilbakekobling",
+      "kort": "demper en endring"
+    },
+    {
+      "begrep": "Permafrost",
+      "kort": "jord som er frossen hele året – kan slippe ut metan når den tiner"
+    },
+    {
+      "begrep": "Pinatubo 1991",
+      "kort": "vulkanutbrudd på Filippinene som ga global avkjøling på omtrent en halv grad"
+    },
+    {
+      "begrep": "El Niño",
+      "kort": "samspill mellom hav og atmosfære i Stillehavet som påvirker været globalt"
+    },
+    {
+      "begrep": "Havforsuring",
+      "kort": "havets pH synker når det tar opp CO₂"
+    },
+    {
+      "begrep": "Vanndamp som tilbakekobling",
+      "kort": "varmere luft holder mer fuktighet, og den forsterker oppvarmingen"
+    },
+    {
+      "begrep": "Vippepunkt",
+      "kort": "terskel der endringen blir selvforsterkende og vanskelig å snu"
+    }
+  ]
 }
