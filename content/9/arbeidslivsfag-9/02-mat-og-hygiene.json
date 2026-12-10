@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mattrygghet",
+      "kort": "at det vi spiser ikke inneholder smitte eller giftstoffer som gjør folk syke"
+    },
+    {
+      "begrep": "Mattilsynet",
+      "kort": "statlig myndighet som kontrollerer at det vi spiser er trygt"
+    },
+    {
+      "begrep": "Personlig hygiene",
+      "kort": "å holde seg selv ren, for eksempel ved å vaske hendene og bruke hårnett"
+    },
+    {
+      "begrep": "Blått plaster",
+      "kort": "sårbeskyttelse i kjøkken som er lett å se hvis den faller i maten"
+    },
+    {
+      "begrep": "Krysskontaminering",
+      "kort": "at bakterier overføres fra en matvare til en annen, for eksempel via en skjærefjøl"
+    },
+    {
+      "begrep": "Farlig temperatursone",
+      "kort": "omtrent 10–60 °C, der bakterier formerer seg raskest"
+    },
+    {
+      "begrep": "Kjøleskapstemperatur",
+      "kort": "4 °C eller lavere"
+    },
+    {
+      "begrep": "Frysertemperatur",
+      "kort": "–18 °C eller lavere"
+    },
+    {
+      "begrep": "Temperaturlogg",
+      "kort": "skjema der man fører målte verdier i kjøleskap og frysere hver dag"
+    },
+    {
+      "begrep": "Best før",
+      "kort": "maten er ofte god også etter datoen; se, lukt og smak"
+    },
+    {
+      "begrep": "Siste forbruksdag",
+      "kort": "datoen ferskvarer ikke bør spises etter"
+    },
+    {
+      "begrep": "Allergener",
+      "kort": "stoffer i mat som kan gi overfølsomhetsreaksjoner, som nøtter, melk og gluten"
+    },
+    {
+      "begrep": "Skalere en oppskrift",
+      "kort": "å gange opp eller dele ned ingrediensene til et annet antall porsjoner"
+    },
+    {
+      "begrep": "Matsvinn",
+      "kort": "spiselig mat som kastes"
+    },
+    {
+      "begrep": "Restaurant- og matfag",
+      "kort": "yrkesfaglig utdanningsprogram for blant annet kokker og bakere"
+    }
+  ]
 }

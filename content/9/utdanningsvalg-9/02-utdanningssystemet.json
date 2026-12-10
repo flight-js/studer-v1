@@ -447,5 +447,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Obligatorisk grunnskole",
+      "kort": "ti års opplæring som alle barn i Norge har rett og plikt til"
+    },
+    {
+      "begrep": "Rett til videregående opplæring",
+      "kort": "alle med fullført grunnskole har krav på plass og på å fullføre"
+    },
+    {
+      "begrep": "Utdanningsprogram",
+      "kort": "hovedretning i videregående, som studiespesialisering eller restaurant- og matfag"
+    },
+    {
+      "begrep": "Studieforberedende program",
+      "kort": "fem løp som gir rett til å søke høyere utdanning etter tre år"
+    },
+    {
+      "begrep": "Yrkesfaglige program",
+      "kort": "ti løp som gir fag- eller svennebrev"
+    },
+    {
+      "begrep": "Vg1, Vg2, Vg3",
+      "kort": "første, andre og tredje år i videregående"
+    },
+    {
+      "begrep": "Programfag",
+      "kort": "fag man velger for å fordype seg i på et utdanningsprogram"
+    },
+    {
+      "begrep": "Generell studiekompetanse",
+      "kort": "gir rett til å søke universitet og høyskole"
+    },
+    {
+      "begrep": "Spesiell studiekompetanse",
+      "kort": "krav om bestemte fag, som R2 eller fysikk, for enkelte utdanninger"
+    },
+    {
+      "begrep": "Påbygging",
+      "kort": "ekstra år etter yrkesfag som gir generell studiekompetanse"
+    },
+    {
+      "begrep": "Bachelorgrad",
+      "kort": "høyere utdanning som vanligvis tar tre år"
+    },
+    {
+      "begrep": "Mastergrad",
+      "kort": "høyere utdanning som vanligvis tar to år etter bachelor"
+    },
+    {
+      "begrep": "Fagskole",
+      "kort": "høyere yrkesfaglig utdanning som bygger på fagbrev eller erfaring"
+    },
+    {
+      "begrep": "Vilbli.no",
+      "kort": "nettsted med oversikt over utdanningsprogram i videregående"
+    },
+    {
+      "begrep": "Hospitering",
+      "kort": "å besøke en skole eller arbeidsplass for å prøve den"
+    }
+  ]
 }

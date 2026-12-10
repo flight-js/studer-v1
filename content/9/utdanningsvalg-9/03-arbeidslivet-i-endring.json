@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Primærnæringer",
+      "kort": "bransjer som henter ressurser fra naturen: jordbruk, skogbruk og fiske"
+    },
+    {
+      "begrep": "Sekundærnæringer",
+      "kort": "bransjer som bearbeider råvarer: industri og bygg og anlegg"
+    },
+    {
+      "begrep": "Tertiærnæringer",
+      "kort": "tjenesteytende bransjer, som helse, handel og IT"
+    },
+    {
+      "begrep": "Offentlig sektor",
+      "kort": "stat, fylker og kommuner, som skoler og sykehus"
+    },
+    {
+      "begrep": "Privat sektor",
+      "kort": "bedrifter eid av enkeltpersoner eller aksjonærer, som skal tjene penger"
+    },
+    {
+      "begrep": "Konjunkturer",
+      "kort": "svingninger i økonomien mellom gode og dårlige tider"
+    },
+    {
+      "begrep": "Høykonjunktur",
+      "kort": "gode tider med høyt salg og lav arbeidsledighet"
+    },
+    {
+      "begrep": "Lavkonjunktur",
+      "kort": "dårlige tider med lavere salg og økende arbeidsledighet"
+    },
+    {
+      "begrep": "Arbeidsledighet",
+      "kort": "at personer som ønsker å jobbe, ikke finner noen jobb"
+    },
+    {
+      "begrep": "Permittering",
+      "kort": "midlertidig fritak fra arbeid når bedriften har for lite å gjøre"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "at maskiner overtar oppgaver som mennesker gjorde før"
+    },
+    {
+      "begrep": "Kunstig intelligens (KI)",
+      "kort": "teknologi som lar datamaskiner løse oppgaver som før krevde menneskelig tenkning"
+    },
+    {
+      "begrep": "Globalisering",
+      "kort": "at landene knyttes tettere sammen gjennom handel og kommunikasjon"
+    },
+    {
+      "begrep": "Det grønne skiftet",
+      "kort": "overgangen til et samfunn med lavere klimagassutslipp"
+    },
+    {
+      "begrep": "Livslang læring",
+      "kort": "å lære nye ting gjennom hele yrkeslivet"
+    }
+  ]
 }

@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Utdanningsvalg",
+      "kort": "fag der man lærer om seg selv og arbeidslivet for å ta gode valg"
+    },
+    {
+      "begrep": "Karriere",
+      "kort": "hele veien gjennom livet: utdanning, arbeid, fritid og familie"
+    },
+    {
+      "begrep": "Karrierekompetanse",
+      "kort": "evnen til å kjenne seg selv, finne informasjon og ta gode valg"
+    },
+    {
+      "begrep": "Interesser",
+      "kort": "det man liker å holde på med"
+    },
+    {
+      "begrep": "Ferdigheter",
+      "kort": "det man er flink til, som å regne eller snakke med folk"
+    },
+    {
+      "begrep": "Egenskaper",
+      "kort": "hvordan man er, for eksempel tålmodig eller nysgjerrig"
+    },
+    {
+      "begrep": "Verdier",
+      "kort": "det som er viktig for en, som å hjelpe andre eller tjene godt"
+    },
+    {
+      "begrep": "Praktisk interessetype",
+      "kort": "liker å jobbe med hendene, verktøy og maskiner"
+    },
+    {
+      "begrep": "Sosial interessetype",
+      "kort": "liker å hjelpe, undervise og ta vare på andre"
+    },
+    {
+      "begrep": "Foretaksom interessetype",
+      "kort": "liker å lede, selge og overbevise"
+    },
+    {
+      "begrep": "Kjønnsstereotypi",
+      "kort": "forenklet forestilling om hva som passer for jenter og gutter"
+    },
+    {
+      "begrep": "Beslutningsprosess",
+      "kort": "kartlegge, finne informasjon, vurdere, velge og evaluere"
+    },
+    {
+      "begrep": "Plan B",
+      "kort": "et alternativ hvis førstevalget ikke går"
+    },
+    {
+      "begrep": "Omvalg",
+      "kort": "å velge en ny vei hvis det første valget ikke passet"
+    },
+    {
+      "begrep": "Livsmestring",
+      "kort": "å håndtere utfordringer og ta ansvar for eget liv"
+    }
+  ]
 }

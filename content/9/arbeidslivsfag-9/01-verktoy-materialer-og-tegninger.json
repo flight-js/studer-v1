@@ -447,5 +447,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Håndverktøy",
+      "kort": "redskap som drives av muskelkraft, som hammer og sag"
+    },
+    {
+      "begrep": "Elektroverktøy",
+      "kort": "redskap som drives av strøm eller batteri, som drill og stikksag"
+    },
+    {
+      "begrep": "Vater",
+      "kort": "verktøy som viser om noe er vannrett eller loddrett"
+    },
+    {
+      "begrep": "Vinkel",
+      "kort": "verktøy for å sjekke og tegne rette vinkler"
+    },
+    {
+      "begrep": "Høvel",
+      "kort": "verktøy som tar bort tynne lag fra treoverflater"
+    },
+    {
+      "begrep": "Impregnert tre",
+      "kort": "tre som er behandlet for å tåle fukt og råte"
+    },
+    {
+      "begrep": "Materialegenskaper",
+      "kort": "hvordan et stoff oppfører seg, for eksempel sterkt, lett, bøyelig eller vannfast"
+    },
+    {
+      "begrep": "Gjenbruksmaterialer",
+      "kort": "ressurser fra ting som ellers ville blitt kastet, som paller og stoffrester"
+    },
+    {
+      "begrep": "Mål to ganger, kapp én gang",
+      "kort": "regel om å kontrollere målene før man sager"
+    },
+    {
+      "begrep": "Målestokk",
+      "kort": "forholdet mellom tegningen og virkeligheten, for eksempel 1:10"
+    },
+    {
+      "begrep": "Arbeidstegning",
+      "kort": "målsatt plan som viser nøyaktig hvordan et produkt skal lages"
+    },
+    {
+      "begrep": "Projeksjonstegning",
+      "kort": "framstilling som viser et produkt forfra, fra siden og ovenfra"
+    },
+    {
+      "begrep": "Perspektivtegning",
+      "kort": "framstilling som får et produkt til å se tredimensjonalt ut"
+    },
+    {
+      "begrep": "Stykkliste",
+      "kort": "oversikt over delene i et produkt med antall, mål og materiale"
+    },
+    {
+      "begrep": "Laserkutter",
+      "kort": "maskin som skjærer ut deler fra en digital tegning"
+    }
+  ]
 }

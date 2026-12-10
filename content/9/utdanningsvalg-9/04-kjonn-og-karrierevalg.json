@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kjønnsdelt arbeidsmarked",
+      "kort": "at mange yrker domineres av enten menn eller kvinner"
+    },
+    {
+      "begrep": "Kjønnsstereotypi",
+      "kort": "forestilling om hva som er typisk for jenter og gutter"
+    },
+    {
+      "begrep": "Rollemodell",
+      "kort": "en person andre ser opp til og lar seg inspirere av"
+    },
+    {
+      "begrep": "Utradisjonelt valg",
+      "kort": "å velge et yrke der det er få av ens eget kjønn"
+    },
+    {
+      "begrep": "Likestilling",
+      "kort": "at kvinner og menn har like rettigheter, plikter og muligheter"
+    },
+    {
+      "begrep": "Lønnsforskjell",
+      "kort": "gapet mellom gjennomsnittslønnen til kvinner og menn"
+    },
+    {
+      "begrep": "Deltid",
+      "kort": "å jobbe mindre enn full stilling"
+    },
+    {
+      "begrep": "Likestillings- og diskrimineringsloven",
+      "kort": "forbyr usaklig forskjellsbehandling, blant annet på grunn av kjønn, etnisitet og funksjonsevne"
+    },
+    {
+      "begrep": "Likestillings- og diskrimineringsombudet",
+      "kort": "offentlig organ som gir gratis veiledning om forskjellsbehandling"
+    },
+    {
+      "begrep": "Diskrimineringsnemnda",
+      "kort": "organ som behandler klager om usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "Aktivitetsplikt",
+      "kort": "arbeidsgiveres lovpålagte ansvar for å jobbe målrettet for likestilling"
+    },
+    {
+      "begrep": "Kjønnspoeng",
+      "kort": "tilleggspoeng ved opptak til studier der gutter eller jenter er sterkt underrepresentert"
+    },
+    {
+      "begrep": "Mangfold",
+      "kort": "at ulike mennesker med ulik bakgrunn jobber sammen"
+    },
+    {
+      "begrep": "Kvinnedominert yrke",
+      "kort": "jobb der det store flertallet er jenter og damer, som sykepleier"
+    },
+    {
+      "begrep": "Mannsdominert yrke",
+      "kort": "jobb der det store flertallet er gutter og menn, som elektriker"
+    }
+  ]
 }

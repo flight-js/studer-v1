@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Helse- og oppvekstfag",
+      "kort": "yrkesfaglig program som utdanner fagarbeidere innen pleie, omsorg og barnehage"
+    },
+    {
+      "begrep": "Helsefagarbeider",
+      "kort": "faglært som pleier og hjelper syke og eldre"
+    },
+    {
+      "begrep": "Barne- og ungdomsarbeider",
+      "kort": "faglært som jobber med barn og unge, for eksempel i SFO eller skole"
+    },
+    {
+      "begrep": "Omsorg",
+      "kort": "å ta vare på og hjelpe andre"
+    },
+    {
+      "begrep": "Rollemodell",
+      "kort": "en person andre ser opp til og lærer av"
+    },
+    {
+      "begrep": "Demens",
+      "kort": "sykdom som gir svekket hukommelse og evne til å klare seg i hverdagen"
+    },
+    {
+      "begrep": "Verbal kommunikasjon",
+      "kort": "det vi sier med ord"
+    },
+    {
+      "begrep": "Nonverbal kommunikasjon",
+      "kort": "kroppsspråk, blikk, tonefall og mimikk"
+    },
+    {
+      "begrep": "Empati",
+      "kort": "evnen til å sette seg inn i hvordan andre har det"
+    },
+    {
+      "begrep": "Verdighet",
+      "kort": "å bli behandlet med respekt som et fullverdig menneske"
+    },
+    {
+      "begrep": "Medbestemmelse",
+      "kort": "å få innflytelse over sitt eget liv så langt som mulig"
+    },
+    {
+      "begrep": "Taushetsplikt",
+      "kort": "lovpålagt forbud mot å spre personlige opplysninger man får gjennom jobben"
+    },
+    {
+      "begrep": "Smittevern",
+      "kort": "tiltak for å hindre at sykdom spres, som håndvask"
+    },
+    {
+      "begrep": "Vertskap",
+      "kort": "å få gjester til å føle seg velkomne"
+    },
+    {
+      "begrep": "Service",
+      "kort": "å hjelpe og betjene kunder på en god måte"
+    }
+  ]
 }

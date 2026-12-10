@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "å dekke dagens behov uten å ødelegge mulighetene for dem som kommer etter oss"
+    },
+    {
+      "begrep": "Tre dimensjoner av bærekraft",
+      "kort": "miljø, økonomi og det sosiale"
+    },
+    {
+      "begrep": "Anstendig arbeid",
+      "kort": "jobb med rettferdig lønn, trygge forhold og uten barnearbeid"
+    },
+    {
+      "begrep": "Lineær økonomi",
+      "kort": "ta – lag – kast"
+    },
+    {
+      "begrep": "Sirkulær økonomi",
+      "kort": "system der ressursene holdes i bruk ved reparasjon, gjenbruk og gjenvinning"
+    },
+    {
+      "begrep": "Reduser",
+      "kort": "å bruke mindre materialer og energi"
+    },
+    {
+      "begrep": "Gjenbruk",
+      "kort": "å bruke ting om igjen"
+    },
+    {
+      "begrep": "Gjenvinning",
+      "kort": "å gjøre avfall om til nye materialer"
+    },
+    {
+      "begrep": "Redesign",
+      "kort": "å lage noe nytt av noe gammelt"
+    },
+    {
+      "begrep": "Kildesortering",
+      "kort": "å dele avfallet i fraksjoner der det oppstår"
+    },
+    {
+      "begrep": "Farlig avfall",
+      "kort": "skadelige restprodukter som maling, løsemidler og batterier, som må leveres til mottak"
+    },
+    {
+      "begrep": "Livsløp",
+      "kort": "et produkts vei fra råvarer via produksjon, transport og bruk til avfall"
+    },
+    {
+      "begrep": "Svanemerket",
+      "kort": "nordisk miljømerke for produkter med lavere miljøbelastning"
+    },
+    {
+      "begrep": "Fairtrade",
+      "kort": "merke som viser at produsentene har fått en rettferdig betaling"
+    },
+    {
+      "begrep": "Grønne jobber",
+      "kort": "arbeidsplasser som bidrar til et mer bærekraftig samfunn"
+    }
+  ]
 }
