@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Naturlig seleksjon",
+      "kort": "egenskaper som gir overlevelse og reproduksjon, blir vanligere over tid"
+    },
+    {
+      "begrep": "Charles Darwin",
+      "kort": "beskrev evolusjon ved naturlig seleksjon i 1859"
+    },
+    {
+      "begrep": "Seksuell seleksjon",
+      "kort": "egenskaper som gjør det lettere å få en partner"
+    },
+    {
+      "begrep": "Evolusjonspsykologi",
+      "kort": "forklarer psyken som formet av naturlig seleksjon"
+    },
+    {
+      "begrep": "Adaptasjon",
+      "kort": "tilpasning som løste et problem for forfedrene"
+    },
+    {
+      "begrep": "Forberedt frykt",
+      "kort": "vi lærer lettere å bli redde for farer som truet forfedrene, som slanger"
+    },
+    {
+      "begrep": "Grunnemosjoner",
+      "kort": "glede, sinne, frykt, tristhet, avsky og overraskelse"
+    },
+    {
+      "begrep": "Paul Ekman",
+      "kort": "fant at grunnemosjoner gjenkjennes på tvers av kulturer"
+    },
+    {
+      "begrep": "Avsky",
+      "kort": "følelse som kan beskytte mot smitte og bedervet mat"
+    },
+    {
+      "begrep": "Slektsseleksjon",
+      "kort": "å hjelpe familiemedlemmer fordi de bærer mange av de samme genene"
+    },
+    {
+      "begrep": "Gjensidig altruisme",
+      "kort": "å hjelpe andre som hjelper tilbake"
+    },
+    {
+      "begrep": "Mismatch",
+      "kort": "tilpasninger fra fortiden som passer dårlig i dag"
+    },
+    {
+      "begrep": "Naturalistisk feilslutning",
+      "kort": "å mene at noe er moralsk riktig bare fordi det er medfødt"
+    },
+    {
+      "begrep": "Jegere og sankere",
+      "kort": "levemåten mennesker hadde i det meste av sin historie"
+    },
+    {
+      "begrep": "Determinisme",
+      "kort": "synet at atferd er forhåndsbestemt – kritikk mot evolusjonspsykologien"
+    }
+  ]
 }

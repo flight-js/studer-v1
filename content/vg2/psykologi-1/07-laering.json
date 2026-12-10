@@ -432,5 +432,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Læring",
+      "kort": "relativt varig endring i atferd eller kunnskap som skyldes erfaring"
+    },
+    {
+      "begrep": "Klassisk betinging",
+      "kort": "en nøytral stimulus kobles til en ubetinget og utløser etter hvert samme respons"
+    },
+    {
+      "begrep": "Ivan Pavlov",
+      "kort": "oppdaget at hunder kunne lære å sikle av en lyd som varslet mat"
+    },
+    {
+      "begrep": "Utslukking",
+      "kort": "den betingede responsen forsvinner når koblingen opphører"
+    },
+    {
+      "begrep": "Operant betinging",
+      "kort": "atferd styres av konsekvensene"
+    },
+    {
+      "begrep": "Positiv forsterkning",
+      "kort": "noe behagelig legges til, og atferden øker"
+    },
+    {
+      "begrep": "Negativ forsterkning",
+      "kort": "noe ubehagelig fjernes, og atferden øker"
+    },
+    {
+      "begrep": "Straff",
+      "kort": "en konsekvens som reduserer atferden"
+    },
+    {
+      "begrep": "Modellæring",
+      "kort": "å lære ved å observere andre"
+    },
+    {
+      "begrep": "Bobo-dukke-forsøket",
+      "kort": "Banduras eksperiment der barn etterlignet en voksens aggresjon"
+    },
+    {
+      "begrep": "Assimilasjon",
+      "kort": "ny informasjon tas inn i eksisterende skjemaer"
+    },
+    {
+      "begrep": "Akkommodasjon",
+      "kort": "Piaget: skjemaene endres for å passe ny informasjon"
+    },
+    {
+      "begrep": "Proksimal utviklingssone",
+      "kort": "det eleven klarer med hjelp, men ikke alene ennå"
+    },
+    {
+      "begrep": "Stillas",
+      "kort": "støtte som gradvis trekkes bort når eleven mestrer mer"
+    },
+    {
+      "begrep": "Elaboreringsstrategi",
+      "kort": "å koble nytt stoff til det man kan fra før"
+    },
+    {
+      "begrep": "Metakognisjon",
+      "kort": "å tenke over egen tenkning og læring"
+    },
+    {
+      "begrep": "Læringsstiler",
+      "kort": "idé om at folk lærer best visuelt eller auditivt – lite forskningsstøtte"
+    }
+  ]
 }

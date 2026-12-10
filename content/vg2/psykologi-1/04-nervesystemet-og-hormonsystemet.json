@@ -449,5 +449,87 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Nevron",
+      "kort": "nervecelle som sender elektriske og kjemiske signaler"
+    },
+    {
+      "begrep": "Dendritter",
+      "kort": "utløpere på nervecellen som tar imot signaler fra andre celler"
+    },
+    {
+      "begrep": "Akson",
+      "kort": "utløperen som sender signalet videre"
+    },
+    {
+      "begrep": "Myelin",
+      "kort": "isolerende lag rundt aksonet som gjør at signalet går raskere"
+    },
+    {
+      "begrep": "Synapse",
+      "kort": "spalten mellom to nevroner der signalstoffer frigjøres"
+    },
+    {
+      "begrep": "Dopamin",
+      "kort": "signalstoff for belønning, motivasjon og bevegelse"
+    },
+    {
+      "begrep": "Serotonin",
+      "kort": "signalstoff for humør, søvn og appetitt"
+    },
+    {
+      "begrep": "Sentralnervesystemet",
+      "kort": "hjernen og ryggmargen"
+    },
+    {
+      "begrep": "Sympatiske nervesystem",
+      "kort": "gjør kroppen klar til kamp eller flukt"
+    },
+    {
+      "begrep": "Parasympatiske nervesystem",
+      "kort": "gir ro, hvile og fordøyelse"
+    },
+    {
+      "begrep": "Amygdala",
+      "kort": "reagerer på fare og frykt"
+    },
+    {
+      "begrep": "Hippocampus",
+      "kort": "viktig for å lagre nye minner"
+    },
+    {
+      "begrep": "Hypothalamus",
+      "kort": "styrer sult, temperatur og hormonsystemet"
+    },
+    {
+      "begrep": "Pannelappen",
+      "kort": "fremre del av storhjernen: planlegging, impulskontroll og beslutninger"
+    },
+    {
+      "begrep": "Hjernebjelken",
+      "kort": "bunt av nervefibre som forbinder venstre og høyre halvdel"
+    },
+    {
+      "begrep": "Nevroplastisitet",
+      "kort": "hjernens evne til å endre seg gjennom livet"
+    },
+    {
+      "begrep": "Hormon",
+      "kort": "kjemisk budbringer fra en kjertel, fraktes med blodet"
+    },
+    {
+      "begrep": "Hypofysen",
+      "kort": "«Hovedkjertelen» som styrer andre kjertler"
+    },
+    {
+      "begrep": "Kortisol",
+      "kort": "stresshormon fra binyrene"
+    },
+    {
+      "begrep": "Melatonin",
+      "kort": "hormon fra epifysen som regulerer søvn og døgnrytme"
+    }
+  ]
 }

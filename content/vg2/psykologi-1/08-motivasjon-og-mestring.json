@@ -461,5 +461,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Motivasjon",
+      "kort": "det som setter i gang, gir retning til og opprettholder atferd"
+    },
+    {
+      "begrep": "Indre motivasjon",
+      "kort": "å gjøre noe fordi aktiviteten selv er interessant"
+    },
+    {
+      "begrep": "Ytre motivasjon",
+      "kort": "å gjøre noe for belønning eller for å unngå straff"
+    },
+    {
+      "begrep": "Maslows behovspyramide",
+      "kort": "mat og søvn, trygghet, tilhørighet, anerkjennelse og selvrealisering, fra bunn til topp"
+    },
+    {
+      "begrep": "Selvbestemmelsesteorien",
+      "kort": "Deci og Ryan: behov for autonomi, kompetanse og tilhørighet"
+    },
+    {
+      "begrep": "Autonomi",
+      "kort": "opplevelsen av å velge selv"
+    },
+    {
+      "begrep": "Mestringsforventning",
+      "kort": "troen på at man klarer en bestemt oppgave"
+    },
+    {
+      "begrep": "Mestringserfaring",
+      "kort": "å ha klart noe før; den sterkeste kilden til tro på egne evner"
+    },
+    {
+      "begrep": "Attribusjon",
+      "kort": "hvordan vi forklarer årsaken til suksess og nederlag"
+    },
+    {
+      "begrep": "Lært hjelpeløshet",
+      "kort": "å gi opp etter å ha opplevd at egen innsats ikke nytter"
+    },
+    {
+      "begrep": "Fastlåst tankesett",
+      "kort": "troen på at evner er medfødte og uforanderlige"
+    },
+    {
+      "begrep": "Veksttankesett",
+      "kort": "troen på at evner kan utvikles gjennom innsats"
+    },
+    {
+      "begrep": "Flyt",
+      "kort": "å være helt oppslukt når utfordringen passer til ferdighetene"
+    },
+    {
+      "begrep": "Positiv spiral",
+      "kort": "motivasjon gir innsats og mestring, som gir mer motivasjon"
+    },
+    {
+      "begrep": "Carol Dweck",
+      "kort": "psykolog kjent for teorien om tankesett"
+    },
+    {
+      "begrep": "Salutogenese",
+      "kort": "Antonovskys perspektiv: hva som fremmer helse og holder oss friske"
+    },
+    {
+      "begrep": "Opplevelse av sammenheng (OAS)",
+      "kort": "begripelighet, håndterbarhet og meningsfullhet: Antonovskys nøkkel til god helse"
+    }
+  ]
 }

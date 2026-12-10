@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ungdomshjernen",
+      "kort": "ikke ferdig utviklet før i midten av 20-årene"
+    },
+    {
+      "begrep": "Pannelappen hos ungdom",
+      "kort": "modnes sist, så impulskontroll og vurdering av konsekvenser er svakere"
+    },
+    {
+      "begrep": "Belønningssystemet",
+      "kort": "gir lyst til å gjenta nyttige handlinger, styres blant annet av dopamin"
+    },
+    {
+      "begrep": "Toleranse",
+      "kort": "man trenger mer av stoffet for samme virkning"
+    },
+    {
+      "begrep": "Abstinens",
+      "kort": "ubehagelige reaksjoner når man slutter med et rusmiddel"
+    },
+    {
+      "begrep": "Avhengighet",
+      "kort": "sterk trang og tap av kontroll over bruken"
+    },
+    {
+      "begrep": "Alkohol",
+      "kort": "det mest brukte rusmiddelet – virker dempende på hjernen"
+    },
+    {
+      "begrep": "Hukommelsestap ved alkohol",
+      "kort": "skyldes blant annet at hippocampus påvirkes"
+    },
+    {
+      "begrep": "THC",
+      "kort": "virkestoffet i cannabis, som påvirker hukommelse og konsentrasjon"
+    },
+    {
+      "begrep": "Psykose",
+      "kort": "tilstand med svekket virkelighetsoppfatning – risikoen øker ved cannabisbruk hos sårbare"
+    },
+    {
+      "begrep": "Sentralstimulerende stoffer",
+      "kort": "amfetamin, kokain og MDMA: gir energi, men ofte nedstemthet etterpå"
+    },
+    {
+      "begrep": "Selvmedisinering",
+      "kort": "å bruke rus for å dempe psykiske plager"
+    },
+    {
+      "begrep": "Beskyttende faktorer",
+      "kort": "gode relasjoner, tydelige grenser og mestring"
+    },
+    {
+      "begrep": "Sen debut",
+      "kort": "å vente med rus reduserer risikoen for problemer senere"
+    },
+    {
+      "begrep": "«Alle andre gjør det»",
+      "kort": "vanlig overvurdering av jevnaldrendes rusbruk"
+    }
+  ]
 }

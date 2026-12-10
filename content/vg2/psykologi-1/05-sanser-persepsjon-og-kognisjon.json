@@ -450,5 +450,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sansning",
+      "kort": "sanseceller fanger opp stimuli og gjør dem om til nervesignaler"
+    },
+    {
+      "begrep": "Persepsjon",
+      "kort": "hjernens tolkning av sanseinntrykk"
+    },
+    {
+      "begrep": "Staver og tapper",
+      "kort": "sanseceller i netthinnen for mørkesyn og fargesyn"
+    },
+    {
+      "begrep": "Sensorisk adaptasjon",
+      "kort": "sansene slutter å reagere på en stimulus som ikke endrer seg"
+    },
+    {
+      "begrep": "Bottom-up",
+      "kort": "persepsjon som bygges opp fra sanseinntrykkene"
+    },
+    {
+      "begrep": "Top-down",
+      "kort": "forventninger og erfaringer styrer tolkningen"
+    },
+    {
+      "begrep": "Gestaltlover",
+      "kort": "vi grupperer det som er nært, likt og lukker ufullstendige figurer"
+    },
+    {
+      "begrep": "Figur og bakgrunn",
+      "kort": "vi skiller det vi fokuserer på fra resten av bildet"
+    },
+    {
+      "begrep": "Selektiv oppmerksomhet",
+      "kort": "å fokusere på én ting og filtrere bort resten, som én stemme i bråk"
+    },
+    {
+      "begrep": "Cocktailselskap-effekten",
+      "kort": "vi reagerer på navnet vårt selv om vi ikke følger med"
+    },
+    {
+      "begrep": "Uoppmerksomhetsblindhet",
+      "kort": "å overse noe tydelig fordi fokuset er et annet sted, som gorillaen i ballforsøket"
+    },
+    {
+      "begrep": "Kognisjon",
+      "kort": "mentale prosesser som tenkning, hukommelse og problemløsning"
+    },
+    {
+      "begrep": "Skjema",
+      "kort": "mental mal for hvordan ting pleier å være"
+    },
+    {
+      "begrep": "System 1 og system 2",
+      "kort": "rask intuitiv tenkning og langsom bevisst tenkning"
+    },
+    {
+      "begrep": "Heuristikk",
+      "kort": "tommelfingerregel for raske vurderinger"
+    },
+    {
+      "begrep": "Bekreftelsesfellen",
+      "kort": "å lete etter og huske informasjon som støtter det man allerede tror"
+    },
+    {
+      "begrep": "Tilgjengelighetsheuristikken",
+      "kort": "å tro noe er vanlig fordi eksempler er lette å huske"
+    },
+    {
+      "begrep": "Fundamental attribusjonsfeil",
+      "kort": "å overvurdere personlighet og undervurdere situasjonen hos andre"
+    }
+  ]
 }

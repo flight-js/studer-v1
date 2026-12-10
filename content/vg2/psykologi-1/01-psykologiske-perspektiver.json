@@ -440,5 +440,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Psykologi",
+      "kort": "den vitenskapelige studien av tanker, følelser og atferd"
+    },
+    {
+      "begrep": "Wilhelm Wundt",
+      "kort": "åpnet det første psykologiske laboratoriet i Leipzig i 1879"
+    },
+    {
+      "begrep": "Perspektiv",
+      "kort": "en måte å se på mennesket på, med egne spørsmål og metoder"
+    },
+    {
+      "begrep": "Biologisk perspektiv",
+      "kort": "forklarer atferd ut fra hjernen, nervesystemet, hormoner og gener"
+    },
+    {
+      "begrep": "Psykodynamisk perspektiv",
+      "kort": "Freuds tradisjon: ubevisste krefter og barndomserfaringer styrer oss"
+    },
+    {
+      "begrep": "Id, ego og superego",
+      "kort": "Freuds tredeling av personligheten: drifter, virkelighetssans og samvittighet"
+    },
+    {
+      "begrep": "Forsvarsmekanisme",
+      "kort": "ubevisst strategi for å beskytte seg mot angst, for eksempel fortrengning"
+    },
+    {
+      "begrep": "Behaviorisme",
+      "kort": "atferdsperspektivet: studerer observerbare handlinger som læres fra miljøet"
+    },
+    {
+      "begrep": "Kognitivt perspektiv",
+      "kort": "studerer tankeprosesser som hukommelse, persepsjon og problemløsning"
+    },
+    {
+      "begrep": "Humanistisk perspektiv",
+      "kort": "vektlegger fri vilje, egenverd og selvrealisering"
+    },
+    {
+      "begrep": "Selvrealisering",
+      "kort": "å utvikle seg til sitt fulle potensial"
+    },
+    {
+      "begrep": "Sosiokulturelt perspektiv",
+      "kort": "viser hvordan samfunn, tradisjoner og relasjoner former tanker og handlinger"
+    },
+    {
+      "begrep": "Biopsykososial modell",
+      "kort": "forklarer helse og atferd som samspill mellom kropp, sinn og omgivelser"
+    },
+    {
+      "begrep": "Reduksjonisme",
+      "kort": "å forklare et sammensatt fenomen med én enkel årsak"
+    },
+    {
+      "begrep": "Carl Rogers",
+      "kort": "humanistisk psykolog som vektla egenverd og ubetinget aksept"
+    },
+    {
+      "begrep": "Lev Vygotskij",
+      "kort": "mente at vi lærer og utvikler oss gjennom samhandling med andre"
+    }
+  ]
 }

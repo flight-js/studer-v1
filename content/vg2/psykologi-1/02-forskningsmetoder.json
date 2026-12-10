@@ -439,5 +439,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotese",
+      "kort": "en påstand som kan testes"
+    },
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "gir tall og finner mønstre hos mange"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "gir tekst og dybde om opplevelser"
+    },
+    {
+      "begrep": "Eksperiment",
+      "kort": "forskeren endrer én faktor og måler effekten – kan vise årsak"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "faktoren forskeren endrer i et eksperiment"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det som måles i et eksperiment"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "deltakerne som ikke får tiltaket, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "samvariasjon mellom to variabler, som ikke nødvendigvis betyr årsak"
+    },
+    {
+      "begrep": "Sosial ønskverdighet",
+      "kort": "tendens til å svare det som virker riktig eller akseptert"
+    },
+    {
+      "begrep": "Kasusstudie",
+      "kort": "grundig undersøkelse av én person eller en liten gruppe, ofte over tid"
+    },
+    {
+      "begrep": "Reliabilitet",
+      "kort": "pålitelighet: samme resultat ved gjentatt måling"
+    },
+    {
+      "begrep": "Validitet",
+      "kort": "at man måler det man faktisk vil måle"
+    },
+    {
+      "begrep": "Replikasjon",
+      "kort": "at andre forskere får samme resultat"
+    },
+    {
+      "begrep": "Dobbeltblind studie",
+      "kort": "verken deltakere eller forskere vet hvem som er i hvilken gruppe"
+    },
+    {
+      "begrep": "Informert samtykke",
+      "kort": "deltakerne vet hva de er med på og sier ja frivillig"
+    },
+    {
+      "begrep": "Debriefing",
+      "kort": "forklaring til deltakerne etter studien"
+    },
+    {
+      "begrep": "Phineas Gage",
+      "kort": "kjent kasus: personlighetsendring etter skade i frontallappen"
+    }
+  ]
 }

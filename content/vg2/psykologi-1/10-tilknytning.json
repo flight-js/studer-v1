@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Tilknytning",
+      "kort": "det følelsesmessige båndet mellom barn og omsorgsperson"
+    },
+    {
+      "begrep": "John Bowlby",
+      "kort": "utviklet tilknytningsteorien"
+    },
+    {
+      "begrep": "Tilknytningsatferd",
+      "kort": "gråt, smil og å søke nærhet til omsorgspersonen"
+    },
+    {
+      "begrep": "Trygg base",
+      "kort": "omsorgspersonen som barnet utforsker verden fra"
+    },
+    {
+      "begrep": "Trygg havn",
+      "kort": "omsorgspersonen barnet vender tilbake til når det blir redd"
+    },
+    {
+      "begrep": "Indre arbeidsmodeller",
+      "kort": "forventninger om seg selv og andre, formet av tidlige erfaringer"
+    },
+    {
+      "begrep": "Preging",
+      "kort": "Lorenz: gåsunger følger den første bevegelige skikkelsen de ser"
+    },
+    {
+      "begrep": "Harlows apeforsøk",
+      "kort": "apeunger valgte myk «mor» framfor ståltråd-«mor» med melk"
+    },
+    {
+      "begrep": "Fremmedsituasjonen",
+      "kort": "Ainsworths observasjon av ettåringers reaksjon på atskillelse og gjenforening"
+    },
+    {
+      "begrep": "Trygg tilknytning",
+      "kort": "barnet søker trøst og roer seg raskt ved gjenforening"
+    },
+    {
+      "begrep": "Utrygg-unnvikende",
+      "kort": "barnet viser lite reaksjon og unngår omsorgspersonen"
+    },
+    {
+      "begrep": "Utrygg-ambivalent",
+      "kort": "barnet er svært urolig og lar seg vanskelig trøste"
+    },
+    {
+      "begrep": "Desorganisert tilknytning",
+      "kort": "motstridende atferd, ofte knyttet til skremmende omsorg"
+    },
+    {
+      "begrep": "Sensitiv omsorg",
+      "kort": "å se og svare på barnets signaler"
+    },
+    {
+      "begrep": "Omsorgssvikt",
+      "kort": "når barnet over tid ikke får den trygghet, pleie og oppfølging det trenger"
+    }
+  ]
 }

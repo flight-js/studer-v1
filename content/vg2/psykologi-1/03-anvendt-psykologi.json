@@ -491,5 +491,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Anvendt psykologi",
+      "kort": "bruk av faglig kunnskap om sinnet til å løse praktiske problemer"
+    },
+    {
+      "begrep": "Grunnforskning",
+      "kort": "studier som søker ny kunnskap uten et bestemt praktisk mål"
+    },
+    {
+      "begrep": "Klinisk psykologi",
+      "kort": "utredning og behandling av psykiske lidelser"
+    },
+    {
+      "begrep": "Psykolog",
+      "kort": "profesjonsutdannet fagperson som utreder og gir samtalebehandling"
+    },
+    {
+      "begrep": "Psykiater",
+      "kort": "lege med spesialisering i mentale lidelser, som kan skrive ut medisiner"
+    },
+    {
+      "begrep": "Kognitiv atferdsterapi",
+      "kort": "samtalebehandling som endrer negative tankemønstre og handlinger"
+    },
+    {
+      "begrep": "Helsepsykologi",
+      "kort": "fagfelt om hvordan tanker, følelser og vaner påvirker kroppen og sykdom"
+    },
+    {
+      "begrep": "Pedagogisk psykologi",
+      "kort": "kunnskap om læring, motivasjon og utvikling brukt i skolen"
+    },
+    {
+      "begrep": "PP-tjenesten",
+      "kort": "kommunalt kontor som utreder elevers behov for tilrettelegging i skolen"
+    },
+    {
+      "begrep": "Arbeids- og organisasjonspsykologi",
+      "kort": "fagfelt om rekruttering, ledelse og trivsel på jobben"
+    },
+    {
+      "begrep": "Idrettspsykologi",
+      "kort": "mental trening, målsetting og håndtering av prestasjonsangst"
+    },
+    {
+      "begrep": "Visualisering",
+      "kort": "å se for seg en prestasjon i detalj som mental trening"
+    },
+    {
+      "begrep": "Rettspsykologi",
+      "kort": "fagfelt innen jus, som vurdering av vitneutsagn og avhørsmetoder"
+    },
+    {
+      "begrep": "Statens barnehus",
+      "kort": "sted der barn avhøres og får hjelp etter vold eller overgrep"
+    },
+    {
+      "begrep": "Knapphet i markedsføring",
+      "kort": "å få en vare til å virke sjelden, så kjøpelysten øker"
+    },
+    {
+      "begrep": "Beskyttet tittel",
+      "kort": "bare autoriserte psykologer kan kalle seg psykolog"
+    },
+    {
+      "begrep": "Eklektisisme",
+      "kort": "å kombinere metoder fra flere retninger ut fra hva som hjelper den enkelte"
+    },
+    {
+      "begrep": "Selvhjelp",
+      "kort": "psykologisk kunnskap brukt på egen hånd, for eksempel bøker, apper og mestringskurs"
+    }
+  ]
 }

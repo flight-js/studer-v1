@@ -435,5 +435,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Stress",
+      "kort": "reaksjon på krav vi opplever at vi ikke har ressurser nok til"
+    },
+    {
+      "begrep": "Stressor",
+      "kort": "et krav eller en påkjenning som utløser en belastningsreaksjon"
+    },
+    {
+      "begrep": "Adrenalin",
+      "kort": "hormon som gir rask kamp-eller-flukt-reaksjon"
+    },
+    {
+      "begrep": "Kortisol",
+      "kort": "stresshormon fra binyrene som gir energi over tid"
+    },
+    {
+      "begrep": "Moderat aktivering",
+      "kort": "gir ofte best prestasjon"
+    },
+    {
+      "begrep": "Selyes tre faser",
+      "kort": "alarm, motstand og utmattelse"
+    },
+    {
+      "begrep": "Utbrenthet",
+      "kort": "utmattelse etter langvarig stress"
+    },
+    {
+      "begrep": "Primær vurdering",
+      "kort": "Lazarus: er situasjonen en trussel, en utfordring eller uviktig?"
+    },
+    {
+      "begrep": "Sekundær vurdering",
+      "kort": "Lazarus: har jeg ressurser til å håndtere det?"
+    },
+    {
+      "begrep": "Problemfokusert mestring",
+      "kort": "å gjøre noe med selve situasjonen"
+    },
+    {
+      "begrep": "Emosjonsfokusert mestring",
+      "kort": "å dempe følelsene situasjonen gir"
+    },
+    {
+      "begrep": "Unngåelse",
+      "kort": "å utsette eller flykte fra problemet – gir ofte mer stress senere"
+    },
+    {
+      "begrep": "Sårbarhet-stress-modellen",
+      "kort": "psykiske lidelser oppstår når medfødt eller tidlig skjørhet møter store påkjenninger"
+    },
+    {
+      "begrep": "Resiliens",
+      "kort": "evnen til å klare seg bra til tross for belastninger"
+    },
+    {
+      "begrep": "Kauai-studien",
+      "kort": "fulgte barn i flere tiår – en tredel av risikobarna klarte seg godt"
+    },
+    {
+      "begrep": "Én trygg voksen",
+      "kort": "en av de viktigste beskyttende faktorene for barn"
+    },
+    {
+      "begrep": "Oppmerksomt nærvær",
+      "kort": "å rette fokuset mot her og nå uten å dømme, for å dempe uro"
+    }
+  ]
 }

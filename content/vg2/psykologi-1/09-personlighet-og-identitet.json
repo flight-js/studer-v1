@@ -436,5 +436,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arv og miljø",
+      "kort": "gener og erfaringer som sammen former oss"
+    },
+    {
+      "begrep": "Anlegg",
+      "kort": "genetisk grunnlag som miljøet avgjør uttrykket av"
+    },
+    {
+      "begrep": "Epigenetikk",
+      "kort": "miljøet påvirker hvilke gener som skrus av og på"
+    },
+    {
+      "begrep": "Tvillingstudier",
+      "kort": "sammenligner eneggede og toeggede søsken for å skille arv fra miljø"
+    },
+    {
+      "begrep": "Adopsjonsstudier",
+      "kort": "sammenligner adopterte med biologiske foreldre og adoptivforeldre"
+    },
+    {
+      "begrep": "Temperament",
+      "kort": "medfødte tendenser i hvordan vi reagerer"
+    },
+    {
+      "begrep": "Personlighet",
+      "kort": "relativt stabile mønstre i tanker, følelser og atferd"
+    },
+    {
+      "begrep": "Femfaktormodellen",
+      "kort": "Åpenhet, planmessighet, ekstroversjon, medmenneskelighet og nevrotisisme"
+    },
+    {
+      "begrep": "Nevrotisisme",
+      "kort": "tendens til følelsesmessig ustabilitet og bekymring"
+    },
+    {
+      "begrep": "Selvbilde",
+      "kort": "hvordan vi oppfatter oss selv – sentralt hos Rogers"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "opplevelsen av hvem man er, og å være den samme over tid"
+    },
+    {
+      "begrep": "Identitet mot rolleforvirring",
+      "kort": "Eriksons stadium i ungdomstiden"
+    },
+    {
+      "begrep": "Oppnådd identitet",
+      "kort": "Marcia: har utforsket og forpliktet seg"
+    },
+    {
+      "begrep": "Moratorium",
+      "kort": "Marcia: utforsker, men har ikke forpliktet seg ennå"
+    },
+    {
+      "begrep": "Overtatt identitet",
+      "kort": "Marcia: forpliktet uten å utforske, ofte foreldrenes valg"
+    },
+    {
+      "begrep": "Diffus identitet",
+      "kort": "Marcia: verken utforsket eller forpliktet"
+    },
+    {
+      "begrep": "Sosial identitet",
+      "kort": "den delen av selvbildet som kommer fra gruppene vi tilhører"
+    }
+  ]
 }

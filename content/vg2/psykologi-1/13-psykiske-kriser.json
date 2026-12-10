@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Psykisk krise",
+      "kort": "når tidligere erfaringer og mestringsmåter ikke strekker til"
+    },
+    {
+      "begrep": "Utviklingskrise",
+      "kort": "påkjenning knyttet til livsoverganger, som pubertet eller å bli forelder"
+    },
+    {
+      "begrep": "Traumatisk krise",
+      "kort": "sjokkartet reaksjon på en plutselig og uventet hendelse, som en ulykke"
+    },
+    {
+      "begrep": "Johan Cullberg",
+      "kort": "svensk psykiater som beskrev fire krisefaser"
+    },
+    {
+      "begrep": "Sjokkfasen",
+      "kort": "uvirkelighet eller kaos, fra et øyeblikk til noen døgn"
+    },
+    {
+      "begrep": "Reaksjonsfasen",
+      "kort": "sterke følelser som angst, sinne og skyld"
+    },
+    {
+      "begrep": "Bearbeidingsfasen",
+      "kort": "personen begynner å se framover"
+    },
+    {
+      "begrep": "Nyorienteringsfasen",
+      "kort": "hendelsen blir en del av livshistorien"
+    },
+    {
+      "begrep": "Sorg",
+      "kort": "normal reaksjon på tap, ofte i bølger"
+    },
+    {
+      "begrep": "Sosial støtte",
+      "kort": "en av de viktigste beskyttende faktorene i en krise"
+    },
+    {
+      "begrep": "Posttraumatisk vekst",
+      "kort": "positiv endring som kan følge etter en krise"
+    },
+    {
+      "begrep": "PTSD",
+      "kort": "posttraumatisk stresslidelse med gjenopplevelse, unngåelse og økt vakthet"
+    },
+    {
+      "begrep": "Gjenopplevelse",
+      "kort": "mareritt og påtrengende minner om hendelsen"
+    },
+    {
+      "begrep": "Psykologisk førstehjelp",
+      "kort": "trygghet, ro, kontakt, mestring og håp"
+    },
+    {
+      "begrep": "Kriseteam",
+      "kort": "kommunalt team som hjelper ved alvorlige hendelser"
+    }
+  ]
 }

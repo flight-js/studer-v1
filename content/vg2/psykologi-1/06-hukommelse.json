@@ -440,5 +440,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Koding",
+      "kort": "informasjon tas inn og bearbeides"
+    },
+    {
+      "begrep": "Gjenhenting",
+      "kort": "å hente fram et lagret minne"
+    },
+    {
+      "begrep": "Flerlagersmodellen",
+      "kort": "Atkinson og Shiffrin: sensorisk minne, korttidsminne og langtidsminne"
+    },
+    {
+      "begrep": "Sensorisk minne",
+      "kort": "holder sanseinntrykk i svært kort tid"
+    },
+    {
+      "begrep": "Korttidsminnet",
+      "kort": "omtrent 15–30 sekunder og rundt sju enheter"
+    },
+    {
+      "begrep": "Chunking",
+      "kort": "å gruppere informasjon i klumper for å huske mer"
+    },
+    {
+      "begrep": "Arbeidsminnet",
+      "kort": "Baddeley og Hitch: aktivt korttidslager der vi bearbeider informasjon"
+    },
+    {
+      "begrep": "Fonologisk sløyfe",
+      "kort": "den delen av arbeidsminnet som håndterer lyd og språk"
+    },
+    {
+      "begrep": "Episodisk minne",
+      "kort": "del av langtidsminnet med personlige opplevelser knyttet til tid og sted"
+    },
+    {
+      "begrep": "Semantisk minne",
+      "kort": "fakta og kunnskap"
+    },
+    {
+      "begrep": "Prosedural hukommelse",
+      "kort": "implisitt minne for ferdigheter, som å sykle"
+    },
+    {
+      "begrep": "H.M.",
+      "kort": "pasient som ikke kunne danne nye bevisste minner etter hjerneoperasjon i 1953"
+    },
+    {
+      "begrep": "Glemselskurven",
+      "kort": "Ebbinghaus: vi glemmer mye raskt og deretter langsommere"
+    },
+    {
+      "begrep": "Proaktiv interferens",
+      "kort": "gammel læring hindrer ny læring"
+    },
+    {
+      "begrep": "Retroaktiv interferens",
+      "kort": "ny læring hindrer gammel læring"
+    },
+    {
+      "begrep": "Konsolidering",
+      "kort": "minner styrkes og stabiliseres, blant annet under søvn"
+    },
+    {
+      "begrep": "Rekonstruktiv hukommelse",
+      "kort": "minner bygges opp på nytt hver gang de hentes fram"
+    },
+    {
+      "begrep": "Falske minner",
+      "kort": "erindringer om noe som ikke har skjedd, som kan skapes av ledende spørsmål"
+    }
+  ]
 }
