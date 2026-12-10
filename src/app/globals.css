@@ -43,8 +43,12 @@
   /* Studer-teamet-merket ved navnet: mørkeblått på lyst, hvitt på mørkt. */
   --studer-merke: #1b1a2e;
   /* --font-fraunces og --font-instrument-sans kommer fra next/font (app/layout.tsx). */
-  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
-  --font-body: var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
+  /* --font-tegn-* står først: de har bare tegnene de to skriftene mangler
+     (unicode-range), og må komme før «Fraunces Fallback»/«Instrument Sans
+     Fallback» i var-ene, som ellers tar dem fra en lokal skrift. Roboto mangler
+     ₐ og ₓ, så tekst uten serifer låner dem fra Noto Serif. */
+  --font-display: var(--font-tegn-serif), var(--font-tegn-serif-ext), var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-body: var(--font-tegn-sans), var(--font-tegn-serif), var(--font-tegn-sans-ext), var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
 
   --shadow-card: 0 1px 2px rgba(60, 48, 30, 0.05),
     0 12px 32px -18px rgba(60, 48, 30, 0.22);

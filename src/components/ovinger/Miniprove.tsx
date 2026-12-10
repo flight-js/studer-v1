@@ -32,6 +32,7 @@ import {
 import { huskSvar } from "@/lib/minne";
 import { lagreResultat, temaHref, type ProveSporsmal, type Skriveoppgave, type Vanskelighet } from "@/lib/pensum";
 import { TIPS } from "@/lib/tips";
+import { voksMedInnhold } from "@/lib/voksefelt";
 
 const LETTERS = ["A", "B", "C", "D"];
 
@@ -480,7 +481,11 @@ export function Miniprove({
                         value={tekster[s.nokkel] ?? ""}
                         maxLength={MAKS_SVAR}
                         rows={niva === "enkel" ? 3 : 5}
-                        onChange={(e) => settTekst(s.nokkel, e.target.value)}
+                        ref={voksMedInnhold}
+                        onChange={(e) => {
+                          settTekst(s.nokkel, e.target.value);
+                          voksMedInnhold(e.target);
+                        }}
                         // Rettes i bakgrunnen når eleven går videre, så resultatet er klart ved levering.
                         onBlur={(e) => {
                           const svar = e.target.value.trim();

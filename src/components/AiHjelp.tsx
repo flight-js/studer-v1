@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useImperativeHandle, useRef, useState } from "react";
+import { useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from "react";
 import { ArrowUp, Chat, Close, Lock } from "@/components/icons";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
@@ -9,6 +9,7 @@ import { PremiumMerke, useTilPremium } from "@/components/Las";
 import { temaHref } from "@/lib/pensum";
 import { premiumKnapp } from "@/lib/priser";
 import { supabase, supabaseKey, supabaseUrl } from "@/lib/supabase";
+import { voksMedInnhold } from "@/lib/voksefelt";
 
 // Chat med AI-hjelpen i et tema. Svaret strømmes fra edge-funksjonen «chat»
 // (supabase/functions/chat), som har API-nøkkelen og holder bruksgrensene.
@@ -132,6 +133,9 @@ function AiHjelp({
   useEffect(() => {
     if (apen) felt.current?.focus();
   }, [apen]);
+
+  // Feltet vokser med spørsmålet og krymper igjen når det er sendt.
+  useLayoutEffect(() => voksMedInnhold(felt.current), [utkast, apen]);
 
   useEffect(() => {
     liste.current?.scrollTo({ top: liste.current.scrollHeight });
@@ -316,6 +320,10 @@ function AiHjelp({
                 maxLength={1500}
                 onChange={(e) => setUtkast(e.target.value)}
                 onKeyDown={(e) => {
+                  // Enter som velger et tegn i pinyin eller japansk skal ikke
+                  // sende. Safari avslutter komposisjonen før keydown, så der
+                  // er bare keyCode 229 igjen å kjenne den på.
+                  if (e.nativeEvent.isComposing || e.keyCode === 229) return;
                   if (e.key === "Enter" && !e.shiftKey) {
                     e.preventDefault();
                     send(utkast);

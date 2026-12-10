@@ -293,7 +293,7 @@ export function Notatskjema() {
       )}
 
       <details className="group rounded-2xl border border-border bg-surface">
-        <summary className="cursor-pointer list-none px-5 py-4 text-sm font-semibold flex items-center justify-between gap-3">
+        <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden px-5 py-4 text-sm font-semibold flex items-center justify-between gap-3">
           Navn og fag (valgfritt)
           <span className="text-muted text-xs font-medium group-open:hidden">Studer foreslår selv</span>
         </summary>
