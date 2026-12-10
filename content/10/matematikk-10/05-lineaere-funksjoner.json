@@ -419,5 +419,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Endring per enhet",
+      "kort": "hvor mye én størrelse endres når en annen øker med 1, som kr/time"
+    },
+    {
+      "begrep": "Lineær sammenheng",
+      "kort": "lik endring per enhet, slik at grafen blir en rett linje"
+    },
+    {
+      "begrep": "Stigningstall (a)",
+      "kort": "hvor mye y endrer seg når x øker med 1; tallet foran x"
+    },
+    {
+      "begrep": "Formel for stigningstall",
+      "kort": "endring i y delt på endring i x mellom to punkter på linjen"
+    },
+    {
+      "begrep": "Positivt stigningstall",
+      "kort": "linjen stiger fra venstre mot høyre"
+    },
+    {
+      "begrep": "Negativt stigningstall",
+      "kort": "linjen synker fra venstre mot høyre"
+    },
+    {
+      "begrep": "Stigningstall 0",
+      "kort": "linjen er vannrett fordi funksjonsverdien ikke endrer seg"
+    },
+    {
+      "begrep": "Konstantledd (b)",
+      "kort": "funksjonsverdien når x = 0, der linjen krysser y-aksen"
+    },
+    {
+      "begrep": "Stigningstrekant",
+      "kort": "rettvinklet figur som viser hvor mye linjen stiger per enhet mot høyre"
+    },
+    {
+      "begrep": "Finne b fra et punkt",
+      "kort": "sett inn a og et kjent koordinatpar i y = ax + b"
+    },
+    {
+      "begrep": "Enhet for stigningstall",
+      "kort": "benevningen på y delt på benevningen på x, som kr per time"
+    },
+    {
+      "begrep": "Proporsjonal",
+      "kort": "y = ax med b = 0, så linjen går gjennom origo"
+    },
+    {
+      "begrep": "Brattere linje",
+      "kort": "jo større tallverdi stigningstallet har, desto mer stiger eller synker grafen"
+    },
+    {
+      "begrep": "Tolke a og b",
+      "kort": "a er endringen per enhet og b er startverdien i situasjonen"
+    },
+    {
+      "begrep": "Parallelle linjer",
+      "kort": "rette grafer med samme stigningstall som aldri krysser hverandre"
+    }
+  ]
 }

@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Lineær funksjon",
+      "kort": "f(x) = ax + b, en rett linje med fast endring per enhet"
+    },
+    {
+      "begrep": "Andregradsfunksjon",
+      "kort": "ax² + bx + c der a ≠ 0, og grafen er en parabel"
+    },
+    {
+      "begrep": "Parabel",
+      "kort": "grafen til en andregradsfunksjon, symmetrisk med et topp- eller bunnpunkt"
+    },
+    {
+      "begrep": "Bunnpunkt",
+      "kort": "der grafen er lavest, på en parabel som smiler (a > 0)"
+    },
+    {
+      "begrep": "Toppunkt",
+      "kort": "der grafen er høyest, på en parabel som er sur (a < 0)"
+    },
+    {
+      "begrep": "Eksponentialfunksjon",
+      "kort": "f(x) = a · bˣ, som endrer seg med samme prosent per enhet"
+    },
+    {
+      "begrep": "Eksponentiell vekst",
+      "kort": "grunntallet b > 1, så funksjonen øker stadig raskere"
+    },
+    {
+      "begrep": "Eksponentiell nedgang",
+      "kort": "0 < b < 1, så funksjonen avtar, men blir aldri null"
+    },
+    {
+      "begrep": "Omvendt proporsjonal",
+      "kort": "f(x) = k/x, så når x dobles, halveres funksjonsverdien"
+    },
+    {
+      "begrep": "Hyperbel",
+      "kort": "grafen til f(x) = k/x, som nærmer seg aksene uten å treffe dem"
+    },
+    {
+      "begrep": "Nullpunkt",
+      "kort": "en x-verdi der f(x) = 0, altså der grafen krysser x-aksen"
+    },
+    {
+      "begrep": "Symmetrilinje",
+      "kort": "loddrett akse gjennom topp- eller bunnpunktet som deler parabelen i to speilbilder"
+    },
+    {
+      "begrep": "Lik endring i antall",
+      "kort": "samme tillegg per enhet, som kjennetegner en lineær funksjon"
+    },
+    {
+      "begrep": "Lik endring i prosent",
+      "kort": "samme vekstfaktor per enhet, som kjennetegner en eksponentialfunksjon"
+    },
+    {
+      "begrep": "GeoGebra",
+      "kort": "digitalt verktøy for å tegne grafer og finne nullpunkter, skjæringer og ekstremalpunkter"
+    }
+  ]
 }

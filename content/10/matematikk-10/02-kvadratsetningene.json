@@ -449,5 +449,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Første kvadratsetning",
+      "kort": "(a + b)² = a² + 2ab + b²"
+    },
+    {
+      "begrep": "Andre kvadratsetning",
+      "kort": "(a − b)² = a² − 2ab + b²"
+    },
+    {
+      "begrep": "Tredje kvadratsetning",
+      "kort": "(a + b)(a − b) = a² − b², også kalt konjugatsetningen"
+    },
+    {
+      "begrep": "Midtleddet 2ab",
+      "kort": "uttrykket fra de to rektanglene med areal ab; det glemmes ofte"
+    },
+    {
+      "begrep": "Vanlig feil",
+      "kort": "(a + b)² er ikke a² + b², for da mangler midtleddet 2ab"
+    },
+    {
+      "begrep": "Geometrisk bevis",
+      "kort": "et kvadrat med side a + b deles i a², b² og 2ab"
+    },
+    {
+      "begrep": "Konjugater",
+      "kort": "parentesene (a + b) og (a − b), som ganget gir a² − b²"
+    },
+    {
+      "begrep": "Differansen av to kvadrater",
+      "kort": "faktoriseres med konjugatsetningen: a² − b² = (a + b)(a − b)"
+    },
+    {
+      "begrep": "Fullstendig kvadrat",
+      "kort": "uttrykk som kan skrives (x + a)², for eksempel x² + 6x + 9"
+    },
+    {
+      "begrep": "Kjenne igjen fullstendig kvadrat",
+      "kort": "ytterleddene er rene annenpotenser, og midtleddet er to ganger produktet av røttene"
+    },
+    {
+      "begrep": "Faktorisere baklengs",
+      "kort": "bruke kvadratsetningene motsatt vei: x² − 10x + 25 = (x − 5)²"
+    },
+    {
+      "begrep": "Bruk av kvadratsetningene",
+      "kort": "hoderegning, faktorisering, forkorting av brøker og løsning av andregradslikninger"
+    }
+  ]
 }

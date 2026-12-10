@@ -419,5 +419,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Likningssett",
+      "kort": "to eller flere uttrykk med likhetstegn og flere ukjente som skal stemme samtidig"
+    },
+    {
+      "begrep": "Løsning av likningssett",
+      "kort": "verdiene av de ukjente som får alle likhetene til å stemme samtidig"
+    },
+    {
+      "begrep": "Innsettingsmetoden",
+      "kort": "løs én likning for én ukjent, og sett uttrykket inn i den andre likningen"
+    },
+    {
+      "begrep": "Addisjonsmetoden",
+      "kort": "legg sammen eller trekk fra likningene slik at én ukjent forsvinner"
+    },
+    {
+      "begrep": "Motsatte koeffisienter",
+      "kort": "like store tall med ulikt fortegn foran samme ukjent, som +2y og −2y"
+    },
+    {
+      "begrep": "Gange en likning",
+      "kort": "multiplisere begge sider med samme tall for å få motsatte koeffisienter"
+    },
+    {
+      "begrep": "Grafisk løsning",
+      "kort": "tegn begge linjene i samme koordinatsystem og les av skjæringspunktet"
+    },
+    {
+      "begrep": "Skjæringspunkt",
+      "kort": "stedet der to grafer krysser hverandre og har samme x og y"
+    },
+    {
+      "begrep": "Parallelle linjer",
+      "kort": "rette grafer med samme stigningstall som aldri møtes, så systemet har ingen løsning"
+    },
+    {
+      "begrep": "Sammenfallende linjer",
+      "kort": "to likninger som gir identisk graf, slik at det finnes uendelig mange løsninger"
+    },
+    {
+      "begrep": "Sette prøve",
+      "kort": "sjekke at løsningen stemmer i begge de opprinnelige likningene"
+    },
+    {
+      "begrep": "Definere variabler",
+      "kort": "skriv hva hver bokstav står for, for eksempel v = antall voksne"
+    },
+    {
+      "begrep": "To opplysninger",
+      "kort": "for å finne to ukjente trengs to uavhengige likninger"
+    },
+    {
+      "begrep": "Løse for y",
+      "kort": "omforme en likning slik at y står alene på venstre side"
+    },
+    {
+      "begrep": "Vurdere svaret",
+      "kort": "sjekke at løsningen gir mening i situasjonen, for eksempel hele, positive antall"
+    }
+  ]
 }

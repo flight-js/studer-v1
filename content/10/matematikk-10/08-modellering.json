@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Matematisk modell",
+      "kort": "forenklet beskrivelse av en virkelig situasjon med en funksjon eller formel"
+    },
+    {
+      "begrep": "Forutsetning",
+      "kort": "en antakelse modellen bygger på, for eksempel at veksten er lik hvert år"
+    },
+    {
+      "begrep": "Forutsi",
+      "kort": "bruke modellen til å si noe om hva som vil skje framover"
+    },
+    {
+      "begrep": "Modelleringssyklus",
+      "kort": "forstå, forenkle, formulere matematisk, regne, tolke og vurdere – og gjenta ved behov"
+    },
+    {
+      "begrep": "Forenkle",
+      "kort": "bestemme hva som tas med og hva man ser bort fra i modellen"
+    },
+    {
+      "begrep": "Velge funksjonstype",
+      "kort": "fast tillegg gir lineær modell, fast prosentvis endring gir eksponentiell"
+    },
+    {
+      "begrep": "Regresjon",
+      "kort": "å finne funksjonen som passer best til en samling datapunkter, ofte digitalt"
+    },
+    {
+      "begrep": "Gyldighetsområde",
+      "kort": "de x-verdiene der modellen gir fornuftige svar"
+    },
+    {
+      "begrep": "Ekstrapolere",
+      "kort": "å bruke modellen utenfor området med data, noe som kan gi urimelige svar"
+    },
+    {
+      "begrep": "Interpolere",
+      "kort": "å bruke modellen mellom datapunktene vi har, som regel tryggere enn utenfor"
+    },
+    {
+      "begrep": "Tolke svaret",
+      "kort": "oversette det matematiske resultatet tilbake til hva det betyr i situasjonen"
+    },
+    {
+      "begrep": "Vurdere modellen",
+      "kort": "sjekke om den passer med data, gir mening og bygger på rimelige forutsetninger"
+    },
+    {
+      "begrep": "Begrensninger",
+      "kort": "det modellen ikke tar hensyn til, og som bør nevnes når man presenterer"
+    },
+    {
+      "begrep": "Prognose",
+      "kort": "en forutsigelse av framtiden basert på en modell"
+    },
+    {
+      "begrep": "Beste tilpasning",
+      "kort": "funksjonen som ligger nærmest datapunktene og samtidig gir mening i situasjonen"
+    }
+  ]
 }

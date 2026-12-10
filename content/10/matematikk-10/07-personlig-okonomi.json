@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Budsjett",
+      "kort": "en plan for inntekter og utgifter i en periode"
+    },
+    {
+      "begrep": "Regnskap",
+      "kort": "en oversikt over faktiske inntekter og utgifter"
+    },
+    {
+      "begrep": "Underskudd",
+      "kort": "når utgiftene er større enn inntektene"
+    },
+    {
+      "begrep": "Overskudd",
+      "kort": "når inntektene er større enn utgiftene"
+    },
+    {
+      "begrep": "Fortjeneste",
+      "kort": "salgspris minus innkjøpspris"
+    },
+    {
+      "begrep": "Rente",
+      "kort": "prisen for å låne penger, eller avkastningen på sparepenger i banken"
+    },
+    {
+      "begrep": "Renters rente",
+      "kort": "avkastningen legges til beløpet og forrentes videre, så det vokser eksponentielt"
+    },
+    {
+      "begrep": "Avdrag",
+      "kort": "den delen av en betaling som nedbetaler selve lånet"
+    },
+    {
+      "begrep": "Terminbeløp",
+      "kort": "summen av avdrag og renter som betales ved hver innbetaling"
+    },
+    {
+      "begrep": "Serielån",
+      "kort": "like store avdrag, så terminbeløpet synker etter hvert som renten blir lavere"
+    },
+    {
+      "begrep": "Annuitetslån",
+      "kort": "like store terminbeløp, der mest går til renter i starten"
+    },
+    {
+      "begrep": "Restlån",
+      "kort": "det som gjenstår av lånet etter betalte avdrag"
+    },
+    {
+      "begrep": "Nominell rente",
+      "kort": "den oppgitte prosentsatsen for lånet, uten gebyrer og andre kostnader"
+    },
+    {
+      "begrep": "Effektiv rente",
+      "kort": "lånets årlige kostnad i prosent inkludert alle gebyrer, nyttig for å sammenligne"
+    },
+    {
+      "begrep": "Kredittkjøp",
+      "kort": "å handle nå og betale senere, ofte dyrere på grunn av rente og gebyrer"
+    }
+  ]
 }

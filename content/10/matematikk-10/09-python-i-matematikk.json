@@ -434,5 +434,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Tilordning",
+      "kort": "x = 5 lagrer verdien 5 i variabelen x; = betyr «sett lik»"
+    },
+    {
+      "begrep": "**",
+      "kort": "potensoperatoren i Python, så 2 ** 3 gir 8"
+    },
+    {
+      "begrep": "range(1, 6)",
+      "kort": "gir tallene 1 til og med 5; sluttverdien er ikke med"
+    },
+    {
+      "begrep": "for-løkke",
+      "kort": "gjentar kode for hver verdi i en rekke, som for i in range(10)"
+    },
+    {
+      "begrep": "while-løkke",
+      "kort": "gjentar kode så lenge en betingelse er sann"
+    },
+    {
+      "begrep": "if / elif / else",
+      "kort": "velger hvilken kode som kjøres ut fra betingelser"
+    },
+    {
+      "begrep": "def",
+      "kort": "lager en funksjon: def f(x): return 2*x + 1"
+    },
+    {
+      "begrep": "return",
+      "kort": "sender en verdi tilbake fra en funksjon"
+    },
+    {
+      "begrep": "Innrykk",
+      "kort": "viser hvilke linjer som hører til en løkke, betingelse eller funksjon"
+    },
+    {
+      "begrep": "Sporingstabell",
+      "kort": "skjema der du følger variablenes verdier linje for linje når du leser kode"
+    },
+    {
+      "begrep": "Desimalpunktum",
+      "kort": "Python bruker . der norsk bruker komma: 1.05, ikke 1,05"
+    },
+    {
+      "begrep": "Program vs. bevis",
+      "kort": "kode kan teste et mønster i mange tilfeller, men gir ingen garanti for alle"
+    }
+  ]
 }

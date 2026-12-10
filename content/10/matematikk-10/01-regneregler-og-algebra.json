@@ -460,5 +460,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Like ledd",
+      "kort": "uttrykk med samme variabel i samme potens, som 3x og 5x"
+    },
+    {
+      "begrep": "Minus foran parentes",
+      "kort": "alle fortegn inni skifter når den fjernes: −(x − 3) blir −x + 3"
+    },
+    {
+      "begrep": "Faktor foran parentes",
+      "kort": "tallet utenfor ganges med hvert ledd inni: −2(3x − 5) = −6x + 10"
+    },
+    {
+      "begrep": "Gange to parenteser",
+      "kort": "hvert ledd i den første multipliseres med hvert ledd i den andre"
+    },
+    {
+      "begrep": "Faktorisere",
+      "kort": "skrive et uttrykk som et produkt, som 6x + 9 = 3(2x + 3)"
+    },
+    {
+      "begrep": "Felles faktor",
+      "kort": "en multiplikator som går igjen i alle leddene, som x i x² − 4x"
+    },
+    {
+      "begrep": "Forkorte brøk med variabler",
+      "kort": "del teller og nevner på samme faktor: (4x + 8)/4 = x + 2"
+    },
+    {
+      "begrep": "Ledd kan ikke strykes",
+      "kort": "kun faktorer forkortes; i (x + 3)/x er x en del av en sum"
+    },
+    {
+      "begrep": "a² · a³",
+      "kort": "ved multiplikasjon av potenser med likt grunntall legges eksponentene sammen"
+    },
+    {
+      "begrep": "(ab)²",
+      "kort": "a²b², fordi hver faktor i produktet opphøyes"
+    },
+    {
+      "begrep": "Negativ eksponent",
+      "kort": "a⁻ⁿ = 1/aⁿ, for eksempel 2⁻³ = 1/8"
+    },
+    {
+      "begrep": "Generalisere",
+      "kort": "vise at en sammenheng gjelder for alle tall, ofte med en variabel som n"
+    },
+    {
+      "begrep": "Partall og oddetall algebraisk",
+      "kort": "like tall skrives 2n og ulike 2n + 1, der n er et heltall"
+    },
+    {
+      "begrep": "Bevis",
+      "kort": "et logisk resonnement som viser at en påstand alltid er sann; eksempler holder ikke"
+    },
+    {
+      "begrep": "Moteksempel",
+      "kort": "ett tilfelle som viser at en påstand ikke alltid stemmer"
+    }
+  ]
 }

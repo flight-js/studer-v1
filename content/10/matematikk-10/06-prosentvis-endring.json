@@ -423,5 +423,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Prosent",
+      "kort": "hundredeler, så 15 % = 15/100 = 0,15"
+    },
+    {
+      "begrep": "Vekstfaktor ved økning",
+      "kort": "tallet man ganger med: 1 + p/100, så +15 % gir 1,15"
+    },
+    {
+      "begrep": "Vekstfaktor ved nedgang",
+      "kort": "tallet man ganger med: 1 − p/100, så −15 % gir 0,85"
+    },
+    {
+      "begrep": "Ny verdi",
+      "kort": "startverdien ganget med vekstfaktoren, for eksempel 200 · 1,15 = 230"
+    },
+    {
+      "begrep": "Regne baklengs",
+      "kort": "gammel verdi = ny verdi / vekstfaktor, som 1250 / 1,25 = 1000"
+    },
+    {
+      "begrep": "Prosentvis endring",
+      "kort": "(ny − gammel) / gammel · 100 %"
+    },
+    {
+      "begrep": "Prosentpoeng",
+      "kort": "forskjellen mellom to andeler målt i %, som fra 4 % til 5 %"
+    },
+    {
+      "begrep": "Gjentatt endring",
+      "kort": "gang med vekstfaktoren én gang per periode: startverdi · bⁿ"
+    },
+    {
+      "begrep": "Renters rente",
+      "kort": "også tidligere opptjent avkastning forrentes, så beløpet vokser stadig raskere"
+    },
+    {
+      "begrep": "+20 % og så −20 %",
+      "kort": "1,20 · 0,80 = 0,96, så du ender 4 % under startverdien"
+    },
+    {
+      "begrep": "Eksponentialfunksjon",
+      "kort": "f(x) = a · bˣ, der a er startverdien og b er vekstfaktoren"
+    },
+    {
+      "begrep": "Moms",
+      "kort": "merverdiavgift, vanligvis 25 %, så prisen inkludert avgift er prisen uten · 1,25"
+    },
+    {
+      "begrep": "Verditap",
+      "kort": "nedgang i pris over tid; med fast prosent er vekstfaktoren under 1"
+    },
+    {
+      "begrep": "Lineær eller eksponentiell?",
+      "kort": "fast tillegg i kroner gir rett linje, fast prosent gir stadig raskere vekst"
+    },
+    {
+      "begrep": "Dobling",
+      "kort": "7 % årlig vekst gjør et beløp dobbelt så stort på cirka 10 år"
+    }
+  ]
 }
