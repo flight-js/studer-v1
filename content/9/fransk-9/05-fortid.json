@@ -441,5 +441,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le passé composé",
+      "kort": "fortidsform med avoir/être + partisipp"
+    },
+    {
+      "begrep": "j'ai parlé",
+      "kort": "jeg (har) snakket"
+    },
+    {
+      "begrep": "j'ai mangé",
+      "kort": "jeg (har) spist"
+    },
+    {
+      "begrep": "j'ai fini",
+      "kort": "jeg (har) blitt ferdig"
+    },
+    {
+      "begrep": "j'ai fait",
+      "kort": "jeg (har) gjort"
+    },
+    {
+      "begrep": "j'ai pris",
+      "kort": "jeg (har) tatt"
+    },
+    {
+      "begrep": "j'ai vu",
+      "kort": "jeg (har) sett"
+    },
+    {
+      "begrep": "j'ai bu",
+      "kort": "jeg (har) drukket"
+    },
+    {
+      "begrep": "je suis allé(e)",
+      "kort": "jeg dro / har dratt"
+    },
+    {
+      "begrep": "je suis parti(e)",
+      "kort": "jeg reiste / har reist"
+    },
+    {
+      "begrep": "je suis resté(e)",
+      "kort": "jeg ble / har blitt (værende)"
+    },
+    {
+      "begrep": "elle est allée",
+      "kort": "hun dro – partisippet får -e"
+    },
+    {
+      "begrep": "je me suis levé(e)",
+      "kort": "jeg sto opp"
+    },
+    {
+      "begrep": "c'était",
+      "kort": "det var"
+    },
+    {
+      "begrep": "hier",
+      "kort": "i går"
+    },
+    {
+      "begrep": "le week-end dernier",
+      "kort": "forrige helg"
+    },
+    {
+      "begrep": "il y a deux jours",
+      "kort": "for to dager siden"
+    }
+  ]
 }

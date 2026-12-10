@@ -446,5 +446,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "les vêtements",
+      "kort": "klærne"
+    },
+    {
+      "begrep": "le pantalon",
+      "kort": "buksa"
+    },
+    {
+      "begrep": "la jupe",
+      "kort": "skjørtet"
+    },
+    {
+      "begrep": "la robe",
+      "kort": "kjolen"
+    },
+    {
+      "begrep": "la veste",
+      "kort": "jakka"
+    },
+    {
+      "begrep": "le pull",
+      "kort": "genseren"
+    },
+    {
+      "begrep": "les chaussures",
+      "kort": "skoene"
+    },
+    {
+      "begrep": "les baskets",
+      "kort": "joggeskoene"
+    },
+    {
+      "begrep": "rouge, bleu, noir",
+      "kort": "rød, blå, svart"
+    },
+    {
+      "begrep": "la taille",
+      "kort": "størrelsen"
+    },
+    {
+      "begrep": "essayer",
+      "kort": "å prøve (på)"
+    },
+    {
+      "begrep": "C'est trop cher.",
+      "kort": "det er for dyrt"
+    },
+    {
+      "begrep": "C'est combien ?",
+      "kort": "hva koster det?"
+    },
+    {
+      "begrep": "bon marché / cher",
+      "kort": "billig / dyr"
+    },
+    {
+      "begrep": "les soldes",
+      "kort": "utsalget"
+    },
+    {
+      "begrep": "Je le prends.",
+      "kort": "jeg tar den (om et hankjønnsord)"
+    },
+    {
+      "begrep": "ce / cette / ces",
+      "kort": "denne, dette / denne / disse"
+    }
+  ]
 }

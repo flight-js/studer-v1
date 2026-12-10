@@ -443,5 +443,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "l'appartement",
+      "kort": "leiligheten"
+    },
+    {
+      "begrep": "la chambre",
+      "kort": "soverommet"
+    },
+    {
+      "begrep": "la cuisine",
+      "kort": "kjøkkenet"
+    },
+    {
+      "begrep": "le salon",
+      "kort": "stua"
+    },
+    {
+      "begrep": "la salle de bains",
+      "kort": "badet"
+    },
+    {
+      "begrep": "le lit",
+      "kort": "senga"
+    },
+    {
+      "begrep": "l'armoire",
+      "kort": "skapet"
+    },
+    {
+      "begrep": "le bureau",
+      "kort": "skrivebordet"
+    },
+    {
+      "begrep": "il y a",
+      "kort": "det er, det finnes"
+    },
+    {
+      "begrep": "je me lève",
+      "kort": "jeg står opp"
+    },
+    {
+      "begrep": "je me douche",
+      "kort": "jeg dusjer"
+    },
+    {
+      "begrep": "je me couche",
+      "kort": "jeg legger meg"
+    },
+    {
+      "begrep": "aller: je vais",
+      "kort": "å gå, dra: jeg går, drar"
+    },
+    {
+      "begrep": "faire mes devoirs",
+      "kort": "å gjøre leksene mine"
+    },
+    {
+      "begrep": "ranger ma chambre",
+      "kort": "å rydde rommet mitt"
+    },
+    {
+      "begrep": "d'abord, ensuite, enfin",
+      "kort": "først, så, til slutt"
+    }
+  ]
 }

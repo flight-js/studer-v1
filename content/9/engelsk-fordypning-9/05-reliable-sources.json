@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Reliable source",
+      "kort": "information you can trust because of its expertise, evidence and purpose"
+    },
+    {
+      "begrep": "Misinformation",
+      "kort": "untrue claims, often shared by people who believe them"
+    },
+    {
+      "begrep": "Disinformation",
+      "kort": "untrue claims spread on purpose to deceive"
+    },
+    {
+      "begrep": "Sender",
+      "kort": "the person or organisation behind a source"
+    },
+    {
+      "begrep": "Up to date",
+      "kort": "recent enough to still be correct"
+    },
+    {
+      "begrep": "Evidence",
+      "kort": "facts, data and references that support a claim"
+    },
+    {
+      "begrep": "Lateral reading",
+      "kort": "opening new tabs to see what other sources say about a topic and sender"
+    },
+    {
+      "begrep": "Reverse image search",
+      "kort": "uploading a picture to find where else it has been published"
+    },
+    {
+      "begrep": "Fact-checking",
+      "kort": "examining whether a claim is true"
+    },
+    {
+      "begrep": "AI that makes things up",
+      "kort": "AI chatbots can give wrong facts and invent sources"
+    },
+    {
+      "begrep": "Quote",
+      "kort": "exact words from a source in quotation marks"
+    },
+    {
+      "begrep": "Paraphrase",
+      "kort": "explaining an idea from a source in your own words"
+    },
+    {
+      "begrep": "Bibliography",
+      "kort": "a list of the sources you have used"
+    },
+    {
+      "begrep": "Plagiarism",
+      "kort": "using someone's words or ideas without giving credit"
+    },
+    {
+      "begrep": "Creative Commons",
+      "kort": "licences that let authors allow others to reuse their work on certain conditions"
+    }
+  ]
 }

@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Culture",
+      "kort": "the language, values, traditions and experiences a group shares"
+    },
+    {
+      "begrep": "Lingua franca",
+      "kort": "a shared language used by people with different first languages"
+    },
+    {
+      "begrep": "Direct communication",
+      "kort": "saying exactly what you mean"
+    },
+    {
+      "begrep": "Indirect communication",
+      "kort": "hinting and avoiding a clear no to protect relationships"
+    },
+    {
+      "begrep": "Small talk",
+      "kort": "short, friendly conversation about everyday topics"
+    },
+    {
+      "begrep": "“How are you?”",
+      "kort": "usually just a greeting; the expected answer is “Fine, thanks. And you?”"
+    },
+    {
+      "begrep": "Politeness markers",
+      "kort": "words like please, thank you, sorry and could you"
+    },
+    {
+      "begrep": "Body language",
+      "kort": "gestures, facial expressions, posture and eye contact"
+    },
+    {
+      "begrep": "Personal space",
+      "kort": "the distance people like to keep between themselves and others"
+    },
+    {
+      "begrep": "Emojis",
+      "kort": "small pictures that often replace body language online"
+    },
+    {
+      "begrep": "Online community",
+      "kort": "a group of people who meet and interact on the internet"
+    },
+    {
+      "begrep": "Norms",
+      "kort": "unwritten rules for how to behave in a group"
+    },
+    {
+      "begrep": "Toxic behaviour",
+      "kort": "harassment and rudeness towards others, often online"
+    },
+    {
+      "begrep": "Individualism",
+      "kort": "a focus on the single person and personal freedom"
+    },
+    {
+      "begrep": "Collectivism",
+      "kort": "a focus on the group and on “us”"
+    }
+  ]
 }

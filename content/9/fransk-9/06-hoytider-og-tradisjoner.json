@@ -466,5 +466,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Noël",
+      "kort": "jul"
+    },
+    {
+      "begrep": "le réveillon",
+      "kort": "stort festmåltid på julaften og nyttårsaften"
+    },
+    {
+      "begrep": "la bûche de Noël",
+      "kort": "julekake formet som en vedkubbe"
+    },
+    {
+      "begrep": "le Père Noël",
+      "kort": "julenissen"
+    },
+    {
+      "begrep": "Joyeux Noël !",
+      "kort": "god jul!"
+    },
+    {
+      "begrep": "la Saint-Sylvestre",
+      "kort": "nyttårsaften"
+    },
+    {
+      "begrep": "Bonne année !",
+      "kort": "godt nytt år!"
+    },
+    {
+      "begrep": "la galette des rois",
+      "kort": "kake som spises rundt 6. januar"
+    },
+    {
+      "begrep": "la fève",
+      "kort": "liten figur gjemt i kongekaka"
+    },
+    {
+      "begrep": "la Chandeleur",
+      "kort": "2. februar, da man steker crêpes"
+    },
+    {
+      "begrep": "les cloches de Pâques",
+      "kort": "påskeklokkene, som ifølge tradisjonen kommer med sjokoladeegg"
+    },
+    {
+      "begrep": "le muguet",
+      "kort": "liljekonvall, som gis bort 1. mai"
+    },
+    {
+      "begrep": "le 14 juillet",
+      "kort": "Frankrikes nasjonaldag"
+    },
+    {
+      "begrep": "la Toussaint",
+      "kort": "allehelgensdag, 1. november"
+    },
+    {
+      "begrep": "Joyeux anniversaire !",
+      "kort": "gratulerer med dagen!"
+    },
+    {
+      "begrep": "le temps des sucres",
+      "kort": "tiden om våren da man lager lønnesirup i Québec"
+    }
+  ]
 }

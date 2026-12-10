@@ -444,5 +444,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la gare",
+      "kort": "jernbanestasjonen"
+    },
+    {
+      "begrep": "l'arrêt de bus",
+      "kort": "bussholdeplassen"
+    },
+    {
+      "begrep": "la pharmacie",
+      "kort": "apoteket"
+    },
+    {
+      "begrep": "la bibliothèque",
+      "kort": "stedet der man låner bøker"
+    },
+    {
+      "begrep": "la mairie",
+      "kort": "rådhuset"
+    },
+    {
+      "begrep": "le feu",
+      "kort": "trafikklyset"
+    },
+    {
+      "begrep": "le carrefour",
+      "kort": "krysset"
+    },
+    {
+      "begrep": "tout droit",
+      "kort": "rett fram"
+    },
+    {
+      "begrep": "à gauche / à droite",
+      "kort": "til venstre / til høyre"
+    },
+    {
+      "begrep": "Tournez à gauche.",
+      "kort": "ta til venstre"
+    },
+    {
+      "begrep": "en face de",
+      "kort": "overfor"
+    },
+    {
+      "begrep": "Pour aller au …, s'il vous plaît ?",
+      "kort": "hvordan kommer jeg til …?"
+    },
+    {
+      "begrep": "au / à la / aux",
+      "kort": "til (à + le / à + la / à + les)"
+    },
+    {
+      "begrep": "à pied",
+      "kort": "til fots"
+    },
+    {
+      "begrep": "en métro",
+      "kort": "med T-banen"
+    },
+    {
+      "begrep": "Vous pouvez répéter, s'il vous plaît ?",
+      "kort": "kan De gjenta?"
+    }
+  ]
 }

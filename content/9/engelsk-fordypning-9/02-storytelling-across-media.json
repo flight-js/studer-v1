@@ -453,5 +453,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Medium",
+      "kort": "a way of communicating a story, like a book, film, podcast or game"
+    },
+    {
+      "begrep": "Narrate",
+      "kort": "to tell a story"
+    },
+    {
+      "begrep": "Protagonist",
+      "kort": "the main character, who usually wants something"
+    },
+    {
+      "begrep": "Setting",
+      "kort": "where and when a story takes place"
+    },
+    {
+      "begrep": "Plot",
+      "kort": "what happens in a story"
+    },
+    {
+      "begrep": "Conflict",
+      "kort": "the main problem or struggle in a story"
+    },
+    {
+      "begrep": "First-person narrator",
+      "kort": "a storyteller who is inside the story and says “I”"
+    },
+    {
+      "begrep": "Third-person narrator",
+      "kort": "a storyteller outside the action who uses “he”, “she” or “they”"
+    },
+    {
+      "begrep": "Show, don't tell",
+      "kort": "revealing feelings through actions and details instead of naming them"
+    },
+    {
+      "begrep": "Multimodal text",
+      "kort": "a message that combines words, pictures, sound or movement"
+    },
+    {
+      "begrep": "Mode",
+      "kort": "a way of creating meaning: writing, speech, pictures, sound, movement or layout"
+    },
+    {
+      "begrep": "Layout",
+      "kort": "how colours, fonts and placement are arranged on a page or screen"
+    },
+    {
+      "begrep": "Panel and speech bubble",
+      "kort": "the frames in a comic and the balloons that show what characters say"
+    },
+    {
+      "begrep": "Storyboard",
+      "kort": "a plan with sketches of what the audience will see and hear"
+    },
+    {
+      "begrep": "Hook",
+      "kort": "an opening that catches the audience's attention"
+    }
+  ]
 }

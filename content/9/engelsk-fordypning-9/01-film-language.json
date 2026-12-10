@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Establishing shot",
+      "kort": "a wide opening image that shows where a scene takes place"
+    },
+    {
+      "begrep": "Long shot",
+      "kort": "a frame showing a whole person and their surroundings"
+    },
+    {
+      "begrep": "Medium shot",
+      "kort": "a frame showing a person from the waist up"
+    },
+    {
+      "begrep": "Close-up",
+      "kort": "a frame of a face that shows emotions"
+    },
+    {
+      "begrep": "Extreme close-up",
+      "kort": "a frame of a small detail, like an eye or a hand"
+    },
+    {
+      "begrep": "Low angle",
+      "kort": "the camera looks up, making a character seem powerful"
+    },
+    {
+      "begrep": "High angle",
+      "kort": "the camera looks down, making a character seem small or weak"
+    },
+    {
+      "begrep": "Point-of-view shot",
+      "kort": "a camera image showing exactly what a character sees"
+    },
+    {
+      "begrep": "Diegetic sound",
+      "kort": "audio the characters can hear, like dialogue or footsteps"
+    },
+    {
+      "begrep": "Non-diegetic sound",
+      "kort": "audio only the audience hears, like background music or a voice-over"
+    },
+    {
+      "begrep": "Editing",
+      "kort": "how the shots are put together"
+    },
+    {
+      "begrep": "Flashback",
+      "kort": "a scene that shows events from the past"
+    },
+    {
+      "begrep": "Climax",
+      "kort": "the most exciting turning point of a story"
+    },
+    {
+      "begrep": "Hero's journey",
+      "kort": "a story pattern: the protagonist leaves home, faces trials, changes and returns"
+    },
+    {
+      "begrep": "Target audience",
+      "kort": "the group of people a film is made for"
+    }
+  ]
 }

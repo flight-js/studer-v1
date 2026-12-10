@@ -449,5 +449,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le petit-déjeuner",
+      "kort": "frokosten"
+    },
+    {
+      "begrep": "le déjeuner",
+      "kort": "lunsjen"
+    },
+    {
+      "begrep": "le goûter",
+      "kort": "ettermiddagsmat for barn"
+    },
+    {
+      "begrep": "le dîner",
+      "kort": "middagen om kvelden"
+    },
+    {
+      "begrep": "le pain",
+      "kort": "brødet"
+    },
+    {
+      "begrep": "le fromage",
+      "kort": "osten"
+    },
+    {
+      "begrep": "les légumes",
+      "kort": "grønnsakene"
+    },
+    {
+      "begrep": "les fruits",
+      "kort": "frukten"
+    },
+    {
+      "begrep": "le poulet",
+      "kort": "kyllingen"
+    },
+    {
+      "begrep": "l'eau",
+      "kort": "vannet"
+    },
+    {
+      "begrep": "J'ai faim. / J'ai soif.",
+      "kort": "jeg er sulten / jeg er tørst"
+    },
+    {
+      "begrep": "du, de la, de l', des",
+      "kort": "delingsartikkel for ubestemt mengde: noe, litt"
+    },
+    {
+      "begrep": "Je voudrais …",
+      "kort": "jeg vil gjerne ha …"
+    },
+    {
+      "begrep": "la carte",
+      "kort": "menyen på en restaurant"
+    },
+    {
+      "begrep": "L'addition, s'il vous plaît !",
+      "kort": "regningen, takk!"
+    },
+    {
+      "begrep": "boire: je bois, nous buvons",
+      "kort": "å drikke: jeg drikker, vi drikker"
+    },
+    {
+      "begrep": "Bon appétit !",
+      "kort": "god appetitt!"
+    }
+  ]
 }

@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sender",
+      "kort": "the person or organisation behind a message"
+    },
+    {
+      "begrep": "Point of view",
+      "kort": "the position or perspective a message is told from"
+    },
+    {
+      "begrep": "Narrator",
+      "kort": "the voice that tells a story"
+    },
+    {
+      "begrep": "First-person narrator",
+      "kort": "a character who tells the story and says “I”"
+    },
+    {
+      "begrep": "Unreliable narrator",
+      "kort": "a storyteller we cannot fully trust, who may misunderstand or lie"
+    },
+    {
+      "begrep": "Third-person limited",
+      "kort": "a storyteller who follows one character closely"
+    },
+    {
+      "begrep": "Omniscient narrator",
+      "kort": "an all-knowing storyteller who knows what everyone thinks and feels"
+    },
+    {
+      "begrep": "Target audience",
+      "kort": "the group a message is made for"
+    },
+    {
+      "begrep": "Bias",
+      "kort": "presenting something in a one-sided or unfair way"
+    },
+    {
+      "begrep": "Loaded words",
+      "kort": "language with strong positive or negative associations"
+    },
+    {
+      "begrep": "Framing",
+      "kort": "how a story is presented, which affects how we understand it"
+    },
+    {
+      "begrep": "Fact",
+      "kort": "something that can be checked and proved true or false"
+    },
+    {
+      "begrep": "Opinion",
+      "kort": "what someone thinks or feels about something"
+    },
+    {
+      "begrep": "Perspective",
+      "kort": "a way of seeing an issue, shaped by background and interests"
+    },
+    {
+      "begrep": "Representation",
+      "kort": "how different groups are shown in texts and media"
+    }
+  ]
 }
