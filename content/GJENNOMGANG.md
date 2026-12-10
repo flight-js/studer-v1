@@ -48,8 +48,8 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Reise og ferie** – utkast (421 ord · 17 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Helse og kropp** – utkast (394 ord · 17 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Framtid, planer og yrker** – utkast (378 ord · 16 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Ungdom, medier og læringsstrategier** – utkast (403 ord · 16 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Kunst og kultur** – utkast (399 ord · 15 kort (3 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Ungdom, medier og læringsstrategier** – utkast (508 ord · 19 kort (18 kjerne) · 11 quiz · 15 i miniprøve · 27 noder i tankekart)
+- 🟡 **Kunst og kultur** – utkast (520 ord · 20 kort (8 kjerne) · 12 quiz · 15 i miniprøve · 28 noder i tankekart)
 - 🟡 **Miljø og samfunn** – utkast (365 ord · 16 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1348 ord · 18 kort (13 kjerne) · 13 quiz · 19 i miniprøve · 25 noder i tankekart)
 
@@ -99,7 +99,7 @@ Læreplan: [NAT01-05](https://www.udir.no/lk20/nat01-05/kompetansemaal-og-vurder
 
 Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurdering/kv1110)
 
-- 🟡 **Litteraturhistorie i korte trekk** – utkast (349 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
+- 🟡 **Litteraturhistorie i korte trekk** – utkast (461 ord · 19 kort (19 kjerne) · 12 quiz · 15 i miniprøve · 27 noder i tankekart)
   - Sjekk: Årstallene for epokene er omtrentlige og varierer mellom læreverk.
 - 🟡 **Romanen og romananalyse** – utkast (349 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Bokmål, nynorsk og språkene i Norge** – utkast (352 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
@@ -163,7 +163,7 @@ Læreplan: [ARB01-03](https://www.udir.no/lk20/arb01-03/kompetansemaal-og-vurder
 
 - 🟡 **Arbeidsoppdrag og planlegging** – utkast (347 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **HMS og sikkerhet** – utkast (387 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
-- 🟡 **Samarbeid og vurdering** – utkast (346 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
+- 🟡 **Samarbeid og vurdering** – utkast (428 ord · 16 kort (15 kjerne) · 11 quiz · 15 i miniprøve · 28 noder i tankekart)
 - 🟡 **Kvalitet, levering og kundeservice** – utkast (356 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1087 ord · 22 kort (21 kjerne) · 12 quiz · 19 i miniprøve · 25 noder i tankekart)
 
@@ -728,7 +728,7 @@ Læreplan: [ENT01-04](https://www.udir.no/lk20/ent01-04/kompetansemaal-og-vurder
 Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurdering/kv966)
 
 - 🟡 **Klima, miljø og bærekraft** – utkast (358 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Teknologi og digitalt liv** – utkast (319 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Teknologi og digitalt liv** – utkast (449 ord · 19 kort (18 kjerne) · 12 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Migrasjon, identitet og mangfold** – utkast (373 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Studier og arbeid i fransktalende land** – utkast (335 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Å lese fransk litteratur** – utkast (379 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
@@ -992,12 +992,12 @@ Læreplan: [PSY01-04](https://www.udir.no/lk20/psy01-04/kompetansemaal-og-vurder
 
 - 🟡 **Psykologiske perspektiver** – utkast (420 ord · 16 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Forskningsmetoder og kildebruk i psykologi** – utkast (436 ord · 17 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
-- 🟡 **Anvendt psykologi og yrker** – utkast (390 ord · 16 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Anvendt psykologi og yrker** – utkast (502 ord · 18 kort (13 kjerne) · 11 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Nervesystemet, hjernen og hormonsystemet** – utkast (437 ord · 20 kort (20 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Sanser, persepsjon og kognisjon** – utkast (475 ord · 18 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Hukommelse** – utkast (454 ord · 18 kort (17 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Læring og læringsstrategier** – utkast (466 ord · 17 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
-- 🟡 **Motivasjon, mestring og læring** – utkast (467 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 17 noder i tankekart)
+- 🟡 **Motivasjon, mestring og læring** – utkast (545 ord · 17 kort (16 kjerne) · 11 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Arv, miljø, personlighet og identitet** – utkast (490 ord · 17 kort (16 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Tilknytning** – utkast (516 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Evolusjonspsykologi** – utkast (483 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
@@ -1098,7 +1098,7 @@ Læreplan: [FSP01-04](https://www.udir.no/lk20/fsp01-04/kompetansemaal-og-vurder
 - 🟡 **Migrasjon, identitet og mangfold** – utkast (380 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Studier og arbeid i tysktalende land** – utkast (350 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Å lese tysk litteratur** – utkast (362 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Ungdomskultur, fritid og språklæring** – utkast (377 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
+- 🟡 **Ungdomskultur, fritid og språklæring** – utkast (507 ord · 19 kort (17 kjerne) · 11 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1192 ord · 18 kort (14 kjerne) · 12 quiz · 18 i miniprøve · 25 noder i tankekart)
 
 ## Biologi 2 (vg3) – 12 av 12 temaer ferdig
@@ -1159,9 +1159,9 @@ Læreplan: [HIF01-04](https://www.udir.no/lk20/hif01-04/kompetansemaal-og-vurder
 - 🟡 **Filosofisk samtale, argumentasjon og kildearbeid** – utkast (427 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Vitenskap, pseudovitenskap, desinformasjon og konspirasjonsteorier** – utkast (440 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Metode, perspektiv og erkjennelse** – utkast (436 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Moderne tenkning og kritikken av den** – utkast (437 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **Moderne tenkning og kritikken av den** – utkast (498 ord · 17 kort (10 kjerne) · 11 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Veien til det moderne demokratiet – og hindrene** – utkast (387 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Autonomi, frihet, ansvar og det gode liv** – utkast (476 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Autonomi, frihet, ansvar og det gode liv** – utkast (556 ord · 18 kort (16 kjerne) · 12 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Etiske og eksistensielle spørsmål i nyere tid** – utkast (449 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 16 noder i tankekart)
 - 🟡 **Ideologier og økonomiske teorier** – utkast (438 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Kommunikasjon, teknologi og det offentlige ordskiftet** – utkast (414 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
@@ -1350,17 +1350,17 @@ Læreplan: [RTL01-05](https://www.udir.no/lk20/rtl01-05/kompetansemaal-og-vurder
 
 Læreplan: [POS02-02](https://www.udir.no/lk20/pos02-02/kompetansemaal-og-vurdering/kv892)
 
-- 🟡 **Kilder og informasjon i sosialkunnskap** – utkast (421 ord · 15 kort (8 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **Kilder og informasjon i sosialkunnskap** – utkast (508 ord · 16 kort (9 kjerne) · 11 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Samfunnsvitenskapelige metoder og teorier** – utkast (448 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
 - 🟡 **Velferdsstaten – institusjoner, verdier og framtid** – utkast (437 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Sosial ulikhet, marginalisering og utenforskap** – utkast (460 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Sosialisering i endring** – utkast (452 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
+- 🟡 **Sosialisering i endring** – utkast (513 ord · 17 kort (16 kjerne) · 11 quiz · 15 i miniprøve · 25 noder i tankekart)
 - 🟡 **Kjønn og identitet** – utkast (520 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Velferdsforskjeller og sosiale problemer** – utkast (455 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
-- 🟡 **Sosiale problemer og forebyggende tiltak** – utkast (442 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
+- 🟡 **Sosiale problemer og forebyggende tiltak** – utkast (555 ord · 18 kort (14 kjerne) · 12 quiz · 15 i miniprøve · 23 noder i tankekart)
 - 🟡 **Inkludering i arbeidsliv og velferdssamfunn** – utkast (461 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
 - 🟡 **Menneskerettigheter og velferdsstaten** – utkast (437 ord · 15 kort (9 kjerne) · 10 quiz · 15 i miniprøve · 21 noder i tankekart)
-- 🟡 **Behov i barne- og ungdomsårene** – utkast (476 ord · 15 kort (12 kjerne) · 10 quiz · 15 i miniprøve · 18 noder i tankekart)
+- 🟡 **Behov i barne- og ungdomsårene** – utkast (530 ord · 17 kort (14 kjerne) · 11 quiz · 15 i miniprøve · 22 noder i tankekart)
 - 🟡 **Vold og trakassering** – utkast (535 ord · 15 kort (11 kjerne) · 10 quiz · 15 i miniprøve · 20 noder i tankekart)
 - 🟡 **Kriser på individ- og samfunnsnivå** – utkast (470 ord · 15 kort (14 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
 - 🟡 **Repetisjon av hele faget** – utkast (1333 ord · 15 kort (14 kjerne) · 13 quiz · 20 i miniprøve · 29 noder i tankekart)
