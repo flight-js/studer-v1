@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Krumlinjet bevegelse",
+      "kort": "ferd langs en kurve, som krever en kraft vinkelrett på farten"
+    },
+    {
+      "begrep": "Jevn sirkelbevegelse",
+      "kort": "konstant banefart, men retningen endres hele tiden"
+    },
+    {
+      "begrep": "Periode T",
+      "kort": "tiden for én runde"
+    },
+    {
+      "begrep": "Banefart",
+      "kort": "v = 2πr / T"
+    },
+    {
+      "begrep": "Sentripetalakselerasjon",
+      "kort": "a = v²/r, rettet inn mot midten av sirkelen"
+    },
+    {
+      "begrep": "Sentripetalkraft",
+      "kort": "summen av kreftene inn mot midten: mv²/r"
+    },
+    {
+      "begrep": "Friksjon i sving",
+      "kort": "gir sentripetalkraften for en bil"
+    },
+    {
+      "begrep": "Loop – toppen",
+      "kort": "mg + N = mv² / r"
+    },
+    {
+      "begrep": "Minimumsfart i loop",
+      "kort": "v = √(gr) når N = 0"
+    },
+    {
+      "begrep": "Loop – bunnen",
+      "kort": "N − mg = mv² / r – du kjenner deg tyngre"
+    },
+    {
+      "begrep": "Dosert sving",
+      "kort": "kurve der veibanen heller innover, så normalkraften hjelper bilen rundt"
+    },
+    {
+      "begrep": "Sentrifugalkraft",
+      "kort": "ikke ekte; følelsen av å bli presset utover skyldes treghet"
+    },
+    {
+      "begrep": "Treghet",
+      "kort": "legemers tendens til å fortsette i rett linje med konstant fart"
+    },
+    {
+      "begrep": "Baneakselerasjon",
+      "kort": "fartsendring langs kurven når farten øker eller minker"
+    },
+    {
+      "begrep": "Snordrag",
+      "kort": "kraften i en snor som kan gi sentripetalkraft"
+    }
+  ]
 }

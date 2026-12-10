@@ -478,5 +478,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Coulombs lov",
+      "kort": "F = k · |q₁q₂| / r²"
+    },
+    {
+      "begrep": "Coulombs konstant",
+      "kort": "k = 8,99 · 10⁹ N·m²/C²"
+    },
+    {
+      "begrep": "Elektrisk feltstyrke",
+      "kort": "E = F / q – kraft per ladning"
+    },
+    {
+      "begrep": "Feltstyrke rundt punktladning",
+      "kort": "E = kQ / r²"
+    },
+    {
+      "begrep": "Feltlinjer",
+      "kort": "viser kraftens retning på en positiv ladning"
+    },
+    {
+      "begrep": "Homogent felt",
+      "kort": "like sterkt og med samme retning overalt"
+    },
+    {
+      "begrep": "Felt mellom plater",
+      "kort": "E = U / d"
+    },
+    {
+      "begrep": "Kraft i elektrisk felt",
+      "kort": "F = qE"
+    },
+    {
+      "begrep": "Arbeid i elektrisk felt",
+      "kort": "W = qU"
+    },
+    {
+      "begrep": "Elektronvolt",
+      "kort": "1 eV = 1,60 · 10⁻¹⁹ J"
+    },
+    {
+      "begrep": "Elektronkanon",
+      "kort": "akselererer negativt ladde partikler med en høy spenning, som i et gammelt TV-rør"
+    },
+    {
+      "begrep": "Fart etter akselerasjon",
+      "kort": "v = √(2qU / m) når partikkelen starter i ro"
+    },
+    {
+      "begrep": "Parabelbane i felt",
+      "kort": "ladning sendt vinkelrett inn mellom to ladde plater følger en buet kurve"
+    },
+    {
+      "begrep": "Kondensator",
+      "kort": "lagrer energi i det elektriske feltet mellom plater"
+    },
+    {
+      "begrep": "Elektrisk og gravitasjonell kraft",
+      "kort": "begge avtar med 1/r², men Coulombs lov gir langt større verdier"
+    }
+  ]
 }

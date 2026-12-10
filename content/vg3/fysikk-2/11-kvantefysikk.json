@@ -451,5 +451,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kvantisering",
+      "kort": "energien kan bare ha bestemte verdier"
+    },
+    {
+      "begrep": "Foton",
+      "kort": "energipakke av lys, med E = hf"
+    },
+    {
+      "begrep": "Fotonenergi",
+      "kort": "E = hf = hc/λ"
+    },
+    {
+      "begrep": "Plancks konstant",
+      "kort": "h = 6,63 · 10⁻³⁴ J·s"
+    },
+    {
+      "begrep": "Fotoelektrisk effekt",
+      "kort": "lys over en grensefrekvens river løs negativt ladde partikler fra metall"
+    },
+    {
+      "begrep": "Løsrivningsarbeid",
+      "kort": "minste energi som trengs for å frigjøre et elektron fra metallet"
+    },
+    {
+      "begrep": "Bølge–partikkel-dualitet",
+      "kort": "lys og elektroner viser interferens i noen forsøk og opptrer som enkeltkorn i andre"
+    },
+    {
+      "begrep": "Dobbeltspalteforsøket",
+      "kort": "gir interferensmønster selv med én partikkel om gangen"
+    },
+    {
+      "begrep": "de Broglie-bølgelengde",
+      "kort": "λ = h / p"
+    },
+    {
+      "begrep": "Uskarphetsrelasjonen",
+      "kort": "posisjon og bevegelsesmengde kan ikke kjennes nøyaktig samtidig"
+    },
+    {
+      "begrep": "Tunnellering",
+      "kort": "partikler kan passere barrierer de klassisk ikke kan komme over"
+    },
+    {
+      "begrep": "Superposisjon",
+      "kort": "et kvanteobjekt kan være i flere tilstander samtidig"
+    },
+    {
+      "begrep": "Sammenfiltring",
+      "kort": "partikler med koblede egenskaper selv over lange avstander"
+    },
+    {
+      "begrep": "Kvantebit",
+      "kort": "qubit: informasjonsenhet som kan være 0 og 1 samtidig i superposisjon"
+    }
+  ]
 }

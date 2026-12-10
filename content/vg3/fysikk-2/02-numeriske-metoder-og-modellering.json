@@ -463,5 +463,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Numerisk metode",
+      "kort": "å regne seg fram steg for steg i stedet for med en formel"
+    },
+    {
+      "begrep": "Tidssteg Δt",
+      "kort": "den lille tidsperioden hvert beregningssteg dekker"
+    },
+    {
+      "begrep": "Eulers metode",
+      "kort": "oppdaterer fart og posisjon med a·Δt og v·Δt i hvert steg"
+    },
+    {
+      "begrep": "Oppdatering av fart",
+      "kort": "v_ny = v + a · Δt"
+    },
+    {
+      "begrep": "Oppdatering av posisjon",
+      "kort": "x_ny = x + v · Δt"
+    },
+    {
+      "begrep": "Lite tidssteg",
+      "kort": "gir mer nøyaktige resultater, men flere beregninger"
+    },
+    {
+      "begrep": "Halvering av tidssteget",
+      "kort": "kontroll: endrer svaret seg lite når Δt deles på to, er Δt godt nok"
+    },
+    {
+      "begrep": "Terminalfart",
+      "kort": "fart der luftmotstanden er like stor som tyngden"
+    },
+    {
+      "begrep": "Komponenter",
+      "kort": "x- og y-deler av en vektor som regnes hver for seg"
+    },
+    {
+      "begrep": "Løkke",
+      "kort": "programdel som gjentar beregningene"
+    },
+    {
+      "begrep": "Parameter",
+      "kort": "konstant i modellen som kan justeres, som k"
+    },
+    {
+      "begrep": "Simulering",
+      "kort": "datamodell som etterligner et fysisk fenomen"
+    },
+    {
+      "begrep": "Ellipsebane",
+      "kort": "banen til en planet rundt sola"
+    },
+    {
+      "begrep": "Modellvurdering",
+      "kort": "sammenligning av simulering og målinger"
+    }
+  ]
 }

@@ -448,5 +448,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Magnetfelt",
+      "kort": "område rundt en stavmagnet eller strømførende leder der en kompassnål påvirkes"
+    },
+    {
+      "begrep": "Feltlinjer rundt magnet",
+      "kort": "går ut fra nordpolen og inn mot sørpolen"
+    },
+    {
+      "begrep": "Felt rundt rett leder",
+      "kort": "sirkulære linjer omkring den strømførende tråden, med retning etter høyrehåndsregelen"
+    },
+    {
+      "begrep": "Elektromagnet",
+      "kort": "strømførende spole med jernkjerne, som trekker til seg jern bare når strømmen er på"
+    },
+    {
+      "begrep": "Magnetisk flukstetthet B",
+      "kort": "hvor sterkt feltet er, målt i tesla (T)"
+    },
+    {
+      "begrep": "Tesla",
+      "kort": "enheten for magnetisk flukstetthet"
+    },
+    {
+      "begrep": "Høyrehåndsregel",
+      "kort": "hjelper å finne retningen på magnetisk kraft"
+    },
+    {
+      "begrep": "Magnetfelt og arbeid",
+      "kort": "kraften står vinkelrett på farten, så banefarten og energien endres ikke"
+    },
+    {
+      "begrep": "Elektromotor",
+      "kort": "bruker kraften på strømførende sløyfer til å rotere"
+    },
+    {
+      "begrep": "Massespektrometer",
+      "kort": "sorterer ioner etter forholdet m/q ut fra radien i sirkelbanen"
+    },
+    {
+      "begrep": "Nordlys",
+      "kort": "ladde partikler fra solvinden som får atmosfæren til å lyse"
+    },
+    {
+      "begrep": "Solvinden",
+      "kort": "strøm av ladde partikler fra sola"
+    }
+  ]
 }

@@ -449,5 +449,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Generator",
+      "kort": "gjør mekanisk energi om til elektrisk energi ved induksjon"
+    },
+    {
+      "begrep": "Vekselspenning",
+      "kort": "elektrisk potensialforskjell som bytter retning mange ganger i sekundet, 50 Hz i stikkontakten"
+    },
+    {
+      "begrep": "50 Hz",
+      "kort": "frekvensen i det norske strømnettet"
+    },
+    {
+      "begrep": "Turbin",
+      "kort": "hjul som drives av vann, damp eller vind og driver generatoren"
+    },
+    {
+      "begrep": "Vannkraft",
+      "kort": "fornybar og regulerbar; gir det meste av strømmen i Norge"
+    },
+    {
+      "begrep": "Vindkraft",
+      "kort": "vinden driver rotorblader og generator – varierende produksjon"
+    },
+    {
+      "begrep": "Solceller",
+      "kort": "gjør lys direkte om til strøm uten induksjon"
+    },
+    {
+      "begrep": "Transformator",
+      "kort": "to spoler rundt en jernkjerne som endrer spenningen"
+    },
+    {
+      "begrep": "Høyspentoverføring",
+      "kort": "høy spenning gir lav strøm og lite varmetap"
+    },
+    {
+      "begrep": "Varmetap",
+      "kort": "P_tap = R · I²"
+    },
+    {
+      "begrep": "Induksjonstopp",
+      "kort": "varierende magnetfelt gir virvelstrømmer i kjelen"
+    },
+    {
+      "begrep": "Trådløs lading",
+      "kort": "spole i laderen induserer strøm i spole i telefonen"
+    },
+    {
+      "begrep": "Regenerativ bremsing",
+      "kort": "elbilens motor gjør bevegelsesenergi om til strøm og lader batteriet når den sakker ned"
+    },
+    {
+      "begrep": "Virvelstrømsbrems",
+      "kort": "magnetisk nedbremsing uten friksjon, brukt i tog og fritt fall-tårn"
+    }
+  ]
 }

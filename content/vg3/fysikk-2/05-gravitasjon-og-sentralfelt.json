@@ -466,5 +466,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Newtons gravitasjonslov",
+      "kort": "F = γ · m₁ · m₂ / r²"
+    },
+    {
+      "begrep": "Gravitasjonskonstanten",
+      "kort": "γ = 6,67 · 10⁻¹¹ N·m²/kg²"
+    },
+    {
+      "begrep": "Gravitasjonsfeltstyrke",
+      "kort": "g = γM / r²"
+    },
+    {
+      "begrep": "Sentralfelt",
+      "kort": "område der kraftlinjene peker inn mot ett punkt, som rundt jorda"
+    },
+    {
+      "begrep": "Potensiell energi i sentralfelt",
+      "kort": "E_p = −γMm / r, med null uendelig langt unna"
+    },
+    {
+      "begrep": "Energibevaring i bane",
+      "kort": "½mv² − γMm/r er konstant når bare gravitasjonen virker"
+    },
+    {
+      "begrep": "Unnslipningsfart",
+      "kort": "v = √(2γM / r) – omtrent 11,2 km/s for jorda"
+    },
+    {
+      "begrep": "Banefart i sirkelbane",
+      "kort": "v = √(γM / r)"
+    },
+    {
+      "begrep": "Omløpstid",
+      "kort": "T = 2πr / v"
+    },
+    {
+      "begrep": "Geostasjonær bane",
+      "kort": "omløpstid ett døgn over ekvator, omtrent 36 000 km over bakken"
+    },
+    {
+      "begrep": "Keplers første lov",
+      "kort": "planetene går i ellipser med sola i ett brennpunkt"
+    },
+    {
+      "begrep": "Keplers andre lov",
+      "kort": "like store arealer på like lang tid"
+    },
+    {
+      "begrep": "Keplers tredje lov",
+      "kort": "T² / r³ er lik for alle planetene rundt sola"
+    },
+    {
+      "begrep": "Vektløshet",
+      "kort": "følelse av å være uten vekt i fritt fall"
+    },
+    {
+      "begrep": "Romstasjonen",
+      "kort": "går omtrent 400 km over bakken med omløpstid rundt 92 min"
+    }
+  ]
 }

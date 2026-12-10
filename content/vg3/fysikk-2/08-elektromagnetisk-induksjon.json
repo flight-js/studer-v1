@@ -452,5 +452,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Elektromagnetisk induksjon",
+      "kort": "endret fluks gjennom en sløyfe skaper en spenning, som i en generator"
+    },
+    {
+      "begrep": "Elektromotorisk spenning",
+      "kort": "den induserte drivkraften i en krets, skrevet ε og målt i volt"
+    },
+    {
+      "begrep": "Michael Faraday",
+      "kort": "oppdaget induksjon i 1831"
+    },
+    {
+      "begrep": "Magnetisk fluks",
+      "kort": "Φ = B · A · cos θ, målt i weber"
+    },
+    {
+      "begrep": "Weber",
+      "kort": "enheten for magnetisk fluks"
+    },
+    {
+      "begrep": "Faradays induksjonslov",
+      "kort": "ε = −N · ΔΦ / Δt"
+    },
+    {
+      "begrep": "Vindinger",
+      "kort": "antall runder i en spole – flere gir større spenning"
+    },
+    {
+      "begrep": "Lenz' regel",
+      "kort": "indusert strøm motvirker endringen som skapte den"
+    },
+    {
+      "begrep": "Energibevaring og Lenz",
+      "kort": "man må gjøre arbeid for å skape den induserte strømmen"
+    },
+    {
+      "begrep": "Virvelstrømmer",
+      "kort": "ladninger som induseres til å gå i ring i metall og bremser bevegelsen"
+    },
+    {
+      "begrep": "Magnet i kobberrør",
+      "kort": "faller langsomt på grunn av virvelstrømmer"
+    },
+    {
+      "begrep": "Stillestående magnet",
+      "kort": "gir ingen indusert spenning"
+    },
+    {
+      "begrep": "Fortegnsskifte",
+      "kort": "den induserte spenningen bytter retning når magneten trekkes ut i stedet for inn"
+    },
+    {
+      "begrep": "Areal under ε–t-graf",
+      "kort": "tilsvarer den totale fluksendringen"
+    }
+  ]
 }

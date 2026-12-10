@@ -473,5 +473,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vektor",
+      "kort": "størrelse med både verdi og retning"
+    },
+    {
+      "begrep": "Dekomponering",
+      "kort": "å splitte en vektor i x- og y-del med cos og sin"
+    },
+    {
+      "begrep": "v₀ₓ",
+      "kort": "v₀ · cos α"
+    },
+    {
+      "begrep": "v₀ᵧ",
+      "kort": "v₀ · sin α"
+    },
+    {
+      "begrep": "Skrått kast",
+      "kort": "konstant fart horisontalt og konstant akselerasjon vertikalt"
+    },
+    {
+      "begrep": "Parabel",
+      "kort": "banen til et skrått kast uten luftmotstand"
+    },
+    {
+      "begrep": "Toppunkt",
+      "kort": "høyeste posisjon i et kast, der vᵧ = 0"
+    },
+    {
+      "begrep": "Maksimal høyde",
+      "kort": "h = v₀ᵧ² / (2g)"
+    },
+    {
+      "begrep": "Rekkevidde",
+      "kort": "R = v₀² · sin(2α) / g på flat mark"
+    },
+    {
+      "begrep": "Horisontalt kast",
+      "kort": "utskyting med bare vannrett startfart; falltiden avhenger bare av høyden"
+    },
+    {
+      "begrep": "Uavhengige bevegelser",
+      "kort": "x- og y-retningen kan regnes ut hver for seg i skrått kast"
+    },
+    {
+      "begrep": "Luftmotstand i kast",
+      "kort": "gir kortere, lavere og usymmetrisk bane"
+    }
+  ]
 }

@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotese",
+      "kort": "testbar påstand om en sammenheng"
+    },
+    {
+      "begrep": "Absolutt usikkerhet",
+      "kort": "feilmarginen oppgitt i samme enhet som målingen, som ±0,2 cm"
+    },
+    {
+      "begrep": "Relativ usikkerhet",
+      "kort": "feilmarginen delt på målt verdi, ofte i prosent"
+    },
+    {
+      "begrep": "Standardavvik",
+      "kort": "mål på spredningen i gjentatte målinger"
+    },
+    {
+      "begrep": "Usikkerhet ved addisjon",
+      "kort": "ved summer og differanser legges feilmarginene i samme enhet sammen"
+    },
+    {
+      "begrep": "Usikkerhet ved multiplikasjon",
+      "kort": "ved produkter og kvotienter legges de prosentvise feilmarginene sammen"
+    },
+    {
+      "begrep": "Linearisering",
+      "kort": "å plotte størrelser slik at sammenhengen blir en rett linje"
+    },
+    {
+      "begrep": "Systematisk feil",
+      "kort": "avvik som trekker alle målingene i samme retning, som en skjev vekt"
+    },
+    {
+      "begrep": "Gyldighet",
+      "kort": "om funnene faktisk støtter konklusjonen"
+    },
+    {
+      "begrep": "CERN",
+      "kort": "europeisk forskningssenter for partikkelfysikk der Norge er medlem"
+    },
+    {
+      "begrep": "Higgs-partikkelen",
+      "kort": "påvist ved CERN i 2012; forklarer hvordan elementærpartikler får masse"
+    },
+    {
+      "begrep": "LIGO",
+      "kort": "detektor som målte gravitasjonsbølger i 2015"
+    },
+    {
+      "begrep": "Gravitasjonsbølger",
+      "kort": "krusninger i romtiden fra for eksempel sorte hull som smelter sammen"
+    },
+    {
+      "begrep": "Event Horizon Telescope",
+      "kort": "globalt nettverk av radioantenner som avbildet et sort hull i 2019"
+    },
+    {
+      "begrep": "James Webb-romteleskopet",
+      "kort": "infrarødt observatorium i rommet fra 2021 som studerer de første galaksene"
+    }
+  ]
 }

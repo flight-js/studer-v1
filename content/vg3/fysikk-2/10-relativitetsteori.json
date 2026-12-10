@@ -448,5 +448,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Inertialsystem",
+      "kort": "referansesystem som beveger seg med konstant fart"
+    },
+    {
+      "begrep": "Første postulat",
+      "kort": "fysikkens lover er like i alle inertialsystemer"
+    },
+    {
+      "begrep": "Andre postulat",
+      "kort": "lysfarten i vakuum er lik for alle observatører"
+    },
+    {
+      "begrep": "Samtidighetens relativitet",
+      "kort": "to hendelser på likt for én observatør skjer ikke på likt for en annen"
+    },
+    {
+      "begrep": "Tidsforlengelse",
+      "kort": "t = γ · t₀ – klokker i bevegelse går langsommere"
+    },
+    {
+      "begrep": "Gammafaktoren",
+      "kort": "γ = 1 / √(1 − v²/c²)"
+    },
+    {
+      "begrep": "Egentid",
+      "kort": "tiden målt av en klokke som følger med"
+    },
+    {
+      "begrep": "Myoner",
+      "kort": "partikler som når bakken takket være tidsforlengelse"
+    },
+    {
+      "begrep": "Lengdeforkortning",
+      "kort": "L = L₀ / γ i fartsretningen"
+    },
+    {
+      "begrep": "Ekvivalensprinsippet",
+      "kort": "gravitasjon og akselerasjon kan ikke skilles i et lukket rom"
+    },
+    {
+      "begrep": "Krum romtid",
+      "kort": "Einstein: masse og energi bøyer rom og tid, og det oppleves som gravitasjon"
+    },
+    {
+      "begrep": "Lysavbøyning",
+      "kort": "lys bøyes rundt massive legemer – målt i 1919"
+    },
+    {
+      "begrep": "Gravitasjonell tidsforlengelse",
+      "kort": "klokker går saktere nær store masser, som ved jordoverflaten enn i bane"
+    },
+    {
+      "begrep": "GPS og relativitet",
+      "kort": "satellittene må korrigeres, ellers blir posisjonen gal"
+    }
+  ]
 }
