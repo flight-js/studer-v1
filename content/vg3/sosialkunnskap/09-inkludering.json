@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Inkludering",
+      "kort": "at alle kan delta og oppleve tilhørighet – fellesskapet tilpasser seg"
+    },
+    {
+      "begrep": "Integrering",
+      "kort": "deltakelse i fellesskapet med rett til å beholde egen kultur"
+    },
+    {
+      "begrep": "Assimilering",
+      "kort": "minoriteter må bli lik majoriteten"
+    },
+    {
+      "begrep": "Segregering",
+      "kort": "grupper lever atskilt"
+    },
+    {
+      "begrep": "Barriere",
+      "kort": "hindring for deltakelse, som diskriminering eller språk"
+    },
+    {
+      "begrep": "Arbeidstrening",
+      "kort": "tiltak der en ledig prøver seg i en ordinær jobb med oppfølging"
+    },
+    {
+      "begrep": "Lønnstilskudd",
+      "kort": "NAV dekker deler av lønnen for en periode"
+    },
+    {
+      "begrep": "Individuell jobbstøtte (IPS)",
+      "kort": "tett oppfølging ut i ordinært arbeid ved psykiske plager eller rus"
+    },
+    {
+      "begrep": "Kvalifiseringsprogrammet",
+      "kort": "tett oppfølging for personer med svært svak arbeidstilknytning"
+    },
+    {
+      "begrep": "Introduksjonsprogrammet",
+      "kort": "opplæring i norsk, samfunnskunnskap og arbeid for flyktninger"
+    },
+    {
+      "begrep": "IA-avtalen",
+      "kort": "samarbeid mellom staten og partene i arbeidslivet om lavere sykefravær og frafall"
+    },
+    {
+      "begrep": "Universell utforming",
+      "kort": "løsninger som kan brukes av alle uten spesialtilpasning"
+    },
+    {
+      "begrep": "Anonymiserte søknader",
+      "kort": "tiltak mot diskriminering i ansettelser"
+    },
+    {
+      "begrep": "Frivillighet",
+      "kort": "idrettslag, kor og organisasjoner som arenaer for inkludering"
+    },
+    {
+      "begrep": "Gjensidig ansvar",
+      "kort": "både individ og samfunn må bidra til inkludering"
+    }
+  ]
 }

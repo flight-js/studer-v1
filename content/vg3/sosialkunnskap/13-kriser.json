@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Krise",
+      "kort": "situasjon der vanlige måter å mestre på ikke strekker til"
+    },
+    {
+      "begrep": "Utviklingskrise",
+      "kort": "påkjenning knyttet til livsoverganger, som pubertet eller å bli forelder"
+    },
+    {
+      "begrep": "Traumatisk krise",
+      "kort": "sjokkartet reaksjon på en plutselig og uventet hendelse, som en ulykke"
+    },
+    {
+      "begrep": "Normale krisereaksjoner",
+      "kort": "sjokk, angst, søvnvansker, sinne og sorg"
+    },
+    {
+      "begrep": "Problemfokusert mestring",
+      "kort": "å gjøre noe med selve situasjonen"
+    },
+    {
+      "begrep": "Emosjonsfokusert mestring",
+      "kort": "å dempe følelsene situasjonen gir"
+    },
+    {
+      "begrep": "Kriseteam",
+      "kort": "kommunalt team som hjelper ved alvorlige hendelser"
+    },
+    {
+      "begrep": "Ansvarsprinsippet",
+      "kort": "den som har oppgaven til vanlig, har den også når noe går galt"
+    },
+    {
+      "begrep": "Likhetsprinsippet",
+      "kort": "organiseringen i en krise skal ligne den vanlige"
+    },
+    {
+      "begrep": "Nærhetsprinsippet",
+      "kort": "kriser håndteres på lavest mulig nivå"
+    },
+    {
+      "begrep": "Samvirkeprinsippet",
+      "kort": "alle aktører har plikt til å samarbeide"
+    },
+    {
+      "begrep": "DSB",
+      "kort": "Direktoratet for samfunnssikkerhet og beredskap"
+    },
+    {
+      "begrep": "Totalforsvaret",
+      "kort": "samarbeid mellom sivile og militære ressurser"
+    },
+    {
+      "begrep": "Egenberedskap",
+      "kort": "husholdningens evne til å klare seg selv i en uke uten strøm og vann"
+    },
+    {
+      "begrep": "Evaluering",
+      "kort": "gjennomgang etter en krise for å lære, som koronakommisjonen"
+    }
+  ]
 }

@@ -495,5 +495,79 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosialt problem",
+      "kort": "forhold som skader mange og som samfunnet bør gjøre noe med"
+    },
+    {
+      "begrep": "Objektivt syn",
+      "kort": "problemet kan måles"
+    },
+    {
+      "begrep": "Konstruktivistisk syn",
+      "kort": "noe blir et problem når det defineres som det"
+    },
+    {
+      "begrep": "Risikofaktor",
+      "kort": "forhold som øker sannsynligheten for problemer, som rus eller mobbing"
+    },
+    {
+      "begrep": "Beskyttende faktor",
+      "kort": "reduserer sannsynligheten for problemer"
+    },
+    {
+      "begrep": "Primærforebygging",
+      "kort": "hindre at problemer oppstår"
+    },
+    {
+      "begrep": "Sekundærforebygging",
+      "kort": "fange opp tidlig og stoppe utviklingen"
+    },
+    {
+      "begrep": "Tertiærforebygging",
+      "kort": "hindre at problemet forverres eller gjentar seg"
+    },
+    {
+      "begrep": "Utekontakt",
+      "kort": "oppsøker ungdom der de er"
+    },
+    {
+      "begrep": "Oppfølgingstjenesten",
+      "kort": "følger opp unge som ikke er i skole eller arbeid"
+    },
+    {
+      "begrep": "Bekymringssamtale",
+      "kort": "møte mellom politi, ungdom og foresatte når en ung person er på glid"
+    },
+    {
+      "begrep": "SLT-modellen",
+      "kort": "samordning av lokale kriminalitetsforebyggende tiltak"
+    },
+    {
+      "begrep": "Stigmatisering",
+      "kort": "at en gruppe stemples negativt"
+    },
+    {
+      "begrep": "Evaluering",
+      "kort": "undersøkelse av om et tiltak virker"
+    },
+    {
+      "begrep": "Radikalisering",
+      "kort": "prosess der noen får ekstreme holdninger som kan føre til vold"
+    },
+    {
+      "begrep": "Mertons spenningsteori",
+      "kort": "avvik oppstår når folk mangler lovlige midler til å nå målene samfunnet setter"
+    },
+    {
+      "begrep": "Stemplingsteori",
+      "kort": "Becker: normbrudd blir til når andre setter merkelapp på noen"
+    },
+    {
+      "begrep": "Subkultur",
+      "kort": "gruppe med egne normer og stil innenfor et større samfunn, som punkere"
+    }
+  ]
 }

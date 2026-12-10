@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Velferdsstat",
+      "kort": "det offentlige tar stort ansvar for innbyggernes helse, utdanning og inntekt"
+    },
+    {
+      "begrep": "Folketrygden",
+      "kort": "sosialforsikring fra 1967 med pensjon, sykepenger og mer"
+    },
+    {
+      "begrep": "NAV",
+      "kort": "Arbeids- og velferdsforvaltningen med arbeidsrettede tiltak"
+    },
+    {
+      "begrep": "Helseforetak",
+      "kort": "statlig eide selskaper som driver sykehusene"
+    },
+    {
+      "begrep": "Kommunens velferdsoppgaver",
+      "kort": "barnehage, grunnskole, helse- og omsorgstjenester, sosialhjelp"
+    },
+    {
+      "begrep": "Universalitet",
+      "kort": "ytelser gjelder alle som fyller vilkårene"
+    },
+    {
+      "begrep": "Behovsprøving",
+      "kort": "ytelser gis bare til dem som trenger dem"
+    },
+    {
+      "begrep": "Solidaritet",
+      "kort": "de som har mye, bidrar til dem som trenger det"
+    },
+    {
+      "begrep": "Omfordeling",
+      "kort": "skatter og overføringer jevner ut forskjeller"
+    },
+    {
+      "begrep": "Arbeidslinja",
+      "kort": "prinsippet om at det skal lønne seg å jobbe framfor å motta stønad"
+    },
+    {
+      "begrep": "Esping-Andersen",
+      "kort": "delte velferdsstater inn i nordisk, liberal og konservativ modell"
+    },
+    {
+      "begrep": "Handlingsregelen",
+      "kort": "staten kan over tid bruke omtrent 3 % av fondet per år"
+    },
+    {
+      "begrep": "Eldrebølgen",
+      "kort": "andelen over 67 år øker, som gir flere pensjonister per arbeidstaker"
+    },
+    {
+      "begrep": "Velferdsteknologi",
+      "kort": "digitale hjelpemidler som gir eldre og syke en tryggere og mer selvstendig hverdag"
+    },
+    {
+      "begrep": "Tillit",
+      "kort": "grunnlaget for at folk betaler skatt og støtter velferdsstaten"
+    }
+  ]
 }

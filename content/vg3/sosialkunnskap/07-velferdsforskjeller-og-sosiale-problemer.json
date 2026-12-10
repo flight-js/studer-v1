@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Velferdsforskjeller",
+      "kort": "ulikheter i levekår som inntekt, bolig, helse og utdanning"
+    },
+    {
+      "begrep": "Sosial gradient",
+      "kort": "for hvert trinn opp på stigen blir helsen bedre"
+    },
+    {
+      "begrep": "Levealdersforskjeller",
+      "kort": "høy inntekt og utdanning gir i gjennomsnitt flere leveår"
+    },
+    {
+      "begrep": "Toveis sammenheng",
+      "kort": "fattigdom kan gi sykdom, og sykdom kan gi fattigdom"
+    },
+    {
+      "begrep": "Trangboddhet",
+      "kort": "for lite plass i boligen i forhold til antall personer"
+    },
+    {
+      "begrep": "Vedvarende lavinntekt",
+      "kort": "husholdningen har hatt svært lite å leve av i minst tre år på rad"
+    },
+    {
+      "begrep": "Opphopning av levekårsutfordringer",
+      "kort": "mange problemer samlet i samme område eller familie"
+    },
+    {
+      "begrep": "Segregering",
+      "kort": "at grupper bor og lever atskilt"
+    },
+    {
+      "begrep": "Områdesatsing",
+      "kort": "samlet innsats i utsatte bydeler"
+    },
+    {
+      "begrep": "Fritidskort",
+      "kort": "statlig ordning som dekker kontingent så alle barn kan delta i aktiviteter"
+    },
+    {
+      "begrep": "Folkehelsetiltak",
+      "kort": "grep som når hele befolkningen, som sukkeravgift eller gang- og sykkelveier"
+    },
+    {
+      "begrep": "Proporsjonal universalisme",
+      "kort": "tiltak for alle, men mer innsats der behovet er størst"
+    },
+    {
+      "begrep": "Tredjevariabel",
+      "kort": "en faktor som påvirker begge forholdene i en sammenheng"
+    },
+    {
+      "begrep": "Frafall",
+      "kort": "å ikke fullføre videregående opplæring"
+    },
+    {
+      "begrep": "Sosiale problemer",
+      "kort": "forhold som skader mange og krever samfunnets innsats"
+    }
+  ]
 }

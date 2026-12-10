@@ -437,5 +437,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vold",
+      "kort": "handling som skader, skremmer eller krenker for å styre en annen"
+    },
+    {
+      "begrep": "Psykisk vold",
+      "kort": "trusler, kontroll, ydmykelser og isolering"
+    },
+    {
+      "begrep": "Seksuell vold",
+      "kort": "handlinger med kjønnslig innhold uten samtykke, som befamling eller overgrep"
+    },
+    {
+      "begrep": "Økonomisk vold",
+      "kort": "å kontrollere den andres penger"
+    },
+    {
+      "begrep": "Digital vold",
+      "kort": "overvåking, deling av bilder og trusler på nett"
+    },
+    {
+      "begrep": "Latent vold",
+      "kort": "frykten for nye overgrep, som styrer hverdagen"
+    },
+    {
+      "begrep": "Vold i nære relasjoner",
+      "kort": "overgrep mellom partnere eller mot barn i familien"
+    },
+    {
+      "begrep": "Negativ sosial kontroll",
+      "kort": "familie eller miljø begrenser en persons frihet"
+    },
+    {
+      "begrep": "Seksuell trakassering",
+      "kort": "uønsket flørting, kommentarer eller berøring som er krenkende eller plagsom"
+    },
+    {
+      "begrep": "Mobbing",
+      "kort": "gjentatte negative handlinger mot en som har vanskelig for å forsvare seg"
+    },
+    {
+      "begrep": "Netthets",
+      "kort": "trakassering i sosiale medier og kommentarfelt"
+    },
+    {
+      "begrep": "Statens barnehus",
+      "kort": "sted der barn avhøres og får hjelp etter vold eller overgrep"
+    },
+    {
+      "begrep": "Krisesenter",
+      "kort": "tilbud for personer utsatt for vold i nære relasjoner"
+    },
+    {
+      "begrep": "Alternativ til Vold",
+      "kort": "behandlingstilbud for dem som slår eller truer sine nærmeste"
+    }
+  ]
 }

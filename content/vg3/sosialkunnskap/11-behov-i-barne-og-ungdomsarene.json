@@ -472,5 +472,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fysiske behov",
+      "kort": "mat, søvn, bolig, klær og helsehjelp"
+    },
+    {
+      "begrep": "Trygghet",
+      "kort": "forutsigbarhet og beskyttelse mot vold og overgrep"
+    },
+    {
+      "begrep": "Tilknytning",
+      "kort": "nære, stabile relasjoner til omsorgspersoner"
+    },
+    {
+      "begrep": "Anerkjennelse",
+      "kort": "å bli sett, verdsatt og tatt på alvor"
+    },
+    {
+      "begrep": "Mestring",
+      "kort": "å oppleve at man får til noe"
+    },
+    {
+      "begrep": "Maslows behovspyramide",
+      "kort": "mat og søvn, trygghet, tilhørighet, anerkjennelse og selvrealisering, fra bunn til topp"
+    },
+    {
+      "begrep": "Selvrealisering",
+      "kort": "toppen av Maslows pyramide – utvikle sitt potensial"
+    },
+    {
+      "begrep": "Selvbestemmelsesteorien",
+      "kort": "Deci og Ryan: behov for autonomi, kompetanse og tilhørighet"
+    },
+    {
+      "begrep": "Autonomi",
+      "kort": "å oppleve at man selv styrer handlingene sine"
+    },
+    {
+      "begrep": "Omsorgssvikt",
+      "kort": "når barnet over tid ikke får den trygghet, pleie og oppfølging det trenger"
+    },
+    {
+      "begrep": "Livsmestring",
+      "kort": "å håndtere utfordringer og ta gode valg"
+    },
+    {
+      "begrep": "Barnetrygd",
+      "kort": "universell ytelse til familier med barn"
+    },
+    {
+      "begrep": "Skolehelsetjenesten",
+      "kort": "gratis tilbud til elever med sykepleier, lege og samtaler om trivsel"
+    },
+    {
+      "begrep": "PPT",
+      "kort": "pedagogisk-psykologisk tjeneste"
+    },
+    {
+      "begrep": "Én trygg voksen",
+      "kort": "en viktig beskyttende faktor"
+    },
+    {
+      "begrep": "Eriksons livsfaser",
+      "kort": "åtte stadier, hvert med en sentral utfordring, som identitet i ungdomstiden"
+    },
+    {
+      "begrep": "Identitet mot rolleforvirring",
+      "kort": "Eriksons utfordring i ungdomstiden: å finne ut hvem man er"
+    }
+  ]
 }

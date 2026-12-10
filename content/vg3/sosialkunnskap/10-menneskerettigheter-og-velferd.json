@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Verdenserklæringen",
+      "kort": "FNs grunnleggende dokument om universelle friheter, vedtatt 10. desember 1948"
+    },
+    {
+      "begrep": "SP",
+      "kort": "Konvensjonen om sivile og politiske rettigheter"
+    },
+    {
+      "begrep": "ØSK",
+      "kort": "Konvensjonen om økonomiske, sosiale og kulturelle rettigheter"
+    },
+    {
+      "begrep": "Velferd som rettighet",
+      "kort": "hjelp fra staten ses som et krav innbyggerne har, ikke som veldedighet"
+    },
+    {
+      "begrep": "Grunnloven § 104",
+      "kort": "barnets beste og barns rett til å bli hørt"
+    },
+    {
+      "begrep": "Grunnloven § 109",
+      "kort": "rett til utdanning"
+    },
+    {
+      "begrep": "Grunnloven § 110",
+      "kort": "rett til arbeid eller støtte"
+    },
+    {
+      "begrep": "Barnets beste",
+      "kort": "hovedhensyn i alle avgjørelser som angår mindreårige, etter konvensjonens artikkel 3"
+    },
+    {
+      "begrep": "Retten til å bli hørt",
+      "kort": "barnekonvensjonen artikkel 12"
+    },
+    {
+      "begrep": "CRPD",
+      "kort": "FN-konvensjonen om rettighetene til mennesker med nedsatt funksjonsevne"
+    },
+    {
+      "begrep": "Barneombudet",
+      "kort": "skal fremme barns interesser"
+    },
+    {
+      "begrep": "NIM",
+      "kort": "Norges institusjon for menneskerettigheter"
+    },
+    {
+      "begrep": "Diskrimineringsnemnda",
+      "kort": "klageorgan som avgjør saker om usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "FN-komiteer",
+      "kort": "vurderer hvordan land følger konvensjonene"
+    },
+    {
+      "begrep": "Gradvis oppfyllelse",
+      "kort": "sosiale og økonomiske krav innfris etter hvert, ut fra landets ressurser"
+    }
+  ]
 }

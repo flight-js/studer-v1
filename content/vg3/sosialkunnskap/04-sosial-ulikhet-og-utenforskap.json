@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosial ulikhet",
+      "kort": "ulik tilgang til inntekt, formue, utdanning, helse, makt og status"
+    },
+    {
+      "begrep": "Gini-koeffisienten",
+      "kort": "mål på inntektsulikhet fra 0 til 1"
+    },
+    {
+      "begrep": "Relativ fattigdom",
+      "kort": "under 60 % av medianinntekten – kan ikke delta på vanlige aktiviteter"
+    },
+    {
+      "begrep": "Absolutt fattigdom",
+      "kort": "mangler mat, bolig og klær"
+    },
+    {
+      "begrep": "Marginalisering",
+      "kort": "prosess der noen skyves ut mot kanten av samfunnet"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "å ikke være med i viktige fellesskap som jobb og utdanning"
+    },
+    {
+      "begrep": "Sosial arv",
+      "kort": "levekår og muligheter overføres fra foreldre til barn"
+    },
+    {
+      "begrep": "Sosial mobilitet",
+      "kort": "muligheten til å bevege seg opp eller ned i samfunnet"
+    },
+    {
+      "begrep": "Frafall",
+      "kort": "å ikke fullføre videregående – øker risikoen for utenforskap"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "maskiner overtar oppgaver – færre jobber uten kompetanse"
+    },
+    {
+      "begrep": "Levekårsutfordringer",
+      "kort": "opphopning av lav inntekt, dårlig helse og trangboddhet"
+    },
+    {
+      "begrep": "Diskriminering",
+      "kort": "usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "Wilkinson og Pickett",
+      "kort": "mener store forskjeller gir flere sosiale problemer"
+    },
+    {
+      "begrep": "Omfordeling",
+      "kort": "skatt og ytelser som jevner ut forskjeller"
+    },
+    {
+      "begrep": "Tidlig innsats",
+      "kort": "hjelp før problemene vokser"
+    }
+  ]
 }

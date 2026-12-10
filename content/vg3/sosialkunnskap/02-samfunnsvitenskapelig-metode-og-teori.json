@@ -422,5 +422,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "gir tall og kan si noe om mange"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "gir dybdeinnsikt i opplevelser og forståelse"
+    },
+    {
+      "begrep": "Semistrukturert intervju",
+      "kort": "samtale med en guide av spørsmål, men rom for oppfølging"
+    },
+    {
+      "begrep": "Deltakende observasjon",
+      "kort": "forskeren lever med og tar del i hverdagen til dem som studeres"
+    },
+    {
+      "begrep": "Dokumentanalyse",
+      "kort": "granskning av skriftlige kilder som lover, referater eller avisartikler"
+    },
+    {
+      "begrep": "Reliabilitet",
+      "kort": "pålitelighet: samme resultat ved gjentatt måling"
+    },
+    {
+      "begrep": "Validitet",
+      "kort": "gyldighet – måler det man vil måle"
+    },
+    {
+      "begrep": "Funksjonalisme",
+      "kort": "hver del av samfunnet har en oppgave som bidrar til stabilitet, som skolen"
+    },
+    {
+      "begrep": "Konfliktperspektivet",
+      "kort": "samfunnet preges av motsetninger og ulik makt – Marx"
+    },
+    {
+      "begrep": "Symbolsk interaksjonisme",
+      "kort": "samfunnet skapes i samhandling – Mead og Goffman"
+    },
+    {
+      "begrep": "Frontstage og backstage",
+      "kort": "Goffmans bilde på roller vi spiller og når vi slapper av"
+    },
+    {
+      "begrep": "Aktørperspektiv",
+      "kort": "vekt på menneskers valg"
+    },
+    {
+      "begrep": "Strukturperspektiv",
+      "kort": "vekt på rammer som begrenser valgene"
+    },
+    {
+      "begrep": "Kulturell kapital",
+      "kort": "Bourdieu: utdanning, kunnskap, språk og smak"
+    },
+    {
+      "begrep": "Sosial kapital",
+      "kort": "nettverk og kontakter"
+    }
+  ]
 }

@@ -476,5 +476,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "SSB",
+      "kort": "statistisk sentralbyrå – lager offisiell statistikk"
+    },
+    {
+      "begrep": "Ungdata",
+      "kort": "undersøkelse om hvordan ungdom har det"
+    },
+    {
+      "begrep": "NOU",
+      "kort": "norsk offentlig utredning"
+    },
+    {
+      "begrep": "Stortingsmelding",
+      "kort": "dokument der regjeringen legger fram sin politikk på et område for nasjonalforsamlingen"
+    },
+    {
+      "begrep": "Interesseorganisasjon",
+      "kort": "sammenslutning som jobber for medlemmenes saker, som LO eller Naturvernforbundet"
+    },
+    {
+      "begrep": "Vær Varsom-plakaten",
+      "kort": "etiske regler for norsk presse"
+    },
+    {
+      "begrep": "PFU",
+      "kort": "Pressens Faglige Utvalg, som behandler klager på brudd på Vær Varsom-plakaten"
+    },
+    {
+      "begrep": "Median",
+      "kort": "den midterste verdien når tallene er sortert"
+    },
+    {
+      "begrep": "Gjennomsnitt",
+      "kort": "summen delt på antallet – påvirkes av ekstreme verdier"
+    },
+    {
+      "begrep": "Prosentpoeng",
+      "kort": "differansen mellom to andeler, som fra 3 % til 5 % er 2"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "speiler befolkningen man vil si noe om"
+    },
+    {
+      "begrep": "Desinformasjon",
+      "kort": "bevisst villedende påstander, spredt for å skape forvirring"
+    },
+    {
+      "begrep": "Feilinformasjon",
+      "kort": "feil som spres uten vilje til å villede"
+    },
+    {
+      "begrep": "Faktisk.no",
+      "kort": "norsk faktasjekktjeneste"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "vurdering av hvem, når, hvordan og hvorfor"
+    },
+    {
+      "begrep": "Konspirasjonsteori",
+      "kort": "påstand om at en mektig gruppe i hemmelighet styrer hendelser; motbevis tolkes som bevis"
+    }
+  ]
 }

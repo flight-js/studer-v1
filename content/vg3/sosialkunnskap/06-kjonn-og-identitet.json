@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Biologisk kjønn",
+      "kort": "kromosomer, hormoner og kroppslige kjennetegn"
+    },
+    {
+      "begrep": "Sosialt kjønn",
+      "kort": "forventninger og roller samfunnet knytter til det å være mann eller kvinne"
+    },
+    {
+      "begrep": "Juridisk kjønn",
+      "kort": "det som står registrert i folkeregisteret"
+    },
+    {
+      "begrep": "Kjønnsidentitet",
+      "kort": "den indre opplevelsen av å være mann, kvinne eller noe annet"
+    },
+    {
+      "begrep": "Cis",
+      "kort": "identitet i samsvar med kjønnet tildelt ved fødselen"
+    },
+    {
+      "begrep": "Trans",
+      "kort": "identitet ikke i samsvar med kjønnet tildelt ved fødselen"
+    },
+    {
+      "begrep": "Ikke-binær",
+      "kort": "opplever seg verken bare som kvinne eller mann"
+    },
+    {
+      "begrep": "Kjønnsuttrykk",
+      "kort": "hvordan man viser hvem man er gjennom klær, hår og kroppsspråk"
+    },
+    {
+      "begrep": "Seksuell orientering",
+      "kort": "hvem man blir forelsket i eller tiltrukket av"
+    },
+    {
+      "begrep": "Essensialisme",
+      "kort": "synet at forskjeller mellom menn og kvinner i hovedsak skyldes biologi"
+    },
+    {
+      "begrep": "Sosialkonstruktivisme",
+      "kort": "mye av kjønn er skapt av kultur og forventninger"
+    },
+    {
+      "begrep": "Interseksjonalitet",
+      "kort": "kjønn krysser klasse, etnisitet, funksjonsevne og seksualitet"
+    },
+    {
+      "begrep": "Fedrekvoten",
+      "kort": "del av foreldrepermisjonen forbeholdt far"
+    },
+    {
+      "begrep": "Minoritetsstress",
+      "kort": "ekstra belastning ved å tilhøre en gruppe som møter fordommer"
+    },
+    {
+      "begrep": "Negativ sosial kontroll",
+      "kort": "familie eller miljø begrenser hvordan man kan leve"
+    }
+  ]
 }

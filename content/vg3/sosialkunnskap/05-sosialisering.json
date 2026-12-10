@@ -478,5 +478,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosialisering",
+      "kort": "prosessen der vi lærer normer, verdier og ferdigheter for å fungere i samfunnet"
+    },
+    {
+      "begrep": "Primær sosialisering",
+      "kort": "første leveår, særlig i familien"
+    },
+    {
+      "begrep": "Sekundær sosialisering",
+      "kort": "gjennom barnehage, skole, venner, medier og arbeid"
+    },
+    {
+      "begrep": "Sosialiseringsagent",
+      "kort": "person eller institusjon som former oss, som familie og medier"
+    },
+    {
+      "begrep": "Funksjonalistisk syn",
+      "kort": "sosialisering overfører felles normer og gir stabilitet"
+    },
+    {
+      "begrep": "Konfliktperspektiv",
+      "kort": "sosialisering kan reprodusere ulikhet"
+    },
+    {
+      "begrep": "Speilingsselvet",
+      "kort": "vi ser oss selv gjennom hvordan andre ser oss – Cooley"
+    },
+    {
+      "begrep": "Signifikante andre",
+      "kort": "nære personer som foreldre – Mead"
+    },
+    {
+      "begrep": "Den generaliserte andre",
+      "kort": "samfunnets allmenne forventninger – Mead"
+    },
+    {
+      "begrep": "Aktiv sosialisering",
+      "kort": "barn og unge velger, tolker og påvirker selv"
+    },
+    {
+      "begrep": "Senmoderne samfunn",
+      "kort": "tradisjoner mister makt, og identitet må skapes"
+    },
+    {
+      "begrep": "Refleksivitet",
+      "kort": "Giddens: vi vurderer og velger selv hvem vi vil være"
+    },
+    {
+      "begrep": "Digital sosialisering",
+      "kort": "når nett, apper og spill former normer og verdier hos unge"
+    },
+    {
+      "begrep": "Forhandlingsfamilien",
+      "kort": "mer dialog og mindre autoritær oppdragelse"
+    },
+    {
+      "begrep": "Bonusfamilie",
+      "kort": "husstand der minst én voksen har barn fra et tidligere forhold"
+    },
+    {
+      "begrep": "Bronfenbrenners økologiske modell",
+      "kort": "oppveksten påvirkes av mikro-, meso-, ekso- og makronivå"
+    },
+    {
+      "begrep": "Mesonivå",
+      "kort": "samspillet mellom barnets arenaer, for eksempel hjem og skole"
+    }
+  ]
 }
