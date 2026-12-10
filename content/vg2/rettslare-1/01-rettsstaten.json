@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rettsstat",
+      "kort": "stat der myndighetene er bundet av lover og borgerne vernes mot vilkårlighet"
+    },
+    {
+      "begrep": "Maktfordeling",
+      "kort": "statsmakten deles mellom Stortinget, regjeringen og domstolene, som kontrollerer hverandre"
+    },
+    {
+      "begrep": "Lovgivende makt",
+      "kort": "Stortinget, som vedtar lover og statsbudsjett"
+    },
+    {
+      "begrep": "Utøvende makt",
+      "kort": "regjeringen"
+    },
+    {
+      "begrep": "Dømmende makt",
+      "kort": "domstolene"
+    },
+    {
+      "begrep": "Prøvingsrett",
+      "kort": "domstolene kan prøve om lover strider mot Grunnloven"
+    },
+    {
+      "begrep": "Legalitetsprinsippet",
+      "kort": "inngrep overfor den enkelte må ha grunnlag i lov (Grl. § 113)"
+    },
+    {
+      "begrep": "Grunnloven § 96",
+      "kort": "ingen kan dømmes uten etter lov"
+    },
+    {
+      "begrep": "Forbud mot tilbakevirkende lover",
+      "kort": "grunnloven § 97"
+    },
+    {
+      "begrep": "Rettssikkerhet",
+      "kort": "vern mot overgrep og vilkårlighet, og forutberegnelighet"
+    },
+    {
+      "begrep": "Uskyldspresumsjonen",
+      "kort": "ingen kan behandles som lovbryter før retten har bevist det utover rimelig tvil"
+    },
+    {
+      "begrep": "Rettferdig rettergang",
+      "kort": "rett til sak for en uavhengig og upartisk domstol"
+    },
+    {
+      "begrep": "Habilitet",
+      "kort": "at dommere og saksbehandlere ikke har personlige interesser i saken"
+    },
+    {
+      "begrep": "Grunnloven § 98",
+      "kort": "alle står likt for lovverket; ingen skal utsettes for usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "Fri rettshjelp",
+      "kort": "offentlig støtte til advokat for noen grupper og sakstyper"
+    }
+  ]
 }

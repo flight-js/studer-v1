@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Aldersgrense for ekteskap",
+      "kort": "18 år uten unntak"
+    },
+    {
+      "begrep": "Prøving",
+      "kort": "kontroll av at vilkårene for ekteskap er oppfylt"
+    },
+    {
+      "begrep": "Likekjønnet ekteskap",
+      "kort": "tillatt i Norge siden 2009"
+    },
+    {
+      "begrep": "Underholdsplikt",
+      "kort": "ektefeller skal forsørge hverandre etter evne"
+    },
+    {
+      "begrep": "Felles bolig",
+      "kort": "kan ikke selges eller pantsettes uten den andres samtykke"
+    },
+    {
+      "begrep": "Felleseie",
+      "kort": "hovedregelen: verdiene deles ved oppløsning av ekteskapet"
+    },
+    {
+      "begrep": "Særeie",
+      "kort": "verdier holdes utenfor delingen, avtales i ektepakt"
+    },
+    {
+      "begrep": "Ektepakt",
+      "kort": "skriftlig avtale mellom ektefeller, for eksempel om særeie"
+    },
+    {
+      "begrep": "Separasjon",
+      "kort": "kan kreves uten grunn; etter ett år kan man få skilsmisse"
+    },
+    {
+      "begrep": "Direkte skilsmisse",
+      "kort": "etter to års samlivsbrudd eller ved vold"
+    },
+    {
+      "begrep": "Likedeling",
+      "kort": "nettoverdiene i felleseiet deles likt"
+    },
+    {
+      "begrep": "Skjevdeling",
+      "kort": "verdier fra før ekteskapet eller arv og gave holdes utenfor"
+    },
+    {
+      "begrep": "Samboeres eierskap",
+      "kort": "hver eier det de har betalt for"
+    },
+    {
+      "begrep": "Husstandsfellesskapsloven",
+      "kort": "kan gi samboere og andre som deler hjem rett til å overta bolig"
+    },
+    {
+      "begrep": "Samboerkontrakt",
+      "kort": "skriftlig avtale om hvem som eier hva, og hvordan verdier deles ved brudd"
+    }
+  ]
 }

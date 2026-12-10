@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Barnets beste",
+      "kort": "grunnleggende hensyn i alle avgjørelser som berører barn"
+    },
+    {
+      "begrep": "Grunnloven § 104",
+      "kort": "barnets beste skal være et hovedhensyn i alle saker som gjelder barn"
+    },
+    {
+      "begrep": "Barnekonvensjonen artikkel 3",
+      "kort": "FN-avtalens krav om at hensynet til den mindreåriges beste skal komme først"
+    },
+    {
+      "begrep": "Pater est-regelen",
+      "kort": "mors ektemann regnes som far"
+    },
+    {
+      "begrep": "Medmor",
+      "kort": "mors kvinnelige ektefelle eller samboer ved assistert befruktning"
+    },
+    {
+      "begrep": "Foreldreansvar",
+      "kort": "rett og plikt til å ta avgjørelser for barnet i personlige forhold"
+    },
+    {
+      "begrep": "Felles foreldreansvar",
+      "kort": "hovedregelen for gifte og samboende, og for de fleste barn født etter 2020"
+    },
+    {
+      "begrep": "Fast bosted",
+      "kort": "hjemmet der barnet hovedsakelig bor når foreldrene har flyttet fra hverandre"
+    },
+    {
+      "begrep": "Delt fast bosted",
+      "kort": "barnet har to hjem og bor like mye hos mor og far"
+    },
+    {
+      "begrep": "Samvær",
+      "kort": "barnets rett til å være sammen med forelderen det ikke bor fast hos"
+    },
+    {
+      "begrep": "Vanlig samvær",
+      "kort": "ettermiddag i uka, annenhver helg, 14 dager om sommeren, jul eller påske"
+    },
+    {
+      "begrep": "Barneloven § 31",
+      "kort": "den mindreåriges rett til å si sin mening; stor vekt fra 12 år"
+    },
+    {
+      "begrep": "15 år",
+      "kort": "barnet bestemmer selv valg av utdanning"
+    },
+    {
+      "begrep": "Fostringsplikt",
+      "kort": "forsørgelse til 18 år, eller lenger under videregående"
+    },
+    {
+      "begrep": "Mekling",
+      "kort": "obligatorisk for foreldre med felles barn under 16 ved samlivsbrudd"
+    }
+  ]
 }

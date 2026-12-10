@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Grunnloven § 98",
+      "kort": "alle står likt for lovverket; ingen skal utsettes for usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "Likestillings- og diskrimineringsloven",
+      "kort": "felles lov fra 2018 som forbyr usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "Vernede grunnlag",
+      "kort": "kjønn, etnisitet, religion, funksjonsnedsettelse, seksuell orientering, alder med flere"
+    },
+    {
+      "begrep": "Direkte forskjellsbehandling",
+      "kort": "å stilles dårligere på grunn av kjønn, etnisitet eller et annet vernet grunnlag"
+    },
+    {
+      "begrep": "Indirekte forskjellsbehandling",
+      "kort": "tilsynelatende nøytral regel som stiller noen dårligere"
+    },
+    {
+      "begrep": "Trakassering (diskriminering)",
+      "kort": "krenkende handlinger knyttet til et vernet grunnlag"
+    },
+    {
+      "begrep": "Gjengjeldelse",
+      "kort": "å straffe noen for å ha klaget, noe som er forbudt"
+    },
+    {
+      "begrep": "Lovlig forskjellsbehandling",
+      "kort": "saklig formål, nødvendig og forholdsmessig"
+    },
+    {
+      "begrep": "Positiv særbehandling",
+      "kort": "å prioritere en underrepresentert gruppe, som med kjønnspoeng"
+    },
+    {
+      "begrep": "Aktivitetsplikt",
+      "kort": "arbeidsgivere og myndigheter må jobbe målrettet for likestilling"
+    },
+    {
+      "begrep": "Individuell tilrettelegging",
+      "kort": "tilpasning for personer med funksjonsnedsettelse"
+    },
+    {
+      "begrep": "LDO",
+      "kort": "Likestillings- og diskrimineringsombudet: veiledning og pådriver"
+    },
+    {
+      "begrep": "Diskrimineringsnemnda",
+      "kort": "behandler klager og fatter vedtak"
+    },
+    {
+      "begrep": "Oppreisning",
+      "kort": "erstatning for ikke-økonomisk skade"
+    },
+    {
+      "begrep": "Delt bevisbyrde",
+      "kort": "den anklagede må sannsynliggjøre at diskriminering ikke skjedde"
+    }
+  ]
 }

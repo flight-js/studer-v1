@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Landskapslovene",
+      "kort": "middelalderlover som Gulatingsloven og Frostatingsloven"
+    },
+    {
+      "begrep": "«Med lov skal land bygges»",
+      "kort": "kjent uttrykk fra middelalderens lovgivning"
+    },
+    {
+      "begrep": "Magnus Lagabøtes landslov",
+      "kort": "felles lov for hele Norge fra 1274"
+    },
+    {
+      "begrep": "Christian 5.s Norske Lov",
+      "kort": "samlet lovene under eneveldet i 1687"
+    },
+    {
+      "begrep": "Grunnloven 1814",
+      "kort": "folkesuverenitet, maktfordeling og rettigheter"
+    },
+    {
+      "begrep": "Stemmerett for kvinner",
+      "kort": "innført i Norge i 1913"
+    },
+    {
+      "begrep": "Dødsstraff",
+      "kort": "avskaffet i fredstid i 1902 og helt i 1979"
+    },
+    {
+      "begrep": "Landssvikoppgjøret",
+      "kort": "rettsoppgjøret etter andre verdenskrig mot dem som hadde samarbeidet med okkupantene"
+    },
+    {
+      "begrep": "Homofili avkriminalisert",
+      "kort": "I Norge i 1972"
+    },
+    {
+      "begrep": "Grunnloven § 112",
+      "kort": "retten til et sunt miljø"
+    },
+    {
+      "begrep": "Klimasøksmålet",
+      "kort": "rettssak om oljeboring og miljøparagrafen"
+    },
+    {
+      "begrep": "De lege lata",
+      "kort": "det som er gjeldende rett"
+    },
+    {
+      "begrep": "De lege ferenda",
+      "kort": "det som bør være gjeldende rett"
+    },
+    {
+      "begrep": "KI og opphavsrett",
+      "kort": "aktuelt spørsmål om rettigheter til innhold laget av KI"
+    },
+    {
+      "begrep": "Juridisk drøfting",
+      "kort": "gjeldende rett, hensyn, argumenter og begrunnet konklusjon"
+    }
+  ]
 }

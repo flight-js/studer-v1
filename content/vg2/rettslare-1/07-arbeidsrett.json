@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Arbeidsmiljøloven",
+      "kort": "skal sikre trygge og gode forhold på jobben og vern mot usaklig oppsigelse"
+    },
+    {
+      "begrep": "Skriftlig arbeidsavtale",
+      "kort": "pålagt: med sted, oppgaver, lønn og tidspunkter for jobben"
+    },
+    {
+      "begrep": "Fast ansettelse",
+      "kort": "hovedregelen i norsk arbeidsliv"
+    },
+    {
+      "begrep": "Prøvetid",
+      "kort": "inntil seks måneder"
+    },
+    {
+      "begrep": "Alminnelig arbeidstid",
+      "kort": "høyst 9 timer per døgn og 40 timer per uke"
+    },
+    {
+      "begrep": "Overtidstillegg",
+      "kort": "minst 40 % av timelønnen"
+    },
+    {
+      "begrep": "Ferie",
+      "kort": "25 virkedager fri i året etter loven"
+    },
+    {
+      "begrep": "Styringsrett",
+      "kort": "arbeidsgivers rett til å lede og fordele arbeidet"
+    },
+    {
+      "begrep": "Lojalitetsplikt",
+      "kort": "arbeidstakers ansvar for ikke å skade bedriftens interesser"
+    },
+    {
+      "begrep": "Saklig oppsigelse",
+      "kort": "begrunnet i virksomhetens, arbeidsgiverens eller arbeidstakerens forhold"
+    },
+    {
+      "begrep": "Oppsigelsestid",
+      "kort": "som hovedregel én måned, lengre ved lang ansiennitet"
+    },
+    {
+      "begrep": "Avskjed",
+      "kort": "arbeidsforholdet opphører straks ved grovt pliktbrudd"
+    },
+    {
+      "begrep": "Varsling",
+      "kort": "å si fra om kritikkverdige forhold; gjengjeldelse er forbudt"
+    },
+    {
+      "begrep": "Seksuell trakassering",
+      "kort": "uønsket flørting, kommentarer eller berøring som er krenkende eller plagsom"
+    },
+    {
+      "begrep": "Arbeidstilsynet",
+      "kort": "statlig etat som kontrollerer at reglene for helse og sikkerhet på jobben følges"
+    }
+  ]
 }

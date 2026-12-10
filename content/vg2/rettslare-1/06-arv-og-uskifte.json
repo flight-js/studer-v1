@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dødsbo",
+      "kort": "eiendelene og gjelden etter den som er død"
+    },
+    {
+      "begrep": "Arveloven",
+      "kort": "ny lov i kraft fra 2021"
+    },
+    {
+      "begrep": "Arveavgift",
+      "kort": "fjernet i Norge i 2014"
+    },
+    {
+      "begrep": "G",
+      "kort": "grunnbeløpet i folketrygden, som justeres hvert år"
+    },
+    {
+      "begrep": "Første arvegangsklasse",
+      "kort": "livsarvinger: barn og barnebarn"
+    },
+    {
+      "begrep": "Andre arvegangsklasse",
+      "kort": "foreldre og deres etterkommere, som søsken"
+    },
+    {
+      "begrep": "Tredje arvegangsklasse",
+      "kort": "besteforeldre og deres barn, men ikke fettere og kusiner"
+    },
+    {
+      "begrep": "Pliktdelsarv",
+      "kort": "to tredeler av formuen, høyst 15 G per barn"
+    },
+    {
+      "begrep": "Ektefelle med livsarvinger",
+      "kort": "arver en firedel, minst 4 G"
+    },
+    {
+      "begrep": "Ektefelle uten livsarvinger",
+      "kort": "arver halvparten, minst 6 G, hvis foreldre eller deres etterkommere lever"
+    },
+    {
+      "begrep": "Samboer med felles barn",
+      "kort": "arver 4 G etter loven"
+    },
+    {
+      "begrep": "Gyldig testament",
+      "kort": "skriftlig, underskrevet og med to vitner over 18 år"
+    },
+    {
+      "begrep": "Uskifte",
+      "kort": "gjenlevende ektefelle overtar hele boet uten at arven fordeles"
+    },
+    {
+      "begrep": "Særkullsbarn",
+      "kort": "barn avdøde har med en annen enn ektefellen"
+    },
+    {
+      "begrep": "Skifte",
+      "kort": "fordeling av arven mellom arvingene"
+    }
+  ]
 }

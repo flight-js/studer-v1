@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rettsregel",
+      "kort": "norm vedtatt eller anerkjent av staten som kan håndheves med tvang"
+    },
+    {
+      "begrep": "Norm",
+      "kort": "regel for hvordan vi bør oppføre oss"
+    },
+    {
+      "begrep": "Forliksrådet",
+      "kort": "lokalt organ som mekler og avgjør mindre sivile tvister"
+    },
+    {
+      "begrep": "Konfliktrådet",
+      "kort": "statlig tilbud der en nøytral mekler hjelper partene til en avtale"
+    },
+    {
+      "begrep": "Selvtekt",
+      "kort": "å ta seg til rette selv uten å gå gjennom domstolene"
+    },
+    {
+      "begrep": "Allmennprevensjon",
+      "kort": "straff skal avskrekke andre fra å begå lovbrudd"
+    },
+    {
+      "begrep": "Individualprevensjon",
+      "kort": "straff skal hindre at den straffede gjør det igjen"
+    },
+    {
+      "begrep": "Vern av svak part",
+      "kort": "regler som beskytter forbrukere, arbeidstakere og leietakere"
+    },
+    {
+      "begrep": "Offentlig rett",
+      "kort": "forholdet mellom staten og borgerne"
+    },
+    {
+      "begrep": "Privatrett",
+      "kort": "regler for forholdet mellom personer og selskaper, som avtaler og arv"
+    },
+    {
+      "begrep": "Straffesak",
+      "kort": "påtalemyndigheten mot en tiltalt, som kan ende med fengsel eller bot"
+    },
+    {
+      "begrep": "Sivil sak",
+      "kort": "private parter mot hverandre, for eksempel om erstatning"
+    },
+    {
+      "begrep": "Påtalemyndigheten",
+      "kort": "statens organ som tar ut tiltale"
+    },
+    {
+      "begrep": "Preseptorisk regel",
+      "kort": "ufravikelig: kan ikke avtales bort"
+    },
+    {
+      "begrep": "Deklaratorisk regel",
+      "kort": "fravikelig: gjelder hvis partene ikke har avtalt noe annet"
+    }
+  ]
 }

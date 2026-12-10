@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Avtaleloven",
+      "kort": "lov fra 1918 om hvordan kontrakter blir til og når de er bindende"
+    },
+    {
+      "begrep": "Avtalefrihet",
+      "kort": "retten til å velge om, med hvem og på hvilke vilkår man inngår kontrakter"
+    },
+    {
+      "begrep": "Tilbud og aksept",
+      "kort": "måten en avtale blir til på"
+    },
+    {
+      "begrep": "Svik",
+      "kort": "bevisst uriktige opplysninger – kan gjøre avtalen ugyldig"
+    },
+    {
+      "begrep": "Avtaleloven § 36",
+      "kort": "urimelige kontrakter kan settes til side eller endres"
+    },
+    {
+      "begrep": "Forbrukerkjøp",
+      "kort": "en privatperson handler fra en næringsdrivende, som i en butikk"
+    },
+    {
+      "begrep": "Forbrukerkjøpsloven",
+      "kort": "ufravikelig lov som beskytter privatpersoner som handler fra næringsdrivende"
+    },
+    {
+      "begrep": "Kjøpsloven",
+      "kort": "gjelder kjøp mellom privatpersoner og mellom næringsdrivende"
+    },
+    {
+      "begrep": "Mangel",
+      "kort": "varen er ikke som avtalt, markedsført eller egnet til vanlig bruk"
+    },
+    {
+      "begrep": "Reklamasjon",
+      "kort": "å si fra til selgeren om en mangel"
+    },
+    {
+      "begrep": "Reklamasjonsfrister i forbrukerkjøp",
+      "kort": "to år, eller fem år for varer ment å vare vesentlig lenger"
+    },
+    {
+      "begrep": "Retting og omlevering",
+      "kort": "reparasjon eller ny vare"
+    },
+    {
+      "begrep": "Heving",
+      "kort": "å gå fra kjøpet ved en mangel som ikke er uvesentlig"
+    },
+    {
+      "begrep": "Angrerett",
+      "kort": "14 dager ved kjøp på nett, telefon og utenfor faste forretningslokaler"
+    },
+    {
+      "begrep": "Forbrukerrådet",
+      "kort": "statlig organ som gir råd og mekler i tvister mellom kunder og selgere"
+    }
+  ]
 }

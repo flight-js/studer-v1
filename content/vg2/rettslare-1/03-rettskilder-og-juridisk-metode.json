@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rettskilde",
+      "kort": "det jurister bygger på for å finne gjeldende rett, som lov og dommer"
+    },
+    {
+      "begrep": "Grunnloven",
+      "kort": "står øverst i rettskildehierarkiet"
+    },
+    {
+      "begrep": "Formell lov",
+      "kort": "lov vedtatt av Stortinget"
+    },
+    {
+      "begrep": "Forskrift",
+      "kort": "regel gitt av regjeringen eller departement med hjemmel i lov"
+    },
+    {
+      "begrep": "Forarbeider",
+      "kort": "dokumenter fra lovens tilblivelse, som NOU og proposisjon"
+    },
+    {
+      "begrep": "Prejudikat",
+      "kort": "Høyesterettsdom som legger føringer for senere saker"
+    },
+    {
+      "begrep": "Forvaltningspraksis",
+      "kort": "hvordan offentlige myndigheter praktiserer reglene"
+    },
+    {
+      "begrep": "Sedvanerett",
+      "kort": "regler fra lang og fast praksis"
+    },
+    {
+      "begrep": "Reelle hensyn",
+      "kort": "vurderinger av hva som er rimelig og rettferdig"
+    },
+    {
+      "begrep": "Lovdata",
+      "kort": "nettsted med norske lover og forskrifter"
+    },
+    {
+      "begrep": "Ordlydstolking",
+      "kort": "å ta utgangspunkt i hva loven faktisk sier"
+    },
+    {
+      "begrep": "Rettslig grunnlag",
+      "kort": "bestemmelsen et krav eller vedtak bygger på"
+    },
+    {
+      "begrep": "Juridisk problemstilling",
+      "kort": "det rettslige spørsmålet saken reiser"
+    },
+    {
+      "begrep": "Subsumsjon",
+      "kort": "å anvende rettsregelen på faktum"
+    },
+    {
+      "begrep": "Faktum",
+      "kort": "de konkrete opplysningene i saken"
+    }
+  ]
 }
