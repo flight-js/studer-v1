@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Skriveprosessen",
+      "kort": "planlegging, utkast, respons, revisjon og korrektur"
+    },
+    {
+      "begrep": "Disposisjon",
+      "kort": "plan for oppbygningen av teksten"
+    },
+    {
+      "begrep": "Respons",
+      "kort": "tilbakemelding på en tekst underveis i arbeidet"
+    },
+    {
+      "begrep": "Revisjon",
+      "kort": "å bearbeide teksten ut fra tilbakemeldinger og kriterier"
+    },
+    {
+      "begrep": "Avsnitt",
+      "kort": "del av en tekst med én hovedtanke, markert med ny linje"
+    },
+    {
+      "begrep": "Multimodal tekst",
+      "kort": "ytring som kombinerer skrift, bilde, lyd eller film"
+    },
+    {
+      "begrep": "Komma mellom helsetninger",
+      "kort": "skilletegn foran og, men, eller, for, så når hver del kan stå alene"
+    },
+    {
+      "begrep": "Komma etter leddsetning",
+      "kort": "skilletegn når en bisetning står først, som «Når det regner, …»"
+    },
+    {
+      "begrep": "Hovedmål og sidemål",
+      "kort": "den målformen man bruker mest, og den andre målformen"
+    },
+    {
+      "begrep": "eg, ho, dei",
+      "kort": "nynorsk for jeg, hun, de"
+    },
+    {
+      "begrep": "ikkje, noko, mykje",
+      "kort": "nynorsk for ikke, noe, mye"
+    },
+    {
+      "begrep": "kva, kven, korleis, kvifor",
+      "kort": "nynorsk for hva, hvem, hvordan, hvorfor"
+    },
+    {
+      "begrep": "ein gut – gutar – gutane",
+      "kort": "hankjønnsord på nynorsk med -ar i ubestemt flertall"
+    },
+    {
+      "begrep": "kastar – kasta",
+      "kort": "a-verb på nynorsk i presens og preteritum"
+    },
+    {
+      "begrep": "boka mi",
+      "kort": "nynorsk eiendomsord plassert etter substantivet"
+    }
+  ]
 }

@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Påstand",
+      "kort": "det avsenderen vil overbevise mottakeren om"
+    },
+    {
+      "begrep": "Belegg",
+      "kort": "grunnen eller støtten som skal underbygge påstanden"
+    },
+    {
+      "begrep": "Hjemmel",
+      "kort": "den underforståtte sammenhengen mellom belegg og påstand"
+    },
+    {
+      "begrep": "Styrkemarkør",
+      "kort": "ord som viser hvor sikker påstanden er, som «trolig» eller «alltid»"
+    },
+    {
+      "begrep": "Gjendrivelse",
+      "kort": "å imøtegå motargumenter eller forbehold mot egen påstand"
+    },
+    {
+      "begrep": "Stråmann",
+      "kort": "å tillegge motparten et synspunkt de ikke har, og angripe det"
+    },
+    {
+      "begrep": "Personangrep",
+      "kort": "å angripe motpartens karakter i stedet for argumentet"
+    },
+    {
+      "begrep": "Falskt dilemma",
+      "kort": "å late som om det bare finnes to alternativer"
+    },
+    {
+      "begrep": "Glidebaneargument",
+      "kort": "å påstå at ett steg uunngåelig fører til en katastrofe"
+    },
+    {
+      "begrep": "Hersketeknikker",
+      "kort": "måter å undertrykke andre på, beskrevet av Berit Ås"
+    },
+    {
+      "begrep": "Usynliggjøring",
+      "kort": "å overse noen eller det de sier, for eksempel ved å avbryte"
+    },
+    {
+      "begrep": "Dobbeltstraff",
+      "kort": "situasjon der uansett hva du gjør, er det feil"
+    },
+    {
+      "begrep": "Å greie ut om",
+      "kort": "å forklare et tema grundig, saklig og ryddig"
+    },
+    {
+      "begrep": "Å drøfte",
+      "kort": "å se et spørsmål fra flere sider og komme fram til en begrunnet konklusjon"
+    },
+    {
+      "begrep": "Disposisjon",
+      "kort": "plan for oppbygningen av en tekst eller presentasjon"
+    }
+  ]
 }

@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Verbal",
+      "kort": "setningsleddet som består av verbet eller verbene"
+    },
+    {
+      "begrep": "Subjekt",
+      "kort": "den eller det som gjør noe eller er noe i setningen"
+    },
+    {
+      "begrep": "Direkte objekt",
+      "kort": "den eller det handlingen rammer, som «diktet» i «Hun skrev diktet»"
+    },
+    {
+      "begrep": "Indirekte objekt",
+      "kort": "mottakeren, som «læreren» i «Hun ga læreren diktet»"
+    },
+    {
+      "begrep": "Predikativ",
+      "kort": "ledd som beskriver subjektet eller objektet etter verb som «være» og «bli»"
+    },
+    {
+      "begrep": "Adverbial",
+      "kort": "ledd som forteller om tid, sted, måte eller årsak"
+    },
+    {
+      "begrep": "Setningsadverbial",
+      "kort": "ord som «ikke», «aldri» og «kanskje» som sier noe om hele utsagnet"
+    },
+    {
+      "begrep": "Helsetning",
+      "kort": "selvstendig ytring med subjekt og verbal som kan stå alene"
+    },
+    {
+      "begrep": "Leddsetning",
+      "kort": "bisetning som fungerer som et ledd i en annen helhet"
+    },
+    {
+      "begrep": "Subjunksjon",
+      "kort": "ord som innleder leddsetninger, som «fordi», «at» og «når»"
+    },
+    {
+      "begrep": "Konjunksjon",
+      "kort": "ord som binder sammen likeverdige ledd: og, men, eller, for, så"
+    },
+    {
+      "begrep": "Relativsetning",
+      "kort": "leddsetning som beskriver et substantiv, ofte innledet med «som»"
+    },
+    {
+      "begrep": "V2-regelen",
+      "kort": "verbalet står på andre plass i norske helsetninger"
+    },
+    {
+      "begrep": "Inversjon",
+      "kort": "at subjekt og verbal bytter plass når noe annet står først"
+    },
+    {
+      "begrep": "Konnektiv",
+      "kort": "ord som viser logiske sammenhenger, som «derfor» og «likevel»"
+    }
+  ]
 }

@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kildekritikk",
+      "kort": "å vurdere avsender, formål, tidspunkt og pålitelighet ved informasjon"
+    },
+    {
+      "begrep": "Primærkilde",
+      "kort": "førstehånds informasjon, som et intervju, en undersøkelse eller et originaldokument"
+    },
+    {
+      "begrep": "Sekundærkilde",
+      "kort": "tekst som omtaler og tolker førstehånds materiale"
+    },
+    {
+      "begrep": "Selvstendig kildebruk",
+      "kort": "å bearbeide stoffet og bruke det til å støtte eget resonnement"
+    },
+    {
+      "begrep": "Etterrettelig kildebruk",
+      "kort": "at leseren kan se nøyaktig hvor opplysningene kommer fra"
+    },
+    {
+      "begrep": "Direkte sitat",
+      "kort": "ordrett gjengivelse i anførselstegn med henvisning"
+    },
+    {
+      "begrep": "Parafrase",
+      "kort": "gjengivelse av innhold med egne ord, med henvisning"
+    },
+    {
+      "begrep": "Kildehenvisning",
+      "kort": "kort referanse i teksten, for eksempel (Hansen, 2021, s. 45)"
+    },
+    {
+      "begrep": "Litteraturliste",
+      "kort": "oversikt over alle kildene, sortert alfabetisk etter etternavn"
+    },
+    {
+      "begrep": "Plagiat",
+      "kort": "å gi andres tekst eller ideer ut som sine egne"
+    },
+    {
+      "begrep": "Fagartikkel",
+      "kort": "saklig tekst som greier ut om og drøfter et faglig tema"
+    },
+    {
+      "begrep": "Problemstilling",
+      "kort": "spørsmålet teksten skal besvare og drøfte"
+    },
+    {
+      "begrep": "Redegjøre",
+      "kort": "å presentere fakta og bakgrunn saklig og ryddig, uten egne vurderinger"
+    },
+    {
+      "begrep": "Temasetning",
+      "kort": "første ytring i et avsnitt som presenterer hovedtanken"
+    },
+    {
+      "begrep": "Tekstbindere",
+      "kort": "ord som viser sammenhengen mellom setninger og avsnitt, som «derfor»"
+    }
+  ]
 }

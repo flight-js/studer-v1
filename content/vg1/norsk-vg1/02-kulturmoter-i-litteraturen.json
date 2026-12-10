@@ -454,5 +454,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kulturmøte",
+      "kort": "møte mellom mennesker med ulik bakgrunn, språk, tro eller levemåte"
+    },
+    {
+      "begrep": "«Vi og de andre»",
+      "kort": "inndeling av mennesker i en egen gruppe og en fremmed gruppe"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet og fastlåst bilde av en gruppe mennesker"
+    },
+    {
+      "begrep": "Fordom",
+      "kort": "negativ holdning til noen basert på forestillinger, uten å kjenne dem"
+    },
+    {
+      "begrep": "Eksotisme",
+      "kort": "å framstille det fremmede som spennende og annerledes på en overfladisk måte"
+    },
+    {
+      "begrep": "Orientalisme",
+      "kort": "Edward Saids begrep for vestlige, forenklede framstillinger av «Østen»"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "hvem man er og opplever seg som, formet av bakgrunn og tilhørighet"
+    },
+    {
+      "begrep": "Hybrid identitet",
+      "kort": "selvforståelse som henter trekk fra flere kulturer samtidig"
+    },
+    {
+      "begrep": "Multietnolekt",
+      "kort": "måte å snakke på blant ungdom med ulik språkbakgrunn, med lånord og egen intonasjon"
+    },
+    {
+      "begrep": "Kodeveksling",
+      "kort": "å skifte mellom språk eller språkvarianter etter situasjon og samtalepartner"
+    },
+    {
+      "begrep": "Perspektiv",
+      "kort": "hvem som ser og forteller i en tekst"
+    },
+    {
+      "begrep": "Å gi stemme",
+      "kort": "at en person eller gruppe får fortelle sin egen historie i teksten"
+    },
+    {
+      "begrep": "Wergelands Jøden",
+      "kort": "diktsamling fra 1840-tallet mot forbudet mot jøder i Grunnloven"
+    },
+    {
+      "begrep": "Tante Ulrikkes vei",
+      "kort": "roman av Zeshan Shakar om to unge gutter i Groruddalen"
+    },
+    {
+      "begrep": "Empati",
+      "kort": "evnen til å sette seg inn i hvordan andre tenker og føler"
+    }
+  ]
 }

@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Nordgermansk språk",
+      "kort": "nordisk tungemål, som norsk, svensk, dansk, islandsk og færøysk"
+    },
+    {
+      "begrep": "Indoeuropeisk språkfamilie",
+      "kort": "stor gruppe som omfatter blant annet germanske, romanske og slaviske tungemål"
+    },
+    {
+      "begrep": "Finsk-ugriske språk",
+      "kort": "gruppe med blant annet estisk, ungarsk, samisk og kvensk, ikke indoeuropeisk"
+    },
+    {
+      "begrep": "Gjensidig forståelige språk",
+      "kort": "varianter der brukerne skjønner hverandre, som norsk, svensk og dansk"
+    },
+    {
+      "begrep": "V2-ordstilling",
+      "kort": "verbalet står på andre plass i helsetninger"
+    },
+    {
+      "begrep": "Etterhengt artikkel",
+      "kort": "bestemthet uttrykt som endelse på substantivet, som i «huset»"
+    },
+    {
+      "begrep": "Tonelag (tonem)",
+      "kort": "tonegang som kan skille ord, som «bønder» og «bønner»"
+    },
+    {
+      "begrep": "Særskriving",
+      "kort": "feil der sammensatte ord deles i to, som «lamme lår» for «lammelår»"
+    },
+    {
+      "begrep": "Lavtysk påvirkning",
+      "kort": "lånord og ordlagingselementer fra hansatiden, som «betale» og «-het»"
+    },
+    {
+      "begrep": "Dansketiden",
+      "kort": "perioden 1380–1814 da Norge var i union med Danmark"
+    },
+    {
+      "begrep": "Lånord",
+      "kort": "ord som er hentet fra et annet språk og tilpasset"
+    },
+    {
+      "begrep": "Anglisisme",
+      "kort": "lånord eller uttrykk fra engelsk, som «chille» eller «deadline»"
+    },
+    {
+      "begrep": "Multietnolekt",
+      "kort": "språkvariant med trekk fra norsk og flere andre språk, særlig i byer"
+    },
+    {
+      "begrep": "Språkrådet",
+      "kort": "statens fagorgan for norsk, som gir råd og normerer rettskrivingen"
+    },
+    {
+      "begrep": "Domenetap",
+      "kort": "at et språk mister terreng til et annet språk på et samfunnsområde"
+    }
+  ]
 }

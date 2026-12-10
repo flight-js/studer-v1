@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Retorikk",
+      "kort": "læren om hvordan man overbeviser gjennom tale og tekst"
+    },
+    {
+      "begrep": "Aristoteles",
+      "kort": "gresk filosof som beskrev appellformene etos, patos og logos"
+    },
+    {
+      "begrep": "Kommunikasjonssituasjon",
+      "kort": "avsender, mottaker, formål, kontekst og medium"
+    },
+    {
+      "begrep": "Etos",
+      "kort": "appell til avsenderens troverdighet, kunnskap og karakter"
+    },
+    {
+      "begrep": "Patos",
+      "kort": "appell til mottakerens følelser og verdier"
+    },
+    {
+      "begrep": "Logos",
+      "kort": "appell til fornuft gjennom fakta, statistikk og logiske resonnementer"
+    },
+    {
+      "begrep": "Kairos",
+      "kort": "det rette øyeblikket og den rette situasjonen for å si noe"
+    },
+    {
+      "begrep": "Anafor",
+      "kort": "gjentakelse av samme ord eller uttrykk i starten av flere setninger"
+    },
+    {
+      "begrep": "Tretall",
+      "kort": "tre ledd etter hverandre som gir rytme og tyngde"
+    },
+    {
+      "begrep": "Retorisk spørsmål",
+      "kort": "henvendelse der svaret er underforstått og ikke ventes"
+    },
+    {
+      "begrep": "Hyperbol",
+      "kort": "bevisst overdrivelse brukt som virkemiddel"
+    },
+    {
+      "begrep": "Ironi",
+      "kort": "å si det motsatte av det man mener, slik at mottakeren skjønner det"
+    },
+    {
+      "begrep": "Ladede ord",
+      "kort": "ord med sterke positive eller negative assosiasjoner"
+    },
+    {
+      "begrep": "Besjeling",
+      "kort": "å gi ting eller natur menneskelige egenskaper"
+    },
+    {
+      "begrep": "Inkluderende «vi»",
+      "kort": "bruk av «vi» for å skape fellesskap med mottakeren"
+    }
+  ]
 }

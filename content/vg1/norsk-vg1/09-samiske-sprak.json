@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Urfolk",
+      "kort": "folk som bodde i et område før dagens statsgrenser ble trukket"
+    },
+    {
+      "begrep": "Sápmi",
+      "kort": "samenes tradisjonelle område i Norge, Sverige, Finland og Russland"
+    },
+    {
+      "begrep": "Nordsamisk",
+      "kort": "den største varianten av samenes språk, med flest brukere"
+    },
+    {
+      "begrep": "Lulesamisk",
+      "kort": "variant av samenes språk som brukes i området rundt Tysfjord"
+    },
+    {
+      "begrep": "Sørsamisk",
+      "kort": "variant av samenes språk som brukes fra Saltfjellet og sørover"
+    },
+    {
+      "begrep": "Fornorskingspolitikk",
+      "kort": "statlig strategi for å assimilere samer og kvener i språk og kultur"
+    },
+    {
+      "begrep": "Finnefondet",
+      "kort": "fond fra 1851 som skulle fremme norsk språk blant samer og kvener"
+    },
+    {
+      "begrep": "Wexelsen-plakaten",
+      "kort": "skoleinstruks fra 1898 om at undervisningen skulle foregå på norsk"
+    },
+    {
+      "begrep": "Jordsalgsloven 1902",
+      "kort": "lov som i praksis krevde norskkunnskaper for å kjøpe grunn i Finnmark"
+    },
+    {
+      "begrep": "Alta-saken",
+      "kort": "striden 1979–81 om et vassdrag i Finnmark som løftet samiske rettigheter"
+    },
+    {
+      "begrep": "Sametinget",
+      "kort": "samenes folkevalgte organ, åpnet i 1989"
+    },
+    {
+      "begrep": "Grunnloven § 108",
+      "kort": "statens plikt til å legge til rette for samisk språk, kultur og samfunnsliv"
+    },
+    {
+      "begrep": "ILO-konvensjon 169",
+      "kort": "internasjonal avtale om urfolks rettigheter, ratifisert av Norge i 1990"
+    },
+    {
+      "begrep": "Forvaltningsområdet for samisk språk",
+      "kort": "kommuner der offentlige tjenester også skal gis på samenes eget morsmål"
+    },
+    {
+      "begrep": "Revitalisering",
+      "kort": "arbeid for å gi et truet språk nytt liv, for eksempel gjennom språkreir"
+    }
+  ]
 }
