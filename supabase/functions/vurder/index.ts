@@ -5,7 +5,9 @@
 // vurdering, poeng, tilbakemelding og fasit. Krever abonnement. Svarene og
 // bildene lagres ikke – bare antall vurderinger (ai_bruk).
 // Egne temaer (id «egne:<uuid>», se «notater») hentes fra egne_temaer, og bare
-// eleven som eier temaet, kan få det rettet.
+// eleven som eier temaet, kan få det rettet. Oppgaver KI har laget til eleven
+// (se «ny-miniprove») sendes med prove (id-en til prøven) og hentes fra
+// genererte_miniprover – også bare for eleven prøven er laget til.
 //
 // Hemmeligheter og innstillinger (i tillegg til AI_API_KEY og AI_BASE_URL fra «chat»):
 //   AI_MODELL_VURDERING                   standard AI_MODELL, ellers gpt-6-luna (må kunne lese bilder)
@@ -111,6 +113,36 @@ async function egenOppgave(
   };
 }
 
+// En oppgave fra en prøve KI har laget til eleven («ny-miniprove»).
+async function generertOppgave(
+  admin: SupabaseClient,
+  proveId: string,
+  temaId: string,
+  nokkel: string,
+  brukerId: string
+): Promise<Rad | null> {
+  if (!UUID.test(proveId)) return null;
+  const { data } = await admin
+    .from("genererte_miniprover")
+    .select("niva, oppgaver, temaer!inner(navn, publisert, fag(navn, trinn(navn)))")
+    .eq("id", proveId)
+    .eq("bruker_id", brukerId)
+    .eq("tema_id", temaId)
+    .eq("status", "klar")
+    .maybeSingle();
+  type Oppgave = { nokkel: string; tekst: string; fasit: string; kriterier: string[] };
+  const prove = data as unknown as { niva: Vanskelighet; oppgaver: Oppgave[] | null; temaer: Rad["temaer"] } | null;
+  const oppgave = prove?.oppgaver?.find((o) => o.nokkel === nokkel);
+  if (!prove || !oppgave) return null;
+  return {
+    tekst: oppgave.tekst,
+    fasit: oppgave.fasit,
+    kriterier: oppgave.kriterier ?? [],
+    vanskelighet: prove.niva,
+    temaer: prove.temaer,
+  };
+}
+
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
   if (req.method !== "POST") return svar(405, { feil: "metode" });
@@ -129,15 +161,16 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!API_NOKKEL) return svar(503, { feil: "ikke-satt-opp" });
 
-  let temaId: unknown, nokkel: unknown, elevsvar: unknown, elevbilder: unknown;
+  let temaId: unknown, nokkel: unknown, elevsvar: unknown, elevbilder: unknown, proveId: unknown;
   try {
-    ({ temaId, nokkel, svar: elevsvar, bilder: elevbilder = [] } = await req.json());
+    ({ temaId, nokkel, svar: elevsvar, bilder: elevbilder = [], prove: proveId } = await req.json());
   } catch {
     return svar(400, { feil: "ugyldig" });
   }
   if (
     typeof temaId !== "string" || temaId.length > 200 ||
     typeof nokkel !== "string" || nokkel.length > 20 ||
+    (proveId !== undefined && proveId !== null && typeof proveId !== "string") ||
     typeof elevsvar !== "string" || elevsvar.length > MAKS_SVAR * 2 ||
     !Array.isArray(elevbilder) || elevbilder.length > MAKS_BILDER ||
     !elevbilder.every((b) => typeof b === "string" && b.length <= MAKS_BILDE_TEGN && BILDE.test(b))
@@ -156,6 +189,8 @@ Deno.serve(async (req) => {
   });
   const rad = temaId.startsWith(EGNE)
     ? await egenOppgave(admin, temaId.slice(EGNE.length), nokkel, brukerId)
+    : typeof proveId === "string"
+    ? await generertOppgave(admin, proveId, temaId, nokkel, brukerId)
     : await (async () => {
         // Uten kolonnen vanskelighet (migrasjonen er ikke kjørt ennå, 42703)
         // rettes oppgaven uten nivå, som før.

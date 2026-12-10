@@ -81,7 +81,9 @@ export default function Personvern() {
           også til OpenAI for å sjekke at det ikke er støtende. Vi lagrer ikke samtalene, svarene eller bildene dine. Vi lagrer
           bare poengsummen fra miniprøven, hvor mange meldinger, rettinger og kallenavnsjekker du har brukt per
           dag, og når du har prøvd eller byttet kallenavn (bare tidspunktet, ikke navnet), slik at ingen kan
-          misbruke tjenesten. Grunnlaget er avtalen med deg, og for tellerne vår berettigede
+          misbruke tjenesten. Når du tar en miniprøve, lager KI nye oppgaver til deg ut fra temaet. Oppgavene,
+          hvilket tema og nivå de gjelder, og om du har levert prøven, lagres med kontoen din i opptil 60 dager, slik
+          at du får nye oppgaver neste gang og ikke får for mange nye prøver per dag. Grunnlaget er avtalen med deg, og for tellerne vår berettigede
           interesse i å hindre misbruk (artikkel 6 nr. 1 bokstav f). Ikke skriv personopplysninger, som fullt navn,
           telefonnummer eller helseopplysninger, til AI-hjelpen.
         </p>

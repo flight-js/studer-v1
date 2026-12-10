@@ -66,7 +66,21 @@ function lesTekster() {
   return tekster;
 }
 
-function vis(rader) {
+// Oppgaver KI har laget til en elev («ny-miniprove») har nøkkelen
+// «g:<prøve-id>:g1». Teksten hentes fra genererte_miniprover, så lenge prøven
+// finnes (den slettes etter 60 dager).
+async function genererteTekster(rader) {
+  const tekster = new Map();
+  const ider = [...new Set(rader.map((r) => r.nokkel.match(/^g:([0-9a-f-]{36}):/)?.[1]).filter(Boolean))];
+  for (let i = 0; i < ider.length; i += 100) {
+    const { data, error } = await db.from("genererte_miniprover").select("id, oppgaver").in("id", ider.slice(i, i + 100));
+    if (error) break; // tabellen finnes ikke ennå
+    for (const p of data ?? []) for (const o of p.oppgaver ?? []) tekster.set(`g:${p.id}:${o.nokkel}`, o.tekst);
+  }
+  return tekster;
+}
+
+function vis(rader, genererte) {
   const tekster = lesTekster();
   const grupper = new Map();
   for (const r of rader) {
@@ -83,7 +97,9 @@ function vis(rader) {
     const hva =
       g.type === "flashcard"
         ? `begrep «${g.nokkel}»`
-        : `${g.nokkel}: ${tekster.get(`${g.tema_id}|${g.nokkel}`) ?? "(finnes ikke lenger)"}`;
+        : g.nokkel.startsWith("g:")
+          ? `laget av KI: ${genererte.get(g.nokkel) ?? "(finnes ikke lenger)"}`
+          : `${g.nokkel}: ${tekster.get(`${g.tema_id}|${g.nokkel}`) ?? "(finnes ikke lenger)"}`;
     const grunner = Object.entries(g.grunner)
       .map(([k, n]) => `${GRUNN[k] ?? k} ×${n}`)
       .join(", ");
@@ -94,5 +110,5 @@ function vis(rader) {
 // Ikke process.exit() etter nettkall: Node på Windows kan krasje når den
 // avslutter mens en forbindelse fortsatt er åpen.
 const rader = await hentRader();
-if (rader.length) vis(rader);
+if (rader.length) vis(rader, await genererteTekster(rader));
 else console.log(dager ? `Ingen rapporter de siste ${dager} dagene.` : "Ingen rapporter ennå.");

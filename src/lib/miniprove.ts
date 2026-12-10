@@ -3,6 +3,7 @@
 // riktig på en skriveoppgave gir ½. Eleven velger nivå før prøven (enkel,
 // middels eller vanskelig) og kan svare med bilder av utregning for hånd.
 
+import { erEgetTema } from "./egne";
 import { REPETISJON, type ProveSporsmal, type Skriveoppgave, type Vanskelighet } from "./pensum";
 import { stokk, stokkAlternativer, stokkKjerneForst } from "./stokk";
 import { supabase } from "./supabase";
@@ -51,12 +52,54 @@ export function minutterFor(minutter: number, niva: Vanskelighet): number {
 
 export const nivaFor = (s: Skriveoppgave): Vanskelighet => s.vanskelighet ?? "enkel";
 
-// Nivåene eleven kan velge: enkel alltid (prøven fylles opp med raske
-// spørsmål hvis skriveoppgavene mangler), de andre når det er oppgaver nok.
-export function tilgjengeligeNivaer(temaId: string, skriv: Skriveoppgave[]): Vanskelighet[] {
-  return NIVAER.map((n) => n.id).filter(
-    (id) => id === "enkel" || skriv.filter((s) => nivaFor(s) === id).length >= antallOppgaver(temaId, id).skriv
-  );
+// Har oppgavebanken skriveoppgaver nok på nivået? Enkel går alltid (prøven
+// fylles opp med raske spørsmål hvis skriveoppgavene mangler).
+export const bankenHarNok = (temaId: string, skriv: Skriveoppgave[], niva: Vanskelighet) =>
+  niva === "enkel" || skriv.filter((s) => nivaFor(s) === niva).length >= antallOppgaver(temaId, niva).skriv;
+
+// Nivåene eleven kan velge. Kan KI lage nye prøver (nye), går alle nivåene –
+// ellers bare de oppgavebanken har oppgaver nok til.
+export function tilgjengeligeNivaer(temaId: string, skriv: Skriveoppgave[], nye = false): Vanskelighet[] {
+  return NIVAER.map((n) => n.id).filter((id) => nye || bankenHarNok(temaId, skriv, id));
+}
+
+// Ny miniprøve hver gang (serverfunksjonen «ny-miniprove»): KI lager nye
+// skriveoppgaver til eleven for temaet og nivået. Eleven har én aktiv prøve per
+// tema og nivå – den leverte lages det en ny av, den som ikke er levert, får
+// eleven igjen. Bare vanlige temaer, ikke repetisjonen eller egne temaer.
+//   henter – spørsmålet er sendt
+//   lager  – KI-en jobber (spør igjen om litt)
+//   klar   – prøven er klar
+//   grense – eleven har fått mange nye prøver i dag (oppgavebanken brukes)
+//   feil   – fikk ikke svar nå (oppgavebanken brukes, kan prøves igjen)
+//   av     – ikke slått på, eller eleven har ikke tilgang
+export type NyProve =
+  | { status: "henter" | "lager" | "feil" | "av" }
+  | { status: "grense"; grunn: string }
+  | { status: "klar"; id: string; skriv: Skriveoppgave[] };
+
+export const kanLageNy = (temaId: string) => !erEgetTema(temaId) && temaId.split(":")[1] !== REPETISJON;
+
+// levert: id-en til prøven eleven nettopp leverte, så neste kan lages.
+export async function hentNyMiniprove(temaId: string, niva: Vanskelighet, levert?: string): Promise<NyProve> {
+  const { data, error } = await supabase.functions.invoke("ny-miniprove", { body: { temaId, niva, levert } });
+  if (error) {
+    const res = (error as { context?: unknown }).context;
+    // 400, 401, 403 (ikke tilgang), 404 (ikke publisert ennå) og 503 (ikke satt opp)
+    // går ikke over av seg selv.
+    return res instanceof Response && [400, 401, 403, 404, 503].includes(res.status) ? { status: "av" } : { status: "feil" };
+  }
+  const d = data as { status?: string; id?: string; grunn?: string; oppgaver?: { nokkel: string; tekst: string }[] };
+  if (d?.status === "klar" && d.id && Array.isArray(d.oppgaver) && d.oppgaver.length) {
+    return {
+      status: "klar",
+      id: d.id,
+      skriv: d.oppgaver.map((o) => ({ nokkel: o.nokkel, tekst: o.tekst, kjerne: true, kilder: null, vanskelighet: niva })),
+    };
+  }
+  if (d?.status === "lager") return { status: "lager" };
+  if (d?.status === "grense") return { status: "grense", grunn: d.grunn ?? "" };
+  return { status: "feil" };
 }
 
 export const MAKS_SVAR = 3000; // tegn, samme grense som i «vurder»
@@ -97,9 +140,16 @@ export class Vurderingsfeil extends Error {
   }
 }
 
-// bilder: data-URL-er (JPEG, krympet i nettleseren med krympBilde).
-export async function vurderSvar(temaId: string, nokkel: string, svar: string, bilder: string[] = []): Promise<Vurdering> {
-  const { data, error } = await supabase.functions.invoke("vurder", { body: { temaId, nokkel, svar, bilder } });
+// bilder: data-URL-er (JPEG, krympet i nettleseren med krympBilde). prove: id-en
+// til prøven når oppgaven er laget av KI til eleven (se hentNyMiniprove).
+export async function vurderSvar(
+  temaId: string,
+  nokkel: string,
+  svar: string,
+  bilder: string[] = [],
+  prove?: string
+): Promise<Vurdering> {
+  const { data, error } = await supabase.functions.invoke("vurder", { body: { temaId, nokkel, svar, bilder, prove } });
   if (error) {
     let kode = error.name === "FunctionsFetchError" ? "nett" : "ukjent";
     let grunn: string | undefined;

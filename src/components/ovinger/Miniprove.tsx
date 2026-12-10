@@ -14,6 +14,9 @@ import { Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import {
   antallOppgaver,
+  bankenHarNok,
+  hentNyMiniprove,
+  kanLageNy,
   MAKS_SVAR,
   minutterFor,
   NIVAER,
@@ -23,6 +26,7 @@ import {
   tilgjengeligeNivaer,
   vurderingsfeiltekst,
   vurderSvar,
+  type NyProve,
   type Vurdering,
 } from "@/lib/miniprove";
 import { huskSvar } from "@/lib/minne";
@@ -99,9 +103,19 @@ export function Miniprove({
   const forsok = useRef(0);
   const lagretForsok = useRef(0);
 
-  // Nivåene med oppgaver nok. Bare ett nivå: ingen nivåvalg (som før).
-  const nivaer = useMemo(() => tilgjengeligeNivaer(temaId, skriv), [temaId, skriv]);
-  const [niva, setNiva] = useState<Vanskelighet>(() => husketNiva(nivaer));
+  // Ny prøve hver gang: KI lager nye skriveoppgaver per nivå (se
+  // hentNyMiniprove). aktivProve er prøven som tas nå (null: oppgavebanken).
+  const kanNy = kanLageNy(temaId);
+  const [nye, setNye] = useState<Partial<Record<Vanskelighet, NyProve>>>({});
+  const [aktivProve, setAktivProve] = useState<string | null>(null);
+  const aktivProveRef = useRef<string | null>(null);
+  const sporringer = useRef<Partial<Record<Vanskelighet, number>>>({});
+  const nyAv = Object.values(nye).some((p) => p?.status === "av");
+
+  // Nivåene eleven kan velge. Bare ett nivå: ingen nivåvalg (som før).
+  const nivaer = useMemo(() => tilgjengeligeNivaer(temaId, skriv, kanNy && !nyAv), [temaId, skriv, kanNy, nyAv]);
+  const [valgtNiva, setNiva] = useState<Vanskelighet>(() => husketNiva(tilgjengeligeNivaer(temaId, skriv, kanNy)));
+  const niva: Vanskelighet = nivaer.includes(valgtNiva) ? valgtNiva : "enkel";
   const velgNiva = (n: Vanskelighet) => {
     setNiva(n);
     try {
@@ -109,8 +123,46 @@ export function Miniprove({
     } catch {}
   };
 
+  const ny = nye[niva];
+  const nyKlar = ny?.status === "klar" ? ny : null;
+  const bankNok = bankenHarNok(temaId, skriv, niva);
+  const kanStarte = bankNok || !!nyKlar;
+
+  const settNy = useCallback((n: Vanskelighet, p: NyProve) => setNye((f) => ({ ...f, [n]: p })), []);
+  const hentNy = useCallback(
+    (n: Vanskelighet, levert?: string) => hentNyMiniprove(temaId, n, levert).then((p) => settNy(n, p)),
+    [temaId, settNy]
+  );
+
+  // Spør etter prøven for nivået når eleven ser startsiden (én gang per nivå –
+  // til svaret kommer, regnes den som «henter»).
+  const forespurt = useRef(new Set<Vanskelighet>());
+  useEffect(() => {
+    if (!kanNy || nyAv || fase !== "start" || forespurt.current.has(niva)) return;
+    forespurt.current.add(niva);
+    hentNy(niva);
+  }, [kanNy, nyAv, fase, niva, hentNy]);
+
+  // Mens KI-en lager prøven, spørres det igjen med jevne mellomrom (ikke mens
+  // eleven tar en prøve). Etter rundt 3 minutter gis det opp.
+  useEffect(() => {
+    if (ny?.status !== "lager") {
+      sporringer.current[niva] = 0;
+      return;
+    }
+    if (fase === "pagar") return;
+    const ganger = (sporringer.current[niva] ?? 0) + 1;
+    sporringer.current[niva] = ganger;
+    const t = setTimeout(() => (ganger > 40 ? settNy(niva, { status: "feil" }) : hentNy(niva)), ganger < 8 ? 3000 : 5000);
+    return () => clearTimeout(t);
+  }, [ny, fase, niva, settNy, hentNy]);
+
   const antall = antallOppgaver(temaId, niva);
-  const antallSkriv = Math.min(antall.skriv, skriv.filter((s) => nivaFor(s) === niva).length);
+  const antallSkriv = nyKlar
+    ? nyKlar.skriv.length
+    : bankNok
+      ? Math.min(antall.skriv, skriv.filter((s) => nivaFor(s) === niva).length)
+      : antall.skriv;
   const antallRaske = Math.min(raske.length, antall.raske + antall.skriv - antallSkriv);
   const minutterNiva = minutterFor(minutter, niva);
   const nivaNavn = NIVAER.find((n) => n.id === niva)?.navn ?? "";
@@ -129,7 +181,7 @@ export function Miniprove({
       if (na && sammeSvar(na, svar, svarbilder) && na.status !== "feil") return;
       settRetting(nokkel, { svar, bilder: svarbilder, status: "venter" });
       const gjeldende = () => sammeSvar(rettingerRef.current[nokkel], svar, svarbilder);
-      vurderSvar(temaId, nokkel, svar, svarbilder).then(
+      vurderSvar(temaId, nokkel, svar, svarbilder, aktivProveRef.current ?? undefined).then(
         (resultat) => {
           if (gjeldende()) settRetting(nokkel, { svar, bilder: svarbilder, status: "ferdig", resultat });
         },
@@ -178,16 +230,35 @@ export function Miniprove({
         .filter((q) => valg[q.nokkel] !== undefined)
         .map((q) => ({ type: "sporsmal" as const, nokkel: q.minne, kan: valg[q.nokkel] === q.riktig }))
     );
-  }, [utvalg, tekster, bilder, valg, rett]);
+    // En prøve KI laget, er gjort når eleven har svart på noe – da lages neste.
+    // En tom prøve får eleven igjen neste gang.
+    const harSvart =
+      utvalg.raske.some((q) => valg[q.nokkel] !== undefined) ||
+      utvalg.skriv.some((s) => (tekster[s.nokkel] ?? "").trim() || bilder[s.nokkel]?.length);
+    const levertProve = aktivProveRef.current;
+    if (levertProve && harSvart) {
+      settNy(niva, { status: "henter" });
+      hentNy(niva, levertProve);
+    }
+  }, [utvalg, tekster, bilder, valg, rett, niva, settNy, hentNy]);
 
   function start() {
+    if (!kanStarte) return;
     forsok.current += 1;
     rettingerRef.current = {};
     teksterRef.current = {};
     bilderRef.current = {};
     Object.values(bildepause.current).forEach(clearTimeout);
     setRettinger({});
-    setUtvalg(settSammen(raske, skriv, antall, niva));
+    // Er en ny prøve klar, brukes den (med raske spørsmål fra banken). Ellers
+    // settes prøven sammen av oppgavebanken, som før.
+    aktivProveRef.current = nyKlar?.id ?? null;
+    setAktivProve(aktivProveRef.current);
+    setUtvalg(
+      nyKlar
+        ? { raske: settSammen(raske, [], { raske: antall.raske, skriv: 0 }, niva).raske, skriv: nyKlar.skriv }
+        : settSammen(raske, skriv, antall, niva)
+    );
     setValg({});
     setTekster({});
     setBilder({});
@@ -289,11 +360,15 @@ export function Miniprove({
                 forklaringene når du leverer.
               </p>
             )}
+            {kanNy && !nyAv && (
+              <NyStatus ny={ny} bankNok={bankNok} onProvIgjen={() => (settNy(niva, { status: "henter" }), hentNy(niva))} />
+            )}
             <button
               onClick={start}
-              className="trykk trykk-blaa group mt-2 inline-flex items-center gap-2 bg-primary text-white px-6 py-4 rounded-xl text-base font-semibold hover:bg-primary-dark"
+              disabled={!kanStarte}
+              className="trykk trykk-blaa group mt-2 inline-flex items-center gap-2 bg-primary text-white px-6 py-4 rounded-xl text-base font-semibold hover:bg-primary-dark disabled:opacity-60 disabled:pointer-events-none"
             >
-              Start prøven
+              {kanStarte || ny?.status === "grense" || ny?.status === "feil" ? "Start prøven" : "Lager prøven …"}
               <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
             </button>
             {antallSkriv > 0 && (
@@ -527,10 +602,11 @@ export function Miniprove({
               <div className="flex flex-wrap justify-center gap-3 mt-1">
                 <button
                   onClick={start}
-                  className="trykk inline-flex items-center gap-2 border-[1.5px] border-border-strong bg-surface px-5 py-3.5 rounded-xl text-sm font-semibold hover:border-foreground"
+                  disabled={!kanStarte}
+                  className="trykk inline-flex items-center gap-2 border-[1.5px] border-border-strong bg-surface px-5 py-3.5 rounded-xl text-sm font-semibold hover:border-foreground disabled:opacity-60 disabled:pointer-events-none"
                 >
                   <Repeat size={16} />
-                  Ta prøven igjen
+                  {kanStarte || ny?.status === "grense" || ny?.status === "feil" ? "Ta prøven igjen" : "Lager ny prøve …"}
                 </button>
                 {nivaer.length > 1 && (
                   <button
@@ -551,6 +627,14 @@ export function Miniprove({
                   <ArrowRight size={16} />
                 </Link>
               </div>
+              {kanNy && !nyAv && (
+                <NyStatus
+                  ny={ny}
+                  bankNok={bankNok}
+                  neste
+                  onProvIgjen={() => (settNy(niva, { status: "henter" }), hentNy(niva))}
+                />
+              )}
             </div>
 
             <section aria-labelledby="gjennomgang" className="flex flex-col gap-4">
@@ -634,7 +718,12 @@ export function Miniprove({
                         ) : (
                           r?.status === "feil" && <p className="text-sm text-danger-ink">{r.melding}</p>
                         )}
-                        <Rapporter temaId={temaId} type="skriv" nokkel={s.nokkel} plassering="venstre" />
+                        <Rapporter
+                          temaId={temaId}
+                          type="skriv"
+                          nokkel={aktivProve ? `g:${aktivProve}:${s.nokkel}` : s.nokkel}
+                          plassering="venstre"
+                        />
                       </div>
                     </li>
                   );
@@ -646,6 +735,69 @@ export function Miniprove({
       )}
     </>
   );
+}
+
+// Hvordan det går med den nye prøven KI lager for nivået. neste: på
+// resultatsiden, der den gjelder neste gang eleven tar prøven.
+function NyStatus({
+  ny,
+  bankNok,
+  neste = false,
+  onProvIgjen,
+}: {
+  ny?: NyProve;
+  bankNok: boolean;
+  neste?: boolean;
+  onProvIgjen: () => void;
+}) {
+  const linje = "text-sm text-muted max-w-[44ch] inline-flex items-center justify-center gap-2 text-balance";
+  const prikk = <span aria-hidden="true" className="shrink-0 w-2 h-2 rounded-full bg-primary animate-pulse" />;
+  switch (ny?.status ?? "henter") {
+    case "lager":
+      return (
+        <p role="status" className={linje}>
+          {prikk}
+          {neste
+            ? "Lager en ny prøve til deg …"
+            : bankNok
+              ? "Lager nye oppgaver til deg … Starter du nå, får du oppgaver fra oppgavebanken."
+              : "Lager nye oppgaver til deg …"}
+        </p>
+      );
+    case "henter":
+      return bankNok ? null : (
+        <p role="status" className={linje}>
+          {prikk}
+          Henter prøven …
+        </p>
+      );
+    case "klar":
+      return (
+        <p role="status" className={`${linje} text-success-ink`}>
+          <Check size={16} />
+          {neste ? "Neste prøve har nye oppgaver" : "Nye oppgaver, laget til deg"}
+        </p>
+      );
+    case "grense":
+      return (
+        <p className={linje}>
+          {bankNok
+            ? "Du har fått mange nye prøver i dag, så oppgavene hentes fra oppgavebanken."
+            : "Du har fått mange nye prøver i dag. Prøv dette nivået igjen i morgen, eller velg et annet nivå."}
+        </p>
+      );
+    case "feil":
+      return bankNok ? null : (
+        <p className={linje}>
+          Fikk ikke laget prøven akkurat nå.
+          <button onClick={onProvIgjen} className="font-semibold text-foreground underline underline-offset-2">
+            Prøv igjen
+          </button>
+        </p>
+      );
+    default:
+      return null;
+  }
 }
 
 // Enkel, middels eller vanskelig. Nivåer uten oppgaver nok vises ikke.
