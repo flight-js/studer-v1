@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Funksjon",
+      "kort": "sammenheng der hver x-verdi gir nøyaktig én y-verdi"
+    },
+    {
+      "begrep": "f(x)",
+      "kort": "funksjonsverdien for en gitt x"
+    },
+    {
+      "begrep": "Definisjonsmengde",
+      "kort": "de x-verdiene funksjonen gjelder for"
+    },
+    {
+      "begrep": "Lineær funksjon",
+      "kort": "f(x) = ax + b, grafen er en rett linje"
+    },
+    {
+      "begrep": "Stigningstall",
+      "kort": "hvor mye y endrer seg når x øker med 1"
+    },
+    {
+      "begrep": "Konstantledd",
+      "kort": "verdien når x = 0, der grafen skjærer y-aksen"
+    },
+    {
+      "begrep": "Stigningstall mellom to punkter",
+      "kort": "(y₂ − y₁)/(x₂ − x₁)"
+    },
+    {
+      "begrep": "Eksponentialfunksjon",
+      "kort": "f(x) = b · aˣ, fast prosentvis endring"
+    },
+    {
+      "begrep": "Lineær vs. eksponentiell vekst",
+      "kort": "fast tall per enhet vs. fast prosent per enhet"
+    },
+    {
+      "begrep": "Nullpunkt",
+      "kort": "der grafen skjærer x-aksen"
+    },
+    {
+      "begrep": "Skjæringspunkt",
+      "kort": "der to grafer møtes"
+    },
+    {
+      "begrep": "Toppunkt",
+      "kort": "der grafen snur fra stigende til synkende og har sin høyeste verdi i området"
+    },
+    {
+      "begrep": "Parabel",
+      "kort": "grafen til en andregradsfunksjon"
+    },
+    {
+      "begrep": "Nullpunkt(f)",
+      "kort": "GeoGebra-kommando som finner x-verdiene der f(x) = 0"
+    },
+    {
+      "begrep": "Skjæring(f, g)",
+      "kort": "GeoGebra-kommando som finner punktene der to grafer møtes"
+    }
+  ]
 }

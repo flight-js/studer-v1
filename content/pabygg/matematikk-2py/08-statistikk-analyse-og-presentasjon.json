@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Datasett",
+      "kort": "en samling observasjoner"
+    },
+    {
+      "begrep": "Frekvens",
+      "kort": "hvor mange ganger en verdi forekommer"
+    },
+    {
+      "begrep": "Relativ frekvens",
+      "kort": "antall ganger delt på totalen, altså en andel: 6 av 30 gir 0,2"
+    },
+    {
+      "begrep": "Kumulativ frekvens",
+      "kort": "antallene lagt sammen fortløpende, så man ser hvor mange som er under en grense"
+    },
+    {
+      "begrep": "Stolpediagram",
+      "kort": "sammenligner kategorier"
+    },
+    {
+      "begrep": "Sektordiagram",
+      "kort": "viser andeler av en helhet"
+    },
+    {
+      "begrep": "Linjediagram",
+      "kort": "viser utvikling over tid"
+    },
+    {
+      "begrep": "Histogram",
+      "kort": "viser grupperte tallverdier"
+    },
+    {
+      "begrep": "Populasjon",
+      "kort": "hele gruppen man vil si noe om"
+    },
+    {
+      "begrep": "Utvalg",
+      "kort": "den delen av populasjonen som undersøkes"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "gruppe som ligner hele populasjonen, så resultatene kan generaliseres"
+    },
+    {
+      "begrep": "Feilmargin",
+      "kort": "usikkerheten i en undersøkelse basert på et utvalg"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "at to størrelser henger sammen"
+    },
+    {
+      "begrep": "Kausalitet",
+      "kort": "at den ene faktoren forårsaker den andre"
+    },
+    {
+      "begrep": "Tredje faktor",
+      "kort": "en bakenforliggende årsak til en sammenheng"
+    }
+  ]
 }

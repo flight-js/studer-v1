@@ -473,5 +473,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Potens",
+      "kort": "kort skrivemåte for gjentatt multiplikasjon, som 2⁵"
+    },
+    {
+      "begrep": "Grunntall og eksponent",
+      "kort": "i 2⁵ er 2 tallet som ganges, og 5 sier hvor mange ganger: 2·2·2·2·2"
+    },
+    {
+      "begrep": "a^m · a^n",
+      "kort": "a^(m+n) – eksponentene legges sammen"
+    },
+    {
+      "begrep": "a^m : a^n",
+      "kort": "a^(m−n) – eksponentene trekkes fra hverandre"
+    },
+    {
+      "begrep": "(a^m)^n",
+      "kort": "a^(m·n) – eksponentene ganges"
+    },
+    {
+      "begrep": "a⁰",
+      "kort": "1 (når a ikke er 0)"
+    },
+    {
+      "begrep": "a⁻ⁿ",
+      "kort": "1/aⁿ, for eksempel 2⁻³ = 1/8"
+    },
+    {
+      "begrep": "Kvadratrot",
+      "kort": "det positive tallet som ganget med seg selv gir tallet: √49 = 7"
+    },
+    {
+      "begrep": "Tredjerot",
+      "kort": "tallet som ganget med seg selv tre ganger gir tallet: ∛27 = 3"
+    },
+    {
+      "begrep": "√(a · b)",
+      "kort": "√a · √b"
+    },
+    {
+      "begrep": "Standardform",
+      "kort": "a · 10ⁿ der 1 ≤ a < 10"
+    },
+    {
+      "begrep": "Multiplikasjon på standardform",
+      "kort": "gang tallene for seg og legg sammen eksponentene"
+    },
+    {
+      "begrep": "Kilo, mega, giga",
+      "kort": "10³, 10⁶ og 10⁹"
+    },
+    {
+      "begrep": "Milli, mikro, nano",
+      "kort": "10⁻³, 10⁻⁶ og 10⁻⁹"
+    },
+    {
+      "begrep": "1,5E8 på kalkulatoren",
+      "kort": "1,5 · 10⁸"
+    }
+  ]
 }

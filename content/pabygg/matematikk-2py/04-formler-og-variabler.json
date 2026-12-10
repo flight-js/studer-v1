@@ -465,5 +465,43 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Variabel",
+      "kort": "en størrelse som kan endre seg"
+    },
+    {
+      "begrep": "Konstant",
+      "kort": "et tall som er fast i situasjonen"
+    },
+    {
+      "begrep": "Formel",
+      "kort": "uttrykk som viser sammenhengen mellom størrelser"
+    },
+    {
+      "begrep": "KMI",
+      "kort": "vekt i kg delt på høyde i meter opphøyd i andre"
+    },
+    {
+      "begrep": "Snu en formel",
+      "kort": "å løse uttrykket for en annen størrelse: v=s/t gir t=s/v"
+    },
+    {
+      "begrep": "Generalisere",
+      "kort": "å finne en formel som gjelder alle tilfeller"
+    },
+    {
+      "begrep": "Bruttolønn",
+      "kort": "lønn før skatt"
+    },
+    {
+      "begrep": "Nettolønn",
+      "kort": "lønn etter skattetrekk – det som utbetales"
+    },
+    {
+      "begrep": "Vurdere svaret",
+      "kort": "sjekke at enhet og størrelse er rimelig"
+    }
+  ]
 }

@@ -436,5 +436,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Proporsjonale størrelser",
+      "kort": "y/x er konstant, så y = kx og grafen går gjennom origo"
+    },
+    {
+      "begrep": "Proporsjonalitetskonstant",
+      "kort": "tallet k i y = kx eller y = k/x"
+    },
+    {
+      "begrep": "Graf ved proporsjonalitet",
+      "kort": "rett linje gjennom origo"
+    },
+    {
+      "begrep": "Omvendt proporsjonale størrelser",
+      "kort": "x·y er konstant, så den ene halveres når den andre dobles"
+    },
+    {
+      "begrep": "Hyperbel",
+      "kort": "grafen til omvendt proporsjonale størrelser"
+    },
+    {
+      "begrep": "Dobling ved proporsjonalitet",
+      "kort": "når x dobles, dobles y"
+    },
+    {
+      "begrep": "Dobling ved omvendt proporsjonalitet",
+      "kort": "når x dobles, halveres y"
+    },
+    {
+      "begrep": "Forhold",
+      "kort": "sammenligning av to størrelser ved divisjon"
+    },
+    {
+      "begrep": "Målestokk",
+      "kort": "forholdet mellom avstand på kart eller tegning og virkeligheten"
+    },
+    {
+      "begrep": "Blandingsforhold 1 : 4",
+      "kort": "1 del av det ene og 4 deler av det andre"
+    },
+    {
+      "begrep": "Arbeidstimer",
+      "kort": "antall personer · tid per person, ofte fast for en jobb: 4·6 = 24"
+    },
+    {
+      "begrep": "Lineær, men ikke proporsjonal",
+      "kort": "y=ax+b med b≠0, så grafen krysser y-aksen over eller under origo"
+    }
+  ]
 }

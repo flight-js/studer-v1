@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sentralmål",
+      "kort": "mål på hva som er typisk: gjennomsnitt, median og typetall"
+    },
+    {
+      "begrep": "Gjennomsnitt",
+      "kort": "summen av verdiene delt på antallet"
+    },
+    {
+      "begrep": "Median",
+      "kort": "den midterste verdien når dataene er sortert"
+    },
+    {
+      "begrep": "Typetall",
+      "kort": "den verdien som forekommer oftest"
+    },
+    {
+      "begrep": "Ekstreme verdier",
+      "kort": "målinger som skiller seg mye ut og trekker gjennomsnittet opp eller ned"
+    },
+    {
+      "begrep": "Medianinntekt",
+      "kort": "den midterste lønnen; brukes fordi noen få svært høye lønninger ikke påvirker den"
+    },
+    {
+      "begrep": "Spredningsmål",
+      "kort": "mål på hvor mye dataene varierer"
+    },
+    {
+      "begrep": "Variasjonsbredde",
+      "kort": "største minus minste verdi"
+    },
+    {
+      "begrep": "Nedre og øvre kvartil",
+      "kort": "Q1 og Q3, som deler sorterte data i fire like deler sammen med medianen"
+    },
+    {
+      "begrep": "Kvartilbredde",
+      "kort": "Q3 − Q1 – spredningen til den midterste halvdelen"
+    },
+    {
+      "begrep": "Standardavvik",
+      "kort": "hvor langt verdiene i gjennomsnitt ligger fra gjennomsnittet"
+    },
+    {
+      "begrep": "Varians",
+      "kort": "gjennomsnittet av de kvadrerte avvikene – standardavviket i andre"
+    },
+    {
+      "begrep": "Klassemidtpunkt",
+      "kort": "midten av et intervall, som brukes i stedet for enkeltverdiene i grupperte data"
+    },
+    {
+      "begrep": "STDAV.P",
+      "kort": "regnearkfunksjon for standardavvik"
+    },
+    {
+      "begrep": "MODUS",
+      "kort": "regnearkfunksjon for typetall"
+    }
+  ]
 }
