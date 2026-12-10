@@ -450,5 +450,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Miljøgift",
+      "kort": "giftig, lite nedbrytbart stoff som hoper seg opp i organismer"
+    },
+    {
+      "begrep": "Fettløselig",
+      "kort": "løses i fett og lagres derfor i fettvevet"
+    },
+    {
+      "begrep": "PCB",
+      "kort": "miljøgift fra elektrisk utstyr og bygninger, forbudt i Norge siden 1980"
+    },
+    {
+      "begrep": "DDT",
+      "kort": "insektmiddel som ga tynne eggeskall hos rovfugler, forbudt i Norge siden 1970"
+    },
+    {
+      "begrep": "Kvikksølv",
+      "kort": "tungmetall som kan skade nervesystemet"
+    },
+    {
+      "begrep": "PFAS",
+      "kort": "«Evighetskjemikalier» i vannavstøtende klær, slippbelegg og brannskum"
+    },
+    {
+      "begrep": "Bromerte flammehemmere",
+      "kort": "stoffer som gjør elektronikk og tekstiler mindre brennbare"
+    },
+    {
+      "begrep": "Bioakkumulering",
+      "kort": "mengden miljøgift i en organisme øker over tid"
+    },
+    {
+      "begrep": "Biomagnifisering",
+      "kort": "konsentrasjonen øker for hvert ledd oppover i næringskjeden"
+    },
+    {
+      "begrep": "Toppredator",
+      "kort": "dyr øverst i næringskjeden, som isbjørn og spekkhogger"
+    },
+    {
+      "begrep": "Arktis og miljøgifter",
+      "kort": "giftstoffer fraktes nordover med havstrømmer og vind og hoper seg opp i dyrene"
+    },
+    {
+      "begrep": "Hormonforstyrrelser",
+      "kort": "en mulig konsekvens av miljøgifter"
+    },
+    {
+      "begrep": "Stockholmkonvensjonen",
+      "kort": "internasjonal avtale fra 2001 om persistente organiske miljøgifter"
+    },
+    {
+      "begrep": "Farlig avfall",
+      "kort": "skadelige restprodukter som elektronikk, batterier og maling, som må leveres til mottak"
+    },
+    {
+      "begrep": "Kostråd",
+      "kort": "råd fra myndighetene om hva man bør begrense, særlig for gravide"
+    }
+  ]
 }

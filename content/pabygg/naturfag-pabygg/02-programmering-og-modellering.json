@@ -438,5 +438,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Datamodell",
+      "kort": "et program som simulerer et fenomen"
+    },
+    {
+      "begrep": "Simulering",
+      "kort": "å etterligne et fenomen med en modell for å se hva som skjer"
+    },
+    {
+      "begrep": "Variabel i Python",
+      "kort": "et navn som lagrer en verdi, som masse = 2.5"
+    },
+    {
+      "begrep": "Løkke",
+      "kort": "gjentar kode, for eksempel for eller while"
+    },
+    {
+      "begrep": "Liste",
+      "kort": "lagrer mange verdier, for eksempel målinger over tid"
+    },
+    {
+      "begrep": "matplotlib",
+      "kort": "Python-bibliotek for å lage grafer"
+    },
+    {
+      "begrep": "Tidssteg (dt)",
+      "kort": "den lille tidsperioden simuleringen regner ut for hvert steg"
+    },
+    {
+      "begrep": "Eulers metode",
+      "kort": "oppdaterer fart og posisjon steg for steg: v = v + a · dt"
+    },
+    {
+      "begrep": "Mindre tidssteg",
+      "kort": "gir mer nøyaktig simulering, men tar lengre tid"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden det tar før halvparten av kjernene er brutt ned"
+    },
+    {
+      "begrep": "Bæreevne (K)",
+      "kort": "den største populasjonen et miljø kan opprettholde"
+    },
+    {
+      "begrep": "Logistisk vekst",
+      "kort": "økning som flater ut når populasjonen nærmer seg bæreevnen"
+    },
+    {
+      "begrep": "Terminalfart",
+      "kort": "den konstante farten et fallende legeme når med luftmotstand"
+    },
+    {
+      "begrep": "Gyldighetsområde",
+      "kort": "verdiene der modellen gir mening"
+    }
+  ]
 }

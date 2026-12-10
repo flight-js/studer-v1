@@ -445,5 +445,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bølge",
+      "kort": "en forstyrrelse som brer seg og transporterer energi"
+    },
+    {
+      "begrep": "Transversal bølge",
+      "kort": "svingningen står vinkelrett på bevegelsesretningen, som på en gitarstreng"
+    },
+    {
+      "begrep": "Longitudinal bølge",
+      "kort": "svingningen går langs bevegelsesretningen, som lyd"
+    },
+    {
+      "begrep": "Bølgelengde (λ)",
+      "kort": "avstanden mellom to topper som følger etter hverandre"
+    },
+    {
+      "begrep": "Frekvens",
+      "kort": "antall svingninger per sekund, målt i hertz"
+    },
+    {
+      "begrep": "Hørbar lyd",
+      "kort": "omtrent 20 Hz til 20 000 Hz"
+    },
+    {
+      "begrep": "Refleksjon",
+      "kort": "bølgen kastes tilbake, som et ekko"
+    },
+    {
+      "begrep": "Brytning",
+      "kort": "bølgen skifter retning når den går inn i et nytt stoff"
+    },
+    {
+      "begrep": "Diffraksjon",
+      "kort": "bølgen bøyer seg rundt hindringer og gjennom åpninger"
+    },
+    {
+      "begrep": "Interferens",
+      "kort": "bølger som møtes, forsterker eller slukker hverandre"
+    },
+    {
+      "begrep": "Dopplereffekt",
+      "kort": "oppfattet frekvens endres når kilden beveger seg"
+    },
+    {
+      "begrep": "Modulasjon",
+      "kort": "å legge informasjon på en bærebølge"
+    },
+    {
+      "begrep": "Digitalt signal",
+      "kort": "informasjon kodet som enere og nuller"
+    },
+    {
+      "begrep": "Basestasjon",
+      "kort": "sender og mottaker som dekker en celle i mobilnettet"
+    }
+  ]
 }

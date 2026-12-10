@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "DNA",
+      "kort": "arvestoffet, en dobbel spiral av nukleotider"
+    },
+    {
+      "begrep": "Baseparing",
+      "kort": "A parer med T, og C parer med G"
+    },
+    {
+      "begrep": "Gen",
+      "kort": "en bit av DNA med oppskriften på et protein"
+    },
+    {
+      "begrep": "Kromosom",
+      "kort": "pakket DNA; mennesker har 46, i 23 par"
+    },
+    {
+      "begrep": "Mitose",
+      "kort": "celledeling som gir to like celler"
+    },
+    {
+      "begrep": "Meiose",
+      "kort": "celledeling som gir kjønnsceller med halvt antall kromosomer"
+    },
+    {
+      "begrep": "Allel",
+      "kort": "en utgave av et gen"
+    },
+    {
+      "begrep": "Dominant allel",
+      "kort": "viser seg selv med bare én kopi"
+    },
+    {
+      "begrep": "Recessivt allel",
+      "kort": "viser seg bare med to kopier"
+    },
+    {
+      "begrep": "Genotype og fenotype",
+      "kort": "kombinasjonen av alleler og egenskapen som vises"
+    },
+    {
+      "begrep": "Aa × Aa",
+      "kort": "gir AA, Aa og aa i forholdet 1 : 2 : 1"
+    },
+    {
+      "begrep": "Mutasjon",
+      "kort": "endring i DNA – den opprinnelige kilden til ny variasjon"
+    },
+    {
+      "begrep": "Naturlig utvalg",
+      "kort": "individer som passer best til miljøet, får flest avkom"
+    },
+    {
+      "begrep": "Charles Darwin",
+      "kort": "beskrev evolusjon ved naturlig utvalg i 1859"
+    },
+    {
+      "begrep": "Biologisk mangfold",
+      "kort": "variasjonen av gener, arter og økosystemer"
+    }
+  ]
 }

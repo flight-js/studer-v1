@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bioteknologi",
+      "kort": "bruk av levende organismer eller biologiske prosesser til å lage produkter eller løse problemer"
+    },
+    {
+      "begrep": "Tradisjonell bioteknologi",
+      "kort": "for eksempel gjær til brød og avl av husdyr"
+    },
+    {
+      "begrep": "Genteknologi",
+      "kort": "metoder for å lese og endre DNA direkte"
+    },
+    {
+      "begrep": "GMO",
+      "kort": "organisme der arvestoffet er endret med genteknologi"
+    },
+    {
+      "begrep": "Insulin fra bakterier",
+      "kort": "genmodifiserte mikrober med menneskelig gen som produserer hormonet for diabetikere"
+    },
+    {
+      "begrep": "Genterapi",
+      "kort": "behandling ved å reparere eller erstatte feil i gener"
+    },
+    {
+      "begrep": "Gentest",
+      "kort": "undersøkelse av om en person har anlegg for visse sykdommer"
+    },
+    {
+      "begrep": "DNA-profil",
+      "kort": "brukes til å identifisere personer i rettsvesenet"
+    },
+    {
+      "begrep": "CRISPR-Cas9",
+      "kort": "«Gensaks» som endrer DNA presist, raskt og billig"
+    },
+    {
+      "begrep": "Nobelprisen i kjemi 2020",
+      "kort": "gikk til Charpentier og Doudna for CRISPR"
+    },
+    {
+      "begrep": "Dolly",
+      "kort": "sau født 1996, første pattedyr klonet fra en voksen celle"
+    },
+    {
+      "begrep": "Genteknologiloven",
+      "kort": "norsk lov som regulerer genmodifiserte organismer"
+    },
+    {
+      "begrep": "Bioteknologiloven",
+      "kort": "norsk lov som regulerer medisinsk bruk av gentester, kloning og assistert befruktning"
+    },
+    {
+      "begrep": "Føre-var-prinsippet",
+      "kort": "når risikoen er usikker, bør vi være forsiktige"
+    },
+    {
+      "begrep": "Designerbaby",
+      "kort": "barn der egenskaper er valgt ved genteknologi"
+    }
+  ]
 }

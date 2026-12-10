@@ -444,5 +444,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Big bang-teorien",
+      "kort": "universet startet ekstremt varmt og tett for 13,8 milliarder år siden og utvider seg"
+    },
+    {
+      "begrep": "Ekspansjon",
+      "kort": "at selve rommet i universet utvider seg"
+    },
+    {
+      "begrep": "Rødforskyvning",
+      "kort": "lys fra fjerne galakser er strukket mot lengre, rødere bølgelengder"
+    },
+    {
+      "begrep": "Edwin Hubble",
+      "kort": "viste i 1929 at fjerne galakser fjerner seg raskere enn nære"
+    },
+    {
+      "begrep": "Kosmisk bakgrunnsstråling",
+      "kort": "svak mikrobølgestråling fra alle retninger, ettergløden fra det unge universet"
+    },
+    {
+      "begrep": "Penzias og Wilson",
+      "kort": "oppdaget den kosmiske bakgrunnsstrålingen i 1965"
+    },
+    {
+      "begrep": "2,7 K",
+      "kort": "temperaturen til den kosmiske bakgrunnsstrålingen"
+    },
+    {
+      "begrep": "380 000 år",
+      "kort": "omtrent da de første nøytrale atomene ble dannet"
+    },
+    {
+      "begrep": "Hydrogen og helium",
+      "kort": "de letteste grunnstoffene, dannet i de første minuttene"
+    },
+    {
+      "begrep": "Fusjon",
+      "kort": "lette atomkjerner smelter sammen til tyngre og frigjør energi"
+    },
+    {
+      "begrep": "Supernova",
+      "kort": "eksplosjon av en stor stjerne som sprer grunnstoffer"
+    },
+    {
+      "begrep": "Stjernestøv",
+      "kort": "grunnstoffene i kroppen vår ble dannet ved fusjon og supernovaer i verdensrommet"
+    },
+    {
+      "begrep": "Mørk materie",
+      "kort": "usynlig masse som påvirker galakser med tyngdekraften, men ikke sender ut lys"
+    },
+    {
+      "begrep": "Mørk energi",
+      "kort": "ukjent fenomen som får universet til å utvide seg stadig raskere"
+    }
+  ]
 }

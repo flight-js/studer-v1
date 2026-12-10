@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Elektromagnetisk stråling",
+      "kort": "bølger av svingende felt som går med lysfarten, fra radio til gamma"
+    },
+    {
+      "begrep": "Det elektromagnetiske spekteret",
+      "kort": "radio, mikrobølger, infrarødt, synlig lys, UV, røntgen, gamma"
+    },
+    {
+      "begrep": "Kort bølgelengde",
+      "kort": "gir høy energi"
+    },
+    {
+      "begrep": "Ioniserende stråling",
+      "kort": "energirike bølger eller partikler som kan rive løs elektroner og skade DNA"
+    },
+    {
+      "begrep": "Ikke-ioniserende stråling",
+      "kort": "bølger med for lite energi til å rive løs elektroner, som radio og lys"
+    },
+    {
+      "begrep": "UV-stråling",
+      "kort": "kan skade DNA i hudcellene og gi hudkreft"
+    },
+    {
+      "begrep": "Radioaktivitet",
+      "kort": "ustabile atomkjerner som sender ut stråling"
+    },
+    {
+      "begrep": "Alfastråling",
+      "kort": "heliumkjerner som stoppes av papir, men er farlige inne i kroppen"
+    },
+    {
+      "begrep": "Betastråling",
+      "kort": "elektroner som stoppes av noen millimeter aluminium"
+    },
+    {
+      "begrep": "Gammastråling",
+      "kort": "energirike fotoner fra atomkjerner som svekkes av bly eller betong"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden før halvparten av de radioaktive kjernene er omdannet"
+    },
+    {
+      "begrep": "Karbon-14",
+      "kort": "brukes til datering, halveringstid omtrent 5730 år"
+    },
+    {
+      "begrep": "Becquerel (Bq)",
+      "kort": "antall radioaktive omdannelser per sekund"
+    },
+    {
+      "begrep": "Sievert (Sv)",
+      "kort": "enhet for stråledose og biologisk virkning"
+    },
+    {
+      "begrep": "Radon",
+      "kort": "radioaktiv gass fra berggrunnen som kan samle seg i hus"
+    }
+  ]
 }

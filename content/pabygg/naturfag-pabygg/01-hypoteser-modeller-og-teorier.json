@@ -399,5 +399,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotese",
+      "kort": "en mulig, testbar forklaring eller forutsigelse"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det vi endrer i et forsøk"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det vi måler i et forsøk"
+    },
+    {
+      "begrep": "Kontrollerte variabler",
+      "kort": "det vi holder likt i et forsøk"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "del av forsøket som ikke får behandlingen, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "noe som kan gjøre resultatene unøyaktige"
+    },
+    {
+      "begrep": "Modell",
+      "kort": "en forenklet framstilling av virkeligheten"
+    },
+    {
+      "begrep": "Teori",
+      "kort": "en godt underbygd forklaring støttet av mange observasjoner"
+    },
+    {
+      "begrep": "Etterprøvbarhet",
+      "kort": "at andre kan gjenta forsøket og få samme resultat"
+    },
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "at andre forskere kritisk gjennomgår en studie før den publiseres"
+    },
+    {
+      "begrep": "Rutherford",
+      "kort": "fysiker som oppdaget atomkjernen med gullfolieforsøket i 1911"
+    },
+    {
+      "begrep": "Klimamodell",
+      "kort": "dataprogram som beregner hvordan temperatur og nedbør kan endre seg, ut fra fysiske lover"
+    }
+  ]
 }
