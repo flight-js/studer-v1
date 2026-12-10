@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ungdomslitteratur",
+      "kort": "bøker skrevet med unge lesere som målgruppe"
+    },
+    {
+      "begrep": "SKAM",
+      "kort": "NRK-serie (2015–2017) om ungdom i Oslo, kjent for realistisk skildring og sosiale medier"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "hvem man er og opplever seg som, et sentralt tema i tekster om unge"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "å stå på siden av fellesskapet, for eksempel på grunn av mobbing"
+    },
+    {
+      "begrep": "Løsrivelse",
+      "kort": "å bli selvstendig og finne sin egen vei, ofte i konflikt med foreldre"
+    },
+    {
+      "begrep": "Utviklingsfortelling",
+      "kort": "historie der hovedpersonen forandrer seg gjennom en utfordring"
+    },
+    {
+      "begrep": "Førstepersonsperspektiv",
+      "kort": "fortellingen fortelles av hovedpersonen selv, med «jeg»"
+    },
+    {
+      "begrep": "Autentisitet",
+      "kort": "inntrykket av at en tekst er ekte og troverdig"
+    },
+    {
+      "begrep": "Slang",
+      "kort": "uformelle ord og uttrykk, ofte brukt av en bestemt gruppe, som ungdom"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "en forenklet og fastlåst framstilling av en gruppe mennesker"
+    },
+    {
+      "begrep": "Sammensatt person",
+      "kort": "en karakter med både gode og dårlige sider, som virker menneskelig"
+    },
+    {
+      "begrep": "Representasjon",
+      "kort": "hvilke grupper og erfaringer som er med i tekster, og hvordan de framstilles"
+    },
+    {
+      "begrep": "Historisk kontekst",
+      "kort": "tiden og samfunnet verket ble skrevet i"
+    },
+    {
+      "begrep": "Samtid",
+      "kort": "vår egen tid"
+    },
+    {
+      "begrep": "Målgruppe",
+      "kort": "de en tekst er laget for"
+    }
+  ]
 }

@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kilde",
+      "kort": "der du henter informasjon fra, som en bok, nettside eller et intervju"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "å vurdere hvor pålitelig informasjon er: hvem, hvorfor, når og hvor"
+    },
+    {
+      "begrep": "Primærkilde",
+      "kort": "et originalt materiale, som en undersøkelse, et brev eller et intervju"
+    },
+    {
+      "begrep": "Sekundærkilde",
+      "kort": "materiale som bearbeider og formidler andres funn, som en lærebok eller et leksikon"
+    },
+    {
+      "begrep": "Sitat",
+      "kort": "andres ord gjengitt nøyaktig, i anførselstegn «slik»"
+    },
+    {
+      "begrep": "Parafrase",
+      "kort": "å gjengi andres tanker med egne ord, også med kildehenvisning"
+    },
+    {
+      "begrep": "Kildehenvisning",
+      "kort": "en markering i teksten som viser hvor en opplysning er hentet fra"
+    },
+    {
+      "begrep": "Kildeliste",
+      "kort": "en oversikt over alt materiale du har brukt, bakerst i teksten"
+    },
+    {
+      "begrep": "Nettkilde i kildelisten",
+      "kort": "avsender, tittel, år, nettadresse og dato du leste den"
+    },
+    {
+      "begrep": "Plagiat",
+      "kort": "å presentere andres tekst eller ideer som sine egne, noe som regnes som fusk"
+    },
+    {
+      "begrep": "Opphavsrett",
+      "kort": "skaperens rett til å bestemme over bruken av et verk"
+    },
+    {
+      "begrep": "Åpen lisens",
+      "kort": "tillatelse til å bruke et verk på visse vilkår, ofte med navngivelse"
+    },
+    {
+      "begrep": "Avsender",
+      "kort": "den som står bak teksten; det påvirker hvor mye du kan stole på den"
+    },
+    {
+      "begrep": "Sjekke mot andre kilder",
+      "kort": "bekrefte viktige opplysninger hos minst én annen, uavhengig avsender"
+    },
+    {
+      "begrep": "KI-verktøy og kilder",
+      "kort": "kunstig intelligens kan finne på fakta og referanser; oppgi bruken og kontroller alt"
+    }
+  ]
 }

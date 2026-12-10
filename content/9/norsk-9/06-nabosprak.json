@@ -457,5 +457,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Nabospråk",
+      "kort": "svensk og dansk, som ligger så nær norsk at vi stort sett forstår dem"
+    },
+    {
+      "begrep": "Nordgermanske språk",
+      "kort": "norsk, svensk, dansk, islandsk og færøysk, som alle stammer fra norrønt"
+    },
+    {
+      "begrep": "ä og ö",
+      "kort": "svenske bokstaver som tilsvarer norsk æ og ø"
+    },
+    {
+      "begrep": "och og inte",
+      "kort": "svensk for «og» og «ikke»"
+    },
+    {
+      "begrep": "flicka",
+      "kort": "svensk for «jente»"
+    },
+    {
+      "begrep": "Bløte konsonanter",
+      "kort": "dansk uttale der for eksempel d i «mad» uttales mykt"
+    },
+    {
+      "begrep": "Stød",
+      "kort": "et lite brudd i stemmen i dansk uttale som kan skille ord fra hverandre"
+    },
+    {
+      "begrep": "halvtreds",
+      "kort": "dansk for 50"
+    },
+    {
+      "begrep": "Falske venner",
+      "kort": "ord som ser like ut i to språk, men betyr noe forskjellig"
+    },
+    {
+      "begrep": "rolig (svensk)",
+      "kort": "betyr morsom"
+    },
+    {
+      "begrep": "glass (svensk)",
+      "kort": "betyr iskrem"
+    },
+    {
+      "begrep": "semester (svensk)",
+      "kort": "betyr ferie"
+    },
+    {
+      "begrep": "frokost (dansk)",
+      "kort": "betyr lunsj; morgenmåltidet heter «morgenmad» der"
+    },
+    {
+      "begrep": "grine (dansk)",
+      "kort": "betyr å le"
+    },
+    {
+      "begrep": "Bokmål og dansk",
+      "kort": "skriftnormen vokste ut av unionstidens skriftspråk, så de skrives nesten likt"
+    }
+  ]
 }

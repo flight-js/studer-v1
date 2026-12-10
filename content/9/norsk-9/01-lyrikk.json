@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Lyrikk",
+      "kort": "dikt: tekster med fortettet språk, bilder og ofte rytme"
+    },
+    {
+      "begrep": "Verselinje",
+      "kort": "én rad i et dikt; flere slike danner en strofe"
+    },
+    {
+      "begrep": "Strofe",
+      "kort": "en gruppe verselinjer, som et avsnitt i diktet"
+    },
+    {
+      "begrep": "Det lyriske jeget",
+      "kort": "den som «snakker» i diktet, ikke nødvendigvis forfatteren"
+    },
+    {
+      "begrep": "Enderim",
+      "kort": "ord som rimer på slutten av verselinjene: sol – stol"
+    },
+    {
+      "begrep": "Bokstavrim",
+      "kort": "flere ord som begynner på samme lyd: store, stille stjerner"
+    },
+    {
+      "begrep": "Lydmalende ord",
+      "kort": "ord som ligner lyden de beskriver: plask, surr, knitre"
+    },
+    {
+      "begrep": "Frie vers",
+      "kort": "dikt uten fast rim eller rytme"
+    },
+    {
+      "begrep": "Sammenligning",
+      "kort": "språklig bilde der to ting bindes med «som» eller «lik»: sterk som en bjørn"
+    },
+    {
+      "begrep": "Metafor",
+      "kort": "noe beskrives som noe annet, uten «som»: Livet er en reise"
+    },
+    {
+      "begrep": "Besjeling",
+      "kort": "ting, dyr eller natur får menneskelige egenskaper: Vinden hvisket"
+    },
+    {
+      "begrep": "Symbol",
+      "kort": "et konkret bilde som står for noe mer, som en due for fred"
+    },
+    {
+      "begrep": "Kontrast",
+      "kort": "motsetninger som settes opp mot hverandre, som lys og mørke"
+    },
+    {
+      "begrep": "Haiku",
+      "kort": "japansk diktform med tre linjer på 5, 7 og 5 stavelser"
+    },
+    {
+      "begrep": "Effekt av virkemiddel",
+      "kort": "hva grepet gjør med diktet, for eksempel skaper stemning eller forsterker temaet"
+    }
+  ]
 }

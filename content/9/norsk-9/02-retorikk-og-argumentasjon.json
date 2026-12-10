@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Retorikk",
+      "kort": "læren om å overbevise gjennom tale og skrift"
+    },
+    {
+      "begrep": "Appellform",
+      "kort": "en måte å overbevise på: etos, patos eller logos"
+    },
+    {
+      "begrep": "Etos",
+      "kort": "overbevisning gjennom avsenderens troverdighet, kunnskap og karakter"
+    },
+    {
+      "begrep": "Patos",
+      "kort": "overbevisning gjennom følelser, som medfølelse eller frykt"
+    },
+    {
+      "begrep": "Logos",
+      "kort": "overbevisning gjennom fornuft: fakta, tall og logiske argumenter"
+    },
+    {
+      "begrep": "Aristoteles",
+      "kort": "gresk filosof som beskrev de tre appellformene i antikken"
+    },
+    {
+      "begrep": "Retorisk spørsmål",
+      "kort": "noe man spør om uten å vente svar, for å vekke ettertanke"
+    },
+    {
+      "begrep": "Tretall",
+      "kort": "oppramsing av tre ting for å gi rytme og tyngde"
+    },
+    {
+      "begrep": "Påstand (tese)",
+      "kort": "synspunktet en argumenterende tekst forsvarer og vil overbevise om"
+    },
+    {
+      "begrep": "Motargument",
+      "kort": "en innvending mot ditt syn; å imøtegå den styrker teksten"
+    },
+    {
+      "begrep": "Personangrep",
+      "kort": "usaklig grep der man går løs på motparten i stedet for saken"
+    },
+    {
+      "begrep": "Stråmann",
+      "kort": "å gjengi motpartens syn feil og så angripe den feilaktige versjonen"
+    },
+    {
+      "begrep": "Svartmaling",
+      "kort": "å beskrive konsekvensene av et forslag mye verre enn de er"
+    },
+    {
+      "begrep": "Generalisering",
+      "kort": "å trekke bastante konklusjoner ut fra ett eller få eksempler"
+    },
+    {
+      "begrep": "Saklig argument",
+      "kort": "et innspill som handler om sakens innhold og kan begrunnes med fakta"
+    }
+  ]
 }

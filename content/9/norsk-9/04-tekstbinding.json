@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rød tråd",
+      "kort": "at leseren kan følge sammenhengen i teksten fra start til slutt"
+    },
+    {
+      "begrep": "Tekstbinding",
+      "kort": "det som knytter setninger og avsnitt sammen, som bindeord, pronomen og gjentakelser"
+    },
+    {
+      "begrep": "Bindeord (konnektiv)",
+      "kort": "ord som viser forholdet mellom tanker: derfor, likevel, dessuten"
+    },
+    {
+      "begrep": "Tillegg",
+      "kort": "bindeord som utvider med ny informasjon: og, dessuten, også"
+    },
+    {
+      "begrep": "Motsetning",
+      "kort": "bindeord som viser kontrast: men, likevel, derimot"
+    },
+    {
+      "begrep": "Årsak",
+      "kort": "bindeord som forklarer hvorfor: fordi, siden, ettersom"
+    },
+    {
+      "begrep": "Følge",
+      "kort": "bindeord som viser konsekvens: derfor, dermed, av den grunn"
+    },
+    {
+      "begrep": "Oppsummering",
+      "kort": "bindeord som samler trådene: altså, kort sagt, alt i alt"
+    },
+    {
+      "begrep": "Pronomen som tekstbinding",
+      "kort": "ord som han, hun og den viser tilbake til noe som er nevnt"
+    },
+    {
+      "begrep": "Synonym",
+      "kort": "et ord med samme eller nesten samme betydning, som gir variasjon"
+    },
+    {
+      "begrep": "Uklar henvisning",
+      "kort": "når det ikke går fram hvem et pronomen viser til"
+    },
+    {
+      "begrep": "Temasetning",
+      "kort": "innledende utsagn i avsnittet som forteller hva det skal handle om"
+    },
+    {
+      "begrep": "Kommentarsetning",
+      "kort": "resten av avsnittet, som utdyper, forklarer eller gir eksempler"
+    },
+    {
+      "begrep": "Innledning – hoveddel – avslutning",
+      "kort": "vanlig struktur i fagtekster og argumenterende tekster"
+    },
+    {
+      "begrep": "Bearbeide",
+      "kort": "forbedre en tekst ved å se på innhold, struktur, bindeord og språk"
+    }
+  ]
 }

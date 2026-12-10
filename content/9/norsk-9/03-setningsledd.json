@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Setningsledd",
+      "kort": "ett eller flere ord med en bestemt funksjon, som subjekt eller objekt"
+    },
+    {
+      "begrep": "Verbal",
+      "kort": "verbet eller verbene i setningen: Kari har spist"
+    },
+    {
+      "begrep": "Subjekt",
+      "kort": "den som gjør noe; finnes ved å spørre «hvem/hva + verbal?»"
+    },
+    {
+      "begrep": "Direkte objekt",
+      "kort": "den eller det handlingen rammer: «hvem/hva + verbal + subjekt?»"
+    },
+    {
+      "begrep": "Indirekte objekt",
+      "kort": "mottakeren: Kari ga broren en gave; kan ofte få «til» foran"
+    },
+    {
+      "begrep": "Predikativ",
+      "kort": "sier noe om subjektet etter være, bli eller hete: Kari er trøtt"
+    },
+    {
+      "begrep": "Adverbial",
+      "kort": "forteller hvor, når, hvordan eller hvorfor: i går, på kjøkkenet"
+    },
+    {
+      "begrep": "Helsetning",
+      "kort": "har subjekt og verbal og kan stå alene: Det regnet"
+    },
+    {
+      "begrep": "Leddsetning",
+      "kort": "har subjekt og verbal, men kan ikke stå alene, og innledes ofte av subjunksjon"
+    },
+    {
+      "begrep": "Subjunksjon",
+      "kort": "ord som innleder leddsetninger: at, fordi, når, hvis, som"
+    },
+    {
+      "begrep": "Inversjon",
+      "kort": "verbal før subjekt, for eksempel etter en leddsetning: … ble vi inne"
+    },
+    {
+      "begrep": "Sideordning",
+      "kort": "to likeverdige setninger bundet med og, men, eller, for, så"
+    },
+    {
+      "begrep": "Underordning",
+      "kort": "en leddsetning som er en del av en helsetning"
+    },
+    {
+      "begrep": "Ufullstendig setning",
+      "kort": "en leddsetning som står alene, som «Fordi jeg var syk.»"
+    },
+    {
+      "begrep": "Finne verbalet først",
+      "kort": "steg én i analysen; deretter spør du «hvem/hva» for å få tak i subjektet"
+    }
+  ]
 }
