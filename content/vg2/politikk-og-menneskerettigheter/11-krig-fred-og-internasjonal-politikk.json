@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "FN",
+      "kort": "opprettet i 1945 for å bevare internasjonal fred og sikkerhet"
+    },
+    {
+      "begrep": "Sikkerhetsrådet",
+      "kort": "FN-organ som kan vedta bindende tiltak"
+    },
+    {
+      "begrep": "Faste medlemmer i Sikkerhetsrådet",
+      "kort": "USA, Russland, Kina, Storbritannia og Frankrike"
+    },
+    {
+      "begrep": "Vetorett",
+      "kort": "rett for de faste medlemmene til å stanse et vedtak"
+    },
+    {
+      "begrep": "Kollektiv sikkerhet",
+      "kort": "alle stater står sammen mot den som bryter freden"
+    },
+    {
+      "begrep": "Kollektivt forsvar",
+      "kort": "allierte stiller opp for hverandre ved angrep, som i NATO"
+    },
+    {
+      "begrep": "NATO",
+      "kort": "forsvarsallianse opprettet i 1949"
+    },
+    {
+      "begrep": "Artikkel 5",
+      "kort": "et angrep på ett NATO-land regnes som et angrep på alle"
+    },
+    {
+      "begrep": "Mekling",
+      "kort": "en tredjepart hjelper partene å komme fram til en avtale"
+    },
+    {
+      "begrep": "Oslo-avtalene",
+      "kort": "fredsprosess mellom Israel og PLO i 1993 med norsk tilrettelegging"
+    },
+    {
+      "begrep": "Sanksjoner",
+      "kort": "økonomiske tiltak mot en stat eller personer, som handelsforbud"
+    },
+    {
+      "begrep": "Blåhjelmer",
+      "kort": "FN-soldater i fredsbevarende operasjoner"
+    },
+    {
+      "begrep": "Sikkerhetsdilemmaet",
+      "kort": "når én stats opprustning gjør andre utrygge og får dem til å ruste opp"
+    },
+    {
+      "begrep": "Demokratisk fred",
+      "kort": "tesen om at folkestyrte land sjelden kriger mot hverandre"
+    },
+    {
+      "begrep": "Borgerkrig",
+      "kort": "krig innenfor en stat – i dag vanligere enn mellomstatlige kriger"
+    }
+  ]
 }

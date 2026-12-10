@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Grunnloven",
+      "kort": "Norges høyeste lov fra 1814"
+    },
+    {
+      "begrep": "Lovgivende makt",
+      "kort": "Stortinget"
+    },
+    {
+      "begrep": "Utøvende makt",
+      "kort": "regjeringen"
+    },
+    {
+      "begrep": "Dømmende makt",
+      "kort": "domstolene"
+    },
+    {
+      "begrep": "Stortinget",
+      "kort": "169 representanter valgt for fire år"
+    },
+    {
+      "begrep": "Statsbudsjettet",
+      "kort": "Stortingets vedtak om statens inntekter og utgifter"
+    },
+    {
+      "begrep": "Riksrevisjonen",
+      "kort": "kontrollerer at statens penger brukes riktig"
+    },
+    {
+      "begrep": "Statsråd",
+      "kort": "medlem av regjeringen som leder et departement"
+    },
+    {
+      "begrep": "Parlamentarisme i Norge",
+      "kort": "fra 1884: regjeringen må ha Stortingets tillit"
+    },
+    {
+      "begrep": "Mistillitsforslag",
+      "kort": "krav i Stortinget om at regjeringen eller en statsråd skal gå av"
+    },
+    {
+      "begrep": "Kabinettsspørsmål",
+      "kort": "regjeringen truer med å gå av hvis den ikke får flertall"
+    },
+    {
+      "begrep": "Mindretallsregjering",
+      "kort": "statsråder som styrer uten flertall bak seg på Stortinget"
+    },
+    {
+      "begrep": "Prøvingsrett",
+      "kort": "domstolenes rett til å prøve lover mot Grunnloven"
+    },
+    {
+      "begrep": "Kommunestyret",
+      "kort": "det øverste folkevalgte organet lokalt, valgt hvert fjerde år"
+    },
+    {
+      "begrep": "Rammetilskudd",
+      "kort": "penger fra staten som kommunen selv fordeler"
+    }
+  ]
 }

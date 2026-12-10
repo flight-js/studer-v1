@@ -483,5 +483,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Tillit",
+      "kort": "tro på at andre mennesker og institusjoner handler til felles beste"
+    },
+    {
+      "begrep": "Skjev representasjon",
+      "kort": "at noen grupper, som unge og innvandrere, har få folkevalgte"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at grupper beveger seg lenger fra hverandre og ser motstandere som fiender"
+    },
+    {
+      "begrep": "Feilinformasjon",
+      "kort": "uriktige påstander som spres uten vilje til å villede"
+    },
+    {
+      "begrep": "Desinformasjon",
+      "kort": "bevisst villedende påstander, spredt for å skape forvirring"
+    },
+    {
+      "begrep": "Påvirkningsoperasjon",
+      "kort": "forsøk fra fremmede stater på å styre debatt og valg i hemmelighet"
+    },
+    {
+      "begrep": "PST",
+      "kort": "Politiets sikkerhetstjeneste, som advarer mot påvirkningsoperasjoner"
+    },
+    {
+      "begrep": "Netthets",
+      "kort": "hets og trakassering på nett"
+    },
+    {
+      "begrep": "Nedkjølingseffekt",
+      "kort": "at folk lar være å ytre seg av frykt for reaksjoner"
+    },
+    {
+      "begrep": "Rettsliggjøring",
+      "kort": "at flere politiske spørsmål avgjøres av domstoler"
+    },
+    {
+      "begrep": "Demokratisk underskudd (EØS)",
+      "kort": "Norge innfører EU-regler uten stemmerett i EU"
+    },
+    {
+      "begrep": "Ekspertvelde",
+      "kort": "at fagfolk og byråkrati får stor makt over beslutninger"
+    },
+    {
+      "begrep": "Offentlighetsloven",
+      "kort": "gir alle rett til innsyn i dokumentene til stat og kommune"
+    },
+    {
+      "begrep": "Lokalt selvstyre",
+      "kort": "kommunenes rett til å bestemme over egne saker"
+    },
+    {
+      "begrep": "Mediekunnskap",
+      "kort": "evnen til å forstå og vurdere nyheter og sosiale plattformer kritisk"
+    },
+    {
+      "begrep": "Ekstremisme",
+      "kort": "å godta vold for å nå politiske eller religiøse mål"
+    },
+    {
+      "begrep": "Radikalisering",
+      "kort": "prosess der en person i økende grad aksepterer vold som politisk middel"
+    }
+  ]
 }

@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Medborgerskap",
+      "kort": "fullverdig medlemskap i et politisk fellesskap med rettigheter og plikter"
+    },
+    {
+      "begrep": "Demokrati",
+      "kort": "folkestyre, der makten kommer fra innbyggerne gjennom frie valg"
+    },
+    {
+      "begrep": "Rettsstat",
+      "kort": "staten er bundet av lover, og domstolene er uavhengige"
+    },
+    {
+      "begrep": "Direkte demokrati",
+      "kort": "folket bestemmer selv, for eksempel ved folkeavstemning"
+    },
+    {
+      "begrep": "Representativt demokrati",
+      "kort": "innbyggerne velger politikere som bestemmer på deres vegne"
+    },
+    {
+      "begrep": "Deliberativt demokrati",
+      "kort": "beslutninger bygger på offentlig samtale og argumenter"
+    },
+    {
+      "begrep": "Parlamentarisme",
+      "kort": "regjeringen må ha nasjonalforsamlingens tillit"
+    },
+    {
+      "begrep": "Presidentstyre",
+      "kort": "statsoverhodet velges separat og kan ikke felles med mistillit, som i USA"
+    },
+    {
+      "begrep": "Checks and balances",
+      "kort": "maktene i USA kontrollerer og begrenser hverandre"
+    },
+    {
+      "begrep": "Semipresidentstyre",
+      "kort": "både folkevalgt statsoverhode og statsminister deler makten, som i Frankrike"
+    },
+    {
+      "begrep": "Konstitusjonelt monarki",
+      "kort": "kongen er statsoverhode med symbolsk rolle"
+    },
+    {
+      "begrep": "Autoritært regime",
+      "kort": "makten samlet hos én leder eller ett parti, uten frie valg"
+    },
+    {
+      "begrep": "Totalitært regime",
+      "kort": "forsøker å kontrollere alle deler av samfunnet og menneskenes liv"
+    },
+    {
+      "begrep": "Hybrid regime",
+      "kort": "noen demokratiske trekk, men ikke fullt fritt"
+    },
+    {
+      "begrep": "Demokratisk tilbakegang",
+      "kort": "at folkestyret svekkes i mange land, med svakere domstoler og presse"
+    }
+  ]
 }

@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Menneskerettigheter",
+      "kort": "grunnleggende friheter og krav alle har, uavhengig av hvem de er"
+    },
+    {
+      "begrep": "Universelle",
+      "kort": "gjelder alle mennesker"
+    },
+    {
+      "begrep": "Umistelige",
+      "kort": "kan ikke tas fra noen"
+    },
+    {
+      "begrep": "Verdenserklæringen",
+      "kort": "FNs grunnleggende dokument om universelle friheter, vedtatt 10. desember 1948"
+    },
+    {
+      "begrep": "EMK",
+      "kort": "den europeiske menneskerettskonvensjonen fra 1950"
+    },
+    {
+      "begrep": "SP",
+      "kort": "FNs konvensjon om sivile og politiske rettigheter (1966)"
+    },
+    {
+      "begrep": "ØSK",
+      "kort": "FNs konvensjon om økonomiske, sosiale og kulturelle rettigheter (1966)"
+    },
+    {
+      "begrep": "Barnekonvensjonen",
+      "kort": "FN-avtale fra 1989 om rettighetene til alle under 18 år"
+    },
+    {
+      "begrep": "Sivile og politiske rettigheter",
+      "kort": "frihetsrettigheter som ytringsfrihet og stemmerett"
+    },
+    {
+      "begrep": "Økonomiske, sosiale og kulturelle rettigheter",
+      "kort": "velferdsrettigheter som utdanning, helse og bolig"
+    },
+    {
+      "begrep": "Menneskerettsloven",
+      "kort": "gjør sentrale konvensjoner til norsk lov med forrang (1999)"
+    },
+    {
+      "begrep": "Grunnlovens menneskerettighetskapittel",
+      "kort": "kom i 2014"
+    },
+    {
+      "begrep": "Mindretallsvern",
+      "kort": "beskyttelse av minoriteter mot overgrep fra flertallet"
+    },
+    {
+      "begrep": "Rettsliggjøring",
+      "kort": "at makt flyttes fra folkevalgte til domstoler"
+    },
+    {
+      "begrep": "Rettighetskollisjon",
+      "kort": "når to friheter står mot hverandre, som ytringsfrihet og vern mot hets"
+    }
+  ]
 }

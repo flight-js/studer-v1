@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "dekke dagens behov uten å ødelegge for framtidige generasjoner"
+    },
+    {
+      "begrep": "FNs bærekraftsmål",
+      "kort": "17 mål vedtatt i 2015 med frist i 2030"
+    },
+    {
+      "begrep": "Parisavtalen",
+      "kort": "2015 – begrense oppvarmingen til godt under 2 °C, helst 1,5 °C"
+    },
+    {
+      "begrep": "Norges klimamål for 2030",
+      "kort": "minst 55 % kutt fra 1990-nivå"
+    },
+    {
+      "begrep": "Klimaloven",
+      "kort": "fastsetter Norges mål for kutt i utslipp av drivhusgasser"
+    },
+    {
+      "begrep": "Kvotehandel",
+      "kort": "utslippstillatelser som kan kjøpes og selges"
+    },
+    {
+      "begrep": "Statens pensjonsfond utland",
+      "kort": "Oljefondet, der inntektene fra olje og gass spares i aksjer og obligasjoner"
+    },
+    {
+      "begrep": "Handlingsregelen",
+      "kort": "staten kan over tid bruke omtrent 3 % av fondet per år"
+    },
+    {
+      "begrep": "Progressiv skatt",
+      "kort": "de med høy inntekt betaler en større andel"
+    },
+    {
+      "begrep": "Formuesskatt",
+      "kort": "årlig avgift på nettoformue over et visst beløp"
+    },
+    {
+      "begrep": "Omfordeling",
+      "kort": "at staten flytter ressurser fra noen grupper til andre"
+    },
+    {
+      "begrep": "Klimafinansiering",
+      "kort": "støtte fra rike land til utslippskutt og tilpasning i fattige land"
+    },
+    {
+      "begrep": "Generasjonsrettferdighet",
+      "kort": "rimelig fordeling av goder og byrder mellom oss og de som kommer etter"
+    },
+    {
+      "begrep": "Energisikkerhet",
+      "kort": "stabil og trygg tilgang på strøm og brensel"
+    },
+    {
+      "begrep": "Rettferdig omstilling",
+      "kort": "klimapolitikk som ikke rammer de svakeste hardest"
+    }
+  ]
 }

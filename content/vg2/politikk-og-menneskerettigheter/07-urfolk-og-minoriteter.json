@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Urfolk i Norge",
+      "kort": "samene"
+    },
+    {
+      "begrep": "Nasjonale minoriteter i Norge",
+      "kort": "kvener/norskfinner, skogfinner, jøder, rom og romanifolk/tatere"
+    },
+    {
+      "begrep": "SP artikkel 27",
+      "kort": "minoriteters rett til egen kultur, religion og språk"
+    },
+    {
+      "begrep": "ILO-konvensjon 169",
+      "kort": "avtale om urfolks rettigheter; Norge var første land som ratifiserte, i 1990"
+    },
+    {
+      "begrep": "FNs urfolkserklæring",
+      "kort": "fra 2007 – slår fast retten til selvbestemmelse"
+    },
+    {
+      "begrep": "Rammekonvensjonen",
+      "kort": "Europarådets avtale om beskyttelse av nasjonale minoriteter"
+    },
+    {
+      "begrep": "Grunnloven § 108",
+      "kort": "staten skal legge til rette for samisk språk, kultur og samfunnsliv"
+    },
+    {
+      "begrep": "Sametinget",
+      "kort": "samenes folkevalgte organ fra 1989 med 39 representanter"
+    },
+    {
+      "begrep": "Samemanntallet",
+      "kort": "registeret over dem som kan stemme ved sametingsvalg"
+    },
+    {
+      "begrep": "Konsultasjonsordningen",
+      "kort": "statens plikt til å drøfte med Sametinget før vedtak som berører samiske interesser"
+    },
+    {
+      "begrep": "Finnmarkseiendommen",
+      "kort": "eier grunnen i nordligste fylke etter en egen lov fra 2005"
+    },
+    {
+      "begrep": "Fosen-saken",
+      "kort": "Høyesterett 2021: vindturbiner krenket reindriftssamenes rettigheter"
+    },
+    {
+      "begrep": "Språkrevitalisering",
+      "kort": "arbeid for å styrke og gjenopplive truede tungemål, som samisk og kvensk"
+    },
+    {
+      "begrep": "Særrettigheter",
+      "kort": "ordninger som bare gjelder bestemte grupper, som enerett til reindrift"
+    },
+    {
+      "begrep": "Flertallsstyre og mindretallsvern",
+      "kort": "folkestyrets utfordring: majoriteten bestemmer, men minoriteter må beskyttes"
+    }
+  ]
 }

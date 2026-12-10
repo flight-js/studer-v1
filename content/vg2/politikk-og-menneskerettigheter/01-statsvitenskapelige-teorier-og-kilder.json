@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Statsvitenskap",
+      "kort": "studiet av politikk, makt og beslutninger"
+    },
+    {
+      "begrep": "Politikk (klassisk definisjon)",
+      "kort": "hvem som får hva, når og hvordan"
+    },
+    {
+      "begrep": "Faktasjekk",
+      "kort": "kontroll av påstander mot kilder, for eksempel hos Faktisk.no"
+    },
+    {
+      "begrep": "Eastons systemmodell",
+      "kort": "krav og støtte går inn, vedtak kommer ut og påvirker nye krav"
+    },
+    {
+      "begrep": "Input",
+      "kort": "krav og støtte fra samfunnet"
+    },
+    {
+      "begrep": "Output",
+      "kort": "beslutninger som lover og budsjetter"
+    },
+    {
+      "begrep": "Tilbakekobling",
+      "kort": "beslutningene påvirker samfunnet og gir nye krav"
+    },
+    {
+      "begrep": "Stein Rokkan",
+      "kort": "forklarte partisystemet ut fra konfliktlinjer"
+    },
+    {
+      "begrep": "Sentrum–periferi",
+      "kort": "konfliktlinje mellom hovedstad og distrikter"
+    },
+    {
+      "begrep": "Arbeid–kapital",
+      "kort": "konfliktlinje bak høyre–venstre-aksen, om fordeling mellom lønnstakere og eiere"
+    },
+    {
+      "begrep": "Realisme",
+      "kort": "stater søker makt og sikkerhet i et anarkisk system"
+    },
+    {
+      "begrep": "Anarki (internasjonal politikk)",
+      "kort": "at det ikke finnes noen verdensregjering"
+    },
+    {
+      "begrep": "Liberalisme (internasjonal politikk)",
+      "kort": "samarbeid, handel og institusjoner kan skape fred"
+    },
+    {
+      "begrep": "Konstruktivisme",
+      "kort": "ideer, identiteter og normer former statenes interesser"
+    },
+    {
+      "begrep": "Maktressurser",
+      "kort": "stemmer, penger, militær styrke, kunnskap og oppmerksomhet"
+    }
+  ]
 }

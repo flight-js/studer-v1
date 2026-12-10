@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "FNs menneskerettighetsråd",
+      "kort": "FN-organ i Genève med 47 medlemsland"
+    },
+    {
+      "begrep": "UPR",
+      "kort": "universell periodisk gjennomgang der alle FN-land vurderes jevnlig"
+    },
+    {
+      "begrep": "Traktatorgan",
+      "kort": "ekspertkomité som overvåker en menneskerettskonvensjon"
+    },
+    {
+      "begrep": "FNs barnekomité",
+      "kort": "ekspertgruppe som overvåker statenes oppfølging av rettighetene til mindreårige"
+    },
+    {
+      "begrep": "FNs høykommissær for menneskerettigheter",
+      "kort": "leder FNs kontor for universelle friheter i Genève"
+    },
+    {
+      "begrep": "Europarådet",
+      "kort": "organisasjon med 46 medlemsland som står bak EMK"
+    },
+    {
+      "begrep": "EMD",
+      "kort": "den europeiske menneskerettsdomstolen i Strasbourg"
+    },
+    {
+      "begrep": "Individklage",
+      "kort": "en enkeltpersons anmodning til et overvåkingsorgan om å vurdere krenkelse"
+    },
+    {
+      "begrep": "Barnevernssakene i EMD",
+      "kort": "Norge tapte flere saker om retten til familieliv"
+    },
+    {
+      "begrep": "NIM",
+      "kort": "Norges institusjon for menneskerettigheter"
+    },
+    {
+      "begrep": "Sivilombudet",
+      "kort": "behandler klager på forvaltningen"
+    },
+    {
+      "begrep": "Amnesty International",
+      "kort": "frivillig organisasjon som dokumenterer menneskerettsbrudd"
+    },
+    {
+      "begrep": "Mellomstatlig samarbeid",
+      "kort": "landene jobber sammen, men hver beholder vetorett"
+    },
+    {
+      "begrep": "Overstatlig myndighet",
+      "kort": "organ som kan fatte vedtak som binder statene"
+    },
+    {
+      "begrep": "Suverenitet",
+      "kort": "staten bestemmer selv innenfor sine grenser"
+    }
+  ]
 }

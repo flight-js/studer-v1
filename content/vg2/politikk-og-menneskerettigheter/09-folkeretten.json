@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Folkerett",
+      "kort": "reglene som gjelder mellom stater"
+    },
+    {
+      "begrep": "Traktat",
+      "kort": "skriftlig avtale mellom stater"
+    },
+    {
+      "begrep": "Ratifikasjon",
+      "kort": "at en stat formelt slutter seg til en traktat"
+    },
+    {
+      "begrep": "Sedvanerett",
+      "kort": "regler fra fast praksis som oppfattes som bindende"
+    },
+    {
+      "begrep": "FN-pakten",
+      "kort": "folkerettens viktigste traktat fra 1945"
+    },
+    {
+      "begrep": "Voldsforbudet",
+      "kort": "stater skal ikke bruke makt mot andre stater (artikkel 2 nr. 4)"
+    },
+    {
+      "begrep": "Selvforsvar (artikkel 51)",
+      "kort": "unntak fra voldsforbudet ved væpnet angrep"
+    },
+    {
+      "begrep": "Suverenitet",
+      "kort": "stater er formelt like og bestemmer over egne forhold"
+    },
+    {
+      "begrep": "Humanitær folkerett",
+      "kort": "regler som gjelder under væpnede konflikter"
+    },
+    {
+      "begrep": "Genèvekonvensjonene",
+      "kort": "beskytter sivile, sårede og krigsfanger (1949)"
+    },
+    {
+      "begrep": "Forholdsmessighet",
+      "kort": "sivile tap skal ikke være uforholdsmessige"
+    },
+    {
+      "begrep": "Havrettskonvensjonen",
+      "kort": "gir kyststater økonomisk sone på inntil 200 nautiske mil"
+    },
+    {
+      "begrep": "ICJ",
+      "kort": "den internasjonale domstolen – tvister mellom stater"
+    },
+    {
+      "begrep": "ICC",
+      "kort": "den internasjonale straffedomstolen – straffer enkeltpersoner"
+    },
+    {
+      "begrep": "Dualisme",
+      "kort": "folkerett må gjøres til norsk lov for å brukes direkte i domstolene"
+    }
+  ]
 }

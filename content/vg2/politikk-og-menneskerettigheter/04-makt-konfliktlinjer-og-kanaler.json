@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Maktutredningen",
+      "kort": "konkluderte i 2003 med at folkestyret var svekket"
+    },
+    {
+      "begrep": "Økonomisk høyre–venstre",
+      "kort": "konflikt om statens og markedets rolle"
+    },
+    {
+      "begrep": "Sentrum–periferi",
+      "kort": "konflikt mellom by og distrikt om ressurser og makt"
+    },
+    {
+      "begrep": "Verdikonflikt",
+      "kort": "uenighet om innvandring, religion, familie og likestilling"
+    },
+    {
+      "begrep": "Miljø–vekst",
+      "kort": "konflikt mellom klima- og naturhensyn og økonomisk utvikling"
+    },
+    {
+      "begrep": "Parlamentarisk kanal",
+      "kort": "påvirkning via valg, partier og folkevalgte"
+    },
+    {
+      "begrep": "Korporativ kanal",
+      "kort": "påvirkning via organisasjoner, høringer og forhandlinger"
+    },
+    {
+      "begrep": "Trepartssamarbeid",
+      "kort": "samspillet mellom bedriftene, fagbevegelsen og staten om lønn og politikk"
+    },
+    {
+      "begrep": "Lobbyisme",
+      "kort": "påvirkning av beslutningstakere på vegne av interesser"
+    },
+    {
+      "begrep": "Aksjonskanalen",
+      "kort": "demonstrasjoner, kampanjer og sivil ulydighet"
+    },
+    {
+      "begrep": "Mediekanalen",
+      "kort": "påvirkning gjennom avisoppslag og sosiale plattformer"
+    },
+    {
+      "begrep": "Dagsordenmakt",
+      "kort": "makten til å bestemme hva som blir diskutert"
+    },
+    {
+      "begrep": "Rettslig kanal",
+      "kort": "påvirkning ved å gå til domstolene"
+    },
+    {
+      "begrep": "Klimasøksmålet",
+      "kort": "rettssak mot staten om oljeboring og miljøparagrafen i Grunnloven"
+    },
+    {
+      "begrep": "Høring",
+      "kort": "organisasjoner og andre får uttale seg om forslag"
+    }
+  ]
 }

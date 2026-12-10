@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Forholdstallsvalg",
+      "kort": "mandater fordeles omtrent i samsvar med andelen stemmer"
+    },
+    {
+      "begrep": "Valgdistrikter",
+      "kort": "19 ved stortingsvalg"
+    },
+    {
+      "begrep": "Distriktsmandater",
+      "kort": "150 seter fordelt i valgdistriktene"
+    },
+    {
+      "begrep": "Utjevningsmandater",
+      "kort": "19 seter som gjør resultatet mer rettferdig nasjonalt"
+    },
+    {
+      "begrep": "Sperregrense",
+      "kort": "4 %: oppslutningen et parti må ha for å få utjevningsmandater"
+    },
+    {
+      "begrep": "Sainte-Laguës metode",
+      "kort": "regnemåte der partienes stemmer deles på 1,4, 3, 5, 7 for å fordele mandater"
+    },
+    {
+      "begrep": "Sosiologisk forklaring",
+      "kort": "stemmegivning henger sammen med sosial bakgrunn"
+    },
+    {
+      "begrep": "Partiidentifikasjon",
+      "kort": "varig følelse av tilhørighet til én politisk gruppering"
+    },
+    {
+      "begrep": "Saksstemming",
+      "kort": "å velge ut fra standpunktene i viktige politiske spørsmål"
+    },
+    {
+      "begrep": "Retrospektiv stemmegivning",
+      "kort": "å belønne eller straffe regjeringen for resultatene"
+    },
+    {
+      "begrep": "Velgervandring",
+      "kort": "at folk bytter parti fra valg til valg"
+    },
+    {
+      "begrep": "Valgundersøkelse",
+      "kort": "stor spørreundersøkelse om hva og hvorfor folk stemte"
+    },
+    {
+      "begrep": "Feilmargin",
+      "kort": "omtrent ±3 prosentpoeng ved utvalg på 1000"
+    },
+    {
+      "begrep": "Valgdeltakelse ved stortingsvalg",
+      "kort": "rundt 77–80 % de siste valgene"
+    },
+    {
+      "begrep": "Legitimitet",
+      "kort": "at styret oppleves som rettmessig"
+    }
+  ]
 }
