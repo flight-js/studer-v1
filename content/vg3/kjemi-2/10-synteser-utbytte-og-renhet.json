@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Syntese",
+      "kort": "framstilling av et nytt stoff fra enklere utgangsstoffer"
+    },
+    {
+      "begrep": "Opparbeiding",
+      "kort": "å skille produktet fra resten av reaksjonsblandingen"
+    },
+    {
+      "begrep": "Acetylsalisylsyre",
+      "kort": "virkestoff i smertestillende tabletter som demper feber og betennelse"
+    },
+    {
+      "begrep": "Teoretisk utbytte",
+      "kort": "maksimal mengde produkt ut fra reaksjonsligningen"
+    },
+    {
+      "begrep": "Faktisk utbytte",
+      "kort": "massen produkt som virkelig blir veid opp etter forsøket"
+    },
+    {
+      "begrep": "Prosentvis utbytte",
+      "kort": "veid masse delt på beregnet maksimal masse, ganget med 100"
+    },
+    {
+      "begrep": "Begrensende reaktant",
+      "kort": "utgangsstoffet som tar slutt først og bestemmer mengden produkt"
+    },
+    {
+      "begrep": "Overskudd",
+      "kort": "reaktanten det er mer av enn nødvendig"
+    },
+    {
+      "begrep": "Sidereaksjon",
+      "kort": "uønsket omdannelse som gir biprodukter og lavere utbytte"
+    },
+    {
+      "begrep": "Omkrystallisering",
+      "kort": "rensing: løs i varmt løsemiddel og avkjøl, så rent stoff felles ut"
+    },
+    {
+      "begrep": "Destillasjon",
+      "kort": "skiller væsker med ulike kokepunkter"
+    },
+    {
+      "begrep": "Ekstraksjon",
+      "kort": "flytter et stoff fra ett løsemiddel til et annet"
+    },
+    {
+      "begrep": "Smeltepunkt og renhet",
+      "kort": "rent stoff blir flytende ved én skarp temperatur; urenheter senker den"
+    },
+    {
+      "begrep": "Spektroskopi",
+      "kort": "analyse som viser funksjonelle grupper og struktur"
+    },
+    {
+      "begrep": "Atomøkonomi",
+      "kort": "hvor mye av utgangsstoffenes atomer som havner i produktet"
+    }
+  ]
 }

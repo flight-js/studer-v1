@@ -433,5 +433,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Buffer",
+      "kort": "løsning som motvirker pH-endringer"
+    },
+    {
+      "begrep": "Bufferkomponenter",
+      "kort": "en svak syre og dens korresponderende base"
+    },
+    {
+      "begrep": "Acetatbuffer",
+      "kort": "eddiksyre og dens korresponderende base, med pKa 4,74"
+    },
+    {
+      "begrep": "Bufferligningen",
+      "kort": "pH = pKa + log([A⁻]/[HA])"
+    },
+    {
+      "begrep": "Bufferkapasitet",
+      "kort": "hvor mye sterk syre eller base løsningen tåler før pH endres mye"
+    },
+    {
+      "begrep": "Bufferområde",
+      "kort": "omtrent pKa ± 1"
+    },
+    {
+      "begrep": "Blodets pH",
+      "kort": "omtrent 7,35–7,45"
+    },
+    {
+      "begrep": "Karbonsyre–hydrogenkarbonat",
+      "kort": "blodets viktigste buffersystem"
+    },
+    {
+      "begrep": "Lungenes rolle",
+      "kort": "skiller ut CO₂ og påvirker blodets pH"
+    },
+    {
+      "begrep": "Nyrenes rolle",
+      "kort": "regulerer mengden hydrogenkarbonat"
+    },
+    {
+      "begrep": "Havforsuring",
+      "kort": "havets pH synker når det tar opp mye CO₂"
+    },
+    {
+      "begrep": "Kalking",
+      "kort": "tilsetting av kalk for å heve pH i forsurede vassdrag"
+    },
+    {
+      "begrep": "Kalibrering",
+      "kort": "justering av pH-meter med bufferløsninger"
+    },
+    {
+      "begrep": "Fosfatbuffer",
+      "kort": "H₂PO₄⁻/HPO₄²⁻-paret som holder pH stabil inne i cellene"
+    }
+  ]
 }

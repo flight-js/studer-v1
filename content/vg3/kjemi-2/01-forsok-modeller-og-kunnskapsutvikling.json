@@ -430,5 +430,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "IUPAC",
+      "kort": "internasjonal organisasjon som lager regler for navn og symboler i kjemi"
+    },
+    {
+      "begrep": "Stoffmengde",
+      "kort": "antall mol, regnet ut som masse delt på molar masse"
+    },
+    {
+      "begrep": "Gjeldende sifre",
+      "kort": "tallene i et måleresultat som sier noe om hvor nøyaktig det er"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "det du endrer i et forsøk"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det du måler i et forsøk"
+    },
+    {
+      "begrep": "Risikovurdering",
+      "kort": "kartlegging av farer og nødvendige tiltak før et forsøk"
+    },
+    {
+      "begrep": "Sikkerhetsdatablad",
+      "kort": "dokument med informasjon om farer, verneutstyr og håndtering av et kjemikalie"
+    },
+    {
+      "begrep": "Avtrekkskap",
+      "kort": "skap med vifte som suger ut giftige eller flyktige gasser"
+    },
+    {
+      "begrep": "Tilfeldige feil",
+      "kort": "avvik som gir spredning i resultatene, både over og under riktig verdi"
+    },
+    {
+      "begrep": "Systematiske feil",
+      "kort": "avvik som trekker alle resultatene i samme retning, som en dårlig kalibrert vekt"
+    },
+    {
+      "begrep": "Nøyaktighet",
+      "kort": "hvor nær det sanne svaret resultatet er"
+    },
+    {
+      "begrep": "Presisjon",
+      "kort": "hvor like resultatene er ved gjentatte målinger"
+    },
+    {
+      "begrep": "Prosentvis avvik",
+      "kort": "differansen fra en kjent verdi delt på den kjente verdien, ganget med 100"
+    },
+    {
+      "begrep": "Modell",
+      "kort": "forenklet bilde av virkeligheten"
+    },
+    {
+      "begrep": "Teori",
+      "kort": "godt underbygd forklaring som gjør testbare prediksjoner"
+    },
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "andre eksperter går gjennom en studie før den publiseres"
+    }
+  ]
 }

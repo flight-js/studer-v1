@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kromatografi",
+      "kort": "metode for å separere stoffene i en blanding"
+    },
+    {
+      "begrep": "Stasjonær fase",
+      "kort": "materialet som står stille i kromatografi, som silika eller papir"
+    },
+    {
+      "begrep": "Mobil fase",
+      "kort": "væsken eller gassen som beveger seg gjennom og frakter stoffene"
+    },
+    {
+      "begrep": "Fordeling",
+      "kort": "hvordan stoffene deler seg mellom stasjonær og mobil fase"
+    },
+    {
+      "begrep": "Silika",
+      "kort": "polar stasjonær fase på TLC-plater"
+    },
+    {
+      "begrep": "TLC",
+      "kort": "tynnsjiktkromatografi"
+    },
+    {
+      "begrep": "Løsemiddelfront",
+      "kort": "linjen som viser hvor langt væsken har vandret på platen"
+    },
+    {
+      "begrep": "Rf-verdi",
+      "kort": "stoffets vandring delt på løsemiddelfrontens vandring"
+    },
+    {
+      "begrep": "Referansestoff",
+      "kort": "kjent forbindelse som kjøres ved siden av prøven for å identifisere innholdet"
+    },
+    {
+      "begrep": "Papirkromatografi",
+      "kort": "separasjon med cellulose som stasjonær fase, brukt for fargestoffer"
+    },
+    {
+      "begrep": "Kolonnekromatografi",
+      "kort": "separerer og renser større mengder i et rør fylt med silika"
+    },
+    {
+      "begrep": "Gasskromatografi",
+      "kort": "gass som mobil fase – for flyktige stoffer"
+    },
+    {
+      "begrep": "HPLC",
+      "kort": "væskekromatografi under høyt trykk"
+    },
+    {
+      "begrep": "Massespektrometer",
+      "kort": "instrument som identifiserer stoffer, ofte koblet til GC eller HPLC"
+    },
+    {
+      "begrep": "Dopingkontroll",
+      "kort": "bruk av kromatografi for å påvise forbudte stoffer"
+    }
+  ]
 }

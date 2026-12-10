@@ -458,5 +458,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Oksidasjon",
+      "kort": "et stoff avgir elektroner, og ladningstallet til atomet øker"
+    },
+    {
+      "begrep": "Reduksjon",
+      "kort": "opptak av elektroner – oksidasjonstallet minker"
+    },
+    {
+      "begrep": "Oksidasjonsmiddel",
+      "kort": "stoffet som blir redusert"
+    },
+    {
+      "begrep": "Reduksjonsmiddel",
+      "kort": "stoffet som blir oksidert"
+    },
+    {
+      "begrep": "Halvreaksjon",
+      "kort": "oksidasjonen eller reduksjonen skrevet for seg, med elektronene synlige"
+    },
+    {
+      "begrep": "Galvanisk celle",
+      "kort": "batteri der en spontan redoksreaksjon gir elektrisk strøm"
+    },
+    {
+      "begrep": "Anode",
+      "kort": "elektroden der oksidasjon skjer"
+    },
+    {
+      "begrep": "Katode",
+      "kort": "elektroden der reduksjon skjer"
+    },
+    {
+      "begrep": "Saltbro",
+      "kort": "forbindelse som lar ioner vandre og lukker kretsen"
+    },
+    {
+      "begrep": "Standard reduksjonspotensial",
+      "kort": "E° – høyere verdi betyr lettere å redusere"
+    },
+    {
+      "begrep": "E°celle",
+      "kort": "E°katode − E°anode"
+    },
+    {
+      "begrep": "Faradays konstant",
+      "kort": "F = 96 485 C/mol – ladningen til ett mol elektroner"
+    },
+    {
+      "begrep": "Elektrolyse",
+      "kort": "tilført strøm driver en ikke-spontan redoksreaksjon, som ved forkromming"
+    },
+    {
+      "begrep": "Offeranode",
+      "kort": "uedelt metall, som sink, som korroderer i stedet for skipsskroget"
+    },
+    {
+      "begrep": "Brenselcelle",
+      "kort": "hydrogen og oksygen reagerer og gir strøm og vann"
+    }
+  ]
 }

@@ -429,5 +429,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Makromolekyl",
+      "kort": "svært stor forbindelse bygd av mange enheter, som en polymer"
+    },
+    {
+      "begrep": "Monomer",
+      "kort": "liten byggestein i en polymer"
+    },
+    {
+      "begrep": "Glykosidbinding",
+      "kort": "kobling mellom sukkerenheter i karbohydrater, som i stivelse"
+    },
+    {
+      "begrep": "Stivelse",
+      "kort": "plantenes energilager av glukose"
+    },
+    {
+      "begrep": "Glykogen",
+      "kort": "energilager i lever og muskler"
+    },
+    {
+      "begrep": "Cellulose",
+      "kort": "strukturpolysakkarid i planter, kostfiber for mennesker"
+    },
+    {
+      "begrep": "Aminosyre",
+      "kort": "byggestein i proteiner – 20 vanlige finnes"
+    },
+    {
+      "begrep": "Peptidbinding",
+      "kort": "amidkobling mellom aminosyrer i et protein, dannet ved kondensasjon"
+    },
+    {
+      "begrep": "Primærstruktur",
+      "kort": "rekkefølgen av aminosyrer"
+    },
+    {
+      "begrep": "Sekundærstruktur",
+      "kort": "heliks og flak holdt sammen av hydrogenbindinger"
+    },
+    {
+      "begrep": "Tertiærstruktur",
+      "kort": "proteinets tredimensjonale form"
+    },
+    {
+      "begrep": "Kvartærstruktur",
+      "kort": "flere proteinkjeder sammen, som i hemoglobin"
+    },
+    {
+      "begrep": "Triglyserid",
+      "kort": "fett av propan-1,2,3-triol og tre fettsyrer bundet med esterbindinger"
+    },
+    {
+      "begrep": "Fosfolipid",
+      "kort": "molekyl med polart hode og upolare haler – danner cellemembraner"
+    },
+    {
+      "begrep": "Nukleotid",
+      "kort": "byggestein i DNA og RNA: sukker, fosfat og base"
+    },
+    {
+      "begrep": "Denaturering",
+      "kort": "proteinets tredimensjonale struktur ødelegges"
+    }
+  ]
 }

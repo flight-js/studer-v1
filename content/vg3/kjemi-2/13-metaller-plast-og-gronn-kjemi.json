@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Malm",
+      "kort": "mineral som metall utvinnes fra"
+    },
+    {
+      "begrep": "Masovn",
+      "kort": "ovn der jernoksid reduseres med karbon"
+    },
+    {
+      "begrep": "Hydrogenreduksjon",
+      "kort": "jernproduksjon med H₂ som gir vann i stedet for CO₂"
+    },
+    {
+      "begrep": "Aluminiumselektrolyse",
+      "kort": "Al₂O₃ løst i kryolitt reduseres med strøm, som ved norske smelteverk"
+    },
+    {
+      "begrep": "Gjenvinning av aluminium",
+      "kort": "krever bare omtrent 5 % av energien til ny produksjon"
+    },
+    {
+      "begrep": "Deponi",
+      "kort": "sted der avfall legges – tungmetaller kan lekke ut"
+    },
+    {
+      "begrep": "Addisjonspolymer",
+      "kort": "dannes av monomerer med dobbeltbinding, som polyeten"
+    },
+    {
+      "begrep": "Kondensasjonspolymer",
+      "kort": "dannes når vann spaltes av, som PET og nylon"
+    },
+    {
+      "begrep": "Termoplast",
+      "kort": "polymer som kan smeltes og formes på nytt, som PET-flasker"
+    },
+    {
+      "begrep": "Herdeplast",
+      "kort": "polymer med tverrbindinger som tåler varme, men ikke kan smeltes om"
+    },
+    {
+      "begrep": "Mikroplast",
+      "kort": "bitte små polymerbiter under 5 mm som havner i næringskjeden"
+    },
+    {
+      "begrep": "Kjemisk gjenvinning",
+      "kort": "polymerer brytes ned til monomerer"
+    },
+    {
+      "begrep": "Bioplast",
+      "kort": "polymer laget av fornybare råstoffer, men ikke alltid nedbrytbar i naturen"
+    },
+    {
+      "begrep": "Grønn kjemi",
+      "kort": "prinsipper for produksjon som reduserer farlige stoffer og avfall"
+    },
+    {
+      "begrep": "Livsløpsvurdering",
+      "kort": "kartlegging av miljøbelastningen fra råvare til avfall"
+    }
+  ]
 }

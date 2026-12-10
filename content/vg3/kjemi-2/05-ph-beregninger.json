@@ -472,5 +472,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Brønsted-syre",
+      "kort": "protongiver"
+    },
+    {
+      "begrep": "Brønsted-base",
+      "kort": "protonmottaker"
+    },
+    {
+      "begrep": "Korresponderende base",
+      "kort": "det syren blir til etter å ha avgitt et proton"
+    },
+    {
+      "begrep": "Kw",
+      "kort": "vannets ionprodukt: 1,0 · 10⁻¹⁴ ved 25 °C"
+    },
+    {
+      "begrep": "pH",
+      "kort": "−log[H₃O⁺]"
+    },
+    {
+      "begrep": "pH + pOH",
+      "kort": "lik 14 ved 25 °C"
+    },
+    {
+      "begrep": "Sterk syre",
+      "kort": "protolyseres fullstendig i vann, for eksempel HCl"
+    },
+    {
+      "begrep": "Svak syre",
+      "kort": "protolyseres bare delvis, for eksempel eddiksyre"
+    },
+    {
+      "begrep": "Ka",
+      "kort": "syrekonstanten: større Ka gir sterkere syre"
+    },
+    {
+      "begrep": "pKa",
+      "kort": "−log Ka – mindre pKa gir sterkere syre"
+    },
+    {
+      "begrep": "[H₃O⁺] ≈ √(Ka · c)",
+      "kort": "tilnærming for pH i en svak syre når lite protolyseres"
+    },
+    {
+      "begrep": "Kb",
+      "kort": "basekonstanten for en svak base"
+    },
+    {
+      "begrep": "Ekvivalenspunkt",
+      "kort": "øyeblikket i en titrering der tilsatt base akkurat har nøytralisert all syren"
+    },
+    {
+      "begrep": "Halvtitrerpunkt",
+      "kort": "her er pH = pKa for en svak syre"
+    },
+    {
+      "begrep": "Indikator",
+      "kort": "stoff som skifter farge i et bestemt pH-område"
+    }
+  ]
 }

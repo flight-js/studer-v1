@@ -433,5 +433,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Spontan prosess",
+      "kort": "forandring som skjer av seg selv fordi ΔG < 0"
+    },
+    {
+      "begrep": "Entalpiendring ΔH",
+      "kort": "varme som frigjøres eller tas opp ved konstant trykk"
+    },
+    {
+      "begrep": "Eksoterm",
+      "kort": "ΔH < 0 – varme avgis"
+    },
+    {
+      "begrep": "Endoterm",
+      "kort": "ΔH > 0 – varme tas opp"
+    },
+    {
+      "begrep": "Entropi S",
+      "kort": "mål på hvor mange måter partikler og energi kan fordeles på"
+    },
+    {
+      "begrep": "Entropiøkning",
+      "kort": "ved smelting, fordamping, oppløsning og flere gassmolekyler"
+    },
+    {
+      "begrep": "Termodynamikkens andre lov",
+      "kort": "universets totale entropi øker i spontane prosesser"
+    },
+    {
+      "begrep": "Gibbs fri energi",
+      "kort": "ΔG = ΔH − TΔS"
+    },
+    {
+      "begrep": "ΔG < 0",
+      "kort": "reaksjonen er spontan"
+    },
+    {
+      "begrep": "ΔH < 0 og ΔS > 0",
+      "kort": "alltid spontan"
+    },
+    {
+      "begrep": "ΔH > 0 og ΔS > 0",
+      "kort": "spontan ved høy temperatur"
+    },
+    {
+      "begrep": "Kinetikk",
+      "kort": "læren om hvor fort reaksjoner går"
+    },
+    {
+      "begrep": "Temperatur i kelvin",
+      "kort": "må brukes i ΔG = ΔH − TΔS"
+    }
+  ]
 }

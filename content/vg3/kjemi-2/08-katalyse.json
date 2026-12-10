@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Katalysator",
+      "kort": "stoff som øker reaksjonsfarten uten å bli forbrukt"
+    },
+    {
+      "begrep": "Aktiveringsenergi",
+      "kort": "terskelen partiklene må over ved kollisjon for at en reaksjon skal skje"
+    },
+    {
+      "begrep": "Alternativ reaksjonsvei",
+      "kort": "katalysatoren gir en vei med lavere aktiveringsenergi"
+    },
+    {
+      "begrep": "Homogen katalyse",
+      "kort": "hjelpestoffet er i samme fase som reaktantene, som enzymer i vann"
+    },
+    {
+      "begrep": "Heterogen katalyse",
+      "kort": "hjelpestoffet er i en annen fase, ofte et fast stoff som platina"
+    },
+    {
+      "begrep": "Adsorpsjon",
+      "kort": "at molekyler binder seg til en overflate"
+    },
+    {
+      "begrep": "Enzym",
+      "kort": "biologisk katalysator, som regel et protein"
+    },
+    {
+      "begrep": "Substrat",
+      "kort": "stoffet et enzym virker på"
+    },
+    {
+      "begrep": "Aktivt sete",
+      "kort": "stedet på enzymet der substratet bindes"
+    },
+    {
+      "begrep": "Nøkkel–lås-modellen",
+      "kort": "substratet passer nøyaktig i enzymets aktive sete"
+    },
+    {
+      "begrep": "Indusert tilpasning",
+      "kort": "det aktive setet endrer form litt når substratet bindes"
+    },
+    {
+      "begrep": "Denaturering",
+      "kort": "proteinets form ødelegges av varme eller feil pH"
+    },
+    {
+      "begrep": "Pepsin",
+      "kort": "enzym i magesekken som virker best i sur løsning"
+    },
+    {
+      "begrep": "Hemmer",
+      "kort": "stoff som gjør et enzym mindre aktivt"
+    },
+    {
+      "begrep": "Bilkatalysator",
+      "kort": "platina, palladium og rhodium som renser eksosen"
+    }
+  ]
 }

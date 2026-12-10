@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dynamisk likevekt",
+      "kort": "reaksjonen framover og bakover går like fort"
+    },
+    {
+      "begrep": "Massevirkningsloven",
+      "kort": "K = produktkonsentrasjoner delt på reaktantkonsentrasjoner, opphøyd i koeffisientene"
+    },
+    {
+      "begrep": "Likevektskonstant K",
+      "kort": "brøken [produkter]/[reaktanter] i balanse; verdien avhenger bare av temperaturen"
+    },
+    {
+      "begrep": "Stor K",
+      "kort": "likevekten ligger mot produktene"
+    },
+    {
+      "begrep": "Reaksjonskvotient Q",
+      "kort": "som K, men med konsentrasjonene i et vilkårlig øyeblikk"
+    },
+    {
+      "begrep": "Q < K",
+      "kort": "reaksjonen går mot høyre"
+    },
+    {
+      "begrep": "Q > K",
+      "kort": "reaksjonen går mot venstre"
+    },
+    {
+      "begrep": "Likevektstabell",
+      "kort": "oppsett med start, endring og sluttkonsentrasjon for hver komponent"
+    },
+    {
+      "begrep": "Le Châteliers prinsipp",
+      "kort": "likevekten forskyves slik at forstyrrelsen motvirkes"
+    },
+    {
+      "begrep": "Trykkøkning",
+      "kort": "forskyver likevekten mot siden med færrest gassmolekyler"
+    },
+    {
+      "begrep": "Temperaturøkning",
+      "kort": "forskyver likevekten i endoterm retning og endrer K"
+    },
+    {
+      "begrep": "Katalysator og likevekt",
+      "kort": "balansen innstilles raskere, men posisjonen og K endres ikke"
+    },
+    {
+      "begrep": "Haber–Bosch-prosessen",
+      "kort": "industriell produksjon av ammoniakk fra N₂ og H₂ med jernkatalysator"
+    },
+    {
+      "begrep": "Kompromisstemperatur",
+      "kort": "balanse mellom godt utbytte og rask reaksjon"
+    },
+    {
+      "begrep": "Rene faste stoffer i K",
+      "kort": "tas ikke med i uttrykket for likevektskonstanten"
+    }
+  ]
 }

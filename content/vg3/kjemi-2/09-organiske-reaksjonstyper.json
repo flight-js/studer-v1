@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Polar binding",
+      "kort": "kovalent forbindelse der elektronene trekkes mot det mest elektronegative atomet"
+    },
+    {
+      "begrep": "δ+",
+      "kort": "delvis positiv ladning"
+    },
+    {
+      "begrep": "Nukleofil",
+      "kort": "elektronrik partikkel som angriper elektronfattige atomer"
+    },
+    {
+      "begrep": "Elektrofil",
+      "kort": "positiv eller delvis positiv partikkel som tar imot et ledig par"
+    },
+    {
+      "begrep": "Reaksjonsmekanisme",
+      "kort": "trinnene i en omdannelse, vist med buede piler for elektronpar"
+    },
+    {
+      "begrep": "Addisjon",
+      "kort": "dobbeltbinding brytes, og atomer legges til"
+    },
+    {
+      "begrep": "Bromvannstest",
+      "kort": "brun Br₂-løsning avfarges av stoffer med dobbeltbinding"
+    },
+    {
+      "begrep": "Karbokation",
+      "kort": "positivt ladd C-atom som oppstår som mellomprodukt i en mekanisme"
+    },
+    {
+      "begrep": "Eliminasjon",
+      "kort": "et lite molekyl fjernes, og det dannes en dobbeltbinding"
+    },
+    {
+      "begrep": "Substitusjon",
+      "kort": "et atom eller en gruppe byttes ut"
+    },
+    {
+      "begrep": "Nukleofil substitusjon",
+      "kort": "et elektronrikt molekyl bytter ut en gruppe på et δ+-karbon"
+    },
+    {
+      "begrep": "Kondensasjon",
+      "kort": "to molekyler slås sammen, og vann spaltes av"
+    },
+    {
+      "begrep": "Esterdannelse",
+      "kort": "karboksylsyre + alkohol → R-COO-R' + vann"
+    },
+    {
+      "begrep": "Hydrolyse",
+      "kort": "et molekyl spaltes ved hjelp av vann"
+    },
+    {
+      "begrep": "Såpekoking",
+      "kort": "basisk hydrolyse av fett"
+    }
+  ]
 }

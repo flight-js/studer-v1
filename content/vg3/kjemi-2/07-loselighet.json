@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Løselighet",
+      "kort": "hvor mye stoff som kan løses ved en gitt temperatur"
+    },
+    {
+      "begrep": "Mettet løsning",
+      "kort": "væske der ikke mer stoff kan oppløses ved gitt temperatur"
+    },
+    {
+      "begrep": "Likt løser likt",
+      "kort": "polare stoffer løses i polare løsemidler"
+    },
+    {
+      "begrep": "Løselighetsprodukt Ksp",
+      "kort": "likevektskonstanten for et tungt oppløselig salt i vann, som [Ag⁺][Cl⁻]"
+    },
+    {
+      "begrep": "Ksp for AgCl",
+      "kort": "[Ag⁺] · [Cl⁻]"
+    },
+    {
+      "begrep": "Molar løselighet s",
+      "kort": "hvor mange mol saltet som løses per liter"
+    },
+    {
+      "begrep": "AB-salt",
+      "kort": "Ksp = s²"
+    },
+    {
+      "begrep": "AB₂-salt",
+      "kort": "Ksp = 4s³"
+    },
+    {
+      "begrep": "Q > Ksp",
+      "kort": "overmettet: det felles ut fast stoff"
+    },
+    {
+      "begrep": "Fellesioneffekten",
+      "kort": "løseligheten synker når løsningen allerede inneholder et av ionene"
+    },
+    {
+      "begrep": "Kalsiumoksalat",
+      "kort": "tungt løselig salt i mange nyresteiner"
+    },
+    {
+      "begrep": "Hydroksyapatitt",
+      "kort": "hovedbestanddelen i tannemalje"
+    },
+    {
+      "begrep": "Fluorapatitt",
+      "kort": "mindre løselig enn hydroksyapatitt – tåler syre bedre"
+    },
+    {
+      "begrep": "Hardt vann",
+      "kort": "drikkevann med mye kalsium- og magnesiumioner, som gir kalkbelegg"
+    },
+    {
+      "begrep": "Bariumsulfat",
+      "kort": "tungt løselig kontrastmiddel ved røntgen"
+    }
+  ]
 }
