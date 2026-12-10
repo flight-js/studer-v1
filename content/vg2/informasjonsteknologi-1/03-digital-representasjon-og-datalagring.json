@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bit",
+      "kort": "0 eller 1 – minste informasjonsenhet"
+    },
+    {
+      "begrep": "Byte",
+      "kort": "8 bit – 256 mulige verdier"
+    },
+    {
+      "begrep": "1011₂",
+      "kort": "11"
+    },
+    {
+      "begrep": "FF i heksadesimal",
+      "kort": "255"
+    },
+    {
+      "begrep": "ASCII",
+      "kort": "7-biters tegnkoding med 128 tegn"
+    },
+    {
+      "begrep": "UTF-8",
+      "kort": "vanligste koding av Unicode; æ, ø og å tar to byte"
+    },
+    {
+      "begrep": "Piksel",
+      "kort": "minste punkt i et punktgrafikkbilde"
+    },
+    {
+      "begrep": "RGB",
+      "kort": "farge fra rødt, grønt og blått, 0–255 hver"
+    },
+    {
+      "begrep": "Vektorgrafikk",
+      "kort": "lagrer former og kan skaleres uten tap"
+    },
+    {
+      "begrep": "Samplingsfrekvens",
+      "kort": "antall målinger av lyden per sekund"
+    },
+    {
+      "begrep": "Tapsfri komprimering",
+      "kort": "gjenskaper originalen nøyaktig, som PNG og ZIP"
+    },
+    {
+      "begrep": "Tapsbasert komprimering",
+      "kort": "fjerner detaljer, som JPEG og MP3"
+    },
+    {
+      "begrep": "CSV",
+      "kort": "tabelldata i tekst, skilt med komma"
+    },
+    {
+      "begrep": "JSON",
+      "kort": "strukturerte data med nøkler og verdier"
+    },
+    {
+      "begrep": "Primærnøkkel",
+      "kort": "identifiserer hver rad i en databasetabell entydig"
+    },
+    {
+      "begrep": "SQL",
+      "kort": "spørrespråk for relasjonsdatabaser"
+    }
+  ]
 }

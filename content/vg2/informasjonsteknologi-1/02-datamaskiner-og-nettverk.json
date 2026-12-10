@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "CPU",
+      "kort": "prosessoren som henter og utfører instruksjoner"
+    },
+    {
+      "begrep": "RAM",
+      "kort": "raskt, flyktig arbeidsminne som tømmes når strømmen går"
+    },
+    {
+      "begrep": "SSD",
+      "kort": "rask lagring uten bevegelige deler"
+    },
+    {
+      "begrep": "Hovedkort",
+      "kort": "kobler komponentene sammen"
+    },
+    {
+      "begrep": "GPU",
+      "kort": "skjermkort med mange kjerner som regner parallelt"
+    },
+    {
+      "begrep": "Von Neumann-arkitektur",
+      "kort": "program og data i samme minne"
+    },
+    {
+      "begrep": "LAN",
+      "kort": "lokalt nettverk"
+    },
+    {
+      "begrep": "Ruter",
+      "kort": "sender data mellom nettverk"
+    },
+    {
+      "begrep": "Svitsj",
+      "kort": "kobler enheter i samme lokalnett"
+    },
+    {
+      "begrep": "IP-adresse",
+      "kort": "identifiserer en enhet på nettet"
+    },
+    {
+      "begrep": "DNS",
+      "kort": "oversetter domenenavn til IP-adresser"
+    },
+    {
+      "begrep": "TCP/IP",
+      "kort": "protokoller som deler data i pakker og sørger for at de kommer fram"
+    },
+    {
+      "begrep": "HTTPS",
+      "kort": "kryptert overføring av nettsider"
+    },
+    {
+      "begrep": "Klient–tjener-modellen",
+      "kort": "nettleseren ber om data, og serveren svarer"
+    },
+    {
+      "begrep": "Båndbredde",
+      "kort": "hvor mye data som kan overføres per sekund"
+    }
+  ]
 }

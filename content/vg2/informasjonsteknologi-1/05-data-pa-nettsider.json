@@ -430,5 +430,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Statisk nettside",
+      "kort": "viser det samme innholdet hver gang"
+    },
+    {
+      "begrep": "Dynamisk nettside",
+      "kort": "henter og viser data som kan endre seg"
+    },
+    {
+      "begrep": "JavaScript",
+      "kort": "programmeringsspråket som kjører i nettleseren"
+    },
+    {
+      "begrep": "document.querySelector",
+      "kort": "finner et element på siden"
+    },
+    {
+      "begrep": "localStorage",
+      "kort": "lagrer data i brukerens nettleser"
+    },
+    {
+      "begrep": "API",
+      "kort": "grensesnitt for å hente data fra en tjeneste"
+    },
+    {
+      "begrep": "fetch",
+      "kort": "JavaScript-funksjon som henter data fra en adresse"
+    },
+    {
+      "begrep": "JSON på nettet",
+      "kort": "vanlig format for data mellom tjener og nettside"
+    },
+    {
+      "begrep": "Sensitive data",
+      "kort": "skal aldri lagres åpent i nettleseren eller koden"
+    },
+    {
+      "begrep": "Søylediagram",
+      "kort": "sammenligner kategorier"
+    },
+    {
+      "begrep": "Linjediagram",
+      "kort": "viser utvikling over tid"
+    },
+    {
+      "begrep": "Sektordiagram",
+      "kort": "viser andeler av en helhet"
+    },
+    {
+      "begrep": "Avkortet y-akse",
+      "kort": "kan få små forskjeller til å se store ut"
+    },
+    {
+      "begrep": "Chart.js",
+      "kort": "JavaScript-bibliotek for diagrammer"
+    },
+    {
+      "begrep": "Ærlig framstilling",
+      "kort": "aksetitler, enheter, kilde og riktig diagramtype"
+    }
+  ]
 }

@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kunstig intelligens (KI)",
+      "kort": "datasystemer som løser oppgaver vi forbinder med menneskelig tenkning, som språk og bilder"
+    },
+    {
+      "begrep": "Maskinlæring",
+      "kort": "systemet lærer mønstre fra data i stedet for faste regler"
+    },
+    {
+      "begrep": "Deepfake",
+      "kort": "falsk bilde, video eller lyd laget med KI"
+    },
+    {
+      "begrep": "Skjevhet i KI",
+      "kort": "modellen gjentar fordommer og ubalanse fra dataene den er trent på"
+    },
+    {
+      "begrep": "Algoritmestyrt feed",
+      "kort": "automatiske regler velger hva vi ser, ofte ut fra hva som gir mest engasjement"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "når man mest møter synspunkter som bekrefter egne meninger"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "maskiner og programmer overtar oppgaver fra mennesker"
+    },
+    {
+      "begrep": "Digitalt utenforskap",
+      "kort": "å stå på siden av samfunnet fordi tjenester bare finnes på nett"
+    },
+    {
+      "begrep": "Løsepengevirus",
+      "kort": "skadevare som låser data og krever betaling for å låse dem opp"
+    },
+    {
+      "begrep": "Phishing",
+      "kort": "forsøk på å lure til seg passord eller opplysninger"
+    },
+    {
+      "begrep": "Tofaktorautentisering",
+      "kort": "innlogging som krever to ulike bevis, som passord og engangskode"
+    },
+    {
+      "begrep": "Datasentre",
+      "kort": "bruker mye strøm og vann"
+    },
+    {
+      "begrep": "Elektronisk avfall",
+      "kort": "kasserte mobiler, PC-er og andre dingser, et voksende miljøproblem"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "å vurdere hvem som står bak en opplysning, og hvor pålitelig den er"
+    },
+    {
+      "begrep": "Drøfting",
+      "kort": "argumenter for og mot, med begrunnet konklusjon"
+    }
+  ]
 }

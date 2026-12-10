@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Algoritme",
+      "kort": "presis, endelig oppskrift for å løse et problem"
+    },
+    {
+      "begrep": "Pseudokode",
+      "kort": "algoritme skrevet i et forenklet, kodeliknende språk"
+    },
+    {
+      "begrep": "Lineært søk",
+      "kort": "går gjennom ett element om gangen – O(n)"
+    },
+    {
+      "begrep": "Binært søk",
+      "kort": "halverer søkeområdet i en sortert liste – O(log n)"
+    },
+    {
+      "begrep": "Binært søk i 1 million elementer",
+      "kort": "omtrent 20 steg"
+    },
+    {
+      "begrep": "Boblesortering",
+      "kort": "bytter nabotall i feil rekkefølge – O(n²)"
+    },
+    {
+      "begrep": "Utvalgssortering",
+      "kort": "finner minste element og setter det først, gang på gang"
+    },
+    {
+      "begrep": "Flettesortering",
+      "kort": "deler lista i to, ordner hver del og slår dem sammen; O(n log n)"
+    },
+    {
+      "begrep": "Tidskompleksitet",
+      "kort": "hvordan kjøretiden vokser med datamengden"
+    },
+    {
+      "begrep": "O(1)",
+      "kort": "konstant tid, uavhengig av n"
+    },
+    {
+      "begrep": "Nøstede løkker",
+      "kort": "gir ofte O(n²)"
+    },
+    {
+      "begrep": "set og dict",
+      "kort": "datastrukturer med svært raske oppslag"
+    },
+    {
+      "begrep": "Rekursiv algoritme",
+      "kort": "framgangsmåte der en funksjon kaller seg selv på et mindre problem"
+    },
+    {
+      "begrep": "Grådig algoritme",
+      "kort": "velger det som ser best ut i hvert steg"
+    },
+    {
+      "begrep": "Modulen time",
+      "kort": "brukes til å måle kjøretid i Python"
+    }
+  ]
 }

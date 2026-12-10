@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Personvern",
+      "kort": "retten til privatliv og til å bestemme over opplysninger om seg selv"
+    },
+    {
+      "begrep": "Personopplysning",
+      "kort": "enhver informasjon som kan knyttes til et identifiserbart menneske"
+    },
+    {
+      "begrep": "Særlige kategorier",
+      "kort": "helse, etnisitet, religion, politisk syn, legning og biometri"
+    },
+    {
+      "begrep": "GDPR",
+      "kort": "EUs personvernforordning, i Norge via personopplysningsloven fra 2018"
+    },
+    {
+      "begrep": "Datatilsynet",
+      "kort": "statlig etat som fører kontroll med personvern i Norge"
+    },
+    {
+      "begrep": "Formålsbegrensning",
+      "kort": "opplysninger skal bare brukes til det de ble samlet inn for"
+    },
+    {
+      "begrep": "Dataminimering",
+      "kort": "samle inn bare det som er nødvendig"
+    },
+    {
+      "begrep": "Behandlingsgrunnlag",
+      "kort": "lovlig hjemmel for å bruke personopplysninger, som samtykke eller avtale"
+    },
+    {
+      "begrep": "Gyldig samtykke",
+      "kort": "frivillig, informert, spesifikt og aktivt"
+    },
+    {
+      "begrep": "Aldersgrense for eget samtykke",
+      "kort": "13 år for sosiale medier og lignende tjenester i Norge"
+    },
+    {
+      "begrep": "Retten til å bli glemt",
+      "kort": "kravet om at opplysninger om deg slettes når de ikke lenger trengs"
+    },
+    {
+      "begrep": "Dataportabilitet",
+      "kort": "retten til å ta med dataene sine til en annen tjeneste"
+    },
+    {
+      "begrep": "Innebygd personvern",
+      "kort": "hensynet til privatliv tenkes inn fra starten av utviklingen"
+    },
+    {
+      "begrep": "Frist for å melde avvik",
+      "kort": "som hovedregel 72 timer til Datatilsynet"
+    },
+    {
+      "begrep": "DPIA",
+      "kort": "personvernkonsekvensvurdering ved høy risiko"
+    }
+  ]
 }

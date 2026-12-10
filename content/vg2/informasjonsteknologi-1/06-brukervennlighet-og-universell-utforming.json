@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Brukervennlighet",
+      "kort": "at folk når målet raskt, uten feil og med god opplevelse"
+    },
+    {
+      "begrep": "Konsistens",
+      "kort": "like elementer ser like ut og oppfører seg likt"
+    },
+    {
+      "begrep": "Persona",
+      "kort": "oppdiktet, typisk bruker som representerer en målgruppe"
+    },
+    {
+      "begrep": "Wireframe",
+      "kort": "enkel skisse av en side før koding"
+    },
+    {
+      "begrep": "Prototype",
+      "kort": "klikkbar modell av løsningen som kan testes før koding"
+    },
+    {
+      "begrep": "Brukertesting",
+      "kort": "ekte personer i målgruppen prøver løsningen mens du observerer"
+    },
+    {
+      "begrep": "Universell utforming",
+      "kort": "løsningen kan brukes av flest mulig uten spesielle tilpasninger"
+    },
+    {
+      "begrep": "WCAG",
+      "kort": "internasjonal standard for tilgjengelig nettinnhold"
+    },
+    {
+      "begrep": "WCAG-prinsippene",
+      "kort": "mulig å oppfatte, mulig å betjene, forståelig, robust"
+    },
+    {
+      "begrep": "Kontrastkrav for vanlig tekst",
+      "kort": "minst 4,5 : 1"
+    },
+    {
+      "begrep": "Alt-tekst",
+      "kort": "beskriver bildet for dem som ikke ser det"
+    },
+    {
+      "begrep": "Skjermleser",
+      "kort": "hjelpemiddel som gjør tekst og knapper om til tale for blinde og svaksynte"
+    },
+    {
+      "begrep": "Tastaturnavigasjon",
+      "kort": "alt skal kunne brukes uten mus"
+    },
+    {
+      "begrep": "Label",
+      "kort": "tydelig etikett til et skjemafelt"
+    },
+    {
+      "begrep": "Digitaliseringsdirektoratet",
+      "kort": "fører tilsyn med universell utforming av IKT"
+    }
+  ]
 }

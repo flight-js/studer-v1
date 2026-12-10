@@ -434,5 +434,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "HTML",
+      "kort": "markeringsspråk som beskriver innhold og struktur på nettsider"
+    },
+    {
+      "begrep": "CSS",
+      "kort": "språk som bestemmer utseendet"
+    },
+    {
+      "begrep": "head",
+      "kort": "informasjon om siden, som tittel og kobling til CSS"
+    },
+    {
+      "begrep": "body",
+      "kort": "innholdet som vises på siden"
+    },
+    {
+      "begrep": "a href",
+      "kort": "lenke til en annen side eller adresse"
+    },
+    {
+      "begrep": "img alt",
+      "kort": "alternativ tekst som beskriver bildet"
+    },
+    {
+      "begrep": "ul, ol og li",
+      "kort": "punktliste, nummerert liste og listeelement"
+    },
+    {
+      "begrep": "Semantiske elementer",
+      "kort": "header, nav, main, section, article, footer"
+    },
+    {
+      "begrep": "Attributt",
+      "kort": "ekstra informasjon til et element, som href eller class"
+    },
+    {
+      "begrep": "Klasseselektor",
+      "kort": "CSS-regel med punktum foran navnet, som treffer alle elementer merket med det"
+    },
+    {
+      "begrep": "ID-selektor",
+      "kort": "#navn – treffer ett unikt element"
+    },
+    {
+      "begrep": "Kaskade",
+      "kort": "den mest spesifikke eller siste regelen vinner"
+    },
+    {
+      "begrep": "Boksmodellen",
+      "kort": "content, padding, border og margin rundt hvert element"
+    },
+    {
+      "begrep": "Flexbox",
+      "kort": "display: flex – plasserer elementer på rad eller i kolonne"
+    },
+    {
+      "begrep": "Media query",
+      "kort": "CSS-regel som gjelder for bestemte skjermstørrelser"
+    },
+    {
+      "begrep": "Responsiv design",
+      "kort": "siden tilpasser seg ulike skjermer"
+    }
+  ]
 }

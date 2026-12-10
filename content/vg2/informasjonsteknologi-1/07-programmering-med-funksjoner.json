@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Variabel",
+      "kort": "navngitt lagringsplass for en verdi"
+    },
+    {
+      "begrep": "Datatyper",
+      "kort": "int, float, str, bool og lister"
+    },
+    {
+      "begrep": "if / elif / else",
+      "kort": "betingelser som velger mellom veier"
+    },
+    {
+      "begrep": "for-løkke",
+      "kort": "gjentar et kjent antall ganger eller for hvert element"
+    },
+    {
+      "begrep": "while-løkke",
+      "kort": "gjentar så lenge en betingelse er sann"
+    },
+    {
+      "begrep": "Funksjon",
+      "kort": "navngitt kodeblokk som kan gjenbrukes"
+    },
+    {
+      "begrep": "Parameter",
+      "kort": "verdi funksjonen får inn"
+    },
+    {
+      "begrep": "Returverdi",
+      "kort": "resultatet en funksjon sender tilbake til der den ble kalt"
+    },
+    {
+      "begrep": "print og return",
+      "kort": "det første viser noe på skjermen, det andre gir verdien tilbake til programmet"
+    },
+    {
+      "begrep": "Lokal variabel",
+      "kort": "finnes bare inne i funksjonen"
+    },
+    {
+      "begrep": "Kommentar i Python",
+      "kort": "starter med # og ignoreres ved kjøring"
+    },
+    {
+      "begrep": "Docstring",
+      "kort": "beskrivelse øverst i en funksjon"
+    },
+    {
+      "begrep": "Syntaksfeil",
+      "kort": "koden bryter språkets regler"
+    },
+    {
+      "begrep": "Logisk feil",
+      "kort": "programmet kjører uten å krasje, men gir galt svar"
+    },
+    {
+      "begrep": "Debugger",
+      "kort": "verktøy for å gå gjennom koden steg for steg"
+    }
+  ]
 }

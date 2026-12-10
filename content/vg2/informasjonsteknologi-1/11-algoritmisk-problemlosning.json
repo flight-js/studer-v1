@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Algoritmisk tenkning",
+      "kort": "metode for å løse problemer slik at de kan løses med datamaskin"
+    },
+    {
+      "begrep": "Dekomponering",
+      "kort": "å dele problemet i mindre delproblemer"
+    },
+    {
+      "begrep": "Mønstergjenkjenning",
+      "kort": "å se etter likheter med andre problemer"
+    },
+    {
+      "begrep": "Abstraksjon",
+      "kort": "å fjerne uviktige detaljer"
+    },
+    {
+      "begrep": "Algoritmedesign",
+      "kort": "å lage en steg-for-steg-oppskrift"
+    },
+    {
+      "begrep": "Bursdagsparadokset",
+      "kort": "med 23 personer er det over 50% sjanse for at to har samme fødselsdag"
+    },
+    {
+      "begrep": "Simulering",
+      "kort": "å gjenta et tilfeldig forsøk mange ganger med datamaskin"
+    },
+    {
+      "begrep": "random.randint(1, 365)",
+      "kort": "gir en tilfeldig dag i året i Python"
+    },
+    {
+      "begrep": "Pseudokode",
+      "kort": "plan for programmet i forenklet språk"
+    },
+    {
+      "begrep": "Flytdiagram",
+      "kort": "tegning av algoritmens steg og valg"
+    },
+    {
+      "begrep": "Grensetilfelle",
+      "kort": "spesiell inndata, som tom liste eller null"
+    },
+    {
+      "begrep": "Teste med kjent svar",
+      "kort": "sjekker at programmet regner riktig"
+    },
+    {
+      "begrep": "matplotlib",
+      "kort": "Python-bibliotek for grafer"
+    },
+    {
+      "begrep": "Forenkling",
+      "kort": "antakelse som gjør problemet lettere, men påvirker svaret"
+    },
+    {
+      "begrep": "Etterprøvbarhet",
+      "kort": "at andre kan kontrollere arbeidet, for eksempel via koden"
+    }
+  ]
 }

@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sporingspiksel",
+      "kort": "usynlig element som registrerer at du har åpnet en side eller e-post"
+    },
+    {
+      "begrep": "Datamegler",
+      "kort": "selskap som kjøper, samler og selger opplysninger om personer"
+    },
+    {
+      "begrep": "Stordata",
+      "kort": "svært store datamengder som analyseres for mønstre"
+    },
+    {
+      "begrep": "Profilering",
+      "kort": "automatisk analyse som lager et bilde av en persons interesser og atferd"
+    },
+    {
+      "begrep": "Målrettet reklame",
+      "kort": "annonser vises til utvalgte brukere ut fra profilen deres"
+    },
+    {
+      "begrep": "Automatisert beslutning",
+      "kort": "en avgjørelse som tas av en algoritme, for eksempel om lån"
+    },
+    {
+      "begrep": "Cambridge Analytica",
+      "kort": "sak fra 2018 der Facebook-data ble brukt til politisk målretting"
+    },
+    {
+      "begrep": "Algoritmisk skjevhet",
+      "kort": "automatiske beslutninger forsterker urettferdige mønstre i dataene"
+    },
+    {
+      "begrep": "Nedkjølingseffekt",
+      "kort": "folk ytrer seg mindre fritt fordi de føler seg overvåket"
+    },
+    {
+      "begrep": "Datalekkasje",
+      "kort": "når data kommer på avveie"
+    },
+    {
+      "begrep": "Identitetstyveri",
+      "kort": "noen utgir seg for å være deg ved hjelp av dine opplysninger"
+    },
+    {
+      "begrep": "Anonymiserte data",
+      "kort": "kan ikke knyttes til en person"
+    },
+    {
+      "begrep": "Pseudonymiserte data",
+      "kort": "navn byttet ut med kode, men kan kobles tilbake"
+    },
+    {
+      "begrep": "Reidentifisering",
+      "kort": "å finne igjen personer i «anonyme» data ved å kombinere kilder"
+    },
+    {
+      "begrep": "App-tillatelser",
+      "kort": "tilgang appen ber om, som posisjon og kamera"
+    }
+  ]
 }
