@@ -404,5 +404,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Folkediktning",
+      "kort": "muntlig overlevert litteratur med ukjent opphav, som ballader, eventyr og sagn"
+    },
+    {
+      "begrep": "Variant",
+      "kort": "en av flere versjoner av samme tekst, fordi den ble overlevert muntlig"
+    },
+    {
+      "begrep": "Folkevise (ballade)",
+      "kort": "fortellende vise fra middelalderen, opprinnelig sunget til dans"
+    },
+    {
+      "begrep": "Omkved",
+      "kort": "refreng som gjentas etter hver strofe i en folkevise"
+    },
+    {
+      "begrep": "Sprang",
+      "kort": "at handlingen i en folkevise hopper fra scene til scene uten forklaring"
+    },
+    {
+      "begrep": "Naturmytisk vise",
+      "kort": "folkevise om møter med troll og andre overnaturlige vesener, for eksempel bergtaking"
+    },
+    {
+      "begrep": "Draumkvedet",
+      "kort": "legendevise der Olav Åsteson sover gjennom jula og ser himmel og helvete"
+    },
+    {
+      "begrep": "Eventyr",
+      "kort": "fortelling i en uvirkelig verden uten fast tid og sted, der det gode vinner"
+    },
+    {
+      "begrep": "Tretall",
+      "kort": "eventyrtrekk der ting skjer tre ganger: tre brødre, tre prøver, tre troll"
+    },
+    {
+      "begrep": "Kontraster",
+      "kort": "motsetninger i eventyret, som rik og fattig eller god og ond"
+    },
+    {
+      "begrep": "Typefigur",
+      "kort": "flat person uten indre liv, som kongen, prinsessa eller trollet"
+    },
+    {
+      "begrep": "Askeladden",
+      "kort": "den yngste og minst respekterte broren i eventyrene, som vinner prinsessa og halve kongeriket"
+    },
+    {
+      "begrep": "Sagn",
+      "kort": "fortelling knyttet til et bestemt sted eller en hendelse, fortalt som sann"
+    },
+    {
+      "begrep": "Norske Folkeeventyr",
+      "kort": "Asbjørnsen og Moes samling fra 1841, på dansk med innslag fra dialektene"
+    },
+    {
+      "begrep": "M.B. Landstad",
+      "kort": "samlet og ga ut Norske Folkeviser i 1853"
+    }
+  ]
 }
