@@ -450,5 +450,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Miljøgift",
+      "kort": "giftig, lite nedbrytbart stoff som hoper seg opp i organismer"
+    },
+    {
+      "begrep": "Fettløselig",
+      "kort": "løses i fett og lagres derfor i fettvevet hos dyr og mennesker"
+    },
+    {
+      "begrep": "PCB",
+      "kort": "miljøgift fra gammelt elektrisk utstyr og bygninger, forbudt i Norge siden 1980"
+    },
+    {
+      "begrep": "DDT",
+      "kort": "insektmiddel som ga tynne eggeskall hos rovfugler, forbudt i Norge siden 1970"
+    },
+    {
+      "begrep": "Kvikksølv",
+      "kort": "tungmetall som hoper seg opp i fisk og kan skade nervesystemet"
+    },
+    {
+      "begrep": "PFAS",
+      "kort": "«evighetskjemikalier» i vannavstøtende klær, slippbelegg og brannskum"
+    },
+    {
+      "begrep": "Bromerte flammehemmere",
+      "kort": "stoffer som gjør elektronikk og tekstiler mindre brennbare"
+    },
+    {
+      "begrep": "Bioakkumulering",
+      "kort": "at mengden miljøgift i én organisme øker over tid"
+    },
+    {
+      "begrep": "Biomagnifisering",
+      "kort": "at konsentrasjonen øker for hvert ledd oppover i næringskjeden"
+    },
+    {
+      "begrep": "Toppredator",
+      "kort": "dyr øverst i næringskjeden, som isbjørn og spekkhogger"
+    },
+    {
+      "begrep": "Arktis og miljøgifter",
+      "kort": "havstrømmer og vind frakter giftige stoffer langt nordover til polarområdene"
+    },
+    {
+      "begrep": "Hormonforstyrrelser",
+      "kort": "endringer i kroppens signalstoffer, en mulig følge av miljøgifter"
+    },
+    {
+      "begrep": "Stockholmkonvensjonen",
+      "kort": "internasjonal avtale fra 2001 om å fase ut persistente organiske miljøgifter"
+    },
+    {
+      "begrep": "Farlig avfall",
+      "kort": "elektronikk, batterier og maling som må leveres til godkjent mottak"
+    },
+    {
+      "begrep": "Kostråd",
+      "kort": "myndighetenes anbefalinger om hva man bør spise eller begrense, særlig for gravide"
+    }
+  ]
 }

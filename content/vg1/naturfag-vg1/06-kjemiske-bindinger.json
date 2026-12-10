@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ionebinding",
+      "kort": "elektrisk tiltrekning mellom positive og negative ioner, typisk metall og ikke-metall"
+    },
+    {
+      "begrep": "Ion",
+      "kort": "atom som har gitt fra seg eller tatt opp elektroner og dermed er ladet"
+    },
+    {
+      "begrep": "Iongitter",
+      "kort": "regelmessig, tredimensjonalt mønster av positive og negative ioner"
+    },
+    {
+      "begrep": "Ionforbindelser leder strøm",
+      "kort": "bare når de er smeltet eller løst i vann, ikke i fast form"
+    },
+    {
+      "begrep": "Kovalent binding",
+      "kort": "ikke-metaller deler elektronpar for å få fullt ytterskall"
+    },
+    {
+      "begrep": "Elektronegativitet",
+      "kort": "hvor sterkt et atom tiltrekker seg felles bindingspar"
+    },
+    {
+      "begrep": "Polar binding",
+      "kort": "elektronene deles ulikt fordi atomene har ulik elektronegativitet"
+    },
+    {
+      "begrep": "Polart molekyl",
+      "kort": "har en positiv og en negativ ende fordi ladningen er skjevt fordelt, som vann"
+    },
+    {
+      "begrep": "Hydrogenbinding",
+      "kort": "sterk tiltrekning mellom molekyler der H er bundet til O, N eller F"
+    },
+    {
+      "begrep": "Van der Waals-krefter",
+      "kort": "svake tiltrekningskrefter mellom alle molekyler"
+    },
+    {
+      "begrep": "Metallbinding",
+      "kort": "positive atomrester holdt sammen av en sjø av frie, delokaliserte elektroner"
+    },
+    {
+      "begrep": "Diamant og grafitt",
+      "kort": "to former av rent karbon med svært ulik struktur og ulike egenskaper"
+    },
+    {
+      "begrep": "Likt løser likt",
+      "kort": "polare stoffer løses i polare løsemidler, upolare i upolare"
+    },
+    {
+      "begrep": "Såpe",
+      "kort": "molekyl med en polar og en upolar ende som kan løse fett i vann"
+    },
+    {
+      "begrep": "NaCl",
+      "kort": "natriumklorid, en ionforbindelse med smeltepunkt 801 °C"
+    }
+  ]
 }

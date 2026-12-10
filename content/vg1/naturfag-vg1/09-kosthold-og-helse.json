@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Karbohydrater",
+      "kort": "kroppens viktigste energikilde, som stivelse og sukker"
+    },
+    {
+      "begrep": "Kostfiber",
+      "kort": "karbohydrater vi ikke fordøyer, som er viktige for tarmen"
+    },
+    {
+      "begrep": "Fett",
+      "kort": "energilager og byggestein i cellemembraner som også frakter vitaminer"
+    },
+    {
+      "begrep": "Fettløselige vitaminer",
+      "kort": "A, D, E og K, som lagres i kroppens fettvev"
+    },
+    {
+      "begrep": "Umettet fett",
+      "kort": "gunstige oljer fra fisk, nøtter og planter som beskytter hjerte og kar"
+    },
+    {
+      "begrep": "Proteiner",
+      "kort": "byggesteiner i muskler, enzymer og hormoner, bygd av aminosyrer"
+    },
+    {
+      "begrep": "Essensielle aminosyrer",
+      "kort": "byggesteiner i proteiner som kroppen ikke kan lage selv og må få fra maten"
+    },
+    {
+      "begrep": "Energi i fett",
+      "kort": "omtrent 37 kJ per gram"
+    },
+    {
+      "begrep": "Energi i karbohydrater og proteiner",
+      "kort": "omtrent 17 kJ per gram"
+    },
+    {
+      "begrep": "D-vitamin",
+      "kort": "viktig for skjelettet; dannes i huden med sollys og finnes i fet fisk"
+    },
+    {
+      "begrep": "Jern",
+      "kort": "nødvendig for hemoglobinet som frakter oksygen i blodet"
+    },
+    {
+      "begrep": "Kalsium",
+      "kort": "mineral som bygger skjelett og tenner"
+    },
+    {
+      "begrep": "Frukt, bær og grønnsaker",
+      "kort": "bør være med i alle måltider, til sammen 500–800 gram om dagen"
+    },
+    {
+      "begrep": "Fysisk aktivitet for unge",
+      "kort": "minst 60 minutter moderat til høy intensitet hver dag"
+    },
+    {
+      "begrep": "Sammenheng og årsak",
+      "kort": "at to ting opptrer samtidig, betyr ikke at den ene forårsaker den andre"
+    }
+  ]
 }

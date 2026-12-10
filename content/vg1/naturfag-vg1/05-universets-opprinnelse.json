@@ -444,5 +444,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Big bang-teorien",
+      "kort": "universet startet ekstremt varmt og tett for 13,8 milliarder år siden og utvider seg"
+    },
+    {
+      "begrep": "Ekspansjon",
+      "kort": "at selve rommet i universet utvider seg, slik at galaksene fjerner seg"
+    },
+    {
+      "begrep": "Rødforskyvning",
+      "kort": "lys fra fjerne galakser strekkes mot lengre, rødere bølgelengder"
+    },
+    {
+      "begrep": "Edwin Hubble",
+      "kort": "viste i 1929 at fjerne galakser fjerner seg raskere enn nære"
+    },
+    {
+      "begrep": "Kosmisk bakgrunnsstråling",
+      "kort": "svak mikrobølgestråling fra alle retninger, etterglød fra det unge universet"
+    },
+    {
+      "begrep": "Penzias og Wilson",
+      "kort": "oppdaget den kosmiske bakgrunnsstrålingen i 1965"
+    },
+    {
+      "begrep": "Hydrogen og helium",
+      "kort": "de letteste grunnstoffene, dannet i de første minuttene etter big bang"
+    },
+    {
+      "begrep": "Fusjon",
+      "kort": "lette atomkjerner smelter sammen til tyngre og frigjør energi, som i sola"
+    },
+    {
+      "begrep": "Supernova",
+      "kort": "eksplosjon av en stor stjerne som sprer tunge grunnstoffer ut i rommet"
+    },
+    {
+      "begrep": "Stjernestøv",
+      "kort": "at grunnstoffene i kroppen vår ble dannet ved fusjon og supernovaer"
+    },
+    {
+      "begrep": "Mørk materie",
+      "kort": "usynlig masse som bare merkes gjennom tyngdekraften den har på galakser"
+    },
+    {
+      "begrep": "Mørk energi",
+      "kort": "ukjent fenomen som får universet til å utvide seg stadig raskere"
+    }
+  ]
 }

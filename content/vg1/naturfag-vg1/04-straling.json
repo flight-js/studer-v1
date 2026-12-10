@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Elektromagnetisk stråling",
+      "kort": "energi som brer seg som svingende felt med lysets fart, som lys og røntgen"
+    },
+    {
+      "begrep": "Det elektromagnetiske spekteret",
+      "kort": "radio, mikrobølger, infrarødt, synlig lys, UV, røntgen og gammastråling"
+    },
+    {
+      "begrep": "Kort bølgelengde",
+      "kort": "gir høy frekvens og høy energi per foton"
+    },
+    {
+      "begrep": "Ioniserende stråling",
+      "kort": "kan rive løs elektroner fra atomer og skade DNA, som røntgen og gamma"
+    },
+    {
+      "begrep": "Ikke-ioniserende stråling",
+      "kort": "for lite energi til å rive løs elektroner, som radiobølger og synlig lys"
+    },
+    {
+      "begrep": "UV-stråling",
+      "kort": "kan skade DNA i hudcellene og gi solbrenthet og hudkreft"
+    },
+    {
+      "begrep": "Radioaktivitet",
+      "kort": "at ustabile atomkjerner omdannes og sender ut stråling"
+    },
+    {
+      "begrep": "Alfastråling",
+      "kort": "heliumkjerner som stoppes av papir, men er farlige inne i kroppen"
+    },
+    {
+      "begrep": "Betastråling",
+      "kort": "elektroner som stoppes av noen millimeter aluminium"
+    },
+    {
+      "begrep": "Gammastråling",
+      "kort": "energirik elektromagnetisk bølge som svekkes av bly eller betong"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden før halvparten av de radioaktive kjernene er omdannet"
+    },
+    {
+      "begrep": "Karbon-14",
+      "kort": "radioaktiv isotop som brukes til å datere organisk materiale, halveringstid rundt 5730 år"
+    },
+    {
+      "begrep": "Becquerel (Bq)",
+      "kort": "enhet for aktivitet: antall radioaktive omdannelser per sekund"
+    },
+    {
+      "begrep": "Sievert (Sv)",
+      "kort": "enhet for stråledose som tar hensyn til biologisk virkning"
+    },
+    {
+      "begrep": "Radon",
+      "kort": "radioaktiv gass fra berggrunnen som kan samle seg i kjellere og hus"
+    }
+  ]
 }

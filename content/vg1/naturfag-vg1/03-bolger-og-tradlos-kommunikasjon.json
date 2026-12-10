@@ -445,5 +445,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bølge",
+      "kort": "forstyrrelse som brer seg utover og transporterer energi uten å flytte stoff"
+    },
+    {
+      "begrep": "Transversal bølge",
+      "kort": "svingningen står vinkelrett på utbredelsesretningen, som i lys og på vann"
+    },
+    {
+      "begrep": "Longitudinal bølge",
+      "kort": "svingningen går langs utbredelsesretningen med fortetninger og fortynninger, som lyd"
+    },
+    {
+      "begrep": "Bølgelengde (λ)",
+      "kort": "avstanden mellom to topper eller to bunner som følger etter hverandre"
+    },
+    {
+      "begrep": "Frekvens",
+      "kort": "antall svingninger per sekund, målt i hertz (Hz)"
+    },
+    {
+      "begrep": "Hørbar lyd",
+      "kort": "frekvensområdet mennesker kan oppfatte, omtrent 20–20 000 Hz"
+    },
+    {
+      "begrep": "Refleksjon",
+      "kort": "at bølgen kastes tilbake fra en flate, som et ekko"
+    },
+    {
+      "begrep": "Brytning",
+      "kort": "at bølgen endrer retning når den går over i et stoff med annen fart"
+    },
+    {
+      "begrep": "Diffraksjon",
+      "kort": "at bølgen bøyer seg rundt hindringer og sprer seg gjennom åpninger"
+    },
+    {
+      "begrep": "Interferens",
+      "kort": "at bølger som møtes, forsterker eller svekker hverandre"
+    },
+    {
+      "begrep": "Dopplereffekt",
+      "kort": "oppfattet frekvens endres når kilden beveger seg mot eller fra deg"
+    },
+    {
+      "begrep": "Modulasjon",
+      "kort": "å legge informasjon på en bærebølge ved å endre amplitude eller frekvens"
+    },
+    {
+      "begrep": "Digitalt signal",
+      "kort": "informasjon kodet som enere og nuller"
+    },
+    {
+      "begrep": "Basestasjon",
+      "kort": "sender og mottaker som dekker en celle i mobilnettet"
+    }
+  ]
 }

@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fire bindinger",
+      "kort": "karbonatomet har valens 4 og kan lage kjeder, greiner og ringer"
+    },
+    {
+      "begrep": "Organisk kjemi",
+      "kort": "studiet av karbonforbindelser, som finnes i alt levende"
+    },
+    {
+      "begrep": "Hydrokarbon",
+      "kort": "molekyl bygd opp av bare C- og H-atomer, som metan og oktan"
+    },
+    {
+      "begrep": "Alkan",
+      "kort": "mettet hydrokarbon med bare enkeltbindinger, CₙH₂ₙ₊₂"
+    },
+    {
+      "begrep": "Alken",
+      "kort": "hydrokarbon med minst én dobbeltbinding mellom to karbonatomer"
+    },
+    {
+      "begrep": "Metan",
+      "kort": "CH₄, den enkleste alkanen og hovedbestanddelen i naturgass"
+    },
+    {
+      "begrep": "Funksjonell gruppe",
+      "kort": "atomgruppe som gir stoffet bestemte kjemiske egenskaper"
+    },
+    {
+      "begrep": "Alkohol",
+      "kort": "organisk stoff med en –OH-gruppe, som etanol"
+    },
+    {
+      "begrep": "Karboksylsyre",
+      "kort": "organisk syre med en –COOH-gruppe, som eddiksyre"
+    },
+    {
+      "begrep": "Ester",
+      "kort": "dannes av alkohol og karboksylsyre og gir ofte fruktig lukt"
+    },
+    {
+      "begrep": "Polymer",
+      "kort": "langt kjedemolekyl bygd av mange like monomerer, som plast"
+    },
+    {
+      "begrep": "Karbonmonoksid (CO)",
+      "kort": "svært giftig, luktfri gass fra ufullstendig forbrenning"
+    },
+    {
+      "begrep": "Kalkstein (CaCO₃)",
+      "kort": "bergart av karbonat som bruser og gir CO₂ med syre"
+    },
+    {
+      "begrep": "Fotosyntese",
+      "kort": "planter bruker lysenergi til å lage glukose og oksygen av CO₂ og vann"
+    },
+    {
+      "begrep": "Havforsuring",
+      "kort": "at pH i havet synker når havet tar opp mer CO₂"
+    }
+  ]
 }

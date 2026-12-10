@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bioteknologi",
+      "kort": "bruk av levende organismer eller biologiske prosesser til å lage produkter"
+    },
+    {
+      "begrep": "Tradisjonell bioteknologi",
+      "kort": "eldgamle metoder som gjær i brød, ølbrygging og avl av husdyr"
+    },
+    {
+      "begrep": "Genteknologi",
+      "kort": "metoder for å lese, klippe og endre DNA direkte"
+    },
+    {
+      "begrep": "GMO",
+      "kort": "organisme der arvestoffet er endret med genteknologi"
+    },
+    {
+      "begrep": "Insulin fra bakterier",
+      "kort": "genmodifiserte mikrober med menneskelig gen lager hormonet diabetikere trenger"
+    },
+    {
+      "begrep": "Genterapi",
+      "kort": "behandling som reparerer eller erstatter feil i arvestoffet"
+    },
+    {
+      "begrep": "Gentest",
+      "kort": "undersøkelse av om en person har arveanlegg for visse sykdommer"
+    },
+    {
+      "begrep": "DNA-profil",
+      "kort": "unikt mønster i arvestoffet som brukes til å identifisere personer i rettssaker"
+    },
+    {
+      "begrep": "CRISPR-Cas9",
+      "kort": "«gensaks» som endrer DNA presist, raskt og billig"
+    },
+    {
+      "begrep": "Nobelprisen i kjemi 2020",
+      "kort": "gikk til Charpentier og Doudna for utviklingen av gensaksa"
+    },
+    {
+      "begrep": "Dolly",
+      "kort": "sau født i 1996, det første pattedyret klonet fra en voksen celle"
+    },
+    {
+      "begrep": "Genteknologiloven",
+      "kort": "norsk lov som regulerer framstilling og bruk av genmodifiserte organismer"
+    },
+    {
+      "begrep": "Bioteknologiloven",
+      "kort": "norsk lov om assistert befruktning, gentester og annen medisinsk bruk på mennesker"
+    },
+    {
+      "begrep": "Føre-var-prinsippet",
+      "kort": "når risikoen er usikker, skal man være forsiktig og vente med inngrep"
+    },
+    {
+      "begrep": "Designerbaby",
+      "kort": "barn der egenskaper er valgt ut eller endret med genteknologi"
+    }
+  ]
 }

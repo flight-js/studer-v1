@@ -438,5 +438,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Datamodell",
+      "kort": "dataprogram som simulerer et fenomen ved hjelp av matematiske sammenhenger"
+    },
+    {
+      "begrep": "Simulering",
+      "kort": "å etterligne et fenomen i en modell for å se hvordan det utvikler seg"
+    },
+    {
+      "begrep": "Variabel i Python",
+      "kort": "navn som lagrer en verdi i programmet, for eksempel masse = 2.5"
+    },
+    {
+      "begrep": "Løkke",
+      "kort": "kode som gjentas, for eksempel med for eller while"
+    },
+    {
+      "begrep": "Liste",
+      "kort": "datastruktur som lagrer mange verdier i rekkefølge, som målinger over tid"
+    },
+    {
+      "begrep": "matplotlib",
+      "kort": "Python-bibliotek for å lage grafer og diagrammer av data"
+    },
+    {
+      "begrep": "Tidssteg (dt)",
+      "kort": "den lille tidsperioden simuleringen regner ut for hvert steg"
+    },
+    {
+      "begrep": "Eulers metode",
+      "kort": "regner ut ny fart og posisjon trinn for trinn ut fra akselerasjonen"
+    },
+    {
+      "begrep": "Mindre tidssteg",
+      "kort": "gir mer nøyaktig simulering, men krever flere beregninger"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "tiden det tar før halvparten av de radioaktive kjernene er brutt ned"
+    },
+    {
+      "begrep": "Bæreevne (K)",
+      "kort": "den største bestanden et miljø kan opprettholde over tid"
+    },
+    {
+      "begrep": "Logistisk vekst",
+      "kort": "økning som er rask i starten og så flater ut mot bæreevnen"
+    },
+    {
+      "begrep": "Terminalfart",
+      "kort": "konstant fart et fallende legeme når når luftmotstanden er like stor som tyngden"
+    },
+    {
+      "begrep": "Gyldighetsområde",
+      "kort": "verdiene der modellen gir realistiske resultater"
+    }
+  ]
 }

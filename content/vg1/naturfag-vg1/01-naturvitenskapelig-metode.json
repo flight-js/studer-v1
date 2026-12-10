@@ -447,5 +447,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotese",
+      "kort": "en mulig, testbar forklaring eller forutsigelse som kan bekreftes eller avkreftes"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "faktoren forskeren endrer med vilje i et forsøk"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "faktoren som måles for å se om den påvirkes av endringen"
+    },
+    {
+      "begrep": "Kontrollerte variabler",
+      "kort": "faktorer som holdes like, slik at bare én ting endres om gangen"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "deltakere uten behandling som de andre resultatene sammenlignes med"
+    },
+    {
+      "begrep": "Feilkilde",
+      "kort": "forhold ved utstyr, metode eller utførelse som gjør resultatene unøyaktige"
+    },
+    {
+      "begrep": "Modell",
+      "kort": "forenklet framstilling av virkeligheten som brukes til å forklare og forutsi"
+    },
+    {
+      "begrep": "Teori",
+      "kort": "godt underbygd forklaring som støttes av mange observasjoner og forsøk"
+    },
+    {
+      "begrep": "Etterprøvbarhet",
+      "kort": "at andre kan gjenta forsøket og få samme resultat"
+    },
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "at andre eksperter gransker arbeidet kritisk før det publiseres"
+    },
+    {
+      "begrep": "Rutherford",
+      "kort": "viste med gullfolieforsøket i 1911 at atomet har en liten, tett kjerne"
+    },
+    {
+      "begrep": "Risikovurdering",
+      "kort": "gjennomgang av farer og sikkerhetstiltak før et forsøk starter"
+    },
+    {
+      "begrep": "Sikkerhetsdatablad",
+      "kort": "dokument med opplysninger om farer, verneutstyr og håndtering av et kjemikalie"
+    },
+    {
+      "begrep": "Avtrekksskap",
+      "kort": "arbeidsbenk med avsug som brukes når forsøk gir giftige gasser"
+    },
+    {
+      "begrep": "Tungmetallavfall",
+      "kort": "rester med for eksempel bly eller kvikksølv, som skal i egne merkede beholdere"
+    }
+  ]
 }

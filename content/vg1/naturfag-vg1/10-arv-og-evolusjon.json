@@ -431,5 +431,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "DNA",
+      "kort": "arvestoffet i cellene, en dobbel spiral av nukleotider"
+    },
+    {
+      "begrep": "Baseparing",
+      "kort": "A parer alltid med T, og C parer med G"
+    },
+    {
+      "begrep": "Gen",
+      "kort": "avsnitt av DNA med oppskriften på et protein"
+    },
+    {
+      "begrep": "Kromosom",
+      "kort": "tett pakket DNA; mennesker har 46, ordnet i 23 par"
+    },
+    {
+      "begrep": "Mitose",
+      "kort": "celledeling som gir to genetisk like celler"
+    },
+    {
+      "begrep": "Meiose",
+      "kort": "celledeling som gir kjønnsceller med halvt antall kromosomer"
+    },
+    {
+      "begrep": "Allel",
+      "kort": "en av flere varianter av samme gen"
+    },
+    {
+      "begrep": "Dominant allel",
+      "kort": "viser seg i fenotypen selv med bare én kopi"
+    },
+    {
+      "begrep": "Recessivt allel",
+      "kort": "viser seg bare når individet har to kopier"
+    },
+    {
+      "begrep": "Genotype og fenotype",
+      "kort": "kombinasjonen av alleler og egenskapen som kommer til uttrykk"
+    },
+    {
+      "begrep": "Mutasjon",
+      "kort": "endring i DNA-sekvensen, den opprinnelige kilden til ny genetisk variasjon"
+    },
+    {
+      "begrep": "Naturlig utvalg",
+      "kort": "individer med egenskaper som passer miljøet, får flest avkom"
+    },
+    {
+      "begrep": "Charles Darwin",
+      "kort": "beskrev evolusjon ved naturlig utvalg i «Artenes opprinnelse» (1859)"
+    },
+    {
+      "begrep": "Biologisk mangfold",
+      "kort": "variasjonen av gener, arter og økosystemer"
+    }
+  ]
 }
