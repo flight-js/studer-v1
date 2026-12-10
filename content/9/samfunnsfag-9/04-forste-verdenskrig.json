@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Første verdenskrig",
+      "kort": "krigen mellom stormaktene i Europa fra 1914 til 1918"
+    },
+    {
+      "begrep": "Sentralmaktene",
+      "kort": "Tyskland og Østerrike-Ungarn, senere også Det osmanske riket og Bulgaria"
+    },
+    {
+      "begrep": "Ententemaktene",
+      "kort": "Storbritannia, Frankrike og Russland, senere også blant annet Italia og USA"
+    },
+    {
+      "begrep": "Militarisme",
+      "kort": "at hær, våpen og opprustning får stor plass og prestisje i et samfunn"
+    },
+    {
+      "begrep": "Imperialisme",
+      "kort": "stormaktenes kappløp om kolonier og innflytelse"
+    },
+    {
+      "begrep": "Nasjonalisme",
+      "kort": "sterk stolthet over og lojalitet til eget folk og fedreland"
+    },
+    {
+      "begrep": "Skuddene i Sarajevo",
+      "kort": "drapet på tronfølgeren Franz Ferdinand 28. juni 1914, den utløsende årsaken"
+    },
+    {
+      "begrep": "Utløsende årsak",
+      "kort": "den konkrete hendelsen som starter en konflikt som har dypere røtter"
+    },
+    {
+      "begrep": "Skyttergravskrig",
+      "kort": "krig der soldatene lå i gravde grøfter overfor hverandre i lang tid"
+    },
+    {
+      "begrep": "Verdun og Somme",
+      "kort": "store slag på vestfronten i 1916 med enorme tap"
+    },
+    {
+      "begrep": "Nye våpen",
+      "kort": "maskingevær, giftgass, stridsvogner, fly og ubåter"
+    },
+    {
+      "begrep": "Våpenhvilen",
+      "kort": "kampene stanset 11. november 1918"
+    },
+    {
+      "begrep": "Versaillestraktaten",
+      "kort": "fredsavtalen fra 1919 som ga Tyskland skylden og store krigserstatninger"
+    },
+    {
+      "begrep": "Folkeforbundet",
+      "kort": "internasjonal organisasjon fra 1920 som skulle sikre fred"
+    },
+    {
+      "begrep": "Nøytralitet",
+      "kort": "at et land ikke tar side i en krig, slik Norge gjorde"
+    }
+  ]
 }

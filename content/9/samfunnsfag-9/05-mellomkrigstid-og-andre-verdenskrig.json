@@ -450,5 +450,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mellomkrigstiden",
+      "kort": "årene fra første til andre verdenskrig, 1918–1939"
+    },
+    {
+      "begrep": "Børskrakket",
+      "kort": "kraftig fall i aksjekursene i New York i 1929"
+    },
+    {
+      "begrep": "Den store depresjonen",
+      "kort": "verdensomspennende økonomisk krise på 1930-tallet med massearbeidsløshet"
+    },
+    {
+      "begrep": "Fascisme",
+      "kort": "ideologi med én sterk leder, ett parti og aggressiv nasjonalisme, som Mussolinis Italia"
+    },
+    {
+      "begrep": "Nazisme",
+      "kort": "Hitlers ideologi, bygd på rasisme, antisemittisme og diktatur"
+    },
+    {
+      "begrep": "Antisemittisme",
+      "kort": "hat og fordommer mot jøder"
+    },
+    {
+      "begrep": "Ettergivenhetspolitikk",
+      "kort": "britisk og fransk linje med å godta Hitlers krav for å unngå krig"
+    },
+    {
+      "begrep": "Lynkrig",
+      "kort": "raske angrep med fly, stridsvogner og soldater samtidig"
+    },
+    {
+      "begrep": "Vidkun Quisling",
+      "kort": "leder av Nasjonal Samling, som styrte Norge sammen med tyskerne"
+    },
+    {
+      "begrep": "Motstandskampen",
+      "kort": "nordmenn som kjempet mot okkupasjonen, for eksempel med sabotasje"
+    },
+    {
+      "begrep": "Stalingrad",
+      "kort": "slaget 1942–1943 som ble et vendepunkt på østfronten"
+    },
+    {
+      "begrep": "D-dagen",
+      "kort": "de alliertes landgang i Normandie 6. juni 1944"
+    },
+    {
+      "begrep": "FN",
+      "kort": "De forente nasjoner, opprettet i 1945 for å sikre fred og samarbeid"
+    }
+  ]
 }

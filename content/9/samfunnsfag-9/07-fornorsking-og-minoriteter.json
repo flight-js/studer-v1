@@ -454,5 +454,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Urfolk",
+      "kort": "folk som bodde i et område før dagens statsgrenser, med egen kultur og samfunnsliv"
+    },
+    {
+      "begrep": "Sápmi",
+      "kort": "samenes område i Norge, Sverige, Finland og Russland"
+    },
+    {
+      "begrep": "Nasjonale minoriteter",
+      "kort": "jøder, kvener/norskfinner, skogfinner, rom og romanifolk/tatere"
+    },
+    {
+      "begrep": "Fornorsking",
+      "kort": "statens politikk for å assimilere samer, kvener og andre minoriteter i språk og kultur"
+    },
+    {
+      "begrep": "Internatskole",
+      "kort": "undervisningssted der elevene bodde borte fra familien, brukt i fornorskingen"
+    },
+    {
+      "begrep": "Jordsalgsloven",
+      "kort": "lov fra 1902: bare norskspråklige fikk kjøpe grunn i Finnmark"
+    },
+    {
+      "begrep": "Rasetenkning",
+      "kort": "ideen om at noen folkegrupper er mer verdt enn andre"
+    },
+    {
+      "begrep": "Romanifolket/taterne",
+      "kort": "nasjonal minoritet som ble utsatt for tvangssterilisering og omsorgsovertakelser"
+    },
+    {
+      "begrep": "Svanviken arbeidskoloni",
+      "kort": "sted der romanifamilier ble sendt for å bli «bofaste» og tilpasset"
+    },
+    {
+      "begrep": "Kvener",
+      "kort": "nasjonal minoritet med finsk bakgrunn i Nord-Norge"
+    },
+    {
+      "begrep": "Sametinget",
+      "kort": "samenes folkevalgte organ, opprettet i 1989"
+    },
+    {
+      "begrep": "ILO-konvensjon 169",
+      "kort": "avtale om urfolks rettigheter, som Norge ratifiserte som første land i 1990"
+    },
+    {
+      "begrep": "Sannhets- og forsoningskommisjonen",
+      "kort": "granskingsorgan som i 2023 la fram en rapport om fornorskingen og uretten"
+    },
+    {
+      "begrep": "Revitalisering",
+      "kort": "at et språk eller en kultur tas i bruk og styrkes igjen"
+    }
+  ]
 }

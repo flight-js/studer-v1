@@ -398,5 +398,63 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Koloni",
+      "kort": "område som styres av et annet land, ofte langt unna"
+    },
+    {
+      "begrep": "Kolonialisme",
+      "kort": "at et land tar kontroll over og styrer fjerne områder for egen vinning"
+    },
+    {
+      "begrep": "Imperialisme",
+      "kort": "at en stat utvider makten over andre land og folk, ved erobring eller press"
+    },
+    {
+      "begrep": "Imperialismens tidsalder",
+      "kort": "omkring 1870–1914, da europeiske stormakter delte store deler av verden mellom seg"
+    },
+    {
+      "begrep": "Råvarer",
+      "kort": "ubearbeidede naturressurser som bomull, gummi og kobber, som industrien trengte"
+    },
+    {
+      "begrep": "Nasjonalisme",
+      "kort": "sterk vekt på eget folk og fedreland, som drev stormaktene til kappløp om kolonier"
+    },
+    {
+      "begrep": "Rasisme",
+      "kort": "ideen om at noen folkegrupper er overlegne, brukt for å forsvare erobringene"
+    },
+    {
+      "begrep": "Berlinkonferansen",
+      "kort": "møte i 1884–1885 der europeiske stormakter ble enige om regler for å dele Afrika"
+    },
+    {
+      "begrep": "Kappløpet om Afrika",
+      "kort": "europeiske makters strid om å kolonisere et helt kontinent fra omkring 1880"
+    },
+    {
+      "begrep": "Kongostaten",
+      "kort": "Leopold 2. av Belgias private koloni, der tvangsarbeid for gummi kostet millioner livet"
+    },
+    {
+      "begrep": "Opiumskrigene",
+      "kort": "konflikter der Storbritannia tvang Kina til å åpne seg for handel, også med narkotika"
+    },
+    {
+      "begrep": "Slaget ved Adwa",
+      "kort": "Etiopias seier over Italia i 1896, som sikret landets selvstendighet"
+    },
+    {
+      "begrep": "Avkolonisering",
+      "kort": "prosessen der tidligere besittelser ble selvstendige stater, særlig etter andre verdenskrig"
+    },
+    {
+      "begrep": "«Juvelen i kronen»",
+      "kort": "kallenavn på India, Storbritannias viktigste koloni"
+    }
+  ]
 }

@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Folkemord",
+      "kort": "handlinger med hensikt å ødelegge en nasjonal, etnisk, religiøs eller «rasemessig» gruppe"
+    },
+    {
+      "begrep": "Folkemordkonvensjonen",
+      "kort": "FN-avtale fra 1948 som forplikter stater til å forebygge og straffe utryddelse av grupper"
+    },
+    {
+      "begrep": "Holocaust",
+      "kort": "nazistenes systematiske drap på rundt seks millioner jøder"
+    },
+    {
+      "begrep": "Antisemittisme",
+      "kort": "hat og fordommer mot jøder"
+    },
+    {
+      "begrep": "Nürnberglovene",
+      "kort": "nazistiske lover fra 1935 som fratok jøder rettigheter"
+    },
+    {
+      "begrep": "Krystallnatten",
+      "kort": "angrep på synagoger og jødiske butikker i Tyskland i november 1938"
+    },
+    {
+      "begrep": "Ghetto",
+      "kort": "avstengt bydel der jøder ble tvunget til å bo under svært dårlige forhold"
+    },
+    {
+      "begrep": "Utryddelsesleir",
+      "kort": "leir bygd for å drepe mennesker, som Auschwitz-Birkenau og Treblinka"
+    },
+    {
+      "begrep": "Donau",
+      "kort": "skipet som 26. november 1942 fraktet over 500 jøder fra Oslo"
+    },
+    {
+      "begrep": "Avhumanisering",
+      "kort": "å fremstille en gruppe som mindre menneskelig, ofte i propaganda"
+    },
+    {
+      "begrep": "Tilskuer",
+      "kort": "en som ser hva som skjer, men ikke griper inn"
+    },
+    {
+      "begrep": "Rwanda 1994",
+      "kort": "folkemord der rundt 800 000 tutsier og moderate hutuer ble drept på 100 dager"
+    },
+    {
+      "begrep": "Srebrenica 1995",
+      "kort": "folkemord i Bosnia der om lag 8000 bosniakiske menn og gutter ble drept"
+    },
+    {
+      "begrep": "Nürnbergprosessen",
+      "kort": "rettssakene mot nazistiske ledere etter andre verdenskrig"
+    },
+    {
+      "begrep": "ICC",
+      "kort": "Den internasjonale straffedomstolen i Haag, opprettet i 2002"
+    }
+  ]
 }

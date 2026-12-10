@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Den industrielle revolusjonen",
+      "kort": "overgangen fra håndverk og jordbruk til fabrikkproduksjon, fra slutten av 1700-tallet"
+    },
+    {
+      "begrep": "Dampmaskinen",
+      "kort": "kullfyrt kraftkilde som drev fabrikker og tog, forbedret av James Watt"
+    },
+    {
+      "begrep": "Fabrikk",
+      "kort": "stor arbeidsplass der varer produseres med maskiner"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "at stadig flere flytter til og bor i byer"
+    },
+    {
+      "begrep": "Arbeiderklassen",
+      "kort": "samfunnsgruppe uten egne produksjonsmidler som lever av lønnsarbeid, ofte i fabrikker"
+    },
+    {
+      "begrep": "Barnearbeid",
+      "kort": "at mindreårige må jobbe, vanlig i fabrikker og gruver på 1800-tallet"
+    },
+    {
+      "begrep": "Luddittene",
+      "kort": "engelske arbeidere som knuste maskiner i protest tidlig på 1800-tallet"
+    },
+    {
+      "begrep": "Hovedbanen",
+      "kort": "Norges første jernbane, mellom Christiania og Eidsvoll, åpnet i 1854"
+    },
+    {
+      "begrep": "Akerselva",
+      "kort": "elv i Oslo der mange av de første norske fabrikkene lå"
+    },
+    {
+      "begrep": "Vannkraft",
+      "kort": "elektrisitet fra fallende vann, som ga Norge et industrielt løft rundt 1900"
+    },
+    {
+      "begrep": "Norsk Hydro",
+      "kort": "industriselskap grunnlagt i 1905, med fabrikker på Notodden og Rjukan"
+    },
+    {
+      "begrep": "Samlebånd",
+      "kort": "produksjonsmetode der varen flyttes mellom arbeidere som gjør hver sin del"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "at maskiner og datamaskiner gjør arbeid som mennesker gjorde før"
+    },
+    {
+      "begrep": "Digitalisering",
+      "kort": "at stadig mer av samfunnet foregår med datateknologi og internett"
+    },
+    {
+      "begrep": "Fossile brensler",
+      "kort": "kull, olje og gass, som gir klimagassutslipp når de brennes"
+    }
+  ]
 }

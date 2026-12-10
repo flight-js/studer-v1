@@ -460,5 +460,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Menneskerettigheter",
+      "kort": "grunnleggende friheter og krav alle har, uansett hvem de er"
+    },
+    {
+      "begrep": "Universelle",
+      "kort": "menneskerettighetene gjelder alle mennesker, overalt"
+    },
+    {
+      "begrep": "Verdenserklæringen",
+      "kort": "FNs felles grunnlag for menneskerettighetene fra 10. desember 1948, med 30 artikler"
+    },
+    {
+      "begrep": "Konvensjon",
+      "kort": "avtale som er juridisk bindende for statene som slutter seg til den"
+    },
+    {
+      "begrep": "Barnekonvensjonen",
+      "kort": "FN-avtale fra 1989 om rettighetene til barn under 18 år"
+    },
+    {
+      "begrep": "Kvinnediskrimineringskonvensjonen",
+      "kort": "FN-avtale fra 1979 som skal sikre likestilling mellom kjønnene"
+    },
+    {
+      "begrep": "EMK",
+      "kort": "Den europeiske menneskerettskonvensjonen fra 1950"
+    },
+    {
+      "begrep": "Menneskerettsdomstolen",
+      "kort": "den europeiske retten i Strasbourg som dømmer i saker etter EMK"
+    },
+    {
+      "begrep": "Menneskerettsloven",
+      "kort": "norsk lov fra 1999 som gjør viktige konvensjoner til norsk lov"
+    },
+    {
+      "begrep": "ILO-konvensjon 169",
+      "kort": "avtale fra 1989 om urfolks rettigheter, blant annet til å bli konsultert"
+    },
+    {
+      "begrep": "Fosen-saken",
+      "kort": "Høyesterett slo i 2021 fast at vindkraftverk krenket samiske reindriftsutøveres rettigheter"
+    },
+    {
+      "begrep": "Likeverd",
+      "kort": "at alle mennesker har samme verdi"
+    },
+    {
+      "begrep": "Likestilling",
+      "kort": "at alle har like muligheter og rettigheter, uansett for eksempel kjønn eller etnisitet"
+    },
+    {
+      "begrep": "Diskriminering",
+      "kort": "usaklig forskjellsbehandling av mennesker"
+    },
+    {
+      "begrep": "Amnesty International",
+      "kort": "organisasjon som avdekker og protesterer mot brudd på menneskerettighetene"
+    }
+  ]
 }
