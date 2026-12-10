@@ -466,5 +466,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "K(x)",
+      "kort": "kostnaden ved å produsere x enheter"
+    },
+    {
+      "begrep": "Faste kostnader",
+      "kort": "utgifter som ikke avhenger av produsert mengde x, som husleie"
+    },
+    {
+      "begrep": "I(x)",
+      "kort": "inntekten ved salg av x enheter"
+    },
+    {
+      "begrep": "O(x)",
+      "kort": "overskudd: I(x) − K(x)"
+    },
+    {
+      "begrep": "Grensekostnad",
+      "kort": "K′(x), omtrent hva én ekstra enhet koster å lage"
+    },
+    {
+      "begrep": "Grenseinntekt",
+      "kort": "I′(x), omtrent hvor mye salget av én ekstra enhet gir"
+    },
+    {
+      "begrep": "Grenseinntekt ved fast pris",
+      "kort": "lik stykkprisen p, fordi I(x) = px"
+    },
+    {
+      "begrep": "Størst overskudd",
+      "kort": "når I′(x) = K′(x)"
+    },
+    {
+      "begrep": "Enhetskostnad",
+      "kort": "A(x) = K(x)/x"
+    },
+    {
+      "begrep": "Lavest enhetskostnad",
+      "kort": "når A(x) = K′(x)"
+    },
+    {
+      "begrep": "Etterspørselsfunksjon",
+      "kort": "sammenhengen mellom pris og solgt mengde"
+    },
+    {
+      "begrep": "I′ > K′",
+      "kort": "det lønner seg å øke produksjonen"
+    },
+    {
+      "begrep": "Økning i kostnad",
+      "kort": "∫ₐᵇ K′(x) dx"
+    },
+    {
+      "begrep": "Stigende grensekostnad",
+      "kort": "følge av presset kapasitet, overtid og slitasje"
+    },
+    {
+      "begrep": "Kapasitet",
+      "kort": "største mulige produksjon"
+    }
+  ]
 }

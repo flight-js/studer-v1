@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Uniform fordeling",
+      "kort": "alle utfall er like sannsynlige"
+    },
+    {
+      "begrep": "Binomisk fordeling",
+      "kort": "n uavhengige forsøk med fast sannsynlighet p"
+    },
+    {
+      "begrep": "Binomisk sannsynlighet",
+      "kort": "C(n, k) · pᵏ · (1 − p)ⁿ⁻ᵏ"
+    },
+    {
+      "begrep": "E og Var binomisk",
+      "kort": "np og np(1 − p)"
+    },
+    {
+      "begrep": "Hypergeometrisk fordeling",
+      "kort": "trekk uten tilbakelegging fra liten populasjon"
+    },
+    {
+      "begrep": "Hypergeometrisk sannsynlighet",
+      "kort": "C(m, k) · C(N − m, n − k)/C(N, n)"
+    },
+    {
+      "begrep": "E hypergeometrisk",
+      "kort": "n · m/N"
+    },
+    {
+      "begrep": "Poissonfordeling",
+      "kort": "antall tilfeldige hendelser per tid eller område"
+    },
+    {
+      "begrep": "Poisson sannsynlighet",
+      "kort": "λᵏ · e^(−λ)/k!"
+    },
+    {
+      "begrep": "E og Var Poisson",
+      "kort": "begge er λ"
+    },
+    {
+      "begrep": "Simulering",
+      "kort": "datamaskinen gjentar forsøket mange ganger"
+    },
+    {
+      "begrep": "Store talls lov",
+      "kort": "relativ frekvens nærmer seg sannsynligheten ved mange forsøk"
+    },
+    {
+      "begrep": "Histogram",
+      "kort": "viser formen på en fordeling"
+    },
+    {
+      "begrep": "Overbooking",
+      "kort": "flyselskaper selger flere billetter enn seter, beregnet med binomisk modell"
+    },
+    {
+      "begrep": "random.randint(1, 6)",
+      "kort": "tilfeldig heltall fra 1 til 6 i Python"
+    }
+  ]
 }

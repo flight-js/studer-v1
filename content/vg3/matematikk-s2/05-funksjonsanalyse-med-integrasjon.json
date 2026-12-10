@@ -420,5 +420,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "f′(x) > 0",
+      "kort": "f er voksende"
+    },
+    {
+      "begrep": "f′(x) < 0",
+      "kort": "f er avtagende"
+    },
+    {
+      "begrep": "Fortegnslinje",
+      "kort": "viser hvor f′ er positiv og negativ"
+    },
+    {
+      "begrep": "f″(x) > 0",
+      "kort": "grafen krummer opp"
+    },
+    {
+      "begrep": "f″(x) < 0",
+      "kort": "grafen krummer ned"
+    },
+    {
+      "begrep": "Vendepunkt",
+      "kort": "der f″ skifter fortegn – størst eller minst stigning"
+    },
+    {
+      "begrep": "Areal mellom grafer",
+      "kort": "∫ₐᵇ (f(x) − g(x)) dx når f ≥ g"
+    },
+    {
+      "begrep": "Skjæringspunkter",
+      "kort": "gir ofte grensene for areal mellom grafer"
+    },
+    {
+      "begrep": "Gjennomsnittsverdi",
+      "kort": "(1/(b − a)) · ∫ₐᵇ f(x) dx"
+    },
+    {
+      "begrep": "Terrassepunkt",
+      "kort": "f′ = 0 uten fortegnsskifte"
+    },
+    {
+      "begrep": "Endepunkter",
+      "kort": "må sjekkes ved største og minste verdi på lukket intervall"
+    },
+    {
+      "begrep": "Døgnmiddeltemperatur",
+      "kort": "(1/24) · ∫₀²⁴ T(t) dt"
+    },
+    {
+      "begrep": "Integral av besøkende per time",
+      "kort": "totalt antall gjester i tidsrommet"
+    },
+    {
+      "begrep": "Rimelighet",
+      "kort": "vurder om svaret gir mening i situasjonen"
+    }
+  ]
 }

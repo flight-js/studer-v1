@@ -426,5 +426,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Standardfeil",
+      "kort": "σ/√n: spredningen til utvalgsgjennomsnittet"
+    },
+    {
+      "begrep": "Z for gjennomsnitt",
+      "kort": "(x̄ − μ₀)/(σ/√n)"
+    },
+    {
+      "begrep": "Utvalgets standardavvik s",
+      "kort": "brukes når σ er ukjent"
+    },
+    {
+      "begrep": "t-fordelingen",
+      "kort": "brukes med ukjent σ – tykkere haler enn normalfordelingen"
+    },
+    {
+      "begrep": "ttest_1samp",
+      "kort": "Python-funksjon for t-test av ett gjennomsnitt"
+    },
+    {
+      "begrep": "95 % konfidensintervall for μ",
+      "kort": "x̄ ± 1,96 · σ/√n"
+    },
+    {
+      "begrep": "95 % konfidensintervall for andel",
+      "kort": "p̂ ± 1,96 · √(p̂(1 − p̂)/n)"
+    },
+    {
+      "begrep": "Tolking av konfidensintervall",
+      "kort": "metoden fanger den sanne verdien i 95 % av tilfellene"
+    },
+    {
+      "begrep": "Feilmargin",
+      "kort": "halve bredden av konfidensintervallet"
+    },
+    {
+      "begrep": "Halvere feilmarginen",
+      "kort": "krever fire ganger så stort utvalg"
+    },
+    {
+      "begrep": "99 % konfidensintervall",
+      "kort": "bruker 2,576 i stedet for 1,96, og blir bredere"
+    },
+    {
+      "begrep": "Test og intervall",
+      "kort": "en tosidig hypotesetest forkaster H₀ når μ₀ havner utenfor 95 %-området"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "speiler populasjonen – nødvendig for gyldige konklusjoner"
+    },
+    {
+      "begrep": "Feilmargin i meningsmåling",
+      "kort": "tar bare hensyn til tilfeldig variasjon"
+    }
+  ]
 }

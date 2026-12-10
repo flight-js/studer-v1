@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sentralgrensesetningen",
+      "kort": "summer og gjennomsnitt av mange uavhengige variabler er tilnærmet normalfordelte"
+    },
+    {
+      "begrep": "Sum av n variabler",
+      "kort": "forventning nμ, standardavvik σ√n"
+    },
+    {
+      "begrep": "Gjennomsnitt av n variabler",
+      "kort": "forventning μ, standardavvik σ/√n"
+    },
+    {
+      "begrep": "Uansett fordeling",
+      "kort": "setningen gjelder selv om hver variabel ikke er normalfordelt"
+    },
+    {
+      "begrep": "Tommelfingerregel for n",
+      "kort": "n ≥ 30 er ofte nok"
+    },
+    {
+      "begrep": "Én terning",
+      "kort": "uniform, flat fordeling"
+    },
+    {
+      "begrep": "Sum av to terninger",
+      "kort": "trekantformet med topp ved 7"
+    },
+    {
+      "begrep": "Sum av ti terninger",
+      "kort": "tydelig klokkeformet"
+    },
+    {
+      "begrep": "Normaltilnærming binomisk",
+      "kort": "X ≈ N(np, √(np(1 − p)))"
+    },
+    {
+      "begrep": "Vilkår for normaltilnærming",
+      "kort": "np og n(1 − p) minst 5 – tommelfingerregel"
+    },
+    {
+      "begrep": "Heltallskorreksjon",
+      "kort": "justering med 0,5 fra diskret til kontinuerlig fordeling"
+    },
+    {
+      "begrep": "Uavhengighet",
+      "kort": "nødvendig forutsetning for setningen"
+    },
+    {
+      "begrep": "Utjevning",
+      "kort": "store avvik i én variabel jevnes ut av de andre"
+    },
+    {
+      "begrep": "Sum av 100 terninger",
+      "kort": "forventning 350, standardavvik omtrent 17,1"
+    },
+    {
+      "begrep": "Betydning",
+      "kort": "forklarer hvorfor normalfordelingen er så vanlig"
+    }
+  ]
 }

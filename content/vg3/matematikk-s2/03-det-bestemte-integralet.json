@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Δx",
+      "kort": "bredden på hvert rektangel: (b − a)/n"
+    },
+    {
+      "begrep": "Venstresum",
+      "kort": "arealtilnærming der rektanglenes høyde hentes i starten av hvert delintervall"
+    },
+    {
+      "begrep": "Høyresum",
+      "kort": "arealtilnærming der rektanglenes høyde hentes i slutten av hvert delintervall"
+    },
+    {
+      "begrep": "Bestemt integral",
+      "kort": "grenseverdien av summene når n → ∞"
+    },
+    {
+      "begrep": "Integrand",
+      "kort": "funksjonen f(x) som står mellom ∫ og dx"
+    },
+    {
+      "begrep": "Nedre og øvre grense",
+      "kort": "a og b i ∫ₐᵇ f(x) dx"
+    },
+    {
+      "begrep": "Integraltegnet",
+      "kort": "en langstrakt S for sum"
+    },
+    {
+      "begrep": "Areal med fortegn",
+      "kort": "flater under x-aksen teller negativt i det bestemte integralet"
+    },
+    {
+      "begrep": "Samlet areal",
+      "kort": "del opp ved nullpunktene og legg sammen tallverdiene"
+    },
+    {
+      "begrep": "Integral av en rate",
+      "kort": "samlet mengde"
+    },
+    {
+      "begrep": "Enhet til integralet",
+      "kort": "benevning på y ganget med benevning på x"
+    },
+    {
+      "begrep": "Integral av fart",
+      "kort": "strekning"
+    },
+    {
+      "begrep": "Integral av grenseinntekt",
+      "kort": "samlet økning i salgsbeløp over et produksjonsintervall"
+    },
+    {
+      "begrep": "SumVenstre og SumHøyre",
+      "kort": "GeoGebra-kommandoer for rektangelsummer"
+    },
+    {
+      "begrep": "Oppdeling av intervall",
+      "kort": "∫ₐᵇ + ∫ᵦᶜ = ∫ₐᶜ"
+    }
+  ]
 }

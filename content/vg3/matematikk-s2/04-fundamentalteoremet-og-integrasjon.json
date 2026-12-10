@@ -482,5 +482,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Antiderivert",
+      "kort": "F med F′(x) = f(x)"
+    },
+    {
+      "begrep": "Ubestemt integral",
+      "kort": "∫ f(x) dx = F(x) + C"
+    },
+    {
+      "begrep": "Konstanten C",
+      "kort": "trengs fordi alle funksjoner som skiller seg med et tall, har samme derivert"
+    },
+    {
+      "begrep": "∫ xⁿ dx",
+      "kort": "xⁿ⁺¹/(n + 1) + C, n ≠ −1"
+    },
+    {
+      "begrep": "∫ 1/x dx",
+      "kort": "ln|x| + C"
+    },
+    {
+      "begrep": "∫ eˣ dx",
+      "kort": "eˣ + C"
+    },
+    {
+      "begrep": "∫ e^(kx) dx",
+      "kort": "e^(kx)/k + C"
+    },
+    {
+      "begrep": "∫ aˣ dx",
+      "kort": "aˣ/ln a + C"
+    },
+    {
+      "begrep": "Fundamentalteoremet",
+      "kort": "∫ₐᵇ f(x) dx = F(b) − F(a)"
+    },
+    {
+      "begrep": "[F(x)]ₐᵇ",
+      "kort": "F(b) − F(a)"
+    },
+    {
+      "begrep": "Arealfunksjon",
+      "kort": "A(x) gir flaten under grafen fra a til x, og A′(x) = f(x)"
+    },
+    {
+      "begrep": "Total endring",
+      "kort": "∫ₐᵇ f′(x) dx = f(b) − f(a)"
+    },
+    {
+      "begrep": "Kontroll av integral",
+      "kort": "deriver svaret og sjekk at du får funksjonen under tegnet"
+    },
+    {
+      "begrep": "Integral av grensekostnad",
+      "kort": "samlet økning i utgifter når produksjonen øker fra a til b"
+    },
+    {
+      "begrep": "Newton og Leibniz",
+      "kort": "fant fundamentalteoremet"
+    }
+  ]
 }

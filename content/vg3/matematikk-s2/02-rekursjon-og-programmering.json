@@ -420,5 +420,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rekursiv formel",
+      "kort": "gir neste ledd ut fra forrige ledd"
+    },
+    {
+      "begrep": "Startverdi",
+      "kort": "første ledd i følgen, som rekursjonen regner videre fra"
+    },
+    {
+      "begrep": "Eksplisitt formel",
+      "kort": "gir leddet direkte fra n"
+    },
+    {
+      "begrep": "Rekursiv sparemodell",
+      "kort": "Sₙ = (1 + r)Sₙ₋₁ + innskudd"
+    },
+    {
+      "begrep": "Rekursiv lånemodell",
+      "kort": "Lₙ = (1 + r)Lₙ₋₁ − innbetaling"
+    },
+    {
+      "begrep": "Bestand med fangst",
+      "kort": "Pₙ = vekstfaktor · Pₙ₋₁ − uttak per periode"
+    },
+    {
+      "begrep": "for-løkke",
+      "kort": "gjentar et bestemt antall ganger"
+    },
+    {
+      "begrep": "while-løkke",
+      "kort": "gjentar så lenge et vilkår er oppfylt"
+    },
+    {
+      "begrep": "Liste",
+      "kort": "lagrer alle leddene så de kan plottes"
+    },
+    {
+      "begrep": "append",
+      "kort": "legger et nytt element til en liste i Python"
+    },
+    {
+      "begrep": "Likevektsverdi",
+      "kort": "tallet følgen blir stående på når neste ledd er lik forrige"
+    },
+    {
+      "begrep": "Stabil likevekt",
+      "kort": "følgen nærmer seg det faste punktet selv om den starter et annet sted"
+    },
+    {
+      "begrep": "Ustabil likevekt",
+      "kort": "små avvik vokser"
+    },
+    {
+      "begrep": "Regneark og rekursjon",
+      "kort": "formel som viser til cellen over, kopieres nedover"
+    },
+    {
+      "begrep": "Utforsking",
+      "kort": "endre parametere og se hvordan resultatet endres"
+    }
+  ]
 }

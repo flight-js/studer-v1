@@ -455,5 +455,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rekke",
+      "kort": "summen av leddene i en følge"
+    },
+    {
+      "begrep": "Aritmetisk rekke",
+      "kort": "konstant differanse d"
+    },
+    {
+      "begrep": "Sₙ aritmetisk",
+      "kort": "n(a₁ + aₙ)/2"
+    },
+    {
+      "begrep": "Geometrisk rekke",
+      "kort": "konstant kvotient k"
+    },
+    {
+      "begrep": "Sₙ geometrisk",
+      "kort": "a₁(kⁿ − 1)/(k − 1)"
+    },
+    {
+      "begrep": "Konvergens",
+      "kort": "uendelig geometrisk rekke med −1 < k < 1"
+    },
+    {
+      "begrep": "Sum av uendelig rekke",
+      "kort": "a₁/(1 − k)"
+    },
+    {
+      "begrep": "Sluttverdi ved sparing",
+      "kort": "summen av innskuddene med renter fram til et tidspunkt"
+    },
+    {
+      "begrep": "Nåverdi",
+      "kort": "K/(1 + r)ⁿ – hva et framtidig beløp er verdt i dag"
+    },
+    {
+      "begrep": "Annuitetslån",
+      "kort": "lån med like store terminbeløp"
+    },
+    {
+      "begrep": "Terminbeløp i annuitetslån",
+      "kort": "b = L · r/(1 − (1 + r)⁻ⁿ)"
+    },
+    {
+      "begrep": "Serielån",
+      "kort": "lån med like store avdrag og synkende terminbeløp"
+    },
+    {
+      "begrep": "Evigvarende utbetaling",
+      "kort": "nåverdien av et fast beløp b hvert år for alltid: b/r"
+    },
+    {
+      "begrep": "Multiplikator",
+      "kort": "1/(1 − c), der c er andelen som brukes"
+    },
+    {
+      "begrep": "Tidslinje",
+      "kort": "tegning som viser når hvert beløp betales, så det er lett å neddiskontere"
+    }
+  ]
 }

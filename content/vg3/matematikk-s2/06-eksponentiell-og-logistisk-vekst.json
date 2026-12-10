@@ -462,5 +462,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Eksponentiell vekst",
+      "kort": "økning med fast prosent per tidsenhet"
+    },
+    {
+      "begrep": "a · bᵗ",
+      "kort": "a er startverdi, b er vekstfaktor"
+    },
+    {
+      "begrep": "Vekstfart ved eksponentiell vekst",
+      "kort": "f′(t) = k · f(t)"
+    },
+    {
+      "begrep": "Doblingstid",
+      "kort": "ln 2/k"
+    },
+    {
+      "begrep": "Halveringstid",
+      "kort": "ln 2/|k| når k < 0"
+    },
+    {
+      "begrep": "Logistisk vekst",
+      "kort": "N(t) = K/(1 + a · e^(−bt))"
+    },
+    {
+      "begrep": "Bæreevne K",
+      "kort": "øvre grense som N nærmer seg i en logistisk modell"
+    },
+    {
+      "begrep": "Startverdi logistisk",
+      "kort": "K/(1 + a)"
+    },
+    {
+      "begrep": "Vendepunkt logistisk",
+      "kort": "N = K/2 ved t = ln a/b"
+    },
+    {
+      "begrep": "Største vekstfart logistisk",
+      "kort": "bK/4"
+    },
+    {
+      "begrep": "RegEksp",
+      "kort": "GeoGebra-kommando som tilpasser y = a·bˣ til data"
+    },
+    {
+      "begrep": "RegLogistisk",
+      "kort": "GeoGebra-kommando som tilpasser en S-formet modell til data"
+    },
+    {
+      "begrep": "Logistisk vekstfart",
+      "kort": "N′ = b · N(1 − N/K)"
+    },
+    {
+      "begrep": "Ekstrapolering",
+      "kort": "bruk av modellen utenfor dataene – usikkert"
+    }
+  ]
 }

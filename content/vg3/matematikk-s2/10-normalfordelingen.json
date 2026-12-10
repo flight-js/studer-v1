@@ -444,5 +444,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kontinuerlig variabel",
+      "kort": "kan ta alle verdier i et intervall"
+    },
+    {
+      "begrep": "Sannsynlighetstetthet",
+      "kort": "kurve der arealet under grafen over et intervall gir P"
+    },
+    {
+      "begrep": "P(a < X < b)",
+      "kort": "∫ₐᵇ f(x) dx"
+    },
+    {
+      "begrep": "Normalfordeling",
+      "kort": "symmetrisk klokkeform bestemt av μ og σ"
+    },
+    {
+      "begrep": "μ ± σ",
+      "kort": "omtrent 68 % av verdiene"
+    },
+    {
+      "begrep": "μ ± 2σ",
+      "kort": "omtrent 95 % av verdiene"
+    },
+    {
+      "begrep": "μ ± 3σ",
+      "kort": "omtrent 99,7 % av verdiene"
+    },
+    {
+      "begrep": "Standardisering",
+      "kort": "Z = (X − μ)/σ"
+    },
+    {
+      "begrep": "Standardnormalfordeling",
+      "kort": "μ = 0 og σ = 1"
+    },
+    {
+      "begrep": "Φ(z)",
+      "kort": "P(Z ≤ z) – finnes i tabell"
+    },
+    {
+      "begrep": "z for 5 % nedre hale",
+      "kort": "omtrent −1,645"
+    },
+    {
+      "begrep": "InversNormal",
+      "kort": "GeoGebra-kommando som finner x fra en sannsynlighet"
+    },
+    {
+      "begrep": "norm.cdf",
+      "kort": "Python-funksjon for P(X ≤ x)"
+    },
+    {
+      "begrep": "Skjevfordeling",
+      "kort": "sannsynlighetsmodell med lang hale på én side, som inntekter"
+    }
+  ]
 }

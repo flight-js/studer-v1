@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotesetest",
+      "kort": "undersøker om data gir grunnlag for å påstå noe"
+    },
+    {
+      "begrep": "Nullhypotese H₀",
+      "kort": "«Ingen endring» – antas sann i utgangspunktet"
+    },
+    {
+      "begrep": "Alternativ hypotese H₁",
+      "kort": "det vi vil undersøke"
+    },
+    {
+      "begrep": "Ensidig test",
+      "kort": "H₁ gjelder bare én retning"
+    },
+    {
+      "begrep": "Tosidig test",
+      "kort": "H₁: p ≠ p₀ – p-verdien dobles"
+    },
+    {
+      "begrep": "Signifikansnivå α",
+      "kort": "grensen for å forkaste H₀ – ofte 5 %"
+    },
+    {
+      "begrep": "p-verdi",
+      "kort": "sannsynligheten for et minst like ekstremt resultat dersom H₀ er sann"
+    },
+    {
+      "begrep": "Forkaste H₀",
+      "kort": "når p-verdien ≤ α"
+    },
+    {
+      "begrep": "Teststørrelse",
+      "kort": "tallet vi bruker i testen, for eksempel antall defekte"
+    },
+    {
+      "begrep": "Z for andel",
+      "kort": "(p̂ − p₀)/√(p₀(1 − p₀)/n)"
+    },
+    {
+      "begrep": "Type I-feil",
+      "kort": "forkaste H₀ selv om den er sann"
+    },
+    {
+      "begrep": "Type II-feil",
+      "kort": "beholde H₀ selv om den er usann"
+    },
+    {
+      "begrep": "Beholde H₀",
+      "kort": "betyr ikke at H₀ er bevist"
+    },
+    {
+      "begrep": "Statistisk signifikant",
+      "kort": "ikke nødvendigvis viktig i praksis"
+    },
+    {
+      "begrep": "Skjevt utvalg",
+      "kort": "gir feil konklusjon uansett test"
+    }
+  ]
 }

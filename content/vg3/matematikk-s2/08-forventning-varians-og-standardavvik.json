@@ -450,5 +450,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Stokastisk variabel",
+      "kort": "tall som avhenger av utfallet i et tilfeldig forsøk"
+    },
+    {
+      "begrep": "Sannsynlighetsfordeling",
+      "kort": "tabell over alle mulige verdier av X og P for hver, med sum 1"
+    },
+    {
+      "begrep": "Forventningsverdi",
+      "kort": "E(X) = Σ x · P(X = x) – gjennomsnittet i det lange løp"
+    },
+    {
+      "begrep": "E(X) for terning",
+      "kort": "3,5"
+    },
+    {
+      "begrep": "Varians",
+      "kort": "Var(X) = Σ (x − μ)² · P(X = x)"
+    },
+    {
+      "begrep": "Standardavvik",
+      "kort": "σ = √Var(X) – samme enhet som X"
+    },
+    {
+      "begrep": "E(aX + b)",
+      "kort": "a · E(X) + b"
+    },
+    {
+      "begrep": "Var(aX + b)",
+      "kort": "a² · Var(X)"
+    },
+    {
+      "begrep": "E(X + Y)",
+      "kort": "E(X) + E(Y)"
+    },
+    {
+      "begrep": "Var(X + Y)",
+      "kort": "Var(X) + Var(Y) når X og Y er uavhengige"
+    },
+    {
+      "begrep": "Sum av n variabler",
+      "kort": "forventning nμ, standardavvik σ√n"
+    },
+    {
+      "begrep": "Gjennomsnitt av n variabler",
+      "kort": "forventning μ, standardavvik σ/√n"
+    },
+    {
+      "begrep": "Risiko",
+      "kort": "stort standardavvik betyr stor usikkerhet"
+    },
+    {
+      "begrep": "Negativ forventning",
+      "kort": "taper i det lange løp – typisk for spillere"
+    },
+    {
+      "begrep": "Forsikring",
+      "kort": "mange kunder gjør samlet utbetaling forutsigbar"
+    }
+  ]
 }
