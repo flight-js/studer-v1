@@ -395,5 +395,63 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Demokrati",
+      "kort": "folkestyre: folket bestemmer, direkte eller gjennom valgte representanter"
+    },
+    {
+      "begrep": "Direkte demokrati",
+      "kort": "borgerne stemmer selv over sakene, slik de gjorde i folkeforsamlingen i Athen"
+    },
+    {
+      "begrep": "Folkeforsamlingen",
+      "kort": "møtet i Athen der borgerne diskuterte og stemte over viktige saker"
+    },
+    {
+      "begrep": "Borger i Athen",
+      "kort": "fri mann med foreldre fra bystaten; bare disse kunne delta i folkeforsamlingen"
+    },
+    {
+      "begrep": "Republikk",
+      "kort": "statsform uten monark, der valgte ledere styrer, slik Roma hadde før keisertiden"
+    },
+    {
+      "begrep": "Magna Carta",
+      "kort": "engelsk dokument fra 1215 som slo fast at også kongen måtte følge loven"
+    },
+    {
+      "begrep": "Landsloven",
+      "kort": "felles lov for hele Norge som Magnus Lagabøte fikk vedtatt i 1274"
+    },
+    {
+      "begrep": "Enevelde",
+      "kort": "styreform der kongen har all makt alene; innført i Danmark-Norge i 1660"
+    },
+    {
+      "begrep": "Opplysningstiden",
+      "kort": "1700-tallet, da tenkere mente at fornuften skulle styre og at mennesker har rettigheter"
+    },
+    {
+      "begrep": "Naturlige rettigheter",
+      "kort": "friheter alle mennesker er født med: liv, frihet og eiendom (John Locke)"
+    },
+    {
+      "begrep": "Maktfordeling",
+      "kort": "makten deles i lovgivende, utøvende og dømmende, så ingen får for mye (Montesquieu)"
+    },
+    {
+      "begrep": "Folkesuverenitet",
+      "kort": "ideen om at all legitim makt kommer fra innbyggerne (Rousseau)"
+    },
+    {
+      "begrep": "Ytringsfrihet",
+      "kort": "retten til å si og skrive det man mener; Voltaire kjempet for den"
+    },
+    {
+      "begrep": "Rettsstat",
+      "kort": "samfunn der alle, også de som styrer, må følge lovene"
+    }
+  ]
 }

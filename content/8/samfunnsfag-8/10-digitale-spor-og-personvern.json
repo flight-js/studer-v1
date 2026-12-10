@@ -448,5 +448,67 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Digitale spor",
+      "kort": "informasjon du etterlater deg når du bruker internett"
+    },
+    {
+      "begrep": "Aktive spor",
+      "kort": "det du selv legger ut, som bilder, kommentarer og likerklikk"
+    },
+    {
+      "begrep": "Passive spor",
+      "kort": "data som samles inn uten at du merker det, som posisjon og søkehistorikk"
+    },
+    {
+      "begrep": "Informasjonskapsel (cookie)",
+      "kort": "liten fil som nettsteder bruker til å huske og spore deg"
+    },
+    {
+      "begrep": "Personvern",
+      "kort": "retten til privatliv og til å bestemme over opplysninger om deg selv"
+    },
+    {
+      "begrep": "Personopplysning",
+      "kort": "data som kan knyttes til deg, som navn, bilde eller IP-adresse"
+    },
+    {
+      "begrep": "GDPR",
+      "kort": "personvernforordningen, som gjelder i EU og EØS, også i Norge"
+    },
+    {
+      "begrep": "Rett til sletting",
+      "kort": "kravet om at data om deg skal fjernes, også kalt å bli glemt"
+    },
+    {
+      "begrep": "Datatilsynet",
+      "kort": "myndigheten som passer på at personvernreglene følges i Norge"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "frivillig og tydelig ja til at noe kan skje, som at et bilde deles"
+    },
+    {
+      "begrep": "Opphavsrett",
+      "kort": "skaperens enerett til å bestemme over verket sitt, fram til 70 år etter død"
+    },
+    {
+      "begrep": "Creative Commons",
+      "kort": "lisenser som lar skapere gi andre lov til å bruke verket på bestemte vilkår"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "nettmiljø der man mest møter meninger som ligner ens egne"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at meningene i debatten trekkes mot ytterpunktene"
+    },
+    {
+      "begrep": "Hatefulle ytringer",
+      "kort": "straffbare utsagn som truer eller håner noen for blant annet hudfarge, religion eller legning"
+    }
+  ]
 }

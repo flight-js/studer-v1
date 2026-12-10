@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Inntekt",
+      "kort": "penger du får, for eksempel lønn, pensjon eller studiestøtte"
+    },
+    {
+      "begrep": "Bruttolønn",
+      "kort": "lønn før skatt er trukket"
+    },
+    {
+      "begrep": "Nettolønn",
+      "kort": "lønn etter at skatten er trukket, altså det du får utbetalt"
+    },
+    {
+      "begrep": "Skatt",
+      "kort": "penger vi betaler til fellesskapet, som finansierer skoler, sykehus og veier"
+    },
+    {
+      "begrep": "Budsjett",
+      "kort": "oversikt over forventede inntekter og utgifter"
+    },
+    {
+      "begrep": "Faste utgifter",
+      "kort": "regninger som kommer jevnlig med omtrent samme beløp, som husleie og mobilabonnement"
+    },
+    {
+      "begrep": "Variable utgifter",
+      "kort": "kostnader som endrer seg fra måned til måned, som mat, klær og fritid"
+    },
+    {
+      "begrep": "Buffer",
+      "kort": "sparepenger til uforutsette utgifter"
+    },
+    {
+      "begrep": "Rente",
+      "kort": "prisen du betaler for å låne penger"
+    },
+    {
+      "begrep": "Inkasso",
+      "kort": "innkreving av ubetalte regninger, med ekstra gebyrer"
+    },
+    {
+      "begrep": "Inflasjon",
+      "kort": "at prisene stiger, slik at pengene er mindre verdt"
+    },
+    {
+      "begrep": "Angrerett",
+      "kort": "rett til å gå fra et nettkjøp innen 14 dager uten å oppgi grunn"
+    },
+    {
+      "begrep": "Reklamasjon",
+      "kort": "å klage på en vare med feil, innen to eller fem år"
+    },
+    {
+      "begrep": "Levestandard",
+      "kort": "materielle forhold, som inntekt, bolig og forbruk"
+    },
+    {
+      "begrep": "Livskvalitet",
+      "kort": "hvordan vi har det, som helse, relasjoner og trygghet"
+    }
+  ]
 }

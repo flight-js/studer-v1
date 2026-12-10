@@ -402,5 +402,59 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Danmark-Norge",
+      "kort": "dobbeltmonarkiet styrt fra København i over 400 år, fram til 1814"
+    },
+    {
+      "begrep": "Napoleonskrigene",
+      "kort": "stormaktskonfliktene 1800–1815, der Danmark-Norge sto på Frankrikes side"
+    },
+    {
+      "begrep": "Kieltraktaten",
+      "kort": "fredsavtale fra januar 1814 der den danske kongen ga Norge til kongen av Sverige"
+    },
+    {
+      "begrep": "Christian Frederik",
+      "kort": "dansk prins og stattholder i Norge som ble valgt til konge 17. mai 1814"
+    },
+    {
+      "begrep": "Riksforsamlingen",
+      "kort": "de 112 representantene som møttes på Eidsvoll våren 1814 og skrev Grunnloven"
+    },
+    {
+      "begrep": "Selvstendighetspartiet",
+      "kort": "gruppen på Eidsvoll som ville ha full uavhengighet og egen konge"
+    },
+    {
+      "begrep": "Unionspartiet",
+      "kort": "mindretallet på Eidsvoll, som mente et samarbeid med Sverige var mest realistisk"
+    },
+    {
+      "begrep": "Grunnloven",
+      "kort": "Norges forfatning, vedtatt på Eidsvoll 17. mai 1814, og landets øverste lov"
+    },
+    {
+      "begrep": "Maktfordeling i Grunnloven",
+      "kort": "Stortinget gir lover, kongen og regjeringen styrer, og domstolene dømmer"
+    },
+    {
+      "begrep": "Jødeparagrafen",
+      "kort": "Grunnlovens forbud mot at jøder kom inn i riket, opphevet i 1851"
+    },
+    {
+      "begrep": "Mossekonvensjonen",
+      "kort": "våpenhvilen i august 1814: Norge beholdt Grunnloven, men måtte inn i union"
+    },
+    {
+      "begrep": "Unionen med Sverige",
+      "kort": "felles konge med nabolandet fra 1814 til 1905, men hver sin grunnlov"
+    },
+    {
+      "begrep": "Parlamentarisme",
+      "kort": "ordningen der regjeringen må ha Stortingets tillit; innført i Norge i 1884"
+    }
+  ]
 }

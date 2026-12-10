@@ -457,5 +457,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Norm",
+      "kort": "uskreven regel for hvordan vi bør oppføre oss"
+    },
+    {
+      "begrep": "Regel",
+      "kort": "skreven bestemmelse som gjelder et bestemt sted eller en aktivitet"
+    },
+    {
+      "begrep": "Lov",
+      "kort": "regel vedtatt av Stortinget som gjelder alle i landet"
+    },
+    {
+      "begrep": "Straffeloven",
+      "kort": "lov som fastsetter hva som er forbudt, og hvilke reaksjoner det kan gi"
+    },
+    {
+      "begrep": "Rettsstat",
+      "kort": "stat der alle er like for loven og saker avgjøres av uavhengige domstoler"
+    },
+    {
+      "begrep": "Uskyldspresumpsjonen",
+      "kort": "prinsippet om at ingen regnes som lovbryter før en domstol har dømt dem"
+    },
+    {
+      "begrep": "Domstolenes tre nivåer",
+      "kort": "tingrett, lagmannsrett og Høyesterett"
+    },
+    {
+      "begrep": "Kriminell lavalder",
+      "kort": "grensen for når man kan straffes; i Norge 15 år"
+    },
+    {
+      "begrep": "Samfunnsstraff",
+      "kort": "dom der den skyldige utfører ulønnet arbeid i stedet for å sitte i fengsel"
+    },
+    {
+      "begrep": "Ungdomsstraff",
+      "kort": "reaksjon for lovbrytere mellom 15 og 18 år, med tett oppfølging og stormøte"
+    },
+    {
+      "begrep": "Konfliktråd",
+      "kort": "tilbud der gjerningsperson og offer møtes for å løse saken"
+    },
+    {
+      "begrep": "Allmennprevensjon",
+      "kort": "straff skal avskrekke andre fra å begå lovbrudd"
+    },
+    {
+      "begrep": "Individualprevensjon",
+      "kort": "straff skal hindre at den dømte gjør det igjen"
+    },
+    {
+      "begrep": "Politiattest",
+      "kort": "dokument som viser visse lovbrudd, og som kreves for blant annet jobb med barn"
+    },
+    {
+      "begrep": "Sosial sanksjon",
+      "kort": "reaksjon fra andre på normbrudd, som utestenging"
+    }
+  ]
 }

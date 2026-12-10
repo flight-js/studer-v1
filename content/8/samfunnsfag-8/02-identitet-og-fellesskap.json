@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Identitet",
+      "kort": "hvem du er og opplever deg som, og hvordan andre ser deg"
+    },
+    {
+      "begrep": "Selvbilde",
+      "kort": "hvordan du ser på deg selv"
+    },
+    {
+      "begrep": "Sosialisering",
+      "kort": "prosessen der vi lærer normer, verdier og ferdigheter for å fungere i samfunnet"
+    },
+    {
+      "begrep": "Primærsosialisering",
+      "kort": "oppdragelsen i de første leveårene, der familien lærer barnet språk og grunnleggende normer"
+    },
+    {
+      "begrep": "Sekundærsosialisering",
+      "kort": "læringen som fortsetter senere, i skole, fritid, arbeidsliv og gjennom medier"
+    },
+    {
+      "begrep": "Sosialiseringsagent",
+      "kort": "person eller instans som former oss, som foreldre, venner, skole og medier"
+    },
+    {
+      "begrep": "Norm",
+      "kort": "uskrevet regel for hvordan man bør oppføre seg"
+    },
+    {
+      "begrep": "Sanksjon",
+      "kort": "reaksjon på atferd: negativ ved normbrudd, positiv som belønning"
+    },
+    {
+      "begrep": "Rolle",
+      "kort": "forventninger knyttet til en posisjon, som elev, venn eller søsken"
+    },
+    {
+      "begrep": "Primærgruppe",
+      "kort": "liten og nær krets med tette, personlige bånd, som familie og nære venner"
+    },
+    {
+      "begrep": "Sekundærgruppe",
+      "kort": "større, mer formelt fellesskap med et bestemt formål, som en skoleklasse eller et idrettslag"
+    },
+    {
+      "begrep": "Gruppepress",
+      "kort": "påvirkning til å gjøre som de andre, selv om man egentlig ikke vil"
+    },
+    {
+      "begrep": "Influenser",
+      "kort": "person med mange følgere på sosiale medier som påvirker holdninger og kjøp"
+    },
+    {
+      "begrep": "Egne grenser",
+      "kort": "det du vil og ikke vil være med på, som andre skal respektere"
+    },
+    {
+      "begrep": "Mangfold",
+      "kort": "at mennesker er ulike i identitet, levesett og kultur"
+    }
+  ]
 }

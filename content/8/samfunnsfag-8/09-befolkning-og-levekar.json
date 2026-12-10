@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Demografi",
+      "kort": "læren om befolkningen: størrelse, alder, fødsler, dødsfall og flytting"
+    },
+    {
+      "begrep": "Befolkningsvekst",
+      "kort": "fødte minus døde, pluss innvandring minus utvandring"
+    },
+    {
+      "begrep": "Fruktbarhetstall",
+      "kort": "hvor mange barn hver kvinne i gjennomsnitt får"
+    },
+    {
+      "begrep": "Forventet levealder",
+      "kort": "hvor mange år en nyfødt i gjennomsnitt kan regne med å leve"
+    },
+    {
+      "begrep": "Demografisk overgang",
+      "kort": "modell for hvordan fødsels- og dødsrater endres når et land utvikler seg"
+    },
+    {
+      "begrep": "Fase 2 i overgangen",
+      "kort": "dødsraten synker mens fødselsraten er høy, og befolkningen vokser raskt"
+    },
+    {
+      "begrep": "Befolkningspyramide",
+      "kort": "diagram som viser hvor mange som er i hver aldersgruppe, fordelt på kjønn"
+    },
+    {
+      "begrep": "Bosettingsmønster",
+      "kort": "hvordan befolkningen er fordelt i et område"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "at en økende andel av befolkningen bor i byer"
+    },
+    {
+      "begrep": "Sentralisering",
+      "kort": "flytting fra distriktene til byer og tettsteder"
+    },
+    {
+      "begrep": "Levekår",
+      "kort": "materielle og sosiale forhold som inntekt, bolig, helse og utdanning"
+    },
+    {
+      "begrep": "HDI",
+      "kort": "FNs indeks for menneskelig utvikling: levealder, utdanning og inntekt"
+    },
+    {
+      "begrep": "Skyvefaktor",
+      "kort": "noe som får folk til å flytte fra et sted, som krig eller fattigdom"
+    },
+    {
+      "begrep": "Trekkfaktor",
+      "kort": "forhold som lokker folk til et sted, som arbeid, trygghet eller familie"
+    },
+    {
+      "begrep": "Ettbarnspolitikken",
+      "kort": "kinesisk regel fra 1980 til 2015 som begrenset de fleste familier til ett barn"
+    }
+  ]
 }

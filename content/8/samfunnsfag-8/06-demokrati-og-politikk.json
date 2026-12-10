@@ -446,5 +446,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Demokrati",
+      "kort": "folkestyre, der innbyggerne velger hvem som skal styre"
+    },
+    {
+      "begrep": "Representativt demokrati",
+      "kort": "innbyggerne velger politikere som styrer og vedtar lover på deres vegne"
+    },
+    {
+      "begrep": "Direkte demokrati",
+      "kort": "folket stemmer selv over enkeltsaker, for eksempel i en folkeavstemning"
+    },
+    {
+      "begrep": "Maktfordeling",
+      "kort": "makten er delt mellom lovgivende, utøvende og dømmende makt"
+    },
+    {
+      "begrep": "Stortinget",
+      "kort": "den lovgivende makten med 169 representanter, som vedtar lover og statsbudsjett"
+    },
+    {
+      "begrep": "Regjeringen",
+      "kort": "den utøvende makten, ledet av statsministeren"
+    },
+    {
+      "begrep": "Domstolene",
+      "kort": "den dømmende makten, som avgjør saker etter lovene"
+    },
+    {
+      "begrep": "Grunnloven",
+      "kort": "Norges øverste lov, vedtatt i 1814"
+    },
+    {
+      "begrep": "Konstitusjonelt monarki",
+      "kort": "kongen er statsoverhode, men makten er bundet av Grunnloven"
+    },
+    {
+      "begrep": "Parlamentarisme",
+      "kort": "regjeringen må ha tillit fra Stortinget; innført i Norge i 1884"
+    },
+    {
+      "begrep": "Mistillit",
+      "kort": "når et flertall på Stortinget vedtar at regjeringen må gå av"
+    },
+    {
+      "begrep": "Stemmerett",
+      "kort": "retten til å delta i valg, fra året du fyller 18"
+    },
+    {
+      "begrep": "Politisk parti",
+      "kort": "organisasjon av folk med like verdier som stiller til valg"
+    },
+    {
+      "begrep": "Interesseorganisasjon",
+      "kort": "forening som påvirker politikken på vegne av medlemmene, som LO eller Naturvernforbundet"
+    },
+    {
+      "begrep": "Den fjerde statsmakt",
+      "kort": "mediene, som setter dagsorden og kontrollerer makthaverne"
+    }
+  ]
 }

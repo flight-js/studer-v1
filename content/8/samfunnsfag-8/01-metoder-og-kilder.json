@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Problemstilling",
+      "kort": "et spørsmål en undersøkelse skal gi svar på"
+    },
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "framgangsmåte som gir målbare tall, som en spørreundersøkelse med faste svar"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "framgangsmåte som gir dyp innsikt i tanker og erfaringer, som intervju og observasjon"
+    },
+    {
+      "begrep": "Spørreundersøkelse",
+      "kort": "mange svarer på de samme spørsmålene, ofte med faste alternativer"
+    },
+    {
+      "begrep": "Intervju",
+      "kort": "samtale med åpne spørsmål for å få fram tanker og erfaringer"
+    },
+    {
+      "begrep": "Observasjon",
+      "kort": "å se på og notere hva folk faktisk gjør"
+    },
+    {
+      "begrep": "Gyldighet (validitet)",
+      "kort": "at undersøkelsen faktisk måler det den skal måle"
+    },
+    {
+      "begrep": "Pålitelighet (reliabilitet)",
+      "kort": "at resultatene er nøyaktige og ville blitt de samme ved gjentakelse"
+    },
+    {
+      "begrep": "Ledende spørsmål",
+      "kort": "formulering som styrer hva folk svarer, og som svekker undersøkelsen"
+    },
+    {
+      "begrep": "Primærkilde",
+      "kort": "materiale fra selve tiden eller hendelsen, som et brev eller fotografi"
+    },
+    {
+      "begrep": "Sekundærkilde",
+      "kort": "framstilling laget i ettertid på grunnlag av andre spor, som en lærebok"
+    },
+    {
+      "begrep": "Perspektiv",
+      "kort": "ståstedet en kilde ser en sak fra"
+    },
+    {
+      "begrep": "Algoritme",
+      "kort": "et dataprogram som velger ut hva du får se på nett"
+    },
+    {
+      "begrep": "Filterboble",
+      "kort": "når du mest møter informasjon som bekrefter det du allerede tror"
+    },
+    {
+      "begrep": "Mangel på kilder",
+      "kort": "grupper som etterlot seg lite skriftlig materiale, får ofte mindre plass i historien"
+    }
+  ]
 }

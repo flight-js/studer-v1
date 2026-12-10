@@ -398,5 +398,63 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Revolusjon",
+      "kort": "rask og stor endring av hvordan et samfunn styres, ofte gjennom opprør"
+    },
+    {
+      "begrep": "De 13 koloniene",
+      "kort": "britiske bosetninger på østkysten av Nord-Amerika som senere ble USA"
+    },
+    {
+      "begrep": "«Ingen skatt uten representasjon»",
+      "kort": "kolonistenes krav: de ville ikke betale til et parlament de ikke var med i"
+    },
+    {
+      "begrep": "Boston Tea Party",
+      "kort": "protest i 1773 der kolonister dumpet britisk te i havna"
+    },
+    {
+      "begrep": "Uavhengighetserklæringen",
+      "kort": "dokumentet fra 4. juli 1776 der de 13 koloniene løsrev seg fra Storbritannia"
+    },
+    {
+      "begrep": "Thomas Jefferson",
+      "kort": "hovedforfatteren av den amerikanske uavhengighetserklæringen, senere president"
+    },
+    {
+      "begrep": "USAs grunnlov",
+      "kort": "forfatningen fra 1787 med maktfordeling, to kamre i kongressen og en valgt president"
+    },
+    {
+      "begrep": "Stender",
+      "kort": "de tre samfunnsgruppene i Frankrike før 1789: presteskapet, adelen og tredjestanden"
+    },
+    {
+      "begrep": "Tredjestanden",
+      "kort": "alle som ikke var prester eller adel, og som betalte nesten all skatt"
+    },
+    {
+      "begrep": "Stormingen av Bastillen",
+      "kort": "folket i Paris inntok fengselet 14. juli 1789, i dag Frankrikes nasjonaldag"
+    },
+    {
+      "begrep": "Erklæringen om menneskets og borgerens rettigheter",
+      "kort": "fransk dokument fra 1789 om at alle er født frie og likeverdige"
+    },
+    {
+      "begrep": "Frihet, likhet og brorskap",
+      "kort": "slagordet fra den franske revolusjonen"
+    },
+    {
+      "begrep": "Terrorperioden",
+      "kort": "1793–1794, da revolusjonsregjeringen henrettet tusenvis av antatte fiender"
+    },
+    {
+      "begrep": "Napoleon Bonaparte",
+      "kort": "fransk general som kuppet makten i 1799, ble keiser og erobret mye av Europa"
+    }
+  ]
 }
