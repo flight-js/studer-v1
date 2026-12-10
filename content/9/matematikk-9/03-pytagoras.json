@@ -465,5 +465,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rettvinklet trekant",
+      "kort": "tresidet figur der én vinkel er 90°"
+    },
+    {
+      "begrep": "Katet",
+      "kort": "en av de to sidene som danner den rette vinkelen"
+    },
+    {
+      "begrep": "Hypotenus",
+      "kort": "den lengste siden i en rettvinklet trekant, rett overfor den rette vinkelen"
+    },
+    {
+      "begrep": "Pytagoras' setning",
+      "kort": "a² + b² = c², der a og b er katetene og c hypotenusen"
+    },
+    {
+      "begrep": "Finne hypotenusen",
+      "kort": "c = √(a² + b²), så katetene 6 og 8 gir 10"
+    },
+    {
+      "begrep": "Finne en katet",
+      "kort": "a = √(c² − b²), så sidene 13 og 5 gir 12"
+    },
+    {
+      "begrep": "Kvadrater på sidene",
+      "kort": "arealene på katetene er til sammen like store som arealet på hypotenusen"
+    },
+    {
+      "begrep": "Pytagoreisk trippel",
+      "kort": "tre heltall som oppfyller a² + b² = c², som 3, 4, 5"
+    },
+    {
+      "begrep": "3-4-5-regelen",
+      "kort": "mål 3 og 4 langs to vegger; er avstanden 5, er hjørnet rett"
+    },
+    {
+      "begrep": "Omvendt Pytagoras",
+      "kort": "hvis a² + b² = c² for sidene i en trekant, er trekanten rettvinklet"
+    },
+    {
+      "begrep": "Stump vinkel",
+      "kort": "når c² > a² + b², er hjørnet overfor c over 90°"
+    },
+    {
+      "begrep": "Diagonal i rektangel",
+      "kort": "deler figuren i to rettvinklede trekanter: d = √(l² + b²)"
+    },
+    {
+      "begrep": "Avstand i koordinatsystem",
+      "kort": "lengden mellom to punkter er hypotenusen i en trekant med sidene Δx og Δy"
+    },
+    {
+      "begrep": "Kontroll av svar",
+      "kort": "hypotenusen skal alltid være lengst, så en katet må bli kortere"
+    },
+    {
+      "begrep": "Skisse",
+      "kort": "tegn trekanten, marker den rette vinkelen og finn hypotenusen før du regner"
+    }
+  ]
 }

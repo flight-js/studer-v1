@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Datasett",
+      "kort": "en samling observasjoner eller måledata, for eksempel høyden til elevene i en klasse"
+    },
+    {
+      "begrep": "Frekvens",
+      "kort": "hvor mange ganger en verdi forekommer i et datasett"
+    },
+    {
+      "begrep": "Relativ frekvens",
+      "kort": "antall forekomster delt på antall observasjoner, ofte i prosent"
+    },
+    {
+      "begrep": "Sentralmål",
+      "kort": "mål som beskriver det typiske i et datasett: gjennomsnitt, median og typetall"
+    },
+    {
+      "begrep": "Gjennomsnitt",
+      "kort": "summen av alle verdiene delt på antall verdier"
+    },
+    {
+      "begrep": "Median",
+      "kort": "den midterste verdien i sortert rekkefølge; ved partall: snittet av de to midterste"
+    },
+    {
+      "begrep": "Typetall",
+      "kort": "verdien som forekommer oftest i datasettet"
+    },
+    {
+      "begrep": "Ekstremverdi",
+      "kort": "en observasjon som skiller seg mye ut og påvirker gjennomsnittet mer enn medianen"
+    },
+    {
+      "begrep": "Spredningsmål",
+      "kort": "mål som viser hvor mye dataene varierer: variasjonsbredde og kvartilbredde"
+    },
+    {
+      "begrep": "Variasjonsbredde",
+      "kort": "største verdi minus minste verdi"
+    },
+    {
+      "begrep": "Nedre kvartil",
+      "kort": "medianen av den laveste halvdelen av det sorterte datasettet"
+    },
+    {
+      "begrep": "Øvre kvartil",
+      "kort": "medianen av den høyeste halvdelen av det sorterte datasettet"
+    },
+    {
+      "begrep": "Kvartilbredde",
+      "kort": "Q3 minus Q1, som viser spredningen til de midterste 50 %"
+    },
+    {
+      "begrep": "Frekvenstabell",
+      "kort": "oversikt over hver verdi og hvor mange ganger den forekommer"
+    },
+    {
+      "begrep": "Velge sentralmål",
+      "kort": "median ved ekstremverdier, typetall for kategorier, gjennomsnitt når dataene er jevne"
+    }
+  ]
 }

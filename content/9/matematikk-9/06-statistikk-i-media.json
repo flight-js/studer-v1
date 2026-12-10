@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Stolpediagram",
+      "kort": "sammenligner antall i ulike kategorier med rektangler av ulik høyde"
+    },
+    {
+      "begrep": "Linjediagram",
+      "kort": "viser utvikling over tid med punkter som bindes sammen"
+    },
+    {
+      "begrep": "Sektordiagram",
+      "kort": "sirkel som viser fordelingen av en helhet i prosent; til sammen 360°"
+    },
+    {
+      "begrep": "Histogram",
+      "kort": "viser hvordan tallverdier fordeler seg i intervaller, uten mellomrom mellom søylene"
+    },
+    {
+      "begrep": "Avkuttet akse",
+      "kort": "loddrett skala som ikke starter på 0, så små forskjeller ser store ut"
+    },
+    {
+      "begrep": "Absolutt endring",
+      "kort": "forskjellen målt i antall, for eksempel 5 flere personer"
+    },
+    {
+      "begrep": "Relativ endring",
+      "kort": "forskjellen i prosent av startverdien: fra 2 til 3 er +50 %"
+    },
+    {
+      "begrep": "Populasjon",
+      "kort": "hele gruppen en undersøkelse vil si noe om, for eksempel alle ungdommer i Norge"
+    },
+    {
+      "begrep": "Utvalg",
+      "kort": "den delen av populasjonen som faktisk blir spurt eller målt"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "en gruppe som ligner populasjonen, slik at resultatet kan overføres"
+    },
+    {
+      "begrep": "Selvselektert utvalg",
+      "kort": "når deltakerne selv velger å svare, som i nettavstemninger, og gir skjeve resultater"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "å vurdere hvem som står bak statistikken og om de tjener på et resultat"
+    },
+    {
+      "begrep": "Utvalgte perioder",
+      "kort": "å bare vise årene som passer argumentet, noe som gir et skjevt bilde"
+    },
+    {
+      "begrep": "Per innbygger",
+      "kort": "dele et tall på folketallet for å sammenligne steder av ulik størrelse"
+    },
+    {
+      "begrep": "3D-diagram",
+      "kort": "romlige effekter kan få enkelte deler til å se større ut"
+    }
+  ]
 }

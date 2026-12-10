@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sannsynlighet",
+      "kort": "tall fra 0 til 1 som angir hvor trolig en hendelse er"
+    },
+    {
+      "begrep": "Tilfeldig forsøk",
+      "kort": "en handling der utfallet ikke er kjent på forhånd, for eksempel et terningkast"
+    },
+    {
+      "begrep": "Utfall",
+      "kort": "ett mulig resultat av et forsøk, for eksempel at terningen viser 4"
+    },
+    {
+      "begrep": "Utfallsrom",
+      "kort": "mengden av alle mulige resultater, for en terning {1, 2, 3, 4, 5, 6}"
+    },
+    {
+      "begrep": "Hendelse",
+      "kort": "ett eller flere utfall, for eksempel «partall» = {2, 4, 6}"
+    },
+    {
+      "begrep": "Gunstige / mulige",
+      "kort": "regelen for P når alle utfall er like sannsynlige: ønskede delt på alle"
+    },
+    {
+      "begrep": "Uniform modell",
+      "kort": "en sannsynlighetsmodell der alle utfallene har like stor sannsynlighet"
+    },
+    {
+      "begrep": "Umulig og sikker",
+      "kort": "P = 0 og P = 1, de to ytterpunktene for sannsynlighet"
+    },
+    {
+      "begrep": "Komplementær hendelse",
+      "kort": "at A ikke skjer: P(ikke A) = 1 − P(A)"
+    },
+    {
+      "begrep": "Relativ frekvens",
+      "kort": "antall ganger en hendelse skjedde delt på antall forsøk"
+    },
+    {
+      "begrep": "De store talls lov",
+      "kort": "med mange forsøk nærmer den relative frekvensen seg den egentlige sannsynligheten"
+    },
+    {
+      "begrep": "Valgtre",
+      "kort": "en tegning med greiner som viser alle utfall når flere forsøk gjøres etter hverandre"
+    },
+    {
+      "begrep": "Uavhengige forsøk",
+      "kort": "når utfallet i det ene ikke påvirker det andre, og sannsynlighetene kan ganges"
+    },
+    {
+      "begrep": "Rettferdig spill",
+      "kort": "en konkurranse der alle deltakerne har like stor sjanse til å vinne"
+    },
+    {
+      "begrep": "Terningen har ingen hukommelse",
+      "kort": "tidligere kast påvirker ikke neste, så P(sekser) er alltid 1/6"
+    }
+  ]
 }

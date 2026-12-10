@@ -489,5 +489,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Volum",
+      "kort": "hvor mye plass en romfigur tar, målt i cm³, dm³ eller m³"
+    },
+    {
+      "begrep": "Overflateareal",
+      "kort": "summen av alle sideflatene på en romfigur, målt i cm² eller m²"
+    },
+    {
+      "begrep": "Utbretting",
+      "kort": "en romfigur lagt ut flatt, nyttig for å finne overflatearealet"
+    },
+    {
+      "begrep": "Prisme",
+      "kort": "romfigur med to like, parallelle grunnflater og rette sideflater: V = G · h"
+    },
+    {
+      "begrep": "Rett firkantet prisme",
+      "kort": "boks der alle flatene er rektangler: V = l · b · h"
+    },
+    {
+      "begrep": "Sylinder",
+      "kort": "romfigur med to sirkler som grunnflater: V = πr² · h"
+    },
+    {
+      "begrep": "Overflate av sylinder",
+      "kort": "O = 2πr² + 2πrh: to sirkler pluss en sideflate med lengde lik omkretsen"
+    },
+    {
+      "begrep": "Pyramide",
+      "kort": "mangekantet bunn og sideflater som møtes i en topp; V = Gh/3"
+    },
+    {
+      "begrep": "Kjegle",
+      "kort": "sirkel som grunnflate og en spiss topp: V = πr² · h / 3"
+    },
+    {
+      "begrep": "Kule",
+      "kort": "V = 4πr³/3 og O = 4πr²"
+    },
+    {
+      "begrep": "Grunnflate (G)",
+      "kort": "siden figuren står på, som brukes i volumformlene"
+    },
+    {
+      "begrep": "1 L",
+      "kort": "1 liter = 1 dm³ = 1000 cm³"
+    },
+    {
+      "begrep": "1 m³",
+      "kort": "1 kubikkmeter = 1000 liter"
+    },
+    {
+      "begrep": "Faktor mellom volumenheter",
+      "kort": "1000 per steg, fordi lengde, bredde og høyde alle ganges med 10"
+    },
+    {
+      "begrep": "En tredjedel",
+      "kort": "andelen en pyramide har av volumet til et prisme med lik G og h"
+    }
+  ]
 }

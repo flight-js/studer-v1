@@ -446,5 +446,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vinkelsum i trekant",
+      "kort": "de tre vinklene i figuren er til sammen alltid 180°"
+    },
+    {
+      "begrep": "Vinkelsum i firkant",
+      "kort": "de fire vinklene i figuren er til sammen alltid 360°"
+    },
+    {
+      "begrep": "Likebeint trekant",
+      "kort": "tresidet figur med to like lange sider og like store vinkler ved grunnlinjen"
+    },
+    {
+      "begrep": "Likesidet trekant",
+      "kort": "tresidet figur der alle sidene er like lange og alle vinklene 60°"
+    },
+    {
+      "begrep": "Parallellogram",
+      "kort": "firkant der begge par av motstående sider går i samme retning"
+    },
+    {
+      "begrep": "Trapes",
+      "kort": "en firkant med minst ett par parallelle sider"
+    },
+    {
+      "begrep": "Rombe",
+      "kort": "en firkant der alle fire sider er like lange"
+    },
+    {
+      "begrep": "Kongruente figurer",
+      "kort": "mangekanter med nøyaktig samme form og størrelse, som dekker hverandre helt"
+    },
+    {
+      "begrep": "SSS, SVS, VSV",
+      "kort": "tre sider, to sider og mellomliggende vinkel, eller to vinkler og mellomliggende side"
+    },
+    {
+      "begrep": "Formlike figurer",
+      "kort": "samme form, men ulik størrelse: like vinkler og sider i samme forhold"
+    },
+    {
+      "begrep": "Formlike trekanter",
+      "kort": "tresidede figurer der to vinkler er parvis like store"
+    },
+    {
+      "begrep": "Samsvarende sider",
+      "kort": "sidene på tilsvarende plass i to formlike figurer, motsatt av like vinkler"
+    },
+    {
+      "begrep": "Forstørrelsesfaktor",
+      "kort": "forholdet mellom samsvarende sider i formlike figurer"
+    },
+    {
+      "begrep": "Målestokk 1 : 50 000",
+      "kort": "1 cm på kartet er 500 m i virkeligheten"
+    },
+    {
+      "begrep": "Areal ved forstørrelse",
+      "kort": "ganges alle lengder med k, blir flaten k² ganger så stor"
+    },
+    {
+      "begrep": "Skyggemetoden",
+      "kort": "sollys gir formlike trekanter, så høyden av et tre finnes via en kjent pinne"
+    }
+  ]
 }

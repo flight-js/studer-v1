@@ -463,5 +463,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sammensatt måleenhet",
+      "kort": "benevning laget av to størrelser med «per» imellom, som km/h eller kr/kg"
+    },
+    {
+      "begrep": "«Per»",
+      "kort": "betyr delt på: 18 km/h er 18 km hver time"
+    },
+    {
+      "begrep": "Fart",
+      "kort": "strekning delt på tid: v = s / t"
+    },
+    {
+      "begrep": "Strekning fra fart",
+      "kort": "s = v · t, så 60 km/h i 1,5 h gir 90 km"
+    },
+    {
+      "begrep": "Tid fra fart",
+      "kort": "t = s / v, så 6 km med 5 km/h tar 1,2 h"
+    },
+    {
+      "begrep": "1 m/s",
+      "kort": "er lik 3,6 km/h"
+    },
+    {
+      "begrep": "m/s til km/h",
+      "kort": "gang med 3,6, så 20 m/s = 72 km/h"
+    },
+    {
+      "begrep": "km/h til m/s",
+      "kort": "del på 3,6, så 90 km/h = 25 m/s"
+    },
+    {
+      "begrep": "Minutter til timer",
+      "kort": "del på 60, så 45 min = 0,75 h"
+    },
+    {
+      "begrep": "Tetthet",
+      "kort": "masse delt på volum, ofte i g/cm³"
+    },
+    {
+      "begrep": "Tettheten til vann",
+      "kort": "omtrent 1 g/cm³; stoffer som er lettere per volum, flyter"
+    },
+    {
+      "begrep": "Enhetspris",
+      "kort": "pris delt på mengde, som kr/kg eller kr/L, for å sammenligne tilbud"
+    },
+    {
+      "begrep": "Befolkningstetthet",
+      "kort": "antall innbyggere per km²"
+    },
+    {
+      "begrep": "Kilowattime (kWh)",
+      "kort": "energienhet: effekt i kW ganget med tid i timer"
+    },
+    {
+      "begrep": "Enheter i utregningen",
+      "kort": "ta med benevningene når du regner, så ser du om svaret blir riktig"
+    }
+  ]
 }

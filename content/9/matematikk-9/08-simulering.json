@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Simulering",
+      "kort": "etterligning av et virkelig forsøk, gjentatt mange ganger med datamaskin"
+    },
+    {
+      "begrep": "random-modulen",
+      "kort": "Python-bibliotek med funksjoner for tilfeldige tall, som må importeres"
+    },
+    {
+      "begrep": "randint(1, 6)",
+      "kort": "gir et tilfeldig heltall fra og med 1 til og med 6"
+    },
+    {
+      "begrep": "random()",
+      "kort": "gir et tilfeldig desimaltall mellom 0 og 1"
+    },
+    {
+      "begrep": "random() < 0,3",
+      "kort": "sant i omtrent 30 % av tilfellene, for å simulere sannsynlighet 0,3"
+    },
+    {
+      "begrep": "Teller",
+      "kort": "en variabel som starter på 0 og økes med 1 hver gang hendelsen skjer"
+    },
+    {
+      "begrep": "Antall forsøk",
+      "kort": "hvor mange ganger løkka kjøres, for eksempel 10 000"
+    },
+    {
+      "begrep": "Relativ frekvens i simulering",
+      "kort": "telleren delt på antall forsøk"
+    },
+    {
+      "begrep": "Anslag",
+      "kort": "et omtrentlig svar, som simuleringer gir i stedet for eksakte"
+    },
+    {
+      "begrep": "Variasjon mellom kjøringer",
+      "kort": "hver runde gir litt ulikt svar, men forskjellen minker med flere forsøk"
+    },
+    {
+      "begrep": "Teoretisk sannsynlighet",
+      "kort": "utregnet med gunstige/mulige, nyttig for å sjekke en simulering"
+    },
+    {
+      "begrep": "Bursdagsproblemet",
+      "kort": "sjansen for at to i en gruppe har samme fødselsdag, egnet for simulering"
+    },
+    {
+      "begrep": "Simulere to terninger",
+      "kort": "lag to tilfeldige tall i hver runde og sjekk for eksempel summen"
+    },
+    {
+      "begrep": "Feil grenser",
+      "kort": "vanlig programfeil som randint(0, 6), som gir sju tall i stedet for seks"
+    },
+    {
+      "begrep": "Når simulere?",
+      "kort": "når sannsynligheten er vanskelig å regne ut direkte, som i spill med mange regler"
+    }
+  ]
 }
