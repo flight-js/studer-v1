@@ -459,5 +459,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Makt",
+      "kort": "evnen til å få andre til å gjøre noe eller påvirke utviklingen i samfunnet"
+    },
+    {
+      "begrep": "Politisk makt",
+      "kort": "myndighet til å vedta lover, budsjetter og andre bindende beslutninger"
+    },
+    {
+      "begrep": "Økonomisk makt",
+      "kort": "innflytelse gjennom eierskap, investeringer og kontroll over arbeidsplasser"
+    },
+    {
+      "begrep": "Mediemakt",
+      "kort": "makt til å bestemme hva folk får vite om, og hvordan det framstilles"
+    },
+    {
+      "begrep": "Lobbyisme",
+      "kort": "å prøve å påvirke politikere på vegne av bedrifter eller organisasjoner"
+    },
+    {
+      "begrep": "Etos",
+      "kort": "appell til avsenderens troverdighet og kompetanse"
+    },
+    {
+      "begrep": "Patos",
+      "kort": "appell til mottakerens følelser"
+    },
+    {
+      "begrep": "Logos",
+      "kort": "appell til fornuft, fakta og logikk"
+    },
+    {
+      "begrep": "Redaktørstyrte medier",
+      "kort": "nyhetsformidlere med ansvarlig ledelse som følger Vær Varsom-plakaten"
+    },
+    {
+      "begrep": "Vær Varsom-plakaten",
+      "kort": "presseetiske regler for norske medier"
+    },
+    {
+      "begrep": "PFU",
+      "kort": "Pressens Faglige Utvalg, som behandler klager på brudd på god presseskikk"
+    },
+    {
+      "begrep": "Dagsorden",
+      "kort": "hvilke saker som får oppmerksomhet i samfunnet"
+    },
+    {
+      "begrep": "Desinformasjon",
+      "kort": "bevisst falske eller villedende påstander som spres for å påvirke"
+    },
+    {
+      "begrep": "Deepfake",
+      "kort": "KI-laget bilde eller video som ser ekte ut, men er falsk"
+    },
+    {
+      "begrep": "Faktasjekk",
+      "kort": "å undersøke om en påstand stemmer, for eksempel via Faktisk.no"
+    }
+  ]
 }

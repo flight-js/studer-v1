@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Terror",
+      "kort": "vold eller trusler mot sivile for å skape frykt og nå politiske mål"
+    },
+    {
+      "begrep": "Ekstremisme",
+      "kort": "holdninger som godtar bruk av vold for å nå et mål"
+    },
+    {
+      "begrep": "Radikalisering",
+      "kort": "prosessen der en person gradvis får ekstreme holdninger"
+    },
+    {
+      "begrep": "Høyreekstremisme",
+      "kort": "ytterliggående ideologi preget av rasisme, nasjonalisme og fremmedfiendtlighet"
+    },
+    {
+      "begrep": "Islamistisk ekstremisme",
+      "kort": "voldelig bevegelse som vil påtvinge et strengt religiøst styre, som al-Qaida og IS"
+    },
+    {
+      "begrep": "Venstreekstremisme",
+      "kort": "voldelig bevegelse rettet mot kapitalisme og det den ser som undertrykkende stater"
+    },
+    {
+      "begrep": "11. september 2001",
+      "kort": "Al-Qaidas angrep i USA der nesten 3000 mennesker ble drept"
+    },
+    {
+      "begrep": "22. juli 2011",
+      "kort": "høyreekstreme terrorangrep mot Regjeringskvartalet og Utøya, der 77 ble drept"
+    },
+    {
+      "begrep": "Konspirasjonsteori",
+      "kort": "forestilling om at hemmelige grupper i skjul styrer hendelser, uten godt bevis"
+    },
+    {
+      "begrep": "Utenforskap",
+      "kort": "å oppleve å ikke høre til i skole, arbeid eller vennegjeng"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "miljø der man mest møter meninger som bekrefter ens egne"
+    },
+    {
+      "begrep": "PST",
+      "kort": "Politiets sikkerhetstjeneste, som blant annet skal avdekke og forebygge terror"
+    },
+    {
+      "begrep": "Propaganda",
+      "kort": "ensidig informasjon som skal påvirke holdninger og handlinger"
+    },
+    {
+      "begrep": "Sikkerhet mot frihet",
+      "kort": "avveiningen mellom å beskytte samfunnet og å verne personvern og rettigheter"
+    },
+    {
+      "begrep": "Forebygging",
+      "kort": "tiltak som hindrer at noen blir radikalisert eller utfører vold"
+    }
+  ]
 }

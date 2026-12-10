@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Konflikt",
+      "kort": "uenighet mellom parter med motstridende mål eller interesser"
+    },
+    {
+      "begrep": "Borgerkrig",
+      "kort": "væpnet konflikt mellom grupper inne i ett land"
+    },
+    {
+      "begrep": "Mellomstatlig krig",
+      "kort": "væpnet konflikt der to eller flere land kjemper mot hverandre"
+    },
+    {
+      "begrep": "Konfliktanalyse",
+      "kort": "systematisk undersøkelse av årsaker, aktører, interesser, konsekvenser og løsninger"
+    },
+    {
+      "begrep": "Aktør",
+      "kort": "en part som deltar i eller påvirker en konflikt"
+    },
+    {
+      "begrep": "Langsiktig årsak",
+      "kort": "dypere forhold som bygger opp en konflikt over tid"
+    },
+    {
+      "begrep": "Utløsende årsak",
+      "kort": "hendelsen som setter i gang en konflikt"
+    },
+    {
+      "begrep": "Kolonigrenser",
+      "kort": "linjer trukket av europeiske stormakter i Afrika og Midtøsten uten hensyn til folkegrupper"
+    },
+    {
+      "begrep": "Annektering",
+      "kort": "å innlemme et område i egen stat med makt, som Krim i 2014"
+    },
+    {
+      "begrep": "Fullskala invasjon",
+      "kort": "Russlands angrep på hele Ukraina fra 24. februar 2022"
+    },
+    {
+      "begrep": "Oslo-avtalen",
+      "kort": "fredsprosessen fra 1993 mellom Israel og PLO, forhandlet fram via Norge"
+    },
+    {
+      "begrep": "Flyktning",
+      "kort": "person som har rømt fra hjemlandet på grunn av forfølgelse eller krig"
+    },
+    {
+      "begrep": "Mekling",
+      "kort": "en nøytral tredjepart hjelper partene å finne en løsning"
+    },
+    {
+      "begrep": "Sikkerhetsrådet",
+      "kort": "FNs viktigste organ for fred, med 5 faste og 10 valgte medlemmer"
+    },
+    {
+      "begrep": "Vetorett",
+      "kort": "retten de fem faste medlemmene i Sikkerhetsrådet har til å stoppe et vedtak"
+    }
+  ]
 }

@@ -416,5 +416,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Globalisering",
+      "kort": "at land, mennesker og økonomier knyttes tettere sammen gjennom handel, teknologi og migrasjon"
+    },
+    {
+      "begrep": "Multinasjonalt selskap",
+      "kort": "konsern som produserer og selger i mange land"
+    },
+    {
+      "begrep": "WTO",
+      "kort": "Verdens handelsorganisasjon, som lager regler for handel og arbeider for lavere toll"
+    },
+    {
+      "begrep": "Toll",
+      "kort": "skatt staten legger på varer som importeres fra andre land"
+    },
+    {
+      "begrep": "Migrasjon",
+      "kort": "at mennesker flytter fra ett sted til et annet, innenfor eller mellom land"
+    },
+    {
+      "begrep": "BNP per innbygger",
+      "kort": "verdien av alt som produseres i et land på ett år, delt på folketallet"
+    },
+    {
+      "begrep": "HDI",
+      "kort": "FNs indeks for menneskelig utvikling, som kombinerer levealder, utdanning og inntekt"
+    },
+    {
+      "begrep": "Bistand",
+      "kort": "overføring av penger, varer eller kunnskap fra rike til fattigere land"
+    },
+    {
+      "begrep": "FN",
+      "kort": "De forente nasjoner, opprettet i 1945 for å sikre fred og fremme menneskerettighetene"
+    },
+    {
+      "begrep": "Sikkerhetsrådet",
+      "kort": "FN-organet som kan vedta sanksjoner; fem faste medlemmer har vetorett"
+    },
+    {
+      "begrep": "Vetorett",
+      "kort": "retten til å stoppe et vedtak alene"
+    },
+    {
+      "begrep": "NATO",
+      "kort": "forsvarsallianse fra 1949: et angrep på ett medlem er et angrep på alle"
+    },
+    {
+      "begrep": "EU",
+      "kort": "økonomisk og politisk samarbeid mellom 27 europeiske land"
+    },
+    {
+      "begrep": "EØS-avtalen",
+      "kort": "gir Norge tilgang til EUs indre marked med fri flyt av varer og tjenester"
+    },
+    {
+      "begrep": "Konvensjon",
+      "kort": "bindende avtale mellom stater, for eksempel barnekonvensjonen"
+    }
+  ]
 }

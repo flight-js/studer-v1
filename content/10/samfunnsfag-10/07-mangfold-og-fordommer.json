@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kultur",
+      "kort": "kunnskap, verdier, normer, tradisjoner og språk som en gruppe deler"
+    },
+    {
+      "begrep": "Kulturuttrykk",
+      "kort": "måter en gruppes fellesskap vises på, som musikk, mat, klær og høytider"
+    },
+    {
+      "begrep": "Mangfold",
+      "kort": "at mennesker i et samfunn er ulike i blant annet kultur, religion og identitet"
+    },
+    {
+      "begrep": "Majoritet",
+      "kort": "den største gruppen i et samfunn, som ofte setter normene"
+    },
+    {
+      "begrep": "Minoritet",
+      "kort": "en mindre gruppe som skiller seg fra majoriteten, for eksempel i språk eller religion"
+    },
+    {
+      "begrep": "Etnosentrisme",
+      "kort": "å bedømme andre kulturer ut fra ens egen og se på den som best"
+    },
+    {
+      "begrep": "Kulturrelativisme",
+      "kort": "å forstå skikker og verdier ut fra samfunnets egne forutsetninger"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet og generaliserende bilde av en hel gruppe mennesker"
+    },
+    {
+      "begrep": "Fordom",
+      "kort": "negativ holdning til en gruppe uten god kunnskap"
+    },
+    {
+      "begrep": "Diskriminering",
+      "kort": "å behandle noen dårligere på grunn av hvem de er – forbudt ved lov"
+    },
+    {
+      "begrep": "Rasisme",
+      "kort": "ideen om at noen er mindre verdt på grunn av hudfarge eller etnisk bakgrunn"
+    },
+    {
+      "begrep": "Integrering",
+      "kort": "minoriteter deltar i samfunnet og kan samtidig beholde sin kultur"
+    },
+    {
+      "begrep": "Assimilering",
+      "kort": "minoriteten må gi opp sin kultur og bli lik majoriteten"
+    },
+    {
+      "begrep": "Segregering",
+      "kort": "at grupper lever atskilt fra hverandre"
+    },
+    {
+      "begrep": "Faren ved én enkelt historie",
+      "kort": "Adichies advarsel om at én fortelling om en gruppe gir et forenklet bilde"
+    }
+  ]
 }

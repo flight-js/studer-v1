@@ -447,5 +447,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Velferdsstat",
+      "kort": "samfunn der staten tar stort ansvar for innbyggernes trygghet, helse og utdanning"
+    },
+    {
+      "begrep": "Folketrygden",
+      "kort": "offentlig ordning fra 1967 som gir pensjon, sykepenger og uføretrygd"
+    },
+    {
+      "begrep": "Den nordiske modellen",
+      "kort": "universelle ordninger, høy skatt, trepartssamarbeid, høy tillit og små forskjeller"
+    },
+    {
+      "begrep": "Universell ordning",
+      "kort": "velferdsordning som gjelder alle, uansett inntekt"
+    },
+    {
+      "begrep": "Trepartssamarbeid",
+      "kort": "fast dialog mellom staten, LO og NHO om lønn og andre vilkår"
+    },
+    {
+      "begrep": "Egenandel",
+      "kort": "den delen av prisen du selv betaler for en offentlig tjeneste"
+    },
+    {
+      "begrep": "Barnetrygd",
+      "kort": "månedlig støtte til alle som har barn under 18 år"
+    },
+    {
+      "begrep": "Dagpenger",
+      "kort": "økonomisk støtte når du er arbeidsløs"
+    },
+    {
+      "begrep": "Sykepenger",
+      "kort": "erstatter lønnen når du er syk og ikke kan jobbe"
+    },
+    {
+      "begrep": "NAV",
+      "kort": "Arbeids- og velferdsforvaltningen, som forvalter mange velferdsordninger"
+    },
+    {
+      "begrep": "Kommunens oppgaver",
+      "kort": "blant annet barnehage, grunnskole, fastlege og sykehjem"
+    },
+    {
+      "begrep": "Fylkeskommunens oppgaver",
+      "kort": "blant annet videregående skole, kollektivtransport og veier i regionen"
+    },
+    {
+      "begrep": "Oljefondet",
+      "kort": "Statens pensjonsfond utland, der statens olje- og gassinntekter spares"
+    },
+    {
+      "begrep": "Handlingsregelen",
+      "kort": "staten skal over tid bare bruke omtrent den forventede avkastningen av oljefondet"
+    },
+    {
+      "begrep": "Eldrebølgen",
+      "kort": "at andelen over 67 år øker, slik at færre er i arbeid per pensjonist"
+    }
+  ]
 }

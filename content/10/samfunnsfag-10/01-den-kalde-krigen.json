@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Den kalde krigen",
+      "kort": "konflikten mellom USA og Sovjetunionen fra slutten av 1940-tallet til 1991"
+    },
+    {
+      "begrep": "Supermakt",
+      "kort": "stat med så stor militær, økonomisk og politisk makt at den påvirker hele verden"
+    },
+    {
+      "begrep": "Kapitalisme",
+      "kort": "økonomisk system med privat eierskap der markedet styrer"
+    },
+    {
+      "begrep": "Kommunisme",
+      "kort": "ideologi der staten eier produksjonen og ett parti styrer"
+    },
+    {
+      "begrep": "Jernteppet",
+      "kort": "Churchills bilde på grensen som delte Europa i øst og vest"
+    },
+    {
+      "begrep": "Marshallplanen",
+      "kort": "amerikansk økonomisk hjelp til gjenoppbyggingen av Vest-Europa etter krigen"
+    },
+    {
+      "begrep": "NATO",
+      "kort": "forsvarsallianse dannet i 1949 med USA i spissen, der Norge var med fra start"
+    },
+    {
+      "begrep": "Warszawapakten",
+      "kort": "militærallianse fra 1955 mellom Sovjetunionen og landene i Øst-Europa"
+    },
+    {
+      "begrep": "Berlinmuren",
+      "kort": "grensesperringen som delte byen i øst og vest fra 1961 til 1989"
+    },
+    {
+      "begrep": "Terrorbalansen",
+      "kort": "begge supermaktene hadde så mange atomvåpen at en krig ville ødelegge begge"
+    },
+    {
+      "begrep": "Stedfortrederkrig",
+      "kort": "krig der supermaktene støtter hver sin side i et annet land"
+    },
+    {
+      "begrep": "Cubakrisen",
+      "kort": "konfrontasjonen i 1962 der sovjetiske raketter i Karibia brakte verden nær atomkrig"
+    },
+    {
+      "begrep": "Romkappløpet",
+      "kort": "konkurransen om romfart, fra Sputnik i 1957 til månelandingen i 1969"
+    },
+    {
+      "begrep": "Basepolitikken",
+      "kort": "Norges linje om ingen faste utenlandske militærbaser eller atomvåpen i fredstid"
+    },
+    {
+      "begrep": "Gorbatsjov",
+      "kort": "sovjetisk leder fra 1985 som innførte reformene glasnost og perestrojka"
+    }
+  ]
 }

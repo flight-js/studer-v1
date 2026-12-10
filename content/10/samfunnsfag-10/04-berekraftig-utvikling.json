@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "å dekke dagens behov uten å ødelegge mulighetene for kommende generasjoner"
+    },
+    {
+      "begrep": "Brundtland-kommisjonen",
+      "kort": "FN-utvalg som i 1987 la fram rapporten «Vår felles framtid»"
+    },
+    {
+      "begrep": "Miljømessig dimensjon",
+      "kort": "at naturen tåler det vi gjør: klima, naturmangfold, rent vann og ren luft"
+    },
+    {
+      "begrep": "Økonomisk dimensjon",
+      "kort": "verdiskaping som gir arbeid, inntekt og velferd over tid uten rovdrift"
+    },
+    {
+      "begrep": "Sosial dimensjon",
+      "kort": "rettferdig fordeling og tilgang til mat, helse, utdanning og trygghet"
+    },
+    {
+      "begrep": "FNs bærekraftsmål",
+      "kort": "17 mål vedtatt i 2015 som skal nås innen 2030"
+    },
+    {
+      "begrep": "Parisavtalen",
+      "kort": "klimaavtale fra 2015: oppvarmingen skal holdes godt under 2 °C, helst 1,5 °C"
+    },
+    {
+      "begrep": "Naturmangfold",
+      "kort": "variasjonen av arter, gener og økosystemer"
+    },
+    {
+      "begrep": "Fornybar energi",
+      "kort": "kraft fra kilder som ikke tar slutt, som vann, vind og sol"
+    },
+    {
+      "begrep": "Rovdrift",
+      "kort": "at ressurser brukes raskere enn de fornyes"
+    },
+    {
+      "begrep": "Sirkulær økonomi",
+      "kort": "ressursene holdes i kretsløp gjennom gjenbruk og resirkulering"
+    },
+    {
+      "begrep": "Klimagass",
+      "kort": "gass som forsterker drivhuseffekten, som CO₂ og metan"
+    },
+    {
+      "begrep": "Avgift",
+      "kort": "et virkemiddel staten kan bruke for å gjøre miljøskadelige varer dyrere"
+    },
+    {
+      "begrep": "Dilemma",
+      "kort": "et valg mellom to hensyn som begge er viktige"
+    },
+    {
+      "begrep": "Kommende generasjoner",
+      "kort": "de som skal leve etter oss, og som bærekraft skal ta hensyn til"
+    }
+  ]
 }
