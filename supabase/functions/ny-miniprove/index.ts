@@ -138,9 +138,9 @@ async function spor(system: string, melding: string, sikkerhetsId: string): Prom
   const data = await res.json();
   // Bare tokenbruk logges – aldri innholdet.
   if (data.usage) console.log(JSON.stringify({ modell: MODELL, bruk: data.usage }));
-  const melding = data.choices?.[0]?.message;
-  if (melding?.refusal) throw new Error("modellen avslo");
-  return typeof melding?.content === "string" ? melding.content : "";
+  const svarfraKi = data.choices?.[0]?.message;
+  if (svarfraKi?.refusal) throw new Error("modellen avslo");
+  return typeof svarfraKi?.content === "string" ? svarfraKi.content : "";
 }
 
 // Lager prøven. Kjører etter at svaret er sendt. Feiler noe, merkes prøven som
