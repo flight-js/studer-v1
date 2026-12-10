@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsføringsmiks",
+      "kort": "kombinasjonen av konkurransemidlene"
+    },
+    {
+      "begrep": "Konsistens",
+      "kort": "at konkurransemidlene henger sammen og passer posisjoneringen"
+    },
+    {
+      "begrep": "Inkonsistent miks",
+      "kort": "konkurransemidler som sender motstridende signaler"
+    },
+    {
+      "begrep": "Kostnadsledelse",
+      "kort": "å ha lavest utgifter i bransjen og konkurrere på pris"
+    },
+    {
+      "begrep": "Differensiering",
+      "kort": "å være annerledes og bedre på noe kundene verdsetter"
+    },
+    {
+      "begrep": "Fokusstrategi",
+      "kort": "å satse på en smal målgruppe"
+    },
+    {
+      "begrep": "Michael Porter",
+      "kort": "beskrev tre hovedstrategier for konkurranse"
+    },
+    {
+      "begrep": "Personale som P",
+      "kort": "de ansatte er ofte en del av tjenesten"
+    },
+    {
+      "begrep": "Prosess som P",
+      "kort": "hvordan tjenesten leveres – bestilling, ventetid og betaling"
+    },
+    {
+      "begrep": "Fysiske omgivelser",
+      "kort": "lokaler og interiør som signaliserer kvalitet"
+    },
+    {
+      "begrep": "Varepresentasjon",
+      "kort": "hvordan produktene plasseres og vises fram i butikken"
+    },
+    {
+      "begrep": "Impulsvarer",
+      "kort": "billige produkter ved kassen som kjøpes uten plan, som tyggegummi"
+    },
+    {
+      "begrep": "Lojalitetsprogram",
+      "kort": "tiltak som belønner faste kunder"
+    },
+    {
+      "begrep": "Markedsføringsbudsjett",
+      "kort": "pengene som fordeles mellom konkurransemidlene"
+    },
+    {
+      "begrep": "Miks i modningsfasen",
+      "kort": "prisaktiviteter, lojalitetsprogrammer og produktforbedringer"
+    }
+  ]
 }

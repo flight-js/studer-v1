@@ -423,5 +423,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sannhetens øyeblikk",
+      "kort": "hvert møte mellom kunden og virksomheten"
+    },
+    {
+      "begrep": "Jan Carlzon",
+      "kort": "svensk flyselskapsleder som gjorde «sannhetens øyeblikk» kjent"
+    },
+    {
+      "begrep": "Intern markedsføring",
+      "kort": "å selge strategien til de ansatte før kundene"
+    },
+    {
+      "begrep": "Ambassadør",
+      "kort": "ansatt som snakker positivt om arbeidsplassen og produktene"
+    },
+    {
+      "begrep": "Servicekvalitet",
+      "kort": "avstanden mellom forventet og opplevd betjening"
+    },
+    {
+      "begrep": "Klagebehandling",
+      "kort": "hvordan virksomheten håndterer misfornøyde kunder"
+    },
+    {
+      "begrep": "Autoritær ledelse",
+      "kort": "lederen bestemmer alene"
+    },
+    {
+      "begrep": "Demokratisk ledelse",
+      "kort": "lederen involverer de ansatte i beslutninger"
+    },
+    {
+      "begrep": "La det skure-ledelse",
+      "kort": "lederen gir lite styring"
+    },
+    {
+      "begrep": "Situasjonsbestemt ledelse",
+      "kort": "lederstilen tilpasses den ansattes kompetanse og motivasjon"
+    },
+    {
+      "begrep": "Delegering",
+      "kort": "å gi ansvar og myndighet til en medarbeider"
+    },
+    {
+      "begrep": "Hygienefaktorer",
+      "kort": "Herzberg: lønn og arbeidsforhold som hindrer misnøye"
+    },
+    {
+      "begrep": "Motivasjonsfaktorer",
+      "kort": "Herzberg: anerkjennelse, ansvar og utvikling som gir arbeidsglede"
+    },
+    {
+      "begrep": "Organisasjonskultur",
+      "kort": "felles verdier, normer og vaner i virksomheten"
+    },
+    {
+      "begrep": "Kundeorientert kultur",
+      "kort": "ansatte tar ansvar for dem de betjener, også uten kontroll"
+    }
+  ]
 }

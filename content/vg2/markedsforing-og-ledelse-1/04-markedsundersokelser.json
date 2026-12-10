@@ -437,5 +437,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsundersøkelse",
+      "kort": "innsamling og analyse av informasjon om kunder, konkurrenter og etterspørsel"
+    },
+    {
+      "begrep": "Sekundærdata",
+      "kort": "informasjon som allerede finnes, som SSB-statistikk"
+    },
+    {
+      "begrep": "Primærdata",
+      "kort": "data virksomheten samler inn selv for problemstillingen"
+    },
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "gir tall og egner seg til å undersøke mange"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "gir dybde og forståelse"
+    },
+    {
+      "begrep": "A/B-testing",
+      "kort": "to versjoner testes mot hverandre for å se hvilken som virker best"
+    },
+    {
+      "begrep": "Dybdeintervju",
+      "kort": "grundig samtale med én person"
+    },
+    {
+      "begrep": "Fokusgruppe",
+      "kort": "liten samling deltakere som diskuterer et produkt eller en reklame"
+    },
+    {
+      "begrep": "Populasjon",
+      "kort": "alle i gruppen man vil vite noe om"
+    },
+    {
+      "begrep": "Utvalg",
+      "kort": "de som faktisk blir spurt"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "deltakere som til sammen ligner hele populasjonen"
+    },
+    {
+      "begrep": "Ledende spørsmål",
+      "kort": "formulering som styrer respondenten mot et bestemt svar"
+    },
+    {
+      "begrep": "Frafall",
+      "kort": "at noen ikke svarer, slik at resultatene kan bli skjeve"
+    },
+    {
+      "begrep": "Reliabilitet",
+      "kort": "pålitelighet: samme resultat ved gjentakelse"
+    },
+    {
+      "begrep": "Validitet",
+      "kort": "at man måler det man vil måle"
+    },
+    {
+      "begrep": "GDPR",
+      "kort": "personvernregelverket for behandling av personopplysninger"
+    }
+  ]
 }

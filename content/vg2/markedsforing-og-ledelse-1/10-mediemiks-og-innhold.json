@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mediemiks",
+      "kort": "sammensetningen av kanaler en virksomhet bruker, som TV, nett og plakater"
+    },
+    {
+      "begrep": "Betalte medier",
+      "kort": "annonser virksomheten kjøper"
+    },
+    {
+      "begrep": "Eide medier",
+      "kort": "kanaler virksomheten kontrollerer selv, som nettside"
+    },
+    {
+      "begrep": "Fortjente medier",
+      "kort": "omtale og delinger virksomheten ikke betaler for"
+    },
+    {
+      "begrep": "Dekning",
+      "kort": "andelen av målgruppen som ser budskapet minst én gang"
+    },
+    {
+      "begrep": "Frekvens",
+      "kort": "hvor mange ganger hver person i snitt ser budskapet"
+    },
+    {
+      "begrep": "Tusenkontaktpris",
+      "kort": "kostnaden for å nå 1000 visninger"
+    },
+    {
+      "begrep": "Klikkrate",
+      "kort": "andelen som trykker på annonsen, av alle som ser den"
+    },
+    {
+      "begrep": "Konvertering",
+      "kort": "andelen som handler, for eksempel kjøper"
+    },
+    {
+      "begrep": "Søkemotoroptimalisering",
+      "kort": "å få nettsiden høyt i vanlige søkeresultater"
+    },
+    {
+      "begrep": "Søkemotorannonse",
+      "kort": "betalt treff i søkeresultatene"
+    },
+    {
+      "begrep": "Medieplan",
+      "kort": "plan for målgruppe, mål, budskap, kanaler, tid, budsjett og måling"
+    },
+    {
+      "begrep": "Innholdsmarkedsføring",
+      "kort": "nyttig eller underholdende stoff som bygger relasjoner, som oppskrifter fra en matkjede"
+    },
+    {
+      "begrep": "Visuell identitet",
+      "kort": "felles farger, fonter og uttrykk som gjør avsenderen gjenkjennelig"
+    },
+    {
+      "begrep": "Høydeformat",
+      "kort": "vertikal video tilpasset mobil og sosiale medier"
+    }
+  ]
 }

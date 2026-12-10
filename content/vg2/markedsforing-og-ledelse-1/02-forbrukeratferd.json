@@ -429,5 +429,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Forbrukeratferd",
+      "kort": "hvordan mennesker velger, kjøper, anvender og kvitter seg med varer"
+    },
+    {
+      "begrep": "Kjøpsprosessen",
+      "kort": "behovserkjennelse, informasjonssøk, vurdering, kjøp og etterkjøpsatferd"
+    },
+    {
+      "begrep": "Behovserkjennelse",
+      "kort": "kunden oppdager et savn eller et problem som kan løses med et kjøp"
+    },
+    {
+      "begrep": "Etterkjøpsatferd",
+      "kort": "kunden blir fornøyd eller misfornøyd og vurderer handelen når varen er i bruk"
+    },
+    {
+      "begrep": "Kognitiv dissonans etter kjøp",
+      "kort": "ubehagelig tvil om man valgte riktig, særlig ved dyre varer"
+    },
+    {
+      "begrep": "Rutinekjøp",
+      "kort": "billige varer vi kjøper ofte med lite engasjement"
+    },
+    {
+      "begrep": "Omfattende problemløsning",
+      "kort": "dyre og viktige kjøp med mye informasjonssøk"
+    },
+    {
+      "begrep": "Impulskjøp",
+      "kort": "uplanlagt kjøp gjort på stedet"
+    },
+    {
+      "begrep": "Persepsjon",
+      "kort": "hvordan vi legger merke til og tolker informasjon"
+    },
+    {
+      "begrep": "Holdning",
+      "kort": "varig vurdering av et produkt eller merke"
+    },
+    {
+      "begrep": "Referansegruppe",
+      "kort": "fellesskap vi sammenligner oss med eller ønsker å tilhøre, som venner eller idoler"
+    },
+    {
+      "begrep": "Opinionsleder",
+      "kort": "person som andre lytter til og lar seg påvirke av"
+    },
+    {
+      "begrep": "Subkultur",
+      "kort": "miljø med egne verdier og stil innenfor et større samfunn, som skatere"
+    },
+    {
+      "begrep": "Sosial klasse",
+      "kort": "utdanning og inntekt som påvirker smak og forbruk"
+    },
+    {
+      "begrep": "Livsfase",
+      "kort": "hvor i livet man er, for eksempel student eller småbarnsforelder"
+    },
+    {
+      "begrep": "Engasjement",
+      "kort": "hvor viktig og involverende et kjøp er for kunden"
+    }
+  ]
 }

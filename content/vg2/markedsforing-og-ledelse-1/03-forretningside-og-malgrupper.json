@@ -434,5 +434,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Visjon",
+      "kort": "langsiktig og inspirerende beskrivelse av hva virksomheten vil oppnå"
+    },
+    {
+      "begrep": "Forretningsidé",
+      "kort": "hvilke behov, hvilke produkter, hvem kundene er og hvordan man skiller seg ut"
+    },
+    {
+      "begrep": "Konkurransefortrinn",
+      "kort": "det som gjør virksomheten bedre eller annerledes enn rivalene"
+    },
+    {
+      "begrep": "Hovedmål og delmål",
+      "kort": "et overordnet mål og mindre mål som bygger opp under det"
+    },
+    {
+      "begrep": "SMARTE mål",
+      "kort": "spesifikke, målbare, akseptert, realistiske og tidsbestemte"
+    },
+    {
+      "begrep": "Segmentering",
+      "kort": "å dele markedet i grupper med like behov"
+    },
+    {
+      "begrep": "Demografisk segmentering",
+      "kort": "etter alder, kjønn, inntekt, utdanning og livsfase"
+    },
+    {
+      "begrep": "Psykografisk segmentering",
+      "kort": "etter livsstil, verdier og interesser"
+    },
+    {
+      "begrep": "Atferdsbasert segmentering",
+      "kort": "etter bruksmengde, lojalitet og søkte fordeler"
+    },
+    {
+      "begrep": "Målgruppe",
+      "kort": "segmentet virksomheten velger å rette seg mot"
+    },
+    {
+      "begrep": "Udifferensiert strategi",
+      "kort": "samme tilbud til hele markedet"
+    },
+    {
+      "begrep": "Differensiert strategi",
+      "kort": "ulike tilbud til flere målgrupper"
+    },
+    {
+      "begrep": "Konsentrert strategi",
+      "kort": "satsing på én smal målgruppe, en nisje"
+    },
+    {
+      "begrep": "Persona",
+      "kort": "oppdiktet, typisk kunde som gjør målgruppen levende"
+    },
+    {
+      "begrep": "Posisjonering",
+      "kort": "hvordan kundene skal oppfatte produktet sammenlignet med konkurrentene"
+    },
+    {
+      "begrep": "Posisjoneringskart",
+      "kort": "diagram med to akser som viser konkurrentenes plassering"
+    }
+  ]
 }

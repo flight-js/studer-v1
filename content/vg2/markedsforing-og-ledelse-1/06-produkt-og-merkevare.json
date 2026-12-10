@@ -429,5 +429,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Produkt",
+      "kort": "alt en virksomhet tilbyr for å dekke et behov"
+    },
+    {
+      "begrep": "Tjeneste",
+      "kort": "kan ikke tas på eller lagres, og produseres ofte mens den forbrukes"
+    },
+    {
+      "begrep": "Kjerneprodukt",
+      "kort": "det grunnleggende behovet kunden får dekket"
+    },
+    {
+      "begrep": "Faktisk produkt",
+      "kort": "egenskapene kunden kjøper: design, kvalitet, merke og emballasje"
+    },
+    {
+      "begrep": "Utvidet produkt",
+      "kort": "tillegg som garanti, service og levering"
+    },
+    {
+      "begrep": "Produktlivssyklusen",
+      "kort": "introduksjon, vekst, modning, metning og nedgang"
+    },
+    {
+      "begrep": "Introduksjonsfasen",
+      "kort": "lavt salg og høye markedsføringskostnader"
+    },
+    {
+      "begrep": "Modningsfasen",
+      "kort": "salget flater ut og konkurransen er hard"
+    },
+    {
+      "begrep": "Sortiment",
+      "kort": "alle produktene en virksomhet tilbyr"
+    },
+    {
+      "begrep": "Sortimentsbredde",
+      "kort": "antall produktgrupper"
+    },
+    {
+      "begrep": "Sortimentsdybde",
+      "kort": "antall varianter innen hver produktgruppe"
+    },
+    {
+      "begrep": "Emballasje",
+      "kort": "beskytter, informerer og selger produktet"
+    },
+    {
+      "begrep": "Merkevare",
+      "kort": "summen av inntrykk, følelser og forventninger kundene har til produktet"
+    },
+    {
+      "begrep": "Egne merkevarer (EMV)",
+      "kort": "varemerker som eies av butikkjedene, som First Price"
+    },
+    {
+      "begrep": "Paraplymerke",
+      "kort": "samme navn på mange produkter"
+    },
+    {
+      "begrep": "Individuelle merker",
+      "kort": "hvert produkt har sitt eget navn"
+    }
+  ]
 }

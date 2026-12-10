@@ -426,5 +426,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Distribusjon",
+      "kort": "å få varen til kunden på rett sted, i rett tid og mengde"
+    },
+    {
+      "begrep": "Distribusjonskanal",
+      "kort": "veien produktet går fra produsent til forbruker"
+    },
+    {
+      "begrep": "Direkte distribusjon",
+      "kort": "produsenten selger rett til forbrukeren"
+    },
+    {
+      "begrep": "Detaljist",
+      "kort": "butikken som selger til forbrukeren"
+    },
+    {
+      "begrep": "Grossist",
+      "kort": "kjøper store mengder og selger videre til butikker"
+    },
+    {
+      "begrep": "Mellomledd",
+      "kort": "aktør som står imellom produsent og forbruker, som grossist og detaljist"
+    },
+    {
+      "begrep": "Intensiv distribusjon",
+      "kort": "produktet selges overalt – for rutinekjøp"
+    },
+    {
+      "begrep": "Selektiv distribusjon",
+      "kort": "produktet selges hos utvalgte forhandlere"
+    },
+    {
+      "begrep": "Eksklusiv distribusjon",
+      "kort": "bare én forhandler i et område – for luksusvarer"
+    },
+    {
+      "begrep": "Kjede",
+      "kort": "butikker som samarbeider eller eies sammen"
+    },
+    {
+      "begrep": "Hylleplass",
+      "kort": "posisjonen i butikkhyllen, viktig for synlighet og salg"
+    },
+    {
+      "begrep": "Omnikanal",
+      "kort": "sømløs kundeopplevelse på tvers av nett, app og fysisk butikk"
+    },
+    {
+      "begrep": "Klikk og hent",
+      "kort": "kunden handler på nett og plukker opp varen i butikk"
+    },
+    {
+      "begrep": "Logistikk",
+      "kort": "lager, transport, ordrebehandling og returer"
+    },
+    {
+      "begrep": "Push-strategi",
+      "kort": "produsenten skyver varen gjennom kanalen via forhandlerne"
+    },
+    {
+      "begrep": "Pull-strategi",
+      "kort": "etterspørsel hos forbrukerne trekker varen gjennom kanalen"
+    }
+  ]
 }

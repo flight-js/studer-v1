@@ -432,5 +432,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsføringsloven",
+      "kort": "den viktigste norske lovgivningen om reklame og handelspraksis"
+    },
+    {
+      "begrep": "God markedsføringsskikk",
+      "kort": "reklame skal ikke være støtende, nedsettende eller skadelig"
+    },
+    {
+      "begrep": "Retusjert reklame",
+      "kort": "annonser med endret kropp eller hud skal merkes med et eget symbol"
+    },
+    {
+      "begrep": "Skjult reklame",
+      "kort": "markedsføring som ikke framstår tydelig som annonse, noe som er forbudt"
+    },
+    {
+      "begrep": "Merking av reklame",
+      "kort": "påvirkere må opplyse om betalte innlegg helt i starten"
+    },
+    {
+      "begrep": "Villedende markedsføring",
+      "kort": "uriktige eller skjulte opplysninger om pris, egenskaper eller vilkår"
+    },
+    {
+      "begrep": "Aggressiv markedsføring",
+      "kort": "press, trakassering eller tvang"
+    },
+    {
+      "begrep": "Falsk førpris",
+      "kort": "oppdiktet «før»-pris som får tilbudet til å virke bedre"
+    },
+    {
+      "begrep": "Vern av barn",
+      "kort": "forbud mot å oppfordre mindreårige direkte til å kjøpe"
+    },
+    {
+      "begrep": "Forhåndssamtykke",
+      "kort": "kreves som hovedregel for markedsføring på e-post og SMS"
+    },
+    {
+      "begrep": "Reservasjonsregisteret",
+      "kort": "oversikt der forbrukere kan sperre seg mot telefonsalg og adressert reklame"
+    },
+    {
+      "begrep": "Alkoholreklame",
+      "kort": "I hovedsak forbudt i Norge"
+    },
+    {
+      "begrep": "Forbrukertilsynet",
+      "kort": "statlig etat som håndhever markedsføringsloven"
+    },
+    {
+      "begrep": "Overtredelsesgebyr",
+      "kort": "bot tilsynet kan gi ved brudd på loven"
+    },
+    {
+      "begrep": "Samfunnsansvar",
+      "kort": "plikter overfor miljø og mennesker som går lenger enn loven krever"
+    },
+    {
+      "begrep": "Manipulerende design",
+      "kort": "nettsider som lurer brukeren, for eksempel med skjulte knapper"
+    }
+  ]
 }

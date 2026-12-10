@@ -444,5 +444,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Pris",
+      "kort": "det eneste konkurransemiddelet som gir inntekter"
+    },
+    {
+      "begrep": "Påslag",
+      "kort": "beløp eller prosent som legges på kostnaden"
+    },
+    {
+      "begrep": "Merverdiavgift",
+      "kort": "skatt på salg av varer og tjenester, vanligvis 25 % i Norge"
+    },
+    {
+      "begrep": "Kostnadsbasert prissetting",
+      "kort": "utgifter per enhet pluss et påslag for fortjeneste"
+    },
+    {
+      "begrep": "Etterspørselsbasert prissetting",
+      "kort": "prisen settes ut fra kundenes betalingsvilje"
+    },
+    {
+      "begrep": "Konkurransebasert prissetting",
+      "kort": "beløpet settes ut fra hva rivalene tar"
+    },
+    {
+      "begrep": "Priselastisitet",
+      "kort": "hvor følsom etterspørselen er for endringer i hva varen koster"
+    },
+    {
+      "begrep": "Uelastisk etterspørsel",
+      "kort": "kundene kjøper omtrent like mye selv om prisen stiger"
+    },
+    {
+      "begrep": "Variable kostnader",
+      "kort": "utgifter som øker med produsert mengde, som råvarer"
+    },
+    {
+      "begrep": "Faste kostnader",
+      "kort": "utgifter som ikke endres med mengden, som husleie"
+    },
+    {
+      "begrep": "Dekningsbidrag",
+      "kort": "pris minus variable kostnader per enhet"
+    },
+    {
+      "begrep": "Nullpunktsmengde",
+      "kort": "faste kostnader delt på dekningsbidrag per enhet"
+    },
+    {
+      "begrep": "Skumming",
+      "kort": "høy lanseringspris som senkes etter hvert"
+    },
+    {
+      "begrep": "Penetrasjonspris",
+      "kort": "lav lanseringspris for å ta markedsandeler raskt"
+    },
+    {
+      "begrep": "Psykologisk prising",
+      "kort": "199 kr i stedet for 200 kr"
+    },
+    {
+      "begrep": "Prisdifferensiering",
+      "kort": "ulike priser for ulike kunder, tider eller steder"
+    },
+    {
+      "begrep": "Lokkevare",
+      "kort": "svært billig vare som skal trekke kunder inn"
+    }
+  ]
 }

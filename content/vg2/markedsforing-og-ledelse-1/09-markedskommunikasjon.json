@@ -430,5 +430,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedskommunikasjon",
+      "kort": "budskap som informerer, overbeviser og minner kundene på produktene"
+    },
+    {
+      "begrep": "Kommunikasjonsprosessen",
+      "kort": "avsender, budskap, kanal, mottaker, respons og støy"
+    },
+    {
+      "begrep": "Støy",
+      "kort": "alt som forstyrrer budskapet på veien til mottakeren"
+    },
+    {
+      "begrep": "Kommunikasjonsmål",
+      "kort": "kjennskap, holdning og handling"
+    },
+    {
+      "begrep": "AIDA",
+      "kort": "oppmerksomhet, interesse, lyst og handling"
+    },
+    {
+      "begrep": "Reklame",
+      "kort": "betalt kommunikasjon i medier som når mange"
+    },
+    {
+      "begrep": "Personlig salg",
+      "kort": "tilpasset kommunikasjon ansikt til ansikt eller på telefon"
+    },
+    {
+      "begrep": "Salgsfremmende tiltak",
+      "kort": "kortsiktige kampanjer som kuponger, smaksprøver og «3 for 2»"
+    },
+    {
+      "begrep": "PR",
+      "kort": "å bygge omdømme og få redaksjonell omtale"
+    },
+    {
+      "begrep": "Sponsing",
+      "kort": "støtte til idrett eller kultur i bytte mot synlighet"
+    },
+    {
+      "begrep": "Direkte markedsføring",
+      "kort": "personlig rettet kommunikasjon via e-post, SMS eller post"
+    },
+    {
+      "begrep": "Rasjonell appell",
+      "kort": "budskap som bygger på fakta som pris og egenskaper"
+    },
+    {
+      "begrep": "Emosjonell appell",
+      "kort": "budskap som spiller på følelser"
+    },
+    {
+      "begrep": "Unikt salgsargument",
+      "kort": "det som skiller produktet fra konkurrentene"
+    },
+    {
+      "begrep": "Integrert markedskommunikasjon",
+      "kort": "samme budskap og uttrykk i alle kanaler"
+    },
+    {
+      "begrep": "Historiefortelling",
+      "kort": "å formidle budskapet som en minneverdig beretning med personer og konflikt"
+    }
+  ]
 }

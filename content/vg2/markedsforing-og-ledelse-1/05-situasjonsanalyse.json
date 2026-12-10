@@ -422,5 +422,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Situasjonsanalyse",
+      "kort": "kartlegging av hvor virksomheten står i dag"
+    },
+    {
+      "begrep": "Intern analyse",
+      "kort": "forhold virksomheten selv kan påvirke, som økonomi og ansatte"
+    },
+    {
+      "begrep": "Ekstern analyse",
+      "kort": "forhold i omgivelsene virksomheten må tilpasse seg"
+    },
+    {
+      "begrep": "PESTEL",
+      "kort": "politiske, økonomiske, sosiale, teknologiske, miljømessige og juridiske forhold"
+    },
+    {
+      "begrep": "Makroomgivelser",
+      "kort": "store samfunnsforhold som påvirker alle virksomheter"
+    },
+    {
+      "begrep": "Markedsandel",
+      "kort": "eget salg delt på det totale salget i bransjen, i prosent"
+    },
+    {
+      "begrep": "Direkte konkurrent",
+      "kort": "selger det samme produktet"
+    },
+    {
+      "begrep": "Indirekte konkurrent",
+      "kort": "dekker samme behov på en annen måte"
+    },
+    {
+      "begrep": "SWOT",
+      "kort": "styrker, svakheter, muligheter og trusler"
+    },
+    {
+      "begrep": "Styrker og svakheter",
+      "kort": "interne forhold i SWOT"
+    },
+    {
+      "begrep": "Muligheter og trusler",
+      "kort": "eksterne forhold i SWOT"
+    },
+    {
+      "begrep": "Konkurrentanalyse",
+      "kort": "kartlegging av rivalenes styrker, svakheter og posisjon"
+    },
+    {
+      "begrep": "Markedsvekst",
+      "kort": "om etterspørselen i bransjen blir større over tid"
+    },
+    {
+      "begrep": "Omdømme",
+      "kort": "hvordan omgivelsene oppfatter virksomheten"
+    },
+    {
+      "begrep": "Fra SWOT til strategi",
+      "kort": "bruke styrker til å utnytte muligheter og møte trusler"
+    }
+  ]
 }

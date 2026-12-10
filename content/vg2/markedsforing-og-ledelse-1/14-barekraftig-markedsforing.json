@@ -439,5 +439,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "å dekke dagens behov uten å ødelegge for kommende generasjoner"
+    },
+    {
+      "begrep": "Brundtland-kommisjonen",
+      "kort": "FN-utvalg som definerte bærekraftig utvikling i 1987"
+    },
+    {
+      "begrep": "Tre dimensjoner",
+      "kort": "miljø, sosial og økonomisk bærekraft"
+    },
+    {
+      "begrep": "Trippel bunnlinje",
+      "kort": "resultat målt i penger, mennesker og miljø"
+    },
+    {
+      "begrep": "Bærekraftsmål 12",
+      "kort": "ansvarlig forbruk og produksjon"
+    },
+    {
+      "begrep": "Kjøpepress",
+      "kort": "forventninger om å handle mer enn man trenger"
+    },
+    {
+      "begrep": "Lineær økonomi",
+      "kort": "produsere, bruke og kaste"
+    },
+    {
+      "begrep": "Sirkulær økonomi",
+      "kort": "ressurser holdes i bruk gjennom reparasjon, gjenbruk og resirkulering"
+    },
+    {
+      "begrep": "Svanemerket",
+      "kort": "nordisk miljømerke"
+    },
+    {
+      "begrep": "Fairtrade",
+      "kort": "merke for rettferdig handel"
+    },
+    {
+      "begrep": "Ø-merket",
+      "kort": "symbol for varer produsert etter regler for økologisk landbruk"
+    },
+    {
+      "begrep": "Grønnvasking",
+      "kort": "å framstille noe som mer miljøvennlig enn det er"
+    },
+    {
+      "begrep": "Rana Plaza",
+      "kort": "fabrikkbygning i Bangladesh som kollapset i 2013 og drepte over 1100 tekstilarbeidere"
+    },
+    {
+      "begrep": "Åpenhetsloven",
+      "kort": "krever at større virksomheter vurderer menneskerettigheter i leverandørkjeden"
+    },
+    {
+      "begrep": "Aktsomhetsvurdering",
+      "kort": "kartlegging av risiko for brudd på menneskerettigheter i leverandørkjeden"
+    },
+    {
+      "begrep": "Kortreist",
+      "kort": "produsert nær der det selges"
+    }
+  ]
 }
