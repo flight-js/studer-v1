@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ulikhet",
+      "kort": "utsagn som sammenligner to uttrykk med <, >, ≤ eller ≥"
+    },
+    {
+      "begrep": "<",
+      "kort": "mindre enn: 3 < 7 betyr at 3 er mindre enn 7"
+    },
+    {
+      "begrep": ">",
+      "kort": "større enn: 10 > 4 betyr at 10 er større enn 4"
+    },
+    {
+      "begrep": "≤",
+      "kort": "mindre enn eller lik: x ≤ 5 betyr 5 eller lavere"
+    },
+    {
+      "begrep": "≥",
+      "kort": "større enn eller lik: x ≥ −2 betyr −2 eller høyere"
+    },
+    {
+      "begrep": "Huskeregel for tegnet",
+      "kort": "den åpne siden vender alltid mot det største tallet"
+    },
+    {
+      "begrep": "Løsningsmengde",
+      "kort": "alle tall som gjør ulikheten sann: for x > 2 alle tall over 2"
+    },
+    {
+      "begrep": "Snu tegnet",
+      "kort": "når du ganger eller deler begge sider med et negativt tall, må ulikhetstegnet snus"
+    },
+    {
+      "begrep": "Hvorfor snu?",
+      "kort": "2 < 5, men ganget med −1 gir det −2 > −5"
+    },
+    {
+      "begrep": "Åpen ring på tallinja",
+      "kort": "tallet er ikke med i løsningen; brukes ved < og >"
+    },
+    {
+      "begrep": "Fylt prikk på tallinja",
+      "kort": "tallet er med i løsningen; brukes ved ≤ og ≥"
+    },
+    {
+      "begrep": "Positiv koeffisient",
+      "kort": "flytt x-leddet så tallet foran x blir over null; da slipper du å snu"
+    },
+    {
+      "begrep": "Teste løsningen",
+      "kort": "prøv ett tall som skal være med og ett som ikke skal, i ulikheten"
+    },
+    {
+      "begrep": "Gyldig løsning",
+      "kort": "et svar som gir mening i situasjonen, som et helt og positivt antall billetter"
+    },
+    {
+      "begrep": "Høyst og minst",
+      "kort": "ord for ≤ og ≥: «ikke mer enn 5» og «ikke mindre enn 5»"
+    }
+  ]
 }

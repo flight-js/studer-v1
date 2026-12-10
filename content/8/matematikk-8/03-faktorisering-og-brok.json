@@ -428,5 +428,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Faktorisere",
+      "kort": "å skrive et tall eller uttrykk som et produkt: 12 = 3 · 4"
+    },
+    {
+      "begrep": "Primtall",
+      "kort": "heltall over 1 som bare er delelig med 1 og seg selv, som 7"
+    },
+    {
+      "begrep": "Sammensatt tall",
+      "kort": "heltall over 1 som ikke er et primtall, som 4, 6, 9 og 15"
+    },
+    {
+      "begrep": "Primtallsfaktorisering",
+      "kort": "et tall skrevet som produkt av udelelige tall: 60 = 2·2·3·5"
+    },
+    {
+      "begrep": "Faktortre",
+      "kort": "tegning der et tall splittes grein for grein til alle greinene ender i primtall"
+    },
+    {
+      "begrep": "Delelig med 3",
+      "kort": "når tverrsummen kan deles på 3: 471 gir 4+7+1 = 12"
+    },
+    {
+      "begrep": "Teller",
+      "kort": "tallet over brøkstreken, som viser hvor mange deler vi har"
+    },
+    {
+      "begrep": "Nevner",
+      "kort": "tallet under brøkstreken, som viser hvor mange like deler helheten er delt i"
+    },
+    {
+      "begrep": "Forkorte en brøk",
+      "kort": "dele teller og nevner på samme tall: 18/24 = 3/4 (delt på 6)"
+    },
+    {
+      "begrep": "Utvide en brøk",
+      "kort": "gange teller og nevner med samme tall: 2/3 = 8/12 (ganget med 4)"
+    },
+    {
+      "begrep": "Fullstendig forkortet",
+      "kort": "en brøk der teller og nevner ikke har noen felles faktor utenom 1"
+    },
+    {
+      "begrep": "Fellesnevner",
+      "kort": "samme tall under brøkstreken i alle brøkene, nødvendig ved pluss og minus"
+    },
+    {
+      "begrep": "Minste fellesnevner",
+      "kort": "det laveste tallet alle brøkene kan utvides til, som 24 for 1/6 og 1/8"
+    },
+    {
+      "begrep": "Gange brøker",
+      "kort": "teller × teller og nevner × nevner: 2/3 · 5/7 = 10/21"
+    },
+    {
+      "begrep": "Dele med en brøk",
+      "kort": "gang med det omvendte tallet: 3/4 : 1/2 = 3/4 · 2/1"
+    },
+    {
+      "begrep": "Uekte brøk",
+      "kort": "teller større enn nevner, for eksempel 7/4 = 1 3/4"
+    }
+  ]
 }

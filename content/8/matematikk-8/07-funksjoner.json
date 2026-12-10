@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Funksjon",
+      "kort": "en sammenheng der hver inngangsverdi (x) gir nøyaktig én utgangsverdi (y)"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "verdien vi velger fritt, ofte x, som står på x-aksen"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "verdien som bestemmes av x, ofte y eller f(x), og står på y-aksen"
+    },
+    {
+      "begrep": "f(x)",
+      "kort": "skrivemåte for funksjonsverdien: f(3) er verdien når x = 3"
+    },
+    {
+      "begrep": "Funksjonsuttrykk",
+      "kort": "en formel som gir y ut fra x: y = 2x + 100"
+    },
+    {
+      "begrep": "Verditabell",
+      "kort": "oversikt med utvalgte x og de tilhørende y, brukt til å tegne grafen"
+    },
+    {
+      "begrep": "Graf",
+      "kort": "tegningen av en funksjon i et koordinatsystem"
+    },
+    {
+      "begrep": "Koordinatsystem",
+      "kort": "to akser som står vinkelrett på hverandre: x-aksen vannrett og y-aksen loddrett"
+    },
+    {
+      "begrep": "Origo",
+      "kort": "punktet (0, 0), der x-aksen og y-aksen krysser hverandre"
+    },
+    {
+      "begrep": "Koordinater (x, y)",
+      "kort": "et punkts plassering: først x (sideveis), så y (opp eller ned)"
+    },
+    {
+      "begrep": "Lineær funksjon",
+      "kort": "sammenheng med rett linje som graf, der y endres jevnt med x"
+    },
+    {
+      "begrep": "Stigningstall",
+      "kort": "endringen i y når x øker med 1: tallet foran x"
+    },
+    {
+      "begrep": "Konstantledd",
+      "kort": "verdien av y når x = 0, der grafen krysser y-aksen"
+    },
+    {
+      "begrep": "Ikke-lineær funksjon",
+      "kort": "sammenheng med krum graf, som A = s², som vokser stadig raskere"
+    },
+    {
+      "begrep": "Skala på aksene",
+      "kort": "avstanden mellom tallene langs x og y; en strukket inndeling kan overdrive en endring"
+    }
+  ]
 }

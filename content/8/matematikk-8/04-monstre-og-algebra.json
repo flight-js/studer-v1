@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mønster",
+      "kort": "en følge av tall eller figurer som endrer seg etter en fast regel"
+    },
+    {
+      "begrep": "Tallfølge",
+      "kort": "tall ordnet etter en fast regel, som 3, 7, 11, 15 (+4 hver gang)"
+    },
+    {
+      "begrep": "Formel for et mønster",
+      "kort": "uttrykk som gir tallet på plass n, for eksempel 4n − 1"
+    },
+    {
+      "begrep": "Figurnummer n",
+      "kort": "plassen i mønsteret. Vi setter inn n = 1, 2, 3 … i formelen"
+    },
+    {
+      "begrep": "Trekanttall",
+      "kort": "1, 3, 6, 10, 15 …: prikker som kan ordnes i tresidede figurer"
+    },
+    {
+      "begrep": "Variabel",
+      "kort": "en bokstav som står for et ukjent eller skiftende tall, som x"
+    },
+    {
+      "begrep": "Konstant",
+      "kort": "et tall som ikke endrer seg i uttrykket, for eksempel en fast startpris"
+    },
+    {
+      "begrep": "Koeffisient",
+      "kort": "tallet foran en variabel: i 15x er det 15"
+    },
+    {
+      "begrep": "Algebraisk uttrykk",
+      "kort": "kombinasjon av tall, bokstaver og regnetegn, som 15x + 60"
+    },
+    {
+      "begrep": "Ledd",
+      "kort": "deler av et uttrykk skilt med pluss eller minus: 3x + 7 har to"
+    },
+    {
+      "begrep": "Like ledd",
+      "kort": "termer med samme variabel i samme potens: 4a + 2a = 6a"
+    },
+    {
+      "begrep": "3x",
+      "kort": "kort skrivemåte for 3 · x; gangetegnet sløyfes mellom tall og variabel"
+    },
+    {
+      "begrep": "Gange ut en parentes",
+      "kort": "gang faktoren med hvert ledd inni: 3(x + 2) = 3x + 6"
+    },
+    {
+      "begrep": "Sette inn en verdi",
+      "kort": "erstatte bokstaven med et tall: 2x + 1 gir 11 når x = 5"
+    },
+    {
+      "begrep": "Generalisere",
+      "kort": "beskrive en sammenheng som gjelder alle tilfeller, ofte med en formel"
+    }
+  ]
 }

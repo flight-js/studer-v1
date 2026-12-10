@@ -459,5 +459,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Potens",
+      "kort": "kort skrivemåte for gjentatt multiplikasjon av samme tall: 2⁵ = 2·2·2·2·2"
+    },
+    {
+      "begrep": "Grunntall",
+      "kort": "tallet som ganges med seg selv i en potens; i 4³ er det 4"
+    },
+    {
+      "begrep": "Eksponent",
+      "kort": "lite tall oppe i en potens som viser antall like faktorer: 2³ = 2·2·2"
+    },
+    {
+      "begrep": "Kvadrattall",
+      "kort": "et heltall ganget med seg selv: 1, 4, 9, 16, 25, 36"
+    },
+    {
+      "begrep": "Kubikktall",
+      "kort": "et heltall opphøyd i tredje: 8 = 2³ og 27 = 3³"
+    },
+    {
+      "begrep": "aᵐ · aⁿ",
+      "kort": "ganges potenser med samme grunntall, legges eksponentene sammen: aᵐ⁺ⁿ"
+    },
+    {
+      "begrep": "aᵐ : aⁿ",
+      "kort": "deles potenser med samme grunntall, trekkes eksponentene fra hverandre: aᵐ⁻ⁿ"
+    },
+    {
+      "begrep": "(aᵐ)ⁿ",
+      "kort": "en potens opphøyd i en ny eksponent: eksponentene ganges, (2³)² = 2⁶"
+    },
+    {
+      "begrep": "a⁰",
+      "kort": "ethvert tall unntatt 0 opphøyd i null er 1, for eksempel 7⁰ = 1"
+    },
+    {
+      "begrep": "Tierpotens",
+      "kort": "10 opphøyd i et tall; eksponenten viser antall nuller: 10⁴ = 10 000"
+    },
+    {
+      "begrep": "Standardform",
+      "kort": "tall skrevet som a·10ⁿ, der 1 ≤ a < 10: 350 000 = 3,5·10⁵"
+    },
+    {
+      "begrep": "Kvadratrot",
+      "kort": "det positive tallet som ganget med seg selv gir tallet: √36 = 6"
+    },
+    {
+      "begrep": "(−3)² og −3²",
+      "kort": "parentesen tar med minustegnet: (−3)² = 9, mens −3² = −9"
+    },
+    {
+      "begrep": "Anslå en kvadratrot",
+      "kort": "finn de nærmeste tallene med hele røtter: √50 ligger mellom 7 og 8"
+    },
+    {
+      "begrep": "Regnerekkefølge",
+      "kort": "parenteser, potenser og røtter, ganging og deling, til slutt pluss og minus"
+    },
+    {
+      "begrep": "Opphøye i andre",
+      "kort": "å gange et tall med seg selv; det motsatte er å ta kvadratroten"
+    }
+  ]
 }

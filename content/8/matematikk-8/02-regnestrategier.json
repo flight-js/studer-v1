@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kommutativ lov",
+      "kort": "rekkefølgen er likegyldig ved pluss og ganging: a + b = b + a"
+    },
+    {
+      "begrep": "Assosiativ lov",
+      "kort": "grupperingen er likegyldig ved pluss og ganging: (a+b)+c = a+(b+c)"
+    },
+    {
+      "begrep": "Distributiv lov",
+      "kort": "en faktor ganges inn i hvert ledd i en parentes: a(b+c) = ab+ac"
+    },
+    {
+      "begrep": "Faktor",
+      "kort": "hvert av tallene i en multiplikasjon, som 6 og 7 i 6 · 7"
+    },
+    {
+      "begrep": "Produkt",
+      "kort": "svaret på en multiplikasjon: 6 · 7 gir 42"
+    },
+    {
+      "begrep": "Sum",
+      "kort": "svaret på en addisjon: 8 + 5 gir 13"
+    },
+    {
+      "begrep": "Differanse",
+      "kort": "svaret på en subtraksjon: 12 − 5 gir 7"
+    },
+    {
+      "begrep": "Kvotient",
+      "kort": "svaret på en divisjon: 20 : 4 gir 5"
+    },
+    {
+      "begrep": "Dele opp",
+      "kort": "hoderegning ved å splitte i tiere og enere: 36+47 = 70+13"
+    },
+    {
+      "begrep": "Kompensere",
+      "kort": "regne med et runt tall og justere etterpå: 99·6 = 600 − 6"
+    },
+    {
+      "begrep": "Doble og halvere",
+      "kort": "gang én faktor med 2 og del den andre på 2: 16·25 = 8·50"
+    },
+    {
+      "begrep": "Overslag",
+      "kort": "et grovt anslag med runde tall for å sjekke om svaret er rimelig"
+    },
+    {
+      "begrep": "Oppstilling",
+      "kort": "skriftlig regning der sifrene står under hverandre etter plassverdi"
+    },
+    {
+      "begrep": "Plassverdi",
+      "kort": "hva et siffer er verdt etter posisjonen: i 352 betyr 5 femti"
+    },
+    {
+      "begrep": "Ikke kommutativ",
+      "kort": "subtraksjon og divisjon, der rekkefølgen betyr noe: 10 − 4 ≠ 4 − 10"
+    }
+  ]
 }

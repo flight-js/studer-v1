@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Likning",
+      "kort": "utsagn der to uttrykk er like store, med minst én ukjent: 3x+5 = 20"
+    },
+    {
+      "begrep": "Ukjent",
+      "kort": "bokstaven i en likning som står for tallet vi skal finne, ofte x"
+    },
+    {
+      "begrep": "Løsning",
+      "kort": "verdien av den ukjente som gjør at begge sidene av likningen blir like store"
+    },
+    {
+      "begrep": "Balansemetoden",
+      "kort": "gjør alltid det samme på begge sider av likhetstegnet, som på en vekt"
+    },
+    {
+      "begrep": "Legge til / trekke fra",
+      "kort": "samme tall kan plusses eller minuses på begge sider uten at løsningen endres"
+    },
+    {
+      "begrep": "Gange / dele",
+      "kort": "begge sider kan multipliseres eller divideres med samme tall, men aldri med 0"
+    },
+    {
+      "begrep": "Flytte og bytte fortegn",
+      "kort": "kortversjon av balansemetoden: +5 på én side blir −5 på den andre"
+    },
+    {
+      "begrep": "Samle ledd",
+      "kort": "få alle x-termer på én side og alle tall på den andre"
+    },
+    {
+      "begrep": "Sette prøve",
+      "kort": "kontroll: sett løsningen inn i den opprinnelige likningen og se at sidene blir like"
+    },
+    {
+      "begrep": "Venstre side (VS)",
+      "kort": "alt som står foran likhetstegnet"
+    },
+    {
+      "begrep": "Høyre side (HS)",
+      "kort": "alt som står etter likhetstegnet"
+    },
+    {
+      "begrep": "Likninger med brøk",
+      "kort": "gang alle ledd med fellesnevneren: x/2+3 = 7 gir x+6 = 14"
+    },
+    {
+      "begrep": "Likninger med parentes",
+      "kort": "gang ut først, så løs som vanlig: 2(x+3) = 14 gir 2x+6 = 14"
+    },
+    {
+      "begrep": "Modellere med likning",
+      "kort": "oversette en tekstoppgave til matematikk ved å la x stå for det ukjente"
+    },
+    {
+      "begrep": "Vurdere løsningen",
+      "kort": "sjekke om svaret gir mening, for eksempel at antall personer er et positivt heltall"
+    }
+  ]
 }

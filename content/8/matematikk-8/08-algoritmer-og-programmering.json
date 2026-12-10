@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Algoritme",
+      "kort": "nøyaktig oppskrift som løser et problem steg for steg og stopper til slutt"
+    },
+    {
+      "begrep": "Program",
+      "kort": "algoritme skrevet i et kodespråk som en datamaskin kan utføre"
+    },
+    {
+      "begrep": "Variabel (i programmering)",
+      "kort": "et navn som lagrer en verdi som kan endre seg, som sum = 0"
+    },
+    {
+      "begrep": "Sekvens",
+      "kort": "kommandoene utføres én etter én i den rekkefølgen de står"
+    },
+    {
+      "begrep": "Løkke",
+      "kort": "en del av programmet som gjentas flere ganger"
+    },
+    {
+      "begrep": "for-løkke",
+      "kort": "gjentakelse et bestemt antall ganger, for eksempel for hvert tall fra 1 til 100"
+    },
+    {
+      "begrep": "while-løkke",
+      "kort": "gjentakelse som fortsetter så lenge en betingelse er sann"
+    },
+    {
+      "begrep": "Betingelse (if)",
+      "kort": "lar programmet velge hva som skjer ut fra om noe er sant eller usant"
+    },
+    {
+      "begrep": "% (modulo)",
+      "kort": "gir resten ved divisjon, nyttig for partall: 17 % 5 = 2"
+    },
+    {
+      "begrep": "print",
+      "kort": "kommando i Python som skriver ut en verdi eller tekst på skjermen"
+    },
+    {
+      "begrep": "Flytskjema",
+      "kort": "tegning av en algoritme med bokser for handlinger og valg, bundet med piler"
+    },
+    {
+      "begrep": "Teste",
+      "kort": "kjøre programmet med verdier der du kjenner svaret, for å se om det virker"
+    },
+    {
+      "begrep": "Feilsøke",
+      "kort": "finne og rette feil i et program, for eksempel ved å skrive ut mellomverdier"
+    },
+    {
+      "begrep": "Evig løkke",
+      "kort": "gjentakelse der betingelsen aldri blir usann, så programmet aldri stopper"
+    },
+    {
+      "begrep": "Effektiv algoritme",
+      "kort": "løsning med få steg, som n(n+1)/2 i stedet for å summere 1 til n"
+    }
+  ]
 }
