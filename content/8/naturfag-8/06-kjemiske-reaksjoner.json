@@ -321,6 +321,20 @@
             "label": "CO₂-utslipp"
           }
         ]
+      },
+      {
+        "label": "Syrer og baser",
+        "children": [
+          {
+            "label": "pH 0–14, 7 er nøytralt"
+          },
+          {
+            "label": "Indikator"
+          },
+          {
+            "label": "Nøytralisering"
+          }
+        ]
       }
     ]
   },

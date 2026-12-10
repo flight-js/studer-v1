@@ -1,0 +1,438 @@
+{
+  "id": "democracy-and-citizenship",
+  "fagId": "engelsk-10",
+  "trinnId": "10",
+  "name": "Democracy and citizenship",
+  "intro": "What democracy is, how the political systems in the USA and the UK work, people and movements who fought for rights, what it means to be a citizen, and how to use relative pronouns.",
+  "kompetansemaal": [
+    18,
+    10,
+    8
+  ],
+  "sammendrag": "## What is democracy?\n\nThe word **democracy** comes from Greek *demos* (people) and *kratos* (rule): rule by the people. In a **representative democracy**, citizens elect **representatives** who make laws on their behalf. Free elections, **freedom of speech**, a free press, independent courts and protection of **minorities** are signs of a working democracy.\n\n## The United States\n\nThe US **Constitution** (1787) divides power between three branches. **Congress** makes the laws and has two chambers: the **Senate** (two senators from each state) and the **House of Representatives**. The **President** leads the government and is elected every four years for at most two terms. The **Supreme Court** decides whether laws follow the Constitution. These **checks and balances** stop one branch from becoming too powerful. The first ten amendments, the **Bill of Rights** (1791), protect freedoms such as speech, religion and the press. Two parties dominate: the **Democrats** and the **Republicans**.\n\n## The United Kingdom\n\nThe UK is a **constitutional monarchy**: the king is head of state, but **Parliament** holds the power. The **House of Commons** has 650 elected **MPs**, while members of the **House of Lords** are not elected by the voters. The leader of the largest party in the Commons usually becomes **Prime Minister**. Unlike the USA, the UK has no single written constitution.\n\n## Fighting for rights\n\nMany rights were won by ordinary people. In the UK, the **suffragettes** campaigned for women's right to vote. Some women won it in 1918, and all women got it on equal terms with men in 1928. In the USA, the **civil rights movement** fought racial **segregation**. In 1955 **Rosa Parks** refused to give up her seat on a bus in Montgomery, Alabama, and **Martin Luther King Jr.** led peaceful protests and gave his famous \"I Have a Dream\" speech in 1963. The **Civil Rights Act** (1964) banned discrimination, and the **Voting Rights Act** (1965) protected Black Americans' right to vote. In 2014, **Malala Yousafzai** from Pakistan became the youngest Nobel Peace Prize winner ever for her fight for girls' education.\n\n## Being a citizen\n\n**Citizenship** gives you **rights**, such as voting and freedom of speech, and **duties**, such as obeying the law and paying taxes. Young people can take part by joining organisations, signing petitions and debating. In the USA you must be 18 to vote, while 16-year-olds can vote in some elections in Scotland and Wales.\n\n## Language focus: relative pronouns\n\n- **who** for people: *Rosa Parks was a woman **who** changed history.*\n- **which** for things: *The Constitution, **which** was written in 1787, is still in use.*\n- **that** for people or things when the information is necessary: *the law **that** banned discrimination*.\n- **whose** for possession: *a girl **whose** school was closed*.\n\nExtra information that is not necessary goes between **commas**, and then you cannot use *that*.",
+  "flashcards": [
+    {
+      "term": "democracy",
+      "def": "Rule by the people, from Greek demos (people) and kratos (rule)."
+    },
+    {
+      "term": "representative democracy",
+      "def": "A system where citizens elect representatives who make laws for them."
+    },
+    {
+      "term": "constitution",
+      "def": "The basic law of a country that says how it is governed. The US Constitution is from 1787."
+    },
+    {
+      "term": "checks and balances",
+      "def": "A system where the branches of government control each other so that none becomes too powerful."
+    },
+    {
+      "term": "Congress",
+      "def": "The US law-making body: the Senate and the House of Representatives."
+    },
+    {
+      "term": "Supreme Court",
+      "def": "The highest court in the USA. Decides whether laws follow the Constitution."
+    },
+    {
+      "term": "Bill of Rights",
+      "def": "The first ten amendments to the US Constitution (1791), protecting freedoms such as speech and religion."
+    },
+    {
+      "term": "constitutional monarchy",
+      "def": "A country with a king or queen as head of state, but where an elected parliament holds the power."
+    },
+    {
+      "term": "House of Commons",
+      "def": "The elected chamber of the British Parliament, with 650 MPs."
+    },
+    {
+      "term": "suffragettes",
+      "def": "Women in the UK who campaigned for the right to vote in the early 1900s."
+    },
+    {
+      "term": "civil rights movement",
+      "def": "The struggle in the USA, especially in the 1950s and 1960s, against racial segregation and discrimination."
+    },
+    {
+      "term": "segregation",
+      "def": "Keeping people apart because of their race, for example separate schools and seats on buses."
+    },
+    {
+      "term": "citizenship",
+      "def": "Being a member of a country, with both rights and duties."
+    },
+    {
+      "term": "who / which",
+      "def": "Relative pronouns: who for people, which for things."
+    },
+    {
+      "term": "whose",
+      "def": "Relative pronoun showing possession: a girl whose school was closed."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "What does the word “democracy” originally mean?",
+      "options": [
+        "Rule by the people",
+        "Rule by the king",
+        "Rule by the rich",
+        "Rule by the church"
+      ],
+      "correct": 0,
+      "explain": "From Greek demos (people) and kratos (rule)."
+    },
+    {
+      "id": "q02",
+      "text": "What are the two chambers of the US Congress?",
+      "options": [
+        "The Senate and the House of Commons",
+        "The Senate and the House of Representatives",
+        "The House of Lords and the House of Commons",
+        "The Supreme Court and the Senate"
+      ],
+      "correct": 1,
+      "explain": "The House of Commons and the House of Lords are in the UK."
+    },
+    {
+      "id": "q03",
+      "text": "What is the purpose of checks and balances?",
+      "options": [
+        "To keep taxes low",
+        "To give the President all the power",
+        "To stop one branch of government from becoming too powerful",
+        "To choose the king"
+      ],
+      "correct": 2,
+      "explain": "Congress, the President and the Supreme Court control each other."
+    },
+    {
+      "id": "q04",
+      "text": "How often is the US President elected?",
+      "options": [
+        "Every two years",
+        "Every six years",
+        "Every five years",
+        "Every four years"
+      ],
+      "correct": 3,
+      "explain": "A president can serve at most two terms."
+    },
+    {
+      "id": "q05",
+      "text": "What is the Bill of Rights?",
+      "options": [
+        "The first ten amendments to the US Constitution",
+        "A British tax law",
+        "The UK's written constitution",
+        "A list of US presidents"
+      ],
+      "correct": 0,
+      "explain": "It protects freedoms such as speech, religion and the press."
+    },
+    {
+      "id": "q06",
+      "text": "Who holds the power in a constitutional monarchy like the UK?",
+      "options": [
+        "The king alone",
+        "Parliament",
+        "The Supreme Court",
+        "The church"
+      ],
+      "correct": 1,
+      "explain": "The king is head of state, but Parliament holds the power."
+    },
+    {
+      "id": "q07",
+      "text": "What did Rosa Parks do in 1955?",
+      "options": [
+        "She became the first female president",
+        "She wrote the Constitution",
+        "She refused to give up her seat on a bus",
+        "She won the Nobel Peace Prize"
+      ],
+      "correct": 2,
+      "explain": "Her protest started the Montgomery bus boycott."
+    },
+    {
+      "id": "q08",
+      "text": "Why did Malala Yousafzai receive the Nobel Peace Prize?",
+      "options": [
+        "For her music",
+        "For her fight for girls' education",
+        "For winning an election",
+        "For her climate research"
+      ],
+      "correct": 1,
+      "explain": "She was 17 and became the youngest winner ever."
+    },
+    {
+      "id": "q09",
+      "text": "Fill in: “Martin Luther King Jr. was a leader … believed in peaceful protest.”",
+      "options": [
+        "which",
+        "whose",
+        "what",
+        "who"
+      ],
+      "correct": 3,
+      "explain": "We use who about people."
+    },
+    {
+      "id": "q10",
+      "text": "Which sentence is correct?",
+      "options": [
+        "The law, which was passed in 1964, banned discrimination.",
+        "The law, that was passed in 1964, banned discrimination.",
+        "The law, who was passed in 1964, banned discrimination.",
+        "The law, whose was passed in 1964, banned discrimination."
+      ],
+      "correct": 0,
+      "explain": "Extra information between commas takes which, not that."
+    }
+  ],
+  "mindmap": {
+    "label": "Democracy and citizenship",
+    "children": [
+      {
+        "label": "Democracy",
+        "children": [
+          {
+            "label": "Rule by the people"
+          },
+          {
+            "label": "Representative democracy"
+          },
+          {
+            "label": "Free elections and free press"
+          }
+        ]
+      },
+      {
+        "label": "The USA",
+        "children": [
+          {
+            "label": "Constitution 1787"
+          },
+          {
+            "label": "Congress, President, Supreme Court"
+          },
+          {
+            "label": "Checks and balances"
+          },
+          {
+            "label": "Bill of Rights"
+          }
+        ]
+      },
+      {
+        "label": "The UK",
+        "children": [
+          {
+            "label": "Constitutional monarchy"
+          },
+          {
+            "label": "House of Commons and House of Lords"
+          },
+          {
+            "label": "Prime Minister"
+          }
+        ]
+      },
+      {
+        "label": "Fighting for rights",
+        "children": [
+          {
+            "label": "Suffragettes"
+          },
+          {
+            "label": "Civil rights movement"
+          },
+          {
+            "label": "Rosa Parks and Martin Luther King Jr."
+          },
+          {
+            "label": "Malala Yousafzai"
+          }
+        ]
+      },
+      {
+        "label": "Citizenship",
+        "children": [
+          {
+            "label": "Rights"
+          },
+          {
+            "label": "Duties"
+          },
+          {
+            "label": "Taking part"
+          }
+        ]
+      },
+      {
+        "label": "Relative pronouns",
+        "children": [
+          {
+            "label": "who"
+          },
+          {
+            "label": "which"
+          },
+          {
+            "label": "that"
+          },
+          {
+            "label": "whose"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "Members of the British House of Lords are elected by the voters.",
+        "correct": false,
+        "explain": "Only the House of Commons is elected."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "The US Supreme Court can decide that a law goes against the Constitution.",
+        "correct": true,
+        "explain": "That is part of the checks and balances."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "How many senators does each US state have?",
+        "options": [
+          "One",
+          "Two",
+          "Four",
+          "It depends on the population"
+        ],
+        "correct": 1,
+        "explain": "In the House of Representatives, the number depends on the population."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Some women in the UK won the right to vote in 1918.",
+        "correct": true,
+        "explain": "All women got the vote on equal terms with men in 1928."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Which law from 1965 protected Black Americans' right to vote?",
+        "options": [
+          "The Bill of Rights",
+          "The Magna Carta",
+          "The Voting Rights Act",
+          "The Civil War Act"
+        ],
+        "correct": 2,
+        "explain": "The year before, the Civil Rights Act banned discrimination."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "You can use “that” in a relative clause between commas.",
+        "correct": false,
+        "explain": "Between commas you use who or which."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Which of these is a duty for citizens?",
+        "options": [
+          "Obeying the law",
+          "Freedom of speech",
+          "The right to vote",
+          "Freedom of religion"
+        ],
+        "correct": 0,
+        "explain": "The others are rights."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Explain what democracy means, and describe three things a democracy needs to work well.",
+        "fasit": "Democracy means rule by the people. In a representative democracy, citizens elect representatives who make laws. A democracy needs free and fair elections, freedom of speech and a free press so that people can criticise those in power, and independent courts that protect everyone's rights, including minorities.",
+        "kriterier": [
+          "Explains the meaning of democracy.",
+          "Describes three conditions and why they matter."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Compare the political systems of the USA and the UK. Mention at least three differences.",
+        "fasit": "The USA is a republic with an elected President as head of state, while the UK is a constitutional monarchy with a king as head of state. The USA has a written Constitution from 1787, while the UK has no single written constitution. In the USA, both chambers of Congress are elected, while in the UK only the House of Commons is elected. In the UK the Prime Minister comes from Parliament, while the US President is elected separately.",
+        "kriterier": [
+          "Describes at least three correct differences.",
+          "Uses terms like Congress, Parliament and constitution correctly."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Choose one person or movement that fought for rights (for example Rosa Parks, Martin Luther King Jr., the suffragettes or Malala Yousafzai). Write about what they fought for and why it still matters today.",
+        "fasit": "Example: Malala Yousafzai fought for girls' right to go to school in Pakistan, even after she was shot. She won the Nobel Peace Prize in 2014. Her fight still matters because millions of girls around the world are still not allowed to get an education.",
+        "kriterier": [
+          "Describes what the person or movement fought for.",
+          "Explains why it still matters today."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "What does it mean to be a good citizen? Write about rights and duties, and how young people can take part in democracy before they can vote.",
+        "fasit": "Citizens have rights, such as freedom of speech and the right to vote, and duties, such as obeying the law and paying taxes. Young people can take part by joining organisations or the student council, signing petitions, writing letters to politicians, taking part in debates and keeping themselves informed.",
+        "kriterier": [
+          "Explains both rights and duties.",
+          "Gives at least two ways young people can take part."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Combine the sentences using who, which, that or whose: (1) Malala is an activist. She fights for girls' education. (2) The Constitution is still in use. It was written in 1787. (3) I know a girl. Her brother is an MP.",
+        "fasit": "(1) Malala is an activist who fights for girls' education. (2) The Constitution, which was written in 1787, is still in use. (3) I know a girl whose brother is an MP.",
+        "kriterier": [
+          "Uses the right relative pronoun in all three sentences.",
+          "Uses commas correctly in sentence 2."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Should the voting age be lowered to 16? Write an argumentative paragraph with arguments for and against, and a conclusion.",
+        "fasit": "For: 16-year-olds pay taxes if they work, are affected by decisions about school and climate, and voting early may create a habit. Against: many think 16-year-olds are not mature enough and are more easily influenced. Conclusion: a clear opinion with a reason, for example that 16-year-olds should vote in local elections first.",
+        "kriterier": [
+          "Presents arguments both for and against.",
+          "Ends with a clear, justified conclusion.",
+          "Uses linking words and formal language."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

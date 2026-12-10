@@ -1,0 +1,409 @@
+{
+  "id": "adjectives-and-adverbs",
+  "fagId": "engelsk-8",
+  "trinnId": "8",
+  "name": "Adjectives and adverbs",
+  "intro": "How adjectives describe nouns and adverbs describe verbs, how to compare with -er/-est and more/most, irregular forms like good – better – best, and where adjectives and adverbs go in a sentence.",
+  "kompetansemaal": [
+    8,
+    9,
+    7
+  ],
+  "sammendrag": "## Adjectives describe nouns\n\nAn **adjective** tells us more about a **noun**: *a **cold** day, an **exciting** film*. English adjectives never change for number: *one **red** car, two **red** cars*. Adjectives usually stand **before** the noun, or after linking verbs like *be, seem, look, feel, taste* and *smell*: *The pizza smells **good**. She looks **tired**.*\n\nWith several adjectives, **opinion** comes before **fact**: *a **beautiful big wooden** table*. Facts often follow the order size – age – colour – origin – material.\n\n## Comparing with -er and -est\n\nWe use the **comparative** to compare two things and the **superlative** to compare three or more.\n\n- Short adjectives add **-er** and **-est**: *tall – taller – tallest*.\n- Adjectives ending in **-e** just add -r and -st: *nice – nicer – nicest*.\n- One vowel + one consonant: **double** the consonant: *big – bigger – biggest, hot – hotter – hottest*.\n- Consonant + **-y**: change y to i: *happy – happier – happiest, easy – easier – easiest*.\n\n## Comparing with more and most\n\nMost adjectives with two or more syllables use **more** and **most**: *interesting – more interesting – most interesting*. Never use both: *more easier* is wrong.\n\n## Irregular forms\n\nSome common adjectives are **irregular**: *good – better – best, bad – worse – worst, far – further – furthest, many/much – more – most, little – less – least*.\n\n## Useful patterns\n\n- **than** after a comparative: *My sister is older **than** me.*\n- **the** before a superlative: *the highest mountain in Norway*.\n- **as … as** when things are equal: *He is **as tall as** his father.* **Not as … as** when they are not: *Bergen is **not as big as** Oslo.*\n\n## Adverbs describe verbs\n\nAn **adverb** tells us **how**, **when**, **where** or **how often** something happens. Many adverbs are made by adding **-ly** to an adjective: *quick → quickly, careful → carefully, happy → happily, gentle → gently*. Some are irregular: *good → **well**, fast → fast, hard → hard*. Be careful: *hardly* means \"almost not\".\n\nCompare: *She is a **careful** driver* (adjective about the noun) and *She drives **carefully*** (adverb about the verb). In Norwegian we say *Han synger godt*, so many Norwegians write *He sings good*. The correct form is *He sings **well***. Adverbs can also describe adjectives and other adverbs: *really cold, very quickly*.\n\n## Where to put adverbs\n\n- Adverbs of **frequency** (*always, often, sometimes, never*) go **before** the main verb but **after** *be*: *I **always** walk to school. She is **never** late.*\n- Adverbs of **manner** usually go after the verb **and** the object: *He speaks English **well***, not *He speaks well English*.\n- **Place** usually comes before **time**: *We played football **outside yesterday**.*",
+  "flashcards": [
+    {
+      "term": "adjective",
+      "def": "A word that describes a noun: a cold day, an exciting film."
+    },
+    {
+      "term": "adverb",
+      "def": "A word that describes a verb, an adjective or another adverb: She drives carefully."
+    },
+    {
+      "term": "comparative",
+      "def": "The form used to compare two things: taller, more interesting."
+    },
+    {
+      "term": "superlative",
+      "def": "The form used to compare three or more things: the tallest, the most interesting."
+    },
+    {
+      "term": "good – better – best",
+      "def": "Irregular comparison of good."
+    },
+    {
+      "term": "bad – worse – worst",
+      "def": "Irregular comparison of bad."
+    },
+    {
+      "term": "more / most",
+      "def": "Used to compare most adjectives with two or more syllables: more beautiful, most beautiful."
+    },
+    {
+      "term": "than",
+      "def": "Used after a comparative: older than me."
+    },
+    {
+      "term": "as … as",
+      "def": "Shows that two things are equal: as tall as his father."
+    },
+    {
+      "term": "-ly",
+      "def": "Common ending that turns an adjective into an adverb: quick → quickly."
+    },
+    {
+      "term": "well",
+      "def": "The adverb of good: He sings well."
+    },
+    {
+      "term": "hardly",
+      "def": "Almost not: I hardly slept last night."
+    },
+    {
+      "term": "adverb of frequency",
+      "def": "Tells how often: always, often, sometimes, never. Goes before the main verb and after be."
+    },
+    {
+      "term": "linking verb",
+      "def": "Verbs like be, seem, look, feel, taste and smell that are followed by an adjective: The soup tastes good."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Which sentence is correct?",
+      "options": [
+        "She has two reds bikes.",
+        "She has two red bikes.",
+        "She has two bikes reds.",
+        "She has two red's bikes."
+      ],
+      "correct": 1,
+      "explain": "Adjectives never take a plural -s in English."
+    },
+    {
+      "id": "q02",
+      "text": "What is the comparative of “big”?",
+      "options": [
+        "biger",
+        "more big",
+        "bigger",
+        "biggest"
+      ],
+      "correct": 2,
+      "explain": "One vowel + one consonant: double the consonant and add -er."
+    },
+    {
+      "id": "q03",
+      "text": "What is the superlative of “happy”?",
+      "options": [
+        "the happiest",
+        "the most happy",
+        "the happyest",
+        "the more happy"
+      ],
+      "correct": 0,
+      "explain": "Consonant + y: change y to i and add -est."
+    },
+    {
+      "id": "q04",
+      "text": "Which sentence is correct?",
+      "options": [
+        "This book is more interesting than that one.",
+        "This book is interestinger than that one.",
+        "This book is more interestinger than that one.",
+        "This book is most interesting than that one."
+      ],
+      "correct": 0,
+      "explain": "Long adjectives use more, and never both more and -er."
+    },
+    {
+      "id": "q05",
+      "text": "Fill in: “My brother is a … football player than me.”",
+      "options": [
+        "gooder",
+        "more good",
+        "best",
+        "better"
+      ],
+      "correct": 3,
+      "explain": "Good is irregular: good – better – best."
+    },
+    {
+      "id": "q06",
+      "text": "Which word is an adverb in “The tired girl smiled happily”?",
+      "options": [
+        "tired",
+        "girl",
+        "smiled",
+        "happily"
+      ],
+      "correct": 3,
+      "explain": "Happily describes how she smiled. Tired is an adjective."
+    },
+    {
+      "id": "q07",
+      "text": "Which sentence is correct?",
+      "options": [
+        "He sings good.",
+        "He sings well.",
+        "He sings goodly.",
+        "He good sings."
+      ],
+      "correct": 1,
+      "explain": "The adverb of good is well."
+    },
+    {
+      "id": "q08",
+      "text": "Which sentence has the adverb in the right place?",
+      "options": [
+        "I go always to bed at ten.",
+        "I always go to bed at ten.",
+        "I go to bed always at ten.",
+        "Go I always to bed at ten."
+      ],
+      "correct": 1,
+      "explain": "Adverbs of frequency go before the main verb."
+    },
+    {
+      "id": "q09",
+      "text": "Which sentence is correct?",
+      "options": [
+        "Tom is as tall as Ali.",
+        "Tom is as tall than Ali.",
+        "Tom is as taller as Ali.",
+        "Tom is so tall like Ali."
+      ],
+      "correct": 0,
+      "explain": "We use as … as when two things are equal."
+    },
+    {
+      "id": "q10",
+      "text": "Fill in: “The soup tastes …”",
+      "options": [
+        "badly",
+        "badder",
+        "bad",
+        "baddest"
+      ],
+      "correct": 2,
+      "explain": "After linking verbs like taste, smell and look we use an adjective."
+    }
+  ],
+  "mindmap": {
+    "label": "Adjectives and adverbs",
+    "children": [
+      {
+        "label": "Adjectives",
+        "children": [
+          {
+            "label": "Describe nouns"
+          },
+          {
+            "label": "No plural -s"
+          },
+          {
+            "label": "After be, look, feel, taste"
+          },
+          {
+            "label": "Opinion before fact"
+          }
+        ]
+      },
+      {
+        "label": "Comparison",
+        "children": [
+          {
+            "label": "-er / -est"
+          },
+          {
+            "label": "more / most"
+          },
+          {
+            "label": "good – better – best"
+          },
+          {
+            "label": "than, the, as … as"
+          }
+        ]
+      },
+      {
+        "label": "Adverbs",
+        "children": [
+          {
+            "label": "Describe verbs"
+          },
+          {
+            "label": "-ly: quickly, carefully"
+          },
+          {
+            "label": "good → well"
+          },
+          {
+            "label": "hardly = almost not"
+          }
+        ]
+      },
+      {
+        "label": "Placement",
+        "children": [
+          {
+            "label": "always before the main verb"
+          },
+          {
+            "label": "after be"
+          },
+          {
+            "label": "manner after the object"
+          },
+          {
+            "label": "place before time"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "We use the superlative when we compare three or more things.",
+        "correct": true,
+        "explain": "The tallest girl in the class – she is compared with everyone else."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "“More easier” is a correct comparative.",
+        "correct": false,
+        "explain": "Use either -er or more, never both: easier."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "What is the comparative of “bad”?",
+        "options": [
+          "badder",
+          "worse",
+          "more bad",
+          "worst"
+        ],
+        "correct": 1,
+        "explain": "Bad is irregular: bad – worse – worst."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "“Hardly” means the same as “hard”.",
+        "correct": false,
+        "explain": "Hardly means almost not: I hardly slept."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Which word completes the sentence: “She answered the question …”?",
+        "options": [
+          "correct",
+          "correctly",
+          "more correct",
+          "correctest"
+        ],
+        "correct": 1,
+        "explain": "We need an adverb to describe how she answered."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Adverbs of frequency come after the verb be: “She is always on time.”",
+        "correct": true,
+        "explain": "With other verbs, they come before the main verb."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "What is the adverb of “gentle”?",
+        "options": [
+          "gently",
+          "gentlely",
+          "gentler",
+          "gentlest"
+        ],
+        "correct": 0,
+        "explain": "Adjectives ending in -le change -le to -ly."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Write the comparative and superlative of these adjectives and explain the rule behind each one: small, nice, hot, funny, expensive, good.",
+        "fasit": "small – smaller – smallest (short adjective: -er/-est). nice – nicer – nicest (ends in -e: add -r/-st). hot – hotter – hottest (one vowel + one consonant: double the consonant). funny – funnier – funniest (consonant + y: y becomes i). expensive – more expensive – most expensive (long adjective: more/most). good – better – best (irregular).",
+        "kriterier": [
+          "Gives correct forms for all six adjectives.",
+          "Explains the rule or pattern behind each form."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Explain the difference between an adjective and an adverb. Write two pairs of example sentences, like “She is a careful driver” / “She drives carefully”.",
+        "fasit": "An adjective describes a noun, while an adverb describes a verb, an adjective or another adverb, often by telling how something happens. Examples: “He is a quick runner” / “He runs quickly”. “She is a good singer” / “She sings well”.",
+        "kriterier": [
+          "Explains what adjectives and adverbs describe.",
+          "Gives two correct pairs of sentences."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Compare your town or village with a big city in 5–6 sentences. Use at least two comparatives, one superlative and one “as … as” or “not as … as”.",
+        "fasit": "Example: My village is much smaller than London, and it is quieter too. The air is cleaner here, but the shops are not as good as in a big city. London is the biggest city I have ever visited. Life in London is more exciting, but it is also more expensive.",
+        "kriterier": [
+          "Uses at least two correct comparatives and one superlative.",
+          "Uses as … as or not as … as correctly.",
+          "Writes a coherent comparison."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Correct the mistakes and explain each correction: “My brother is more taller than me. He runs very quick, but he speaks English very good. I go always to the gym.”",
+        "fasit": "“My brother is taller than me” – use -er or more, not both. “He runs very quickly” – an adverb is needed to describe the verb runs. “He speaks English very well” – the adverb of good is well. “I always go to the gym” – adverbs of frequency go before the main verb.",
+        "kriterier": [
+          "Corrects all four mistakes.",
+          "Explains each correction with the right rule."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Describe a person, a place or an object using at least five different adjectives. Put several adjectives in front of one noun at least once, in the right order.",
+        "fasit": "Example: My grandmother lives in a lovely little old wooden house by the sea. The kitchen is small but cosy, and the windows are big. From the garden you can see the beautiful blue water.",
+        "kriterier": [
+          "Uses at least five different adjectives correctly.",
+          "Puts several adjectives in the right order (opinion before fact)."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Why do many Norwegians write “He sings good” or “She drives careful”? Explain the difference between Norwegian and English here.",
+        "fasit": "In Norwegian, the adverb often has the same form as the adjective in neuter: “Han synger godt”, “Hun kjører forsiktig”. In English, adverbs of manner usually get -ly, and good becomes well. So the correct sentences are “He sings well” and “She drives carefully”.",
+        "kriterier": [
+          "Explains how Norwegian forms adverbs.",
+          "Explains the -ly rule and good → well in English."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "id": "kasus-og-preposisjoner",
+  "fagId": "tysk-9",
+  "trinnId": "9",
+  "name": "Kasus og preposisjoner",
+  "intro": "De fire kasusene på tysk, hvordan artiklene endrer seg i akkusativ og dativ, preposisjoner som styrer akkusativ eller dativ, vekselpreposisjoner med Wo? og Wohin?, og verb som tar dativ.",
+  "kompetansemaal": [
+    6,
+    2
+  ],
+  "sammendrag": "## Hva er kasus?\n\nPå tysk endrer artikler og pronomen form etter hvilken **rolle** ordet har i setningen. Rollene kalles **kasus**, og tysk har fire:\n\n- **Nominativ** – subjektet, den som gjør noe: ***Der** Hund schläft.*\n- **Akkusativ** – direkte objekt, det handlingen går ut over: *Ich sehe **den** Hund.*\n- **Dativ** – indirekte objekt, den som får noe: *Ich gebe **dem** Hund Wasser.*\n- **Genitiv** – eieform: *das Auto **des** Vaters*. I hverdagsspråket sier mange heller *das Auto von meinem Vater*.\n\n## Artiklene\n\n- I **akkusativ** endres bare hankjønn: *der* → **den**, *ein* → **einen**.\n- I **dativ** endres alle: *der* og *das* → **dem**, *die* → **der**, og flertall *die* → **den**. Substantivet får ofte **-n** i flertall: *mit den Kinder**n***.\n- **Kein** og eiendomsord som **mein** og **dein** bøyes som *ein*: *Ich habe **keinen** Hund. Ich wohne bei **meiner** Tante.*\n\n## Pronomen\n\nPronomenene endrer seg også: *ich – mich – mir, du – dich – dir, er – ihn – ihm, sie – sie – ihr, wir – uns – uns*. *Er sieht **mich**. Er hilft **mir**.*\n\n## Preposisjoner med akkusativ\n\n**durch, für, gegen, ohne, um** tar alltid akkusativ: *ein Geschenk **für meinen** Bruder, Ich gehe nicht **ohne dich**.*\n\n## Preposisjoner med dativ\n\n**aus, bei, mit, nach, seit, von, zu** tar alltid dativ: *Ich fahre **mit dem** Bus. **Nach der** Schule spiele ich Fußball.* Noen smelter sammen med artikkelen: *zu dem* → **zum**, *zu der* → **zur**, *von dem* → **vom**, *bei dem* → **beim**.\n\n## Vekselpreposisjoner: Wo? eller Wohin?\n\n**an, auf, hinter, in, neben, über, unter, vor, zwischen** kan ta begge kasus:\n\n- **Wohin?** (bevegelse mot et sted) gir **akkusativ**: *Ich lege das Buch **auf den** Tisch. Wir gehen **in die** Stadt.*\n- **Wo?** (hvor noe er) gir **dativ**: *Das Buch liegt **auf dem** Tisch. Wir sind **in der** Stadt.*\n\nOgså her blir det sammentrekninger: *in dem* → **im**, *in das* → **ins**, *an dem* → **am**.\n\n## Verb som tar dativ\n\nNoen vanlige verb tar dativ: **helfen, danken, gefallen, gehören**. *Ich helfe **dir**. Das Handy gehört **mir**. Der Film gefällt **ihm**.*\n\n## Tips\n\nLær substantivene sammen med artikkelen, lær preposisjonsgruppene som små regler, og spør deg selv *Wo?* eller *Wohin?* når du bruker en vekselpreposisjon.",
+  "flashcards": [
+    {
+      "term": "Nominativ",
+      "def": "Subjektet i setningen: Der Hund schläft."
+    },
+    {
+      "term": "Akkusativ",
+      "def": "Direkte objekt. Hankjønn endres: der → den, ein → einen."
+    },
+    {
+      "term": "Dativ",
+      "def": "Indirekte objekt og etter visse preposisjoner: der/das → dem, die → der, flertall → den."
+    },
+    {
+      "term": "Genitiv",
+      "def": "Eieform: das Auto des Vaters."
+    },
+    {
+      "term": "durch, für, gegen, ohne, um",
+      "def": "Preposisjoner som alltid tar akkusativ."
+    },
+    {
+      "term": "aus, bei, mit, nach, seit, von, zu",
+      "def": "Preposisjoner som alltid tar dativ."
+    },
+    {
+      "term": "Vekselpreposisjoner",
+      "def": "an, auf, hinter, in, neben, über, unter, vor, zwischen. Akkusativ ved Wohin?, dativ ved Wo?"
+    },
+    {
+      "term": "Wohin?",
+      "def": "Hvor hen? Bevegelse mot et sted gir akkusativ: in die Stadt."
+    },
+    {
+      "term": "Wo?",
+      "def": "Hvor? Plassering gir dativ: in der Stadt."
+    },
+    {
+      "term": "zum / zur",
+      "def": "zu dem / zu der: zum Bahnhof, zur Schule."
+    },
+    {
+      "term": "im / ins",
+      "def": "in dem (Wo?) / in das (Wohin?): im Kino, ins Kino."
+    },
+    {
+      "term": "mich / mir",
+      "def": "meg i akkusativ / dativ: Er sieht mich. Er hilft mir."
+    },
+    {
+      "term": "helfen",
+      "def": "å hjelpe – tar dativ: Ich helfe dir."
+    },
+    {
+      "term": "gehören",
+      "def": "å tilhøre – tar dativ: Das gehört mir."
+    },
+    {
+      "term": "gefallen",
+      "def": "å like, falle i smak – tar dativ: Das gefällt mir."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvilken kasus har subjektet i en setning?",
+      "options": [
+        "Nominativ",
+        "Akkusativ",
+        "Dativ",
+        "Genitiv"
+      ],
+      "correct": 0,
+      "explain": "Subjektet er den som gjør noe: Der Hund schläft."
+    },
+    {
+      "id": "q02",
+      "text": "Hva blir «der Tisch» i akkusativ?",
+      "options": [
+        "der Tisch",
+        "den Tisch",
+        "dem Tisch",
+        "des Tisch"
+      ],
+      "correct": 1,
+      "explain": "I akkusativ blir der til den."
+    },
+    {
+      "id": "q03",
+      "text": "Hva er riktig: «Ich fahre mit … Zug.» (der Zug)",
+      "options": [
+        "den",
+        "der",
+        "dem",
+        "das"
+      ],
+      "correct": 2,
+      "explain": "Mit tar dativ, og der blir dem."
+    },
+    {
+      "id": "q04",
+      "text": "Hvilken preposisjon tar alltid akkusativ?",
+      "options": [
+        "mit",
+        "nach",
+        "bei",
+        "für"
+      ],
+      "correct": 3,
+      "explain": "durch, für, gegen, ohne og um tar akkusativ."
+    },
+    {
+      "id": "q05",
+      "text": "Hva er riktig: «Das Geschenk ist für … Mutter.» (die Mutter)",
+      "options": [
+        "meine",
+        "meiner",
+        "meinem",
+        "meinen"
+      ],
+      "correct": 0,
+      "explain": "Für tar akkusativ, og hunkjønn endres ikke i akkusativ."
+    },
+    {
+      "id": "q06",
+      "text": "Hva blir «zu der» trukket sammen?",
+      "options": [
+        "zum",
+        "zur",
+        "zun",
+        "zus"
+      ],
+      "correct": 1,
+      "explain": "zu dem blir zum, zu der blir zur."
+    },
+    {
+      "id": "q07",
+      "text": "Hvorfor står det dativ i «Das Buch liegt auf dem Tisch»?",
+      "options": [
+        "Fordi auf alltid tar dativ",
+        "Fordi Tisch er hunkjønn",
+        "Fordi setningen svarer på Wo? – hvor noe er",
+        "Fordi det er flertall"
+      ],
+      "correct": 2,
+      "explain": "Ved Wohin? hadde det blitt akkusativ: auf den Tisch."
+    },
+    {
+      "id": "q08",
+      "text": "Hva er riktig: «Wir gehen heute … Kino.» (das Kino)",
+      "options": [
+        "ins",
+        "im",
+        "dem",
+        "der"
+      ],
+      "correct": 0,
+      "explain": "Wohin? gir akkusativ: in das → ins."
+    },
+    {
+      "id": "q09",
+      "text": "Hvilket verb tar dativ?",
+      "options": [
+        "sehen",
+        "helfen",
+        "kaufen",
+        "haben"
+      ],
+      "correct": 1,
+      "explain": "Ich helfe dir – ikke dich."
+    },
+    {
+      "id": "q10",
+      "text": "Hva er riktig: «Kannst du … helfen?»",
+      "options": [
+        "mich",
+        "ich",
+        "mein",
+        "mir"
+      ],
+      "correct": 3,
+      "explain": "Helfen tar dativ, og ich blir mir."
+    }
+  ],
+  "mindmap": {
+    "label": "Kasus og preposisjoner",
+    "children": [
+      {
+        "label": "Fire kasus",
+        "children": [
+          {
+            "label": "Nominativ: subjekt"
+          },
+          {
+            "label": "Akkusativ: direkte objekt"
+          },
+          {
+            "label": "Dativ: indirekte objekt"
+          },
+          {
+            "label": "Genitiv: eieform"
+          }
+        ]
+      },
+      {
+        "label": "Artikler",
+        "children": [
+          {
+            "label": "der → den / dem"
+          },
+          {
+            "label": "ein → einen / einem"
+          },
+          {
+            "label": "die → der i dativ"
+          }
+        ]
+      },
+      {
+        "label": "Akkusativ-preposisjoner",
+        "children": [
+          {
+            "label": "durch, für, gegen, ohne, um"
+          }
+        ]
+      },
+      {
+        "label": "Dativ-preposisjoner",
+        "children": [
+          {
+            "label": "aus, bei, mit, nach, seit, von, zu"
+          },
+          {
+            "label": "zum, zur, vom, beim"
+          }
+        ]
+      },
+      {
+        "label": "Vekselpreposisjoner",
+        "children": [
+          {
+            "label": "Wohin? → akkusativ"
+          },
+          {
+            "label": "Wo? → dativ"
+          },
+          {
+            "label": "im, ins, am"
+          }
+        ]
+      },
+      {
+        "label": "Verb med dativ",
+        "children": [
+          {
+            "label": "helfen"
+          },
+          {
+            "label": "gehören"
+          },
+          {
+            "label": "gefallen"
+          },
+          {
+            "label": "danken"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 15,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "I akkusativ endres bare hankjønnsartikkelen.",
+        "correct": true,
+        "explain": "der → den, ein → einen. Die og das er like."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Preposisjonen «mit» tar akkusativ.",
+        "correct": false,
+        "explain": "Mit tar alltid dativ: mit dem Bus."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hva betyr «Wohin?»",
+        "options": [
+          "Hvor?",
+          "Hvor hen?",
+          "Når?",
+          "Hvorfor?"
+        ],
+        "correct": 1,
+        "explain": "Wohin? spør etter en retning og gir akkusativ etter vekselpreposisjoner."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "«Im» er en sammentrekning av «in dem».",
+        "correct": true,
+        "explain": "Ich bin im Kino."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva er riktig: «Ich wohne bei … Oma.» (die Oma)",
+        "options": [
+          "meine",
+          "meinen",
+          "meiner",
+          "meinem"
+        ],
+        "correct": 2,
+        "explain": "Bei tar dativ, og hunkjønn får -er."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Etter «ohne» bruker vi dativ.",
+        "correct": false,
+        "explain": "Ohne tar akkusativ: ohne dich."
+      },
+      {
+        "id": "m07",
+        "type": "flervalg",
+        "text": "Hva er «er» i dativ?",
+        "options": [
+          "ihm",
+          "ihn",
+          "ihr",
+          "sein"
+        ],
+        "correct": 0,
+        "explain": "er – ihn – ihm. Ihn er akkusativ."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "Forklar forskjellen på nominativ, akkusativ og dativ, og gi ett tysk eksempel på hver.",
+        "fasit": "Nominativ er subjektet, den som gjør noe: Der Junge spielt. Akkusativ er det direkte objektet, det handlingen går ut over: Ich sehe den Jungen. Dativ er det indirekte objektet, den som får noe, og brukes etter visse preposisjoner: Ich gebe dem Jungen einen Ball.",
+        "kriterier": [
+          "Forklarer de tre kasusene riktig.",
+          "Gir ett riktig tysk eksempel på hver."
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Sett inn riktig form og forklar hvorfor: a) Ich gehe mit … Freund ins Kino. (der/mein) b) Das ist ein Geschenk für … Schwester. (die/mein) c) Nach … Schule gehe ich nach Hause. (die)",
+        "fasit": "a) mit meinem Freund – mit tar dativ, og hankjønn får -em. b) für meine Schwester – für tar akkusativ, og hunkjønn endres ikke. c) nach der Schule – nach tar dativ, og die blir der.",
+        "kriterier": [
+          "Setter inn riktig form i alle tre setningene.",
+          "Forklarer hvilken kasus preposisjonen styrer."
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Forklar hvordan vekselpreposisjonene fungerer. Lag to setninger med «in» – én som svarer på Wo? og én som svarer på Wohin?",
+        "fasit": "Vekselpreposisjonene an, auf, hinter, in, neben, über, unter, vor og zwischen tar akkusativ når det er bevegelse mot et sted (Wohin?) og dativ når det gjelder hvor noe er (Wo?). Wo?: Ich bin in der Schule. Wohin?: Ich gehe in die Schule.",
+        "kriterier": [
+          "Forklarer regelen med Wo? og Wohin?.",
+          "Lager to riktige setninger med in."
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "Beskriv rommet ditt på tysk med minst fire setninger der du bruker vekselpreposisjoner, for eksempel auf, unter, neben og an.",
+        "fasit": "Das Bett steht neben dem Fenster. Der Schreibtisch steht an der Wand. Auf dem Schreibtisch liegt mein Laptop. Unter dem Bett liegen meine Schuhe.",
+        "kriterier": [
+          "Bruker minst fire vekselpreposisjoner.",
+          "Bruker dativ riktig fordi setningene svarer på Wo?."
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Hvilke preposisjoner tar alltid akkusativ, og hvilke tar alltid dativ? Forklar hvordan du kan huske dem, og lag én setning med hver gruppe.",
+        "fasit": "Akkusativ: durch, für, gegen, ohne, um. Dativ: aus, bei, mit, nach, seit, von, zu. Man kan lære dem som ramser eller lage en huskeregel av forbokstavene. Ich kaufe ein Geschenk für meinen Vater. Ich fahre mit dem Fahrrad zur Schule.",
+        "kriterier": [
+          "Lister begge gruppene riktig.",
+          "Lager én riktig setning med hver gruppe."
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Oversett til tysk og forklar kasusbruken: «Jeg hjelper broren min. Boka tilhører meg. Hun liker filmen.»",
+        "fasit": "Ich helfe meinem Bruder. Das Buch gehört mir. Der Film gefällt ihr. Helfen, gehören og gefallen tar dativ. Med gefallen er det filmen som er subjekt, mens den som liker den, står i dativ.",
+        "kriterier": [
+          "Oversetter alle tre setningene riktig.",
+          "Forklarer at verbene tar dativ."
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}
