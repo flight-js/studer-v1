@@ -423,5 +423,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Likning",
+      "kort": "likhet med en ukjent som skal finnes"
+    },
+    {
+      "begrep": "Samme på begge sider",
+      "kort": "grunnregelen for å løse likninger"
+    },
+    {
+      "begrep": "Sette prøve",
+      "kort": "å plassere løsningen i den opprinnelige likningen for å kontrollere den"
+    },
+    {
+      "begrep": "Ulikhet",
+      "kort": "sammenligning med <, >, ≤ eller ≥"
+    },
+    {
+      "begrep": "Snu ulikhetstegnet",
+      "kort": "når man ganger eller deler med et negativt tall"
+    },
+    {
+      "begrep": "Likningssett",
+      "kort": "to uttrykk med to ukjente som skal være oppfylt samtidig"
+    },
+    {
+      "begrep": "Innsettingsmetoden",
+      "kort": "løs én likning for en ukjent og sett inn i den andre"
+    },
+    {
+      "begrep": "Grafisk løsning",
+      "kort": "skjæringspunktet mellom linjene i et koordinatsystem"
+    },
+    {
+      "begrep": "Skjæring",
+      "kort": "GeoGebra-kommando som finner punktet der to grafer møtes"
+    },
+    {
+      "begrep": "Løs",
+      "kort": "CAS-kommando i GeoGebra for likninger"
+    },
+    {
+      "begrep": "Definere ukjente",
+      "kort": "å skrive hva x og y står for"
+    },
+    {
+      "begrep": "Svar med ord",
+      "kort": "besvar spørsmålet i en hel setning med enhet"
+    },
+    {
+      "begrep": "Tabell som strategi",
+      "kort": "prøve ulike verdier systematisk"
+    },
+    {
+      "begrep": "Rimelig svar",
+      "kort": "et resultat som gir mening i den praktiske situasjonen"
+    }
+  ]
 }

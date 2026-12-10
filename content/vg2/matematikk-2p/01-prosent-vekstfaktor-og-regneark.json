@@ -431,5 +431,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vekstfaktor ved økning",
+      "kort": "1 + p/100"
+    },
+    {
+      "begrep": "Vekstfaktor ved nedgang",
+      "kort": "1 − p/100"
+    },
+    {
+      "begrep": "K · aⁿ",
+      "kort": "verdien etter n perioder med vekstfaktor a"
+    },
+    {
+      "begrep": "Prosentpoeng",
+      "kort": "differansen mellom to andeler målt i %, som fra 20% til 25% er 5"
+    },
+    {
+      "begrep": "Regneark",
+      "kort": "program for beregninger i celler, rader og kolonner"
+    },
+    {
+      "begrep": "Celle",
+      "kort": "en rute i regnearket med adresse som A1"
+    },
+    {
+      "begrep": "Formel i regneark",
+      "kort": "starter med =, for eksempel =B2*1,05"
+    },
+    {
+      "begrep": "Relativ referanse",
+      "kort": "celleadresse som endrer seg når formelen kopieres"
+    },
+    {
+      "begrep": "Absolutt referanse",
+      "kort": "celleadresse med $ som står fast, for eksempel $E$1"
+    },
+    {
+      "begrep": "Fyllhåndtaket",
+      "kort": "brukes til å kopiere en formel nedover"
+    },
+    {
+      "begrep": "Renters rente",
+      "kort": "at påløpt avkastning legges til beløpet og selv gir avkastning neste år"
+    },
+    {
+      "begrep": "Verdifall",
+      "kort": "at en gjenstand blir billigere over tid, ofte med fast prosent per år: K·0,85ⁿ"
+    },
+    {
+      "begrep": "Premiss",
+      "kort": "antakelse en modell bygger på"
+    },
+    {
+      "begrep": "Gyldighet",
+      "kort": "hvor lenge og for hvilke verdier modellen gir mening"
+    }
+  ]
 }

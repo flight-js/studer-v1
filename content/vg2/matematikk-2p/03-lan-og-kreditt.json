@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Budsjett",
+      "kort": "oversikt over inntekter og utgifter"
+    },
+    {
+      "begrep": "Buffer",
+      "kort": "penger satt av til uforutsette utgifter"
+    },
+    {
+      "begrep": "Renter",
+      "kort": "det du betaler banken for å låne penger"
+    },
+    {
+      "begrep": "Avdrag",
+      "kort": "nedbetaling av selve lånebeløpet, uten renter"
+    },
+    {
+      "begrep": "Terminbeløp",
+      "kort": "renter + avdrag i en periode"
+    },
+    {
+      "begrep": "Serielån",
+      "kort": "likt avdrag hver gang; terminbeløpet synker"
+    },
+    {
+      "begrep": "Annuitetslån",
+      "kort": "likt terminbeløp hver gang"
+    },
+    {
+      "begrep": "Annuitetslån vs. serielån",
+      "kort": "det første gir lik termin og mer renter totalt; det andre synkende termin"
+    },
+    {
+      "begrep": "Funksjonen AVDRAG i regneark",
+      "kort": "beregner det faste terminbeløpet på et lån med like store innbetalinger"
+    },
+    {
+      "begrep": "Nominell rente",
+      "kort": "den oppgitte årlige prosentsatsen, uten gebyrer"
+    },
+    {
+      "begrep": "Effektiv rente",
+      "kort": "den faktiske årlige kostnaden ved et lån, inkludert gebyrer"
+    },
+    {
+      "begrep": "Rentefri periode",
+      "kort": "tid på kredittkortet før det begynner å påløpe kostnader, ofte rundt 45 dager"
+    },
+    {
+      "begrep": "Forbrukslån",
+      "kort": "lån uten sikkerhet med høy rente"
+    },
+    {
+      "begrep": "Betalingsanmerkning",
+      "kort": "registrering av ubetalt gjeld som gjør det vanskelig å få lån"
+    },
+    {
+      "begrep": "Gjeldsregisteret",
+      "kort": "oversikt over forbrukslån og kredittkort som bankene sjekker før de gir lån"
+    }
+  ]
 }

@@ -460,5 +460,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Formlike figurer",
+      "kort": "former med like vinkler og proporsjonale sider, der den ene er en forstørrelse"
+    },
+    {
+      "begrep": "Skaleringsfaktor k",
+      "kort": "forholdet mellom samsvarende sider i formlike figurer"
+    },
+    {
+      "begrep": "Areal ved skalering",
+      "kort": "blir k² ganger så stort"
+    },
+    {
+      "begrep": "Volum ved skalering",
+      "kort": "blir k³ ganger så stort"
+    },
+    {
+      "begrep": "3-4-5 og 6-8-10",
+      "kort": "formlike trekanter med k = 2"
+    },
+    {
+      "begrep": "Høyde med skygge",
+      "kort": "et tre kan måles med en stav fordi solstrålene gir formlike trekanter"
+    },
+    {
+      "begrep": "Målestokk",
+      "kort": "forholdet mellom tegning eller kart og virkeligheten"
+    },
+    {
+      "begrep": "Finne målestokk",
+      "kort": "tegning : virkelighet med samme enhet"
+    },
+    {
+      "begrep": "Pytagoras",
+      "kort": "a² + b² = c² i rettvinklede trekanter"
+    },
+    {
+      "begrep": "3-4-5-metoden",
+      "kort": "brukes for å sjekke at et hjørne er rett"
+    },
+    {
+      "begrep": "Areal av trapes",
+      "kort": "(a + b) · h / 2"
+    },
+    {
+      "begrep": "Areal av sirkel",
+      "kort": "πr²"
+    },
+    {
+      "begrep": "Volum av prisme og sylinder",
+      "kort": "grunnflate · høyde"
+    }
+  ]
 }

@@ -429,5 +429,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Indeks",
+      "kort": "tall som viser endring i forhold til et basisår satt til 100"
+    },
+    {
+      "begrep": "Basisår",
+      "kort": "året indeksen sammenlignes med, med verdi 100"
+    },
+    {
+      "begrep": "KPI",
+      "kort": "konsumprisindeksen, som måler prisutviklingen for husholdningene"
+    },
+    {
+      "begrep": "Inflasjon",
+      "kort": "at prisene stiger"
+    },
+    {
+      "begrep": "Kroneverdi",
+      "kort": "100 / KPI"
+    },
+    {
+      "begrep": "Kroneverdi 0,80",
+      "kort": "én kr kjøper bare det som 80 øre kjøpte i basisåret"
+    },
+    {
+      "begrep": "Nominell lønn",
+      "kort": "beløpet du faktisk får utbetalt i kroner"
+    },
+    {
+      "begrep": "Reallønn",
+      "kort": "lønn justert for prisstigning"
+    },
+    {
+      "begrep": "Reallønn i basisårets kroner",
+      "kort": "nominell lønn · 100 / KPI"
+    },
+    {
+      "begrep": "Reallønnsvekst",
+      "kort": "når lønnen stiger mer enn prisene"
+    },
+    {
+      "begrep": "Bruttoinntekt",
+      "kort": "alt du tjener før skatt og andre trekk"
+    },
+    {
+      "begrep": "Nettoinntekt",
+      "kort": "det du sitter igjen med etter skatt og andre trekk"
+    },
+    {
+      "begrep": "Trinnskatt",
+      "kort": "ekstra avgift til staten på inntekt over visse grenser, med økende sats"
+    },
+    {
+      "begrep": "Prosenttrekk",
+      "kort": "fast andel av lønnen holdes tilbake til skatt hver måned"
+    }
+  ]
 }
