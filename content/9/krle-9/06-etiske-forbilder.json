@@ -461,5 +461,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Nestekjærlighet",
+      "kort": "Jesu bud om å elske andre mennesker som seg selv"
+    },
+    {
+      "begrep": "Bergprekenen",
+      "kort": "Jesu tale der han blant annet sier «Elsk deres fiender»"
+    },
+    {
+      "begrep": "Den barmhjertige samaritan",
+      "kort": "lignelse som viser at nesten er den som trenger hjelp, uansett hvem det er"
+    },
+    {
+      "begrep": "Den gylne regel",
+      "kort": "behandle andre slik du selv vil bli behandlet; finnes i mange tradisjoner"
+    },
+    {
+      "begrep": "Barmhjertighet i islam",
+      "kort": "Muhammad la vekt på omsorg for fattige, enker og foreldreløse"
+    },
+    {
+      "begrep": "Medfølelse",
+      "kort": "å føle med og ville hjelpe andre som lider, sentralt i buddhismen"
+    },
+    {
+      "begrep": "De fem forskriftene",
+      "kort": "buddhistiske regler: ikke drepe, stjele, lyve, misbruke seksualitet eller ruse seg"
+    },
+    {
+      "begrep": "Hillel",
+      "kort": "jødisk lærer: «Det du hater selv, skal du ikke gjøre mot andre»"
+    },
+    {
+      "begrep": "Konfutse",
+      "kort": "kinesisk filosof som vektla respekt, gode relasjoner og gode ledere"
+    },
+    {
+      "begrep": "Ahimsa",
+      "kort": "ikkevold, sentralt i hinduisme, buddhisme og for Gandhi"
+    },
+    {
+      "begrep": "Mahatma Gandhi",
+      "kort": "ledet Indias kamp for selvstendighet med ikkevold"
+    },
+    {
+      "begrep": "Martin Luther King",
+      "kort": "baptistprest som ledet ikkevoldelig kamp mot rasisme i USA"
+    },
+    {
+      "begrep": "Mor Teresa",
+      "kort": "katolsk nonne som stelte syke og døende i Kolkata, fredsprisen 1979"
+    },
+    {
+      "begrep": "Desmond Tutu",
+      "kort": "anglikansk erkebiskop som kjempet mot apartheid og for forsoning"
+    },
+    {
+      "begrep": "Ubuntu",
+      "kort": "sørafrikansk tanke: «Jeg er fordi vi er.»"
+    }
+  ]
 }

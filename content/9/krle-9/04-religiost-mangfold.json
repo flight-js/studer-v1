@@ -455,5 +455,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Religiøst mangfold",
+      "kort": "at mange ulike trosretninger og livssyn finnes side om side i et samfunn"
+    },
+    {
+      "begrep": "Tros- og livssynssamfunn",
+      "kort": "organisert fellesskap rundt en religion eller en humanistisk overbevisning"
+    },
+    {
+      "begrep": "Nyreligiøsitet",
+      "kort": "tro og praksiser som blander elementer fra ulike tradisjoner og vektlegger egen erfaring"
+    },
+    {
+      "begrep": "Alternativ spiritualitet",
+      "kort": "annet ord for nyreligiøsitet, for eksempel healing, astrologi og engletro"
+    },
+    {
+      "begrep": "Healing",
+      "kort": "tro på at energier eller håndspåleggelse kan helbrede"
+    },
+    {
+      "begrep": "Astrologi",
+      "kort": "troen på at stjernenes og planetenes stilling påvirker livet vårt"
+    },
+    {
+      "begrep": "Reinkarnasjon",
+      "kort": "troen på at sjelen blir født på nytt i en ny kropp"
+    },
+    {
+      "begrep": "Privatreligiøsitet",
+      "kort": "at den enkelte selv velger og setter sammen det hun eller han tror på"
+    },
+    {
+      "begrep": "Mindfulness",
+      "kort": "oppmerksomhetstrening med røtter i buddhistisk meditasjon"
+    },
+    {
+      "begrep": "St. Olavsleden",
+      "kort": "pilegrimsled til Nidaros som er blitt populær igjen"
+    },
+    {
+      "begrep": "Åsatro",
+      "kort": "norrøn tro som har fått nye tilhengere i vår tid"
+    },
+    {
+      "begrep": "Nye religiøse bevegelser",
+      "kort": "trossamfunn fra de siste 200 årene, som Jehovas vitner og bahá'í"
+    },
+    {
+      "begrep": "Folkereligiøsitet",
+      "kort": "tradisjonelle vaner og overtro i hverdagen, som å banke i bordet"
+    },
+    {
+      "begrep": "Sivilreligion",
+      "kort": "ritualer og symboler som samler et folk, som 17. mai"
+    },
+    {
+      "begrep": "Lov om alternativ behandling",
+      "kort": "regulerer hva healere og andre utøvere utenfor helsevesenet kan tilby"
+    }
+  ]
 }

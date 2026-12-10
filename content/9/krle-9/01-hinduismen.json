@@ -449,5 +449,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hinduisme",
+      "kort": "verdens tredje største religion, uten grunnlegger, med røtter over 3000 år tilbake"
+    },
+    {
+      "begrep": "Vedaene",
+      "kort": "hinduismens eldste hellige skrifter, med hymner og ritualer"
+    },
+    {
+      "begrep": "Bhagavadgita",
+      "kort": "del av eposet Mahabharata og en av de mest leste hinduistiske tekstene"
+    },
+    {
+      "begrep": "Brahman",
+      "kort": "den guddommelige kraften som er i alt og bak alt"
+    },
+    {
+      "begrep": "Atman",
+      "kort": "menneskets sjel eller innerste selv"
+    },
+    {
+      "begrep": "Samsara",
+      "kort": "kretsløpet av fødsel, død og gjenfødelse"
+    },
+    {
+      "begrep": "Karma",
+      "kort": "loven om at alle handlinger får følger, i dette eller et senere liv"
+    },
+    {
+      "begrep": "Dharma",
+      "kort": "plikten og den rette måten å leve på"
+    },
+    {
+      "begrep": "Moksha",
+      "kort": "frigjøring fra samsara, det endelige målet"
+    },
+    {
+      "begrep": "Brahma, Vishnu og Shiva",
+      "kort": "skaperen, opprettholderen og den som ødelegger og fornyer"
+    },
+    {
+      "begrep": "Avatar",
+      "kort": "en skikkelse en gud tar når den kommer til jorda, som Rama og Krishna"
+    },
+    {
+      "begrep": "Bhakti",
+      "kort": "hengivelsens vei: kjærlighet til og tilbedelse av en gud"
+    },
+    {
+      "begrep": "Puja",
+      "kort": "tilbedelse der man ofrer blomster, mat, lys og røkelse til gudebilder"
+    },
+    {
+      "begrep": "Divali",
+      "kort": "lysfesten, en av hinduismens største høytider"
+    },
+    {
+      "begrep": "Dalitter",
+      "kort": "grupper utenfor kastesystemet som har vært utsatt for grov diskriminering"
+    }
+  ]
 }

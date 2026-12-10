@@ -460,5 +460,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Populærkultur",
+      "kort": "underholdning som når mange, som film, serier, musikk, spill og reklame"
+    },
+    {
+      "begrep": "Kristusfigur",
+      "kort": "person i en fortelling som ofrer seg for andre og kommer tilbake"
+    },
+    {
+      "begrep": "Aslan",
+      "kort": "løven i Narnia, en tydelig Kristusfigur"
+    },
+    {
+      "begrep": "The Matrix",
+      "kort": "film med frelserfiguren Neo og ideen om at verden er en illusjon"
+    },
+    {
+      "begrep": "Kraften i Star Wars",
+      "kort": "idé som minner om buddhisme og daoisme, med meditasjon og balanse"
+    },
+    {
+      "begrep": "Norrøn mytologi i film",
+      "kort": "brukes blant annet om Thor hos Marvel og i Netflix-serien Ragnarok"
+    },
+    {
+      "begrep": "Sana i Skam",
+      "kort": "muslimsk hovedperson som fikk ros for en nyansert framstilling"
+    },
+    {
+      "begrep": "Gospel",
+      "kort": "kristen musikk som vokste fram blant svarte kristne i USA"
+    },
+    {
+      "begrep": "Spirituals",
+      "kort": "religiøse sanger fra slaveriets tid i USA, forløperen til gospel"
+    },
+    {
+      "begrep": "Religiøse symboler i reklame",
+      "kort": "engler, glorier og «himmelsk» brukes for å gi produkter et rent og godt preg"
+    },
+    {
+      "begrep": "Satire",
+      "kort": "humor og kritikk som gjør narr av noe"
+    },
+    {
+      "begrep": "Life of Brian",
+      "kort": "film fra 1979 som vakte sterke reaksjoner for måten den behandlet religion på"
+    },
+    {
+      "begrep": "Muhammed-tegningene",
+      "kort": "karikaturer fra 2005 som førte til protester og debatt om ytringsfrihet og respekt"
+    },
+    {
+      "begrep": "Blasfemiparagrafen",
+      "kort": "tidligere bestemmelse som forbød å håne religion, nå fjernet fra straffeloven"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet bilde av en gruppe, for eksempel av troende i en religion"
+    }
+  ]
 }

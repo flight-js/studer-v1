@@ -446,5 +446,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Buddhisme",
+      "kort": "religion grunnlagt i India for rundt 2500 år siden, med cirka 500 millioner tilhengere"
+    },
+    {
+      "begrep": "Siddhartha Gautama",
+      "kort": "prinsen som ble Buddha, født i Lumbini i dagens Nepal"
+    },
+    {
+      "begrep": "Buddha",
+      "kort": "«Den oppvåknede»"
+    },
+    {
+      "begrep": "De fire møtene",
+      "kort": "en gammel, en syk, et lik og en asket – synene som forandret prinsen"
+    },
+    {
+      "begrep": "Middelveien",
+      "kort": "å unngå både luksus og streng askese"
+    },
+    {
+      "begrep": "De fire edle sannheter",
+      "kort": "lidelse, årsaken til lidelse, at lidelsen kan opphøre, og veien dit"
+    },
+    {
+      "begrep": "Dukkha",
+      "kort": "lidelse og utilfredshet, som ifølge buddhismen preger livet"
+    },
+    {
+      "begrep": "Den åttedelte vei",
+      "kort": "veien ut av lidelsen, delt i visdom, moral og meditasjon"
+    },
+    {
+      "begrep": "Nirvana",
+      "kort": "tilstanden der lidelsen og gjenfødelsen opphører"
+    },
+    {
+      "begrep": "De tre juvelene",
+      "kort": "Buddha, dharma (læren) og sangha (fellesskapet)"
+    },
+    {
+      "begrep": "Sangha",
+      "kort": "fellesskapet av munker, nonner og troende"
+    },
+    {
+      "begrep": "Theravada",
+      "kort": "buddhistisk retning i Sri Lanka, Thailand og Myanmar, med vekt på klosterliv"
+    },
+    {
+      "begrep": "Mahayana",
+      "kort": "buddhistisk retning i Kina, Japan, Korea og Vietnam, med vekt på bodhisattvaer"
+    },
+    {
+      "begrep": "Dalai Lama",
+      "kort": "leder i tibetansk buddhisme"
+    },
+    {
+      "begrep": "Vesak",
+      "kort": "høytid til minne om Buddhas fødsel, oppvåkning og død"
+    }
+  ]
 }
