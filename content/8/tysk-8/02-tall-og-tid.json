@@ -497,5 +497,87 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "zwölf",
+      "kort": "12"
+    },
+    {
+      "begrep": "zwanzig",
+      "kort": "20"
+    },
+    {
+      "begrep": "einundzwanzig",
+      "kort": "21 – enerne kommer før tierne"
+    },
+    {
+      "begrep": "dreißig",
+      "kort": "30 – skrives med ß"
+    },
+    {
+      "begrep": "hundert",
+      "kort": "100"
+    },
+    {
+      "begrep": "Montag",
+      "kort": "mandag"
+    },
+    {
+      "begrep": "Mittwoch",
+      "kort": "onsdag"
+    },
+    {
+      "begrep": "Donnerstag",
+      "kort": "torsdag"
+    },
+    {
+      "begrep": "Samstag",
+      "kort": "lørdag"
+    },
+    {
+      "begrep": "der Frühling",
+      "kort": "våren"
+    },
+    {
+      "begrep": "der Herbst",
+      "kort": "høsten"
+    },
+    {
+      "begrep": "Wie spät ist es?",
+      "kort": "hva er klokka?"
+    },
+    {
+      "begrep": "halb neun",
+      "kort": "halv ni (8.30)"
+    },
+    {
+      "begrep": "Viertel nach drei",
+      "kort": "kvart over tre"
+    },
+    {
+      "begrep": "Viertel vor vier",
+      "kort": "kvart på fire"
+    },
+    {
+      "begrep": "der Geburtstag",
+      "kort": "bursdagen"
+    },
+    {
+      "begrep": "das Wetter",
+      "kort": "været"
+    },
+    {
+      "begrep": "Es regnet.",
+      "kort": "det er regnvær ute"
+    },
+    {
+      "begrep": "Die Sonne scheint.",
+      "kort": "solen skinner"
+    },
+    {
+      "begrep": "Es ist kalt.",
+      "kort": "det er kaldt"
+    }
+  ]
 }

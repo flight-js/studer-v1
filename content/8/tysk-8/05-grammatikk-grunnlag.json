@@ -501,5 +501,87 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der",
+      "kort": "bestemt artikkel for hankjønn: der Hund"
+    },
+    {
+      "begrep": "die",
+      "kort": "bestemt artikkel for hunkjønn og alle ord i flertall: die Katze, die Hunde"
+    },
+    {
+      "begrep": "das",
+      "kort": "bestemt artikkel for intetkjønn: das Buch"
+    },
+    {
+      "begrep": "ein / eine",
+      "kort": "ubestemt artikkel; formen med -e står foran hunkjønnsord"
+    },
+    {
+      "begrep": "ich, du, er, sie, es",
+      "kort": "jeg, du, han, hun, den/det"
+    },
+    {
+      "begrep": "wir, ihr, sie, Sie",
+      "kort": "vi, dere, de, De (høflig)"
+    },
+    {
+      "begrep": "Stamme + ending",
+      "kort": "slik bøyes regelrette verb: wohn + e, wohn + st, wohn + t"
+    },
+    {
+      "begrep": "du wohnst",
+      "kort": "du bor"
+    },
+    {
+      "begrep": "er wohnt",
+      "kort": "han bor"
+    },
+    {
+      "begrep": "sein",
+      "kort": "å være: ich bin, du bist, er ist, wir sind, ihr seid, sie sind"
+    },
+    {
+      "begrep": "haben",
+      "kort": "å ha: ich habe, du hast, er hat"
+    },
+    {
+      "begrep": "Verbet på plass 2",
+      "kort": "i fortellende setninger står det bøyde verbalet som ledd nummer to: Heute spiele ich"
+    },
+    {
+      "begrep": "Ja/nei-spørsmål",
+      "kort": "verbet står først: Wohnst du in Oslo?"
+    },
+    {
+      "begrep": "nicht",
+      "kort": "ikke – nekter verb og adjektiver"
+    },
+    {
+      "begrep": "kein / keine",
+      "kort": "ingen, ikke noen – nekter substantiver"
+    },
+    {
+      "begrep": "-chen",
+      "kort": "ord med denne endingen er intetkjønn: das Mädchen"
+    },
+    {
+      "begrep": "können",
+      "kort": "å kunne: ich kann, du kannst, er kann"
+    },
+    {
+      "begrep": "müssen",
+      "kort": "å måtte: ich muss, du musst, er muss"
+    },
+    {
+      "begrep": "wollen",
+      "kort": "å ville: ich will, du willst, er will"
+    },
+    {
+      "begrep": "möchte",
+      "kort": "vil gjerne (høflig form), brukt når man bestiller noe"
+    }
+  ]
 }

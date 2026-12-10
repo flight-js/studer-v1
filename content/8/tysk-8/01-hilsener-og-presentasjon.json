@@ -443,5 +443,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hallo!",
+      "kort": "hei!"
+    },
+    {
+      "begrep": "Guten Morgen!",
+      "kort": "hilsen man bruker om formiddagen"
+    },
+    {
+      "begrep": "Guten Tag!",
+      "kort": "god dag! (litt formelt)"
+    },
+    {
+      "begrep": "Tschüs!",
+      "kort": "ha det! (uformelt)"
+    },
+    {
+      "begrep": "Auf Wiedersehen!",
+      "kort": "ha det bra! (formelt)"
+    },
+    {
+      "begrep": "Wie heißt du?",
+      "kort": "hva heter du?"
+    },
+    {
+      "begrep": "Ich heiße …",
+      "kort": "jeg heter …"
+    },
+    {
+      "begrep": "Wie alt bist du?",
+      "kort": "hvor gammel er du?"
+    },
+    {
+      "begrep": "Woher kommst du?",
+      "kort": "hvor kommer du fra?"
+    },
+    {
+      "begrep": "Ich wohne in …",
+      "kort": "jeg bor i …"
+    },
+    {
+      "begrep": "Wie geht's?",
+      "kort": "hvordan går det?"
+    },
+    {
+      "begrep": "du / Sie",
+      "kort": "du (uformelt) / De (høflig til voksne du ikke kjenner)"
+    },
+    {
+      "begrep": "Danke",
+      "kort": "takk"
+    },
+    {
+      "begrep": "Bitte",
+      "kort": "vær så snill / vær så god"
+    },
+    {
+      "begrep": "Entschuldigung",
+      "kort": "unnskyld"
+    },
+    {
+      "begrep": "ß",
+      "kort": "bokstaven Eszett, uttales som dobbel s, som i heißen"
+    }
+  ]
 }

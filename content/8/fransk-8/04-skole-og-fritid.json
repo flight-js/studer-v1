@@ -439,5 +439,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "ma matière préférée",
+      "kort": "yndlingsfaget mitt"
+    },
+    {
+      "begrep": "les maths",
+      "kort": "matte"
+    },
+    {
+      "begrep": "l'EPS",
+      "kort": "kroppsøving"
+    },
+    {
+      "begrep": "l'histoire",
+      "kort": "skolefaget om fortiden"
+    },
+    {
+      "begrep": "C'est ennuyeux.",
+      "kort": "det er kjedelig"
+    },
+    {
+      "begrep": "facile / difficile",
+      "kort": "lett / vanskelig"
+    },
+    {
+      "begrep": "le professeur / le prof",
+      "kort": "læreren"
+    },
+    {
+      "begrep": "J'aime lire.",
+      "kort": "jeg liker å lese"
+    },
+    {
+      "begrep": "Je n'aime pas nager.",
+      "kort": "jeg liker ikke å svømme"
+    },
+    {
+      "begrep": "jouer au foot",
+      "kort": "spille fotball"
+    },
+    {
+      "begrep": "jouer de la guitare",
+      "kort": "spille gitar"
+    },
+    {
+      "begrep": "dessiner",
+      "kort": "å tegne"
+    },
+    {
+      "begrep": "le week-end",
+      "kort": "i helgen"
+    },
+    {
+      "begrep": "souvent / parfois / jamais",
+      "kort": "ofte / noen ganger / aldri"
+    },
+    {
+      "begrep": "le collège",
+      "kort": "ungdomsskolen i Frankrike, for elever fra ca. 11 til 15 år"
+    },
+    {
+      "begrep": "karakter 0–20",
+      "kort": "Frankrikes vanlige skala for vurdering i skolen; 10 regnes som bestått"
+    }
+  ]
 }

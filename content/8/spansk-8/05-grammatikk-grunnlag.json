@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el / la / los / las",
+      "kort": "bestemt artikkel: hankjønn / hunkjønn / flertall hankjønn / flertall hunkjønn"
+    },
+    {
+      "begrep": "un / una",
+      "kort": "ubestemt artikkel: en / ei"
+    },
+    {
+      "begrep": "yo, tú, él, ella, usted",
+      "kort": "jeg, du, han, hun, De"
+    },
+    {
+      "begrep": "nosotros, vosotros, ellos, ustedes",
+      "kort": "vi, dere (Spania), de, dere/De"
+    },
+    {
+      "begrep": "hablo, hablas, habla",
+      "kort": "jeg snakker, du snakker, han/hun snakker"
+    },
+    {
+      "begrep": "hablamos, habláis, hablan",
+      "kort": "vi snakker, dere snakker, de snakker"
+    },
+    {
+      "begrep": "como / vivo",
+      "kort": "jeg spiser / jeg bor"
+    },
+    {
+      "begrep": "ser: soy, eres, es",
+      "kort": "å være (identitet og egenskaper): jeg er, du er, han/hun er"
+    },
+    {
+      "begrep": "estar: estoy, estás, está",
+      "kort": "å være (tilstand og sted): jeg er, du er, han/hun er"
+    },
+    {
+      "begrep": "ser eller estar?",
+      "kort": "ser for identitet og egenskaper, det andre verbet for tilstand og sted"
+    },
+    {
+      "begrep": "tener: tengo, tienes, tiene",
+      "kort": "å ha: jeg har, du har, han/hun har"
+    },
+    {
+      "begrep": "no + verb",
+      "kort": "nektelse: No hablo alemán"
+    },
+    {
+      "begrep": "¿dónde? ¿cuándo? ¿por qué?",
+      "kort": "hvor? når? hvorfor?"
+    },
+    {
+      "begrep": "Hablo español.",
+      "kort": "jeg snakker spansk – pronomenet sløyfes ofte"
+    },
+    {
+      "begrep": "ciudad – ciudades",
+      "kort": "ord på konsonant får -es i flertall"
+    }
+  ]
 }

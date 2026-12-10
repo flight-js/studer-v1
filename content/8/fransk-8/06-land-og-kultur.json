@@ -462,5 +462,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la France – Paris",
+      "kort": "Frankrike, med hovedstaden ved Seinen"
+    },
+    {
+      "begrep": "la francophonie",
+      "kort": "fellesskapet av fransktalende land og mennesker"
+    },
+    {
+      "begrep": "la Seine",
+      "kort": "elva som renner gjennom Paris"
+    },
+    {
+      "begrep": "le Mont Blanc",
+      "kort": "det høyeste fjellet i Alpene"
+    },
+    {
+      "begrep": "la baguette",
+      "kort": "langt, sprøtt fransk brød"
+    },
+    {
+      "begrep": "la boulangerie",
+      "kort": "bakeriet"
+    },
+    {
+      "begrep": "le fromage",
+      "kort": "osten – Frankrike har flere hundre sorter"
+    },
+    {
+      "begrep": "les crêpes",
+      "kort": "tynne pannekaker fra Bretagne"
+    },
+    {
+      "begrep": "le 14 juillet",
+      "kort": "Frankrikes nasjonaldag"
+    },
+    {
+      "begrep": "la Chandeleur",
+      "kort": "2. februar, da man spiser crêpes"
+    },
+    {
+      "begrep": "le poisson d'avril",
+      "kort": "aprilspøk der man fester en papirfisk på ryggen til noen"
+    },
+    {
+      "begrep": "Liberté, égalité, fraternité",
+      "kort": "frihet, likhet, brorskap – Frankrikes motto"
+    },
+    {
+      "begrep": "la tour Eiffel",
+      "kort": "jerntårnet i Paris, bygd til verdensutstillingen i 1889"
+    },
+    {
+      "begrep": "le Tour de France",
+      "kort": "verdens mest kjente sykkelritt"
+    },
+    {
+      "begrep": "Karl Johan",
+      "kort": "den franske marskalken Bernadotte, konge av Sverige og Norge fra 1818"
+    }
+  ]
 }

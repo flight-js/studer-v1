@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el padre / la madre",
+      "kort": "faren / moren"
+    },
+    {
+      "begrep": "los padres",
+      "kort": "foreldrene"
+    },
+    {
+      "begrep": "el hermano / la hermana",
+      "kort": "broren / søsteren"
+    },
+    {
+      "begrep": "los hermanos",
+      "kort": "brødrene, eller søsknene"
+    },
+    {
+      "begrep": "los abuelos",
+      "kort": "besteforeldrene"
+    },
+    {
+      "begrep": "el tío / la tía",
+      "kort": "onkelen / tanten"
+    },
+    {
+      "begrep": "el primo / la prima",
+      "kort": "fetteren / kusinen"
+    },
+    {
+      "begrep": "el perro / el gato",
+      "kort": "hunden / katten"
+    },
+    {
+      "begrep": "mi / mis",
+      "kort": "min, mitt / mine"
+    },
+    {
+      "begrep": "Tengo un hermano.",
+      "kort": "jeg har en bror"
+    },
+    {
+      "begrep": "No tengo hermanos.",
+      "kort": "jeg har ingen søsken"
+    },
+    {
+      "begrep": "simpático / simpática",
+      "kort": "hyggelig"
+    },
+    {
+      "begrep": "divertido / divertida",
+      "kort": "morsom"
+    },
+    {
+      "begrep": "Tiene los ojos azules.",
+      "kort": "han/hun har blå øyne"
+    },
+    {
+      "begrep": "mi mejor amigo",
+      "kort": "min beste venn"
+    },
+    {
+      "begrep": "el novio / la novia",
+      "kort": "kjæresten"
+    }
+  ]
 }

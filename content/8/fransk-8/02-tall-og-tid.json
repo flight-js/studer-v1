@@ -511,5 +511,91 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "onze",
+      "kort": "11"
+    },
+    {
+      "begrep": "douze",
+      "kort": "12"
+    },
+    {
+      "begrep": "seize",
+      "kort": "16"
+    },
+    {
+      "begrep": "vingt",
+      "kort": "20"
+    },
+    {
+      "begrep": "vingt et un",
+      "kort": "21"
+    },
+    {
+      "begrep": "soixante-dix",
+      "kort": "70 (60 + 10)"
+    },
+    {
+      "begrep": "quatre-vingts",
+      "kort": "80 (4 × 20)"
+    },
+    {
+      "begrep": "quatre-vingt-dix",
+      "kort": "90 (4 × 20 + 10)"
+    },
+    {
+      "begrep": "cent",
+      "kort": "100"
+    },
+    {
+      "begrep": "lundi",
+      "kort": "mandag"
+    },
+    {
+      "begrep": "mercredi",
+      "kort": "onsdag"
+    },
+    {
+      "begrep": "samedi",
+      "kort": "lørdag"
+    },
+    {
+      "begrep": "août",
+      "kort": "august"
+    },
+    {
+      "begrep": "le printemps",
+      "kort": "våren"
+    },
+    {
+      "begrep": "Quelle heure est-il ?",
+      "kort": "hva er klokka?"
+    },
+    {
+      "begrep": "huit heures et demie",
+      "kort": "halv ni (8.30)"
+    },
+    {
+      "begrep": "neuf heures moins le quart",
+      "kort": "kvart på ni (8.45)"
+    },
+    {
+      "begrep": "Quel temps fait-il ?",
+      "kort": "hvordan er været?"
+    },
+    {
+      "begrep": "Il fait beau.",
+      "kort": "det er fint vær"
+    },
+    {
+      "begrep": "Il pleut.",
+      "kort": "det regner"
+    },
+    {
+      "begrep": "Il fait froid.",
+      "kort": "det er kaldt"
+    }
+  ]
 }

@@ -435,5 +435,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le / la / l' / les",
+      "kort": "bestemt artikkel: hankjønn / hunkjønn / foran vokal / flertall"
+    },
+    {
+      "begrep": "un / une / des",
+      "kort": "ubestemt artikkel: hankjønn / hunkjønn / flertall"
+    },
+    {
+      "begrep": "je, tu, il, elle, on",
+      "kort": "jeg, du, han, hun, man/vi"
+    },
+    {
+      "begrep": "nous, vous, ils, elles",
+      "kort": "vi, dere/De, de (hankjønn eller blandet), de (hunkjønn)"
+    },
+    {
+      "begrep": "je parle",
+      "kort": "jeg snakker"
+    },
+    {
+      "begrep": "nous parlons",
+      "kort": "vi snakker"
+    },
+    {
+      "begrep": "vous parlez",
+      "kort": "dere snakker / De snakker"
+    },
+    {
+      "begrep": "ils parlent",
+      "kort": "de snakker – -ent uttales ikke"
+    },
+    {
+      "begrep": "être: je suis, tu es, il est",
+      "kort": "å være: jeg er, du er, han er"
+    },
+    {
+      "begrep": "nous sommes, vous êtes, ils sont",
+      "kort": "vi er, dere er, de er"
+    },
+    {
+      "begrep": "avoir: j'ai, tu as, il a",
+      "kort": "å ha: jeg har, du har, han har"
+    },
+    {
+      "begrep": "nous avons, vous avez, ils ont",
+      "kort": "vi har, dere har, de har"
+    },
+    {
+      "begrep": "ne … pas",
+      "kort": "ikke – står rundt verbet"
+    },
+    {
+      "begrep": "est-ce que",
+      "kort": "innleder et spørsmål: Est-ce que tu parles français ?"
+    },
+    {
+      "begrep": "Elisjon",
+      "kort": "je, le, la og ne mister vokalen foran vokal: j'aime, l'ami"
+    },
+    {
+      "begrep": "un chat noir",
+      "kort": "en svart katt – de fleste adjektiver står etter substantivet"
+    }
+  ]
 }

@@ -444,5 +444,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "mi asignatura favorita",
+      "kort": "yndlingsfaget mitt"
+    },
+    {
+      "begrep": "las matemáticas",
+      "kort": "matte"
+    },
+    {
+      "begrep": "la educación física",
+      "kort": "kroppsøving"
+    },
+    {
+      "begrep": "la historia",
+      "kort": "skolefaget om fortiden"
+    },
+    {
+      "begrep": "aburrido / aburrida",
+      "kort": "kjedelig"
+    },
+    {
+      "begrep": "fácil / difícil",
+      "kort": "lett / vanskelig"
+    },
+    {
+      "begrep": "el profesor / la profesora",
+      "kort": "læreren"
+    },
+    {
+      "begrep": "Me gusta leer.",
+      "kort": "jeg liker å lese"
+    },
+    {
+      "begrep": "Me gustan los deportes.",
+      "kort": "jeg liker sport (verbet står i flertall fordi sport er flertall)"
+    },
+    {
+      "begrep": "No me gusta nadar.",
+      "kort": "jeg liker ikke å svømme"
+    },
+    {
+      "begrep": "Me encanta la música.",
+      "kort": "jeg elsker musikk"
+    },
+    {
+      "begrep": "jugar al fútbol",
+      "kort": "spille fotball"
+    },
+    {
+      "begrep": "tocar la guitarra",
+      "kort": "spille gitar"
+    },
+    {
+      "begrep": "dibujar",
+      "kort": "å tegne"
+    },
+    {
+      "begrep": "los fines de semana",
+      "kort": "i helgene"
+    },
+    {
+      "begrep": "a veces / nunca",
+      "kort": "noen ganger / aldri"
+    },
+    {
+      "begrep": "la ESO",
+      "kort": "den obligatoriske ungdomsskolen i Spania, 12–16 år"
+    }
+  ]
 }

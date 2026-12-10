@@ -480,5 +480,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "España – Madrid",
+      "kort": "Spania, med hovedstaden på høysletta midt i landet"
+    },
+    {
+      "begrep": "las comunidades autónomas",
+      "kort": "Spanias 17 autonome regioner"
+    },
+    {
+      "begrep": "Latinoamérica",
+      "kort": "landene sør for USA, der spansk eller portugisisk er hovedspråk"
+    },
+    {
+      "begrep": "México",
+      "kort": "landet med flest spansktalende i verden"
+    },
+    {
+      "begrep": "Machu Picchu",
+      "kort": "inkaby i fjellene i Peru"
+    },
+    {
+      "begrep": "las tapas",
+      "kort": "små retter som deles"
+    },
+    {
+      "begrep": "la paella",
+      "kort": "risrett fra Valencia"
+    },
+    {
+      "begrep": "la tortilla española",
+      "kort": "potetomelett"
+    },
+    {
+      "begrep": "los churros",
+      "kort": "friterte deigstenger, ofte med sjokolade"
+    },
+    {
+      "begrep": "la Semana Santa",
+      "kort": "påskeuken, med store prosesjoner"
+    },
+    {
+      "begrep": "el Día de Muertos",
+      "kort": "de dødes dag i Mexico, 1.–2. november"
+    },
+    {
+      "begrep": "los Reyes Magos",
+      "kort": "de tre vise menn, som gir barna gaver 6. januar"
+    },
+    {
+      "begrep": "las doce uvas",
+      "kort": "tolv druer som spises ved midnatt på nyttårsaften"
+    },
+    {
+      "begrep": "el flamenco",
+      "kort": "dans og musikk fra Andalucía"
+    },
+    {
+      "begrep": "Gaudí",
+      "kort": "arkitekten bak Sagrada Família i Barcelona"
+    },
+    {
+      "begrep": "Frida Kahlo",
+      "kort": "kjent meksikansk kunstner"
+    }
+  ]
 }

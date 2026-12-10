@@ -468,5 +468,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Deutschland – Berlin",
+      "kort": "Tyskland, med hovedstaden ved elva Spree"
+    },
+    {
+      "begrep": "Österreich – Wien",
+      "kort": "Østerrike, med hovedstaden ved Donau"
+    },
+    {
+      "begrep": "die Schweiz – Bern",
+      "kort": "Sveits, med fire offisielle språk og hovedstad ved elva Aare"
+    },
+    {
+      "begrep": "die Bundesländer",
+      "kort": "Tysklands 16 delstater"
+    },
+    {
+      "begrep": "der Rhein",
+      "kort": "Rhinen, en av Tysklands viktigste elver"
+    },
+    {
+      "begrep": "die Alpen",
+      "kort": "fjellkjeden i Sør-Tyskland, Østerrike og Sveits"
+    },
+    {
+      "begrep": "die Brezel",
+      "kort": "kringle av brød"
+    },
+    {
+      "begrep": "Kaffee und Kuchen",
+      "kort": "tradisjon med en kopp og et kakestykke om ettermiddagen"
+    },
+    {
+      "begrep": "das Oktoberfest",
+      "kort": "stor folkefest i München"
+    },
+    {
+      "begrep": "der Weihnachtsmarkt",
+      "kort": "julemarkedet"
+    },
+    {
+      "begrep": "Fasching / Karneval",
+      "kort": "fest med utkledning og opptog før fasten"
+    },
+    {
+      "begrep": "Brødrene Grimm",
+      "kort": "samlet eventyr som Hans og Grete og Rødhette"
+    },
+    {
+      "begrep": "Beethoven",
+      "kort": "kjent tysk komponist"
+    },
+    {
+      "begrep": "Hanseatene",
+      "kort": "tyske handelsfolk med kontor på Bryggen i Bergen i middelalderen"
+    },
+    {
+      "begrep": "die Wiedervereinigung",
+      "kort": "gjenforeningen av Tyskland i 1990"
+    }
+  ]
 }

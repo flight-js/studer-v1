@@ -507,5 +507,91 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "once",
+      "kort": "11"
+    },
+    {
+      "begrep": "quince",
+      "kort": "15"
+    },
+    {
+      "begrep": "dieciséis",
+      "kort": "16"
+    },
+    {
+      "begrep": "veinte",
+      "kort": "20"
+    },
+    {
+      "begrep": "veintiuno",
+      "kort": "21 – skrives i ett ord"
+    },
+    {
+      "begrep": "treinta y uno",
+      "kort": "31"
+    },
+    {
+      "begrep": "cincuenta",
+      "kort": "50"
+    },
+    {
+      "begrep": "cien",
+      "kort": "100"
+    },
+    {
+      "begrep": "lunes",
+      "kort": "mandag"
+    },
+    {
+      "begrep": "miércoles",
+      "kort": "onsdag"
+    },
+    {
+      "begrep": "sábado",
+      "kort": "lørdag"
+    },
+    {
+      "begrep": "julio",
+      "kort": "juli"
+    },
+    {
+      "begrep": "la primavera",
+      "kort": "våren"
+    },
+    {
+      "begrep": "¿Qué hora es?",
+      "kort": "hva er klokka?"
+    },
+    {
+      "begrep": "Es la una.",
+      "kort": "klokka er ett"
+    },
+    {
+      "begrep": "Son las ocho y media.",
+      "kort": "klokka er halv ni (8.30)"
+    },
+    {
+      "begrep": "Son las nueve menos cuarto.",
+      "kort": "klokka er kvart på ni (8.45)"
+    },
+    {
+      "begrep": "¿Qué tiempo hace?",
+      "kort": "hvordan er været?"
+    },
+    {
+      "begrep": "Hace sol.",
+      "kort": "det er sol"
+    },
+    {
+      "begrep": "Llueve.",
+      "kort": "det regner"
+    },
+    {
+      "begrep": "Hace frío.",
+      "kort": "det er kaldt"
+    }
+  ]
 }

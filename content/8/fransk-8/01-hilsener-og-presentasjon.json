@@ -445,5 +445,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bonjour !",
+      "kort": "hei! / god dag!"
+    },
+    {
+      "begrep": "Salut !",
+      "kort": "hei! eller ha det! (uformelt)"
+    },
+    {
+      "begrep": "Bonsoir !",
+      "kort": "god kveld!"
+    },
+    {
+      "begrep": "Au revoir !",
+      "kort": "ha det!"
+    },
+    {
+      "begrep": "À bientôt !",
+      "kort": "vi ses snart!"
+    },
+    {
+      "begrep": "Comment tu t'appelles ?",
+      "kort": "hva heter du?"
+    },
+    {
+      "begrep": "Je m'appelle …",
+      "kort": "jeg heter …"
+    },
+    {
+      "begrep": "Tu as quel âge ?",
+      "kort": "hvor gammel er du?"
+    },
+    {
+      "begrep": "J'ai treize ans.",
+      "kort": "jeg er tretten år (bokstavelig: jeg har tretten år)"
+    },
+    {
+      "begrep": "J'habite à …",
+      "kort": "jeg bor i …"
+    },
+    {
+      "begrep": "Ça va ?",
+      "kort": "hvordan går det?"
+    },
+    {
+      "begrep": "tu / vous",
+      "kort": "du (uformelt) / De eller dere"
+    },
+    {
+      "begrep": "Merci",
+      "kort": "takk"
+    },
+    {
+      "begrep": "S'il te plaît",
+      "kort": "vær så snill"
+    },
+    {
+      "begrep": "De rien",
+      "kort": "bare hyggelig / ingen årsak"
+    },
+    {
+      "begrep": "ç",
+      "kort": "c med cedille, uttales som s: ça, garçon"
+    }
+  ]
 }

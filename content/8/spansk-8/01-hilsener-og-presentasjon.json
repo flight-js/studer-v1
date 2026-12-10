@@ -450,5 +450,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "¡Hola!",
+      "kort": "hei!"
+    },
+    {
+      "begrep": "¡Buenos días!",
+      "kort": "god morgen!"
+    },
+    {
+      "begrep": "¡Buenas tardes!",
+      "kort": "god ettermiddag!"
+    },
+    {
+      "begrep": "¡Buenas noches!",
+      "kort": "god kveld! / God natt!"
+    },
+    {
+      "begrep": "¡Adiós! / ¡Hasta luego!",
+      "kort": "ha det! / Vi ses!"
+    },
+    {
+      "begrep": "¿Cómo te llamas?",
+      "kort": "hva heter du?"
+    },
+    {
+      "begrep": "Me llamo …",
+      "kort": "jeg heter …"
+    },
+    {
+      "begrep": "¿Cuántos años tienes?",
+      "kort": "hvor gammel er du?"
+    },
+    {
+      "begrep": "Tengo trece años.",
+      "kort": "jeg er tretten år (bokstavelig: jeg har tretten år)"
+    },
+    {
+      "begrep": "¿De dónde eres?",
+      "kort": "hvor er du fra?"
+    },
+    {
+      "begrep": "Soy de Noruega.",
+      "kort": "jeg er fra Norge"
+    },
+    {
+      "begrep": "Vivo en …",
+      "kort": "jeg bor i …"
+    },
+    {
+      "begrep": "¿Qué tal?",
+      "kort": "hvordan går det?"
+    },
+    {
+      "begrep": "tú / usted",
+      "kort": "du (uformelt) / De (høflig)"
+    },
+    {
+      "begrep": "Gracias / De nada",
+      "kort": "takk / Bare hyggelig"
+    },
+    {
+      "begrep": "ñ",
+      "kort": "uttales «nj», som i España"
+    }
+  ]
 }

@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le père / la mère",
+      "kort": "faren / moren"
+    },
+    {
+      "begrep": "les parents",
+      "kort": "foreldrene"
+    },
+    {
+      "begrep": "le frère / la sœur",
+      "kort": "broren / søsteren"
+    },
+    {
+      "begrep": "les grands-parents",
+      "kort": "besteforeldrene"
+    },
+    {
+      "begrep": "l'oncle / la tante",
+      "kort": "farens eller morens bror / søster"
+    },
+    {
+      "begrep": "le cousin / la cousine",
+      "kort": "fetteren / kusinen"
+    },
+    {
+      "begrep": "la fille",
+      "kort": "datteren, eller jenta"
+    },
+    {
+      "begrep": "le chien / le chat",
+      "kort": "hunden / katten"
+    },
+    {
+      "begrep": "mon / ma / mes",
+      "kort": "min, mitt / min / mine"
+    },
+    {
+      "begrep": "J'ai un frère.",
+      "kort": "jeg har en bror"
+    },
+    {
+      "begrep": "Je n'ai pas de frères et sœurs.",
+      "kort": "jeg har ingen søsken"
+    },
+    {
+      "begrep": "gentil / gentille",
+      "kort": "snill"
+    },
+    {
+      "begrep": "drôle",
+      "kort": "morsom"
+    },
+    {
+      "begrep": "Il a les yeux bleus.",
+      "kort": "han har blå øyne"
+    },
+    {
+      "begrep": "mon meilleur ami",
+      "kort": "min beste venn"
+    },
+    {
+      "begrep": "un copain / une copine",
+      "kort": "en venn / venninne, eller kjæreste"
+    }
+  ]
 }

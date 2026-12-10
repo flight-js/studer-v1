@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Vater / die Mutter",
+      "kort": "faren / moren"
+    },
+    {
+      "begrep": "die Eltern",
+      "kort": "foreldrene"
+    },
+    {
+      "begrep": "der Bruder / die Schwester",
+      "kort": "broren / søsteren"
+    },
+    {
+      "begrep": "die Geschwister",
+      "kort": "søsknene"
+    },
+    {
+      "begrep": "die Großeltern",
+      "kort": "besteforeldrene"
+    },
+    {
+      "begrep": "der Onkel / die Tante",
+      "kort": "farens eller morens bror / søster"
+    },
+    {
+      "begrep": "der Cousin / die Cousine",
+      "kort": "fetteren / kusinen"
+    },
+    {
+      "begrep": "das Haustier",
+      "kort": "kjæledyret"
+    },
+    {
+      "begrep": "mein / meine",
+      "kort": "min, mitt / min, mine – formen med -e brukes ved hunkjønn og flertall"
+    },
+    {
+      "begrep": "Ich habe einen Bruder.",
+      "kort": "jeg har en bror"
+    },
+    {
+      "begrep": "Ich habe keine Geschwister.",
+      "kort": "jeg har ingen søsken"
+    },
+    {
+      "begrep": "nett",
+      "kort": "snill, hyggelig"
+    },
+    {
+      "begrep": "lustig",
+      "kort": "morsom"
+    },
+    {
+      "begrep": "schüchtern",
+      "kort": "sjenert"
+    },
+    {
+      "begrep": "Er hat blaue Augen.",
+      "kort": "han har blå øyne"
+    },
+    {
+      "begrep": "die Freundin",
+      "kort": "venninnen, eller kjæresten"
+    }
+  ]
 }

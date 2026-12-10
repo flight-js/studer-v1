@@ -445,5 +445,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "das Lieblingsfach",
+      "kort": "yndlingsfaget"
+    },
+    {
+      "begrep": "Sport",
+      "kort": "kroppsøving (skolefag)"
+    },
+    {
+      "begrep": "Kunst",
+      "kort": "skolefaget der man tegner, maler og former"
+    },
+    {
+      "begrep": "Geschichte",
+      "kort": "historie"
+    },
+    {
+      "begrep": "interessant / langweilig",
+      "kort": "spennende / kjedelig"
+    },
+    {
+      "begrep": "leicht / schwer",
+      "kort": "lett / vanskelig"
+    },
+    {
+      "begrep": "der Lehrer / die Lehrerin",
+      "kort": "læreren"
+    },
+    {
+      "begrep": "Ich spiele gern Fußball.",
+      "kort": "jeg liker å spille fotball"
+    },
+    {
+      "begrep": "Was machst du gern?",
+      "kort": "hva liker du å gjøre?"
+    },
+    {
+      "begrep": "lesen",
+      "kort": "å lese"
+    },
+    {
+      "begrep": "schwimmen",
+      "kort": "å svømme"
+    },
+    {
+      "begrep": "zeichnen",
+      "kort": "å tegne"
+    },
+    {
+      "begrep": "am Wochenende",
+      "kort": "i helgen"
+    },
+    {
+      "begrep": "manchmal",
+      "kort": "noen ganger"
+    },
+    {
+      "begrep": "nie",
+      "kort": "aldri"
+    },
+    {
+      "begrep": "Note 1",
+      "kort": "den beste karakteren i tysk skole"
+    }
+  ]
 }
