@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Federico García Lorca",
+      "kort": "andalusisk dikter og dramatiker, drept i 1936"
+    },
+    {
+      "begrep": "Romancero gitano",
+      "kort": "diktsamling av Lorca (1928)"
+    },
+    {
+      "begrep": "La casa de Bernarda Alba",
+      "kort": "Lorca-skuespill (1936) om en mor som sperrer inne døtrene sine"
+    },
+    {
+      "begrep": "el qué dirán",
+      "kort": "hva folk sier – frykten for sladder"
+    },
+    {
+      "begrep": "Gabriela Mistral",
+      "kort": "chilensk dikter, første latinamerikanske Nobelprisvinner i litteratur (1945)"
+    },
+    {
+      "begrep": "Julio Cortázar",
+      "kort": "argentinsk forfatter av korte, ofte fantastiske fortellinger"
+    },
+    {
+      "begrep": "Continuidad de los parques",
+      "kort": "Cortázar-fortelling der leseren blir offer i romanen han leser"
+    },
+    {
+      "begrep": "el cuento",
+      "kort": "den korte fortellingen"
+    },
+    {
+      "begrep": "el realismo mágico",
+      "kort": "litterær stil der overnaturlige hendelser skildres som helt vanlige"
+    },
+    {
+      "begrep": "el/la protagonista",
+      "kort": "hovedpersonen"
+    },
+    {
+      "begrep": "la trama",
+      "kort": "handlingen"
+    },
+    {
+      "begrep": "el símbolo",
+      "kort": "symbolet"
+    },
+    {
+      "begrep": "un final sorprendente",
+      "kort": "en overraskende slutt"
+    },
+    {
+      "begrep": "El texto trata de …",
+      "kort": "teksten handler om …"
+    },
+    {
+      "begrep": "Me identifico con …",
+      "kort": "jeg kjenner meg igjen i …"
+    }
+  ]
 }

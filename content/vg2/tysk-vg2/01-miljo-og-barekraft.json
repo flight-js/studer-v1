@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Klimawandel",
+      "kort": "den globale oppvarmingen og endringene den fører med seg"
+    },
+    {
+      "begrep": "die Umwelt",
+      "kort": "miljøet"
+    },
+    {
+      "begrep": "umweltfreundlich",
+      "kort": "miljøvennlig"
+    },
+    {
+      "begrep": "die Nachhaltigkeit",
+      "kort": "bærekraften"
+    },
+    {
+      "begrep": "erneuerbare Energien",
+      "kort": "kraft fra sol, vind og vann som ikke tar slutt"
+    },
+    {
+      "begrep": "der Müll",
+      "kort": "avfallet"
+    },
+    {
+      "begrep": "recyceln",
+      "kort": "gjenvinne"
+    },
+    {
+      "begrep": "der CO₂-Ausstoß",
+      "kort": "CO₂-utslippet"
+    },
+    {
+      "begrep": "das Tempolimit",
+      "kort": "fartsgrensen"
+    },
+    {
+      "begrep": "Der Müll wird getrennt.",
+      "kort": "avfallet blir sortert. (passiv)"
+    },
+    {
+      "begrep": "Der Müll muss getrennt werden.",
+      "kort": "avfallet må sorteres. (passiv med modalverb)"
+    },
+    {
+      "begrep": "Man sollte …",
+      "kort": "man burde …"
+    },
+    {
+      "begrep": "Es wäre besser, wenn …",
+      "kort": "det ville vært bedre om …"
+    },
+    {
+      "begrep": "Ich bin der Meinung, dass …",
+      "kort": "jeg mener at …"
+    },
+    {
+      "begrep": "Zusammenfassend …",
+      "kort": "oppsummert …"
+    }
+  ]
 }

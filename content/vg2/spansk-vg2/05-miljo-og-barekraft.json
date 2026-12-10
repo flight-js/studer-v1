@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el cambio climático",
+      "kort": "klimaendringene"
+    },
+    {
+      "begrep": "el medio ambiente",
+      "kort": "miljøet"
+    },
+    {
+      "begrep": "la sostenibilidad",
+      "kort": "bærekraften"
+    },
+    {
+      "begrep": "las energías renovables",
+      "kort": "kraft fra sol, vind og vann som ikke tar slutt"
+    },
+    {
+      "begrep": "la sequía",
+      "kort": "tørken"
+    },
+    {
+      "begrep": "los incendios forestales",
+      "kort": "skogbrannene"
+    },
+    {
+      "begrep": "la deforestación",
+      "kort": "avskogingen"
+    },
+    {
+      "begrep": "reciclar",
+      "kort": "gjenvinne"
+    },
+    {
+      "begrep": "¡Recicla!",
+      "kort": "gjenvinn! (imperativ, tú)"
+    },
+    {
+      "begrep": "¡Haz!",
+      "kort": "gjør! (imperativ av hacer)"
+    },
+    {
+      "begrep": "¡No uses plástico!",
+      "kort": "ikke bruk plast! (nektende imperativ med subjuntivo)"
+    },
+    {
+      "begrep": "Es necesario que + subjuntivo",
+      "kort": "det er nødvendig at …"
+    },
+    {
+      "begrep": "Habría que …",
+      "kort": "man burde …"
+    },
+    {
+      "begrep": "Desde mi punto de vista, …",
+      "kort": "fra mitt synspunkt …"
+    },
+    {
+      "begrep": "En conclusión, …",
+      "kort": "avslutningsvis …"
+    }
+  ]
 }

@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "las redes sociales",
+      "kort": "sosiale medier"
+    },
+    {
+      "begrep": "el móvil / el celular",
+      "kort": "mobilen (Spania / Latin-Amerika)"
+    },
+    {
+      "begrep": "el tiempo de pantalla",
+      "kort": "skjermtiden"
+    },
+    {
+      "begrep": "compartir",
+      "kort": "dele"
+    },
+    {
+      "begrep": "la inteligencia artificial (IA)",
+      "kort": "datasystemer som lærer og etterligner menneskelig tenkning (KI)"
+    },
+    {
+      "begrep": "la protección de datos",
+      "kort": "personvernet"
+    },
+    {
+      "begrep": "los bulos",
+      "kort": "falske nyheter (Spania)"
+    },
+    {
+      "begrep": "estar enganchado/a",
+      "kort": "være hekta"
+    },
+    {
+      "begrep": "hablando / comiendo",
+      "kort": "gerundium av «å snakke» og «å spise», brukt med estar for pågående handling"
+    },
+    {
+      "begrep": "leyendo / durmiendo",
+      "kort": "uregelmessig gerundium av leer / dormir"
+    },
+    {
+      "begrep": "Estoy chateando.",
+      "kort": "jeg chatter (akkurat nå)"
+    },
+    {
+      "begrep": "Sigue lloviendo.",
+      "kort": "det fortsetter å regne"
+    },
+    {
+      "begrep": "Llevo dos horas estudiando.",
+      "kort": "jeg har lest i to timer"
+    },
+    {
+      "begrep": "Acabo de …",
+      "kort": "jeg har nettopp …"
+    },
+    {
+      "begrep": "Para terminar, …",
+      "kort": "for å avslutte …"
+    }
+  ]
 }

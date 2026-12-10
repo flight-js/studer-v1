@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "un año en el extranjero",
+      "kort": "et år i utlandet"
+    },
+    {
+      "begrep": "el intercambio",
+      "kort": "utvekslingen"
+    },
+    {
+      "begrep": "la beca",
+      "kort": "stipendet"
+    },
+    {
+      "begrep": "el voluntariado",
+      "kort": "frivillig arbeid"
+    },
+    {
+      "begrep": "una familia de acogida",
+      "kort": "en vertsfamilie"
+    },
+    {
+      "begrep": "las habilidades",
+      "kort": "ferdighetene"
+    },
+    {
+      "begrep": "la carta de presentación",
+      "kort": "søknadsbrevet"
+    },
+    {
+      "begrep": "Me dirijo a usted para solicitar …",
+      "kort": "jeg henvender meg til Dem for å søke …"
+    },
+    {
+      "begrep": "Mis puntos fuertes son …",
+      "kort": "mine sterke sider er …"
+    },
+    {
+      "begrep": "Háblame de ti.",
+      "kort": "fortell om deg selv"
+    },
+    {
+      "begrep": "Si tuviera dinero, viajaría …",
+      "kort": "hvis jeg hadde penger, ville jeg reist …"
+    },
+    {
+      "begrep": "tuviera",
+      "kort": "imperfecto de subjuntivo av tener"
+    },
+    {
+      "begrep": "fuera",
+      "kort": "imperfecto de subjuntivo av ser og ir"
+    },
+    {
+      "begrep": "Si pudiera elegir, …",
+      "kort": "hvis jeg kunne velge, …"
+    },
+    {
+      "begrep": "independiente",
+      "kort": "selvstendig"
+    }
+  ]
 }

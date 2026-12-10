@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die Kurzgeschichte",
+      "kort": "novellen – kort fortelling"
+    },
+    {
+      "begrep": "der Wendepunkt",
+      "kort": "vendepunktet"
+    },
+    {
+      "begrep": "das offene Ende",
+      "kort": "den åpne slutten"
+    },
+    {
+      "begrep": "Wolfgang Borchert",
+      "kort": "forfatter av Kurzgeschichte-klassikeren «Das Brot» (1946)"
+    },
+    {
+      "begrep": "Das Brot",
+      "kort": "novelle om et ektepar, fattigdom og en skånsom løgn i etterkrigstiden"
+    },
+    {
+      "begrep": "Bertolt Brecht",
+      "kort": "dramatiker som skapte det episke teateret"
+    },
+    {
+      "begrep": "der Verfremdungseffekt",
+      "kort": "fremmedgjøringseffekten – får publikum til å tenke kritisk"
+    },
+    {
+      "begrep": "Mutter Courage und ihre Kinder",
+      "kort": "kjent skuespill av Brecht"
+    },
+    {
+      "begrep": "die Hauptfigur",
+      "kort": "hovedpersonen"
+    },
+    {
+      "begrep": "der Erzähler",
+      "kort": "fortelleren"
+    },
+    {
+      "begrep": "die Handlung",
+      "kort": "det som skjer i en fortelling, hendelsesforløpet"
+    },
+    {
+      "begrep": "die Stimmung",
+      "kort": "stemningen"
+    },
+    {
+      "begrep": "In der Geschichte geht es um …",
+      "kort": "fortellingen handler om …"
+    },
+    {
+      "begrep": "Die Geschichte hat mich berührt.",
+      "kort": "fortellingen rørte meg"
+    },
+    {
+      "begrep": "Sammensatte ord",
+      "kort": "del dem opp: Brotschneidemaschine = brød + skjære + maskin"
+    }
+  ]
 }

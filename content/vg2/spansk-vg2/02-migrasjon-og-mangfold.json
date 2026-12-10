@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la migración",
+      "kort": "flytting av mennesker mellom land eller regioner"
+    },
+    {
+      "begrep": "la frontera",
+      "kort": "grensen"
+    },
+    {
+      "begrep": "los latinos / los hispanos",
+      "kort": "personer i USA med røtter i Mellom- og Sør-Amerika"
+    },
+    {
+      "begrep": "el spanglish",
+      "kort": "blanding av spansk og engelsk"
+    },
+    {
+      "begrep": "la identidad",
+      "kort": "hvem man er og hva man føler tilhørighet til"
+    },
+    {
+      "begrep": "las raíces",
+      "kort": "røttene"
+    },
+    {
+      "begrep": "el sentido de pertenencia",
+      "kort": "tilhørigheten"
+    },
+    {
+      "begrep": "bilingüe",
+      "kort": "tospråklig"
+    },
+    {
+      "begrep": "echar de menos",
+      "kort": "savne"
+    },
+    {
+      "begrep": "ni de aquí, ni de allá",
+      "kort": "verken herfra eller derfra"
+    },
+    {
+      "begrep": "Dijo que estaba cansado.",
+      "kort": "han sa at han var trøtt. (presens → imperfecto)"
+    },
+    {
+      "begrep": "Dijo que había comido.",
+      "kort": "han sa at han hadde spist. (indefinido → pluscuamperfecto)"
+    },
+    {
+      "begrep": "Dijo que vendría.",
+      "kort": "han sa at han ville komme. (futuro → condicional)"
+    },
+    {
+      "begrep": "al día siguiente",
+      "kort": "dagen etter"
+    },
+    {
+      "begrep": "enriquecer",
+      "kort": "berike"
+    }
+  ]
 }

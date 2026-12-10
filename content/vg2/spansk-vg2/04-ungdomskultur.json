@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "San Fermín",
+      "kort": "fest i Pamplona i juli, kjent for oksene i gatene"
+    },
+    {
+      "begrep": "Las Fallas",
+      "kort": "fest i Valencia i mars der figurer brennes"
+    },
+    {
+      "begrep": "La Tomatina",
+      "kort": "festival i Buñol i august der folk kaster tonnevis av røde grønnsaker på hverandre"
+    },
+    {
+      "begrep": "el Día de Muertos",
+      "kort": "de dødes dag i Mexico, 1.–2. november"
+    },
+    {
+      "begrep": "El Clásico",
+      "kort": "fotballkampen mellom Real Madrid og FC Barcelona"
+    },
+    {
+      "begrep": "guay / mola",
+      "kort": "kult (Spania)"
+    },
+    {
+      "begrep": "vale",
+      "kort": "ok (Spania)"
+    },
+    {
+      "begrep": "chévere",
+      "kort": "kult (Colombia, Venezuela m.fl.)"
+    },
+    {
+      "begrep": "chido",
+      "kort": "kult (Mexico)"
+    },
+    {
+      "begrep": "para ti",
+      "kort": "til deg (mottaker)"
+    },
+    {
+      "begrep": "para aprender",
+      "kort": "for å lære (formål)"
+    },
+    {
+      "begrep": "por la lluvia",
+      "kort": "på grunn av regnet (årsak)"
+    },
+    {
+      "begrep": "gracias por",
+      "kort": "takk for"
+    },
+    {
+      "begrep": "por la mañana",
+      "kort": "om morgenen"
+    },
+    {
+      "begrep": "quedar con amigos",
+      "kort": "møte venner"
+    }
+  ]
 }

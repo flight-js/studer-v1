@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "das Auslandsjahr",
+      "kort": "utenlandsåret"
+    },
+    {
+      "begrep": "Erasmus+",
+      "kort": "EUs utvekslingsprogram i utdanning"
+    },
+    {
+      "begrep": "das Studium",
+      "kort": "utdanning ved universitet eller høyskole"
+    },
+    {
+      "begrep": "die Gastfamilie",
+      "kort": "vertsfamilien"
+    },
+    {
+      "begrep": "das Freiwillige Soziale Jahr (FSJ)",
+      "kort": "et frivillig sosialt år"
+    },
+    {
+      "begrep": "die Sprachkenntnisse",
+      "kort": "språkkunnskapene"
+    },
+    {
+      "begrep": "die Erfahrung",
+      "kort": "erfaringen"
+    },
+    {
+      "begrep": "Ich bewerbe mich um …",
+      "kort": "jeg søker på …"
+    },
+    {
+      "begrep": "Meine Stärken sind …",
+      "kort": "mine sterke sider er …"
+    },
+    {
+      "begrep": "Sehr geehrte Frau Müller,",
+      "kort": "formell hilsen med navn"
+    },
+    {
+      "begrep": "hätte … gemacht",
+      "kort": "ville ha gjort (konjunktiv II i fortid)"
+    },
+    {
+      "begrep": "wäre … gefahren",
+      "kort": "ville ha reist (konjunktiv II i fortid)"
+    },
+    {
+      "begrep": "Das hätte ich nicht gedacht!",
+      "kort": "det hadde jeg ikke trodd!"
+    },
+    {
+      "begrep": "selbstständig",
+      "kort": "selvstendig"
+    },
+    {
+      "begrep": "Über eine Einladung würde ich mich freuen.",
+      "kort": "jeg ville blitt glad for en invitasjon (til intervju)"
+    }
+  ]
 }

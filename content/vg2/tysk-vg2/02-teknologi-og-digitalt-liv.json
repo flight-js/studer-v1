@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die sozialen Medien",
+      "kort": "plattformer som TikTok og Instagram der brukerne deler innhold"
+    },
+    {
+      "begrep": "die Bildschirmzeit",
+      "kort": "skjermtiden"
+    },
+    {
+      "begrep": "teilen",
+      "kort": "dele"
+    },
+    {
+      "begrep": "die künstliche Intelligenz (KI)",
+      "kort": "datasystemer som lærer og etterligner menneskelig tenkning"
+    },
+    {
+      "begrep": "der Datenschutz",
+      "kort": "personvernet"
+    },
+    {
+      "begrep": "die Falschmeldung",
+      "kort": "den falske nyheten"
+    },
+    {
+      "begrep": "süchtig",
+      "kort": "avhengig"
+    },
+    {
+      "begrep": "Es ist wichtig, kritisch zu sein.",
+      "kort": "det er viktig å være skeptisk og vurderende"
+    },
+    {
+      "begrep": "um … zu",
+      "kort": "for å"
+    },
+    {
+      "begrep": "ohne … zu",
+      "kort": "uten å"
+    },
+    {
+      "begrep": "statt … zu",
+      "kort": "i stedet for å"
+    },
+    {
+      "begrep": "anzurufen",
+      "kort": "å ringe (zu inni verb med prefiks)"
+    },
+    {
+      "begrep": "der Vorteil / der Nachteil",
+      "kort": "fordelen / ulempen"
+    },
+    {
+      "begrep": "In meiner Präsentation geht es um …",
+      "kort": "presentasjonen min handler om …"
+    },
+    {
+      "begrep": "Abschließend …",
+      "kort": "til slutt …"
+    }
+  ]
 }

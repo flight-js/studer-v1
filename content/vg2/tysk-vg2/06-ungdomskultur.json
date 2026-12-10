@@ -489,5 +489,83 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Verein",
+      "kort": "foreningen, laget"
+    },
+    {
+      "begrep": "die Bundesliga",
+      "kort": "den øverste fotballigaen i Tyskland"
+    },
+    {
+      "begrep": "die Jugendsprache",
+      "kort": "ungdomsspråket"
+    },
+    {
+      "begrep": "das Jugendwort des Jahres",
+      "kort": "årets ungdomsord"
+    },
+    {
+      "begrep": "der gute Film",
+      "kort": "nominativ med bestemt artikkel: adjektivet får endelsen -e"
+    },
+    {
+      "begrep": "den guten Film",
+      "kort": "akkusativ hankjønn med bestemt artikkel: adjektivet får -en"
+    },
+    {
+      "begrep": "dem guten Film",
+      "kort": "dativ med bestemt artikkel: adjektivet får -en"
+    },
+    {
+      "begrep": "ein guter Film",
+      "kort": "nominativ hankjønn med ubestemt artikkel: adjektivet viser kjønn med -er"
+    },
+    {
+      "begrep": "eine gute Idee",
+      "kort": "en god idé"
+    },
+    {
+      "begrep": "ein gutes Buch",
+      "kort": "en god bok"
+    },
+    {
+      "begrep": "guter Kaffee",
+      "kort": "uten artikkel: adjektivet tar sterk endelse, som her -er"
+    },
+    {
+      "begrep": "Der Film ist gut.",
+      "kort": "predikativt adjektiv etter verbet får ingen endelse"
+    },
+    {
+      "begrep": "der Tandempartner",
+      "kort": "språkpartneren"
+    },
+    {
+      "begrep": "Ich bin Mitglied in …",
+      "kort": "jeg er medlem i …"
+    },
+    {
+      "begrep": "in meiner Freizeit",
+      "kort": "på fritiden min"
+    },
+    {
+      "begrep": "volljährig",
+      "kort": "myndig – i Tyskland når du er 18 år"
+    },
+    {
+      "begrep": "Jugendschutzgesetz",
+      "kort": "tysk lov om vern av barn og unge, blant annet aldersgrenser for alkohol"
+    },
+    {
+      "begrep": "dürfen / müssen",
+      "kort": "å få lov til / å måtte; man darf nicht = det er forbudt"
+    },
+    {
+      "begrep": "man muss nicht",
+      "kort": "man trenger ikke (betyr ikke at det er forbudt)"
+    }
+  ]
 }

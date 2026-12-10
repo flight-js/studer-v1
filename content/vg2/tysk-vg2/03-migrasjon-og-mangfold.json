@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Gastarbeiter",
+      "kort": "gjestearbeideren"
+    },
+    {
+      "begrep": "der Flüchtling",
+      "kort": "flyktningen"
+    },
+    {
+      "begrep": "Wir schaffen das.",
+      "kort": "vi klarer det. (Merkel, 2015)"
+    },
+    {
+      "begrep": "die Willkommenskultur",
+      "kort": "velkomstkulturen"
+    },
+    {
+      "begrep": "der Migrationshintergrund",
+      "kort": "innvandrerbakgrunnen"
+    },
+    {
+      "begrep": "die Heimat",
+      "kort": "hjemstedet"
+    },
+    {
+      "begrep": "zweisprachig",
+      "kort": "tospråklig"
+    },
+    {
+      "begrep": "die Integration",
+      "kort": "prosessen der innvandrere blir en del av samfunnet"
+    },
+    {
+      "begrep": "die Vielfalt",
+      "kort": "mangfoldet"
+    },
+    {
+      "begrep": "sich zu Hause fühlen",
+      "kort": "føle seg hjemme"
+    },
+    {
+      "begrep": "Er sagt, dass er müde ist.",
+      "kort": "han sier at han er trøtt. (muntlig indirekte tale)"
+    },
+    {
+      "begrep": "er sei",
+      "kort": "han er (konjunktiv I av sein)"
+    },
+    {
+      "begrep": "er habe",
+      "kort": "han har (konjunktiv I, brukt i indirekte tale)"
+    },
+    {
+      "begrep": "Die Lage sei schwierig.",
+      "kort": "situasjonen er (sies å være) vanskelig"
+    },
+    {
+      "begrep": "die Herausforderung",
+      "kort": "utfordringen"
+    }
+  ]
 }
