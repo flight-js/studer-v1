@@ -56,6 +56,19 @@ if (ukjente.length) {
   process.exit(1);
 }
 
+// Sjekk at databasen har kolonnene importen skriver til, før noe slettes –
+// ellers blir et fag stående uten skriveoppgaver når innsettingen feiler.
+{
+  const { error } = await db.from("skriveoppgaver").select("vanskelighet").limit(1);
+  if (error) {
+    console.error(
+      `Databasen mangler kolonnen skriveoppgaver.vanskelighet (${error.message}).\n` +
+        "Kjør supabase/migrations/20261210120000_miniprove_vanskelighet.sql i SQL Editor først. Ingenting er endret."
+    );
+    process.exit(1);
+  }
+}
+
 await kjør("trinn", db.from("trinn").upsert(trinn));
 await kjør("fag", db.from("fag").upsert(fag));
 console.log(`Katalog: ${trinn.length} trinn · ${fag.length} fag`);
