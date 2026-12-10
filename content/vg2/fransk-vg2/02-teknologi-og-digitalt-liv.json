@@ -499,5 +499,83 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "les réseaux sociaux",
+      "kort": "sosiale medier"
+    },
+    {
+      "begrep": "le portable",
+      "kort": "mobilen"
+    },
+    {
+      "begrep": "le temps d'écran",
+      "kort": "skjermtiden"
+    },
+    {
+      "begrep": "partager",
+      "kort": "dele"
+    },
+    {
+      "begrep": "l'intelligence artificielle (IA)",
+      "kort": "datasystemer som lærer og etterligner menneskelig tenkning (KI)"
+    },
+    {
+      "begrep": "la protection des données",
+      "kort": "personvernet"
+    },
+    {
+      "begrep": "être accro",
+      "kort": "være hekta, avhengig"
+    },
+    {
+      "begrep": "le RGPD",
+      "kort": "den franske betegnelsen på GDPR"
+    },
+    {
+      "begrep": "en écoutant",
+      "kort": "mens man hører (gérondif)"
+    },
+    {
+      "begrep": "On apprend en parlant.",
+      "kort": "man lærer ved å snakke"
+    },
+    {
+      "begrep": "étant / ayant",
+      "kort": "participe présent av être / avoir"
+    },
+    {
+      "begrep": "les avantages / les inconvénients",
+      "kort": "fordelene / ulempene"
+    },
+    {
+      "begrep": "la liaison",
+      "kort": "binding mellom ord i uttale: les_amis"
+    },
+    {
+      "begrep": "Je vais vous parler de …",
+      "kort": "jeg skal snakke om …"
+    },
+    {
+      "begrep": "Pour conclure, …",
+      "kort": "for å konkludere …"
+    },
+    {
+      "begrep": "Komparativ (plus/moins/aussi … que)",
+      "kort": "sammenligning med «mer», «mindre» eller «like … som» foran adjektivet"
+    },
+    {
+      "begrep": "Superlativ (le plus)",
+      "kort": "den høyeste graden, med bestemt artikkel: «den mest populære appen»"
+    },
+    {
+      "begrep": "meilleur / mieux",
+      "kort": "bedre: den første av adjektivet bon, den andre av adverbet bien"
+    },
+    {
+      "begrep": "Adverb på -ment",
+      "kort": "hunkjønnsform + endelse: sérieuse → sérieusement; -ant/-ent gir -amment/-emment"
+    }
+  ]
 }

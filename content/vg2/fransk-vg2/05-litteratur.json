@@ -453,5 +453,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Albert Camus",
+      "kort": "forfatter av L'Étranger (1942), Nobelprisen 1957"
+    },
+    {
+      "begrep": "L'Étranger",
+      "kort": "den fremmede – roman om Meursault og det absurde"
+    },
+    {
+      "begrep": "l'absurde",
+      "kort": "det meningsløse – Camus' tanke om at livet ikke har noen gitt mening"
+    },
+    {
+      "begrep": "Jacques Prévert",
+      "kort": "dikter kjent for enkle hverdagsdikt"
+    },
+    {
+      "begrep": "Déjeuner du matin",
+      "kort": "dikt av Prévert om taushet og ensomhet"
+    },
+    {
+      "begrep": "la nouvelle",
+      "kort": "novellen"
+    },
+    {
+      "begrep": "la chute",
+      "kort": "den overraskende slutten i en novelle"
+    },
+    {
+      "begrep": "Guy de Maupassant",
+      "kort": "klassisk fransk novelleforfatter"
+    },
+    {
+      "begrep": "Annie Ernaux",
+      "kort": "fransk forfatter, Nobelprisen i litteratur 2022"
+    },
+    {
+      "begrep": "le personnage principal",
+      "kort": "hovedpersonen"
+    },
+    {
+      "begrep": "le narrateur",
+      "kort": "fortelleren"
+    },
+    {
+      "begrep": "l'intrigue",
+      "kort": "handlingen"
+    },
+    {
+      "begrep": "le ton",
+      "kort": "tonen"
+    },
+    {
+      "begrep": "Le texte parle de …",
+      "kort": "teksten handler om …"
+    },
+    {
+      "begrep": "Ce texte m'a touché(e).",
+      "kort": "denne teksten berørte meg"
+    }
+  ]
 }

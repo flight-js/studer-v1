@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le Maghreb",
+      "kort": "Nord-Afrika: Algerie, Marokko og Tunisia"
+    },
+    {
+      "begrep": "les banlieues",
+      "kort": "forstedene"
+    },
+    {
+      "begrep": "l'immigration",
+      "kort": "innvandringen"
+    },
+    {
+      "begrep": "l'identité",
+      "kort": "hvem man er og hva man føler tilhørighet til"
+    },
+    {
+      "begrep": "l'appartenance",
+      "kort": "tilhørigheten"
+    },
+    {
+      "begrep": "la diversité",
+      "kort": "mangfoldet"
+    },
+    {
+      "begrep": "être bilingue",
+      "kort": "være tospråklig"
+    },
+    {
+      "begrep": "se sentir chez soi",
+      "kort": "føle seg hjemme"
+    },
+    {
+      "begrep": "la discrimination",
+      "kort": "diskrimineringen"
+    },
+    {
+      "begrep": "black-blanc-beur",
+      "kort": "betegnelse på det mangfoldige franske VM-laget i 1998"
+    },
+    {
+      "begrep": "Il a dit qu'il était fatigué.",
+      "kort": "han sa at han var trøtt. (presens → imparfait)"
+    },
+    {
+      "begrep": "Il a dit qu'il viendrait.",
+      "kort": "han sa at han ville komme. (futur → conditionnel)"
+    },
+    {
+      "begrep": "Il a dit qu'il avait mangé.",
+      "kort": "han sa at han hadde spist. (passé composé → plus-que-parfait)"
+    },
+    {
+      "begrep": "Il dit qu'il est fatigué.",
+      "kort": "han sier at han er trøtt. (ingen tidsendring)"
+    },
+    {
+      "begrep": "enrichir",
+      "kort": "berike"
+    }
+  ]
 }

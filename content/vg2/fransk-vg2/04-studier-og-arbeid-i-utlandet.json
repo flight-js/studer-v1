@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "une année à l'étranger",
+      "kort": "et år i utlandet"
+    },
+    {
+      "begrep": "un échange",
+      "kort": "en utveksling"
+    },
+    {
+      "begrep": "une famille d'accueil",
+      "kort": "en vertsfamilie"
+    },
+    {
+      "begrep": "un job d'été",
+      "kort": "en sommerjobb"
+    },
+    {
+      "begrep": "les compétences",
+      "kort": "kompetansen"
+    },
+    {
+      "begrep": "la lettre de motivation",
+      "kort": "søknadsbrevet"
+    },
+    {
+      "begrep": "Je me permets de poser ma candidature …",
+      "kort": "jeg søker herved på …"
+    },
+    {
+      "begrep": "Mes points forts sont …",
+      "kort": "mine sterke sider er …"
+    },
+    {
+      "begrep": "Parlez-moi de vous.",
+      "kort": "Fortell om deg selv"
+    },
+    {
+      "begrep": "j'avais réservé",
+      "kort": "jeg hadde reservert (plus-que-parfait)"
+    },
+    {
+      "begrep": "j'aurais aimé",
+      "kort": "jeg skulle gjerne ha (conditionnel passé)"
+    },
+    {
+      "begrep": "Si j'avais su, je serais venu.",
+      "kort": "hvis jeg hadde visst det, ville jeg ha kommet"
+    },
+    {
+      "begrep": "autonome",
+      "kort": "selvstendig"
+    },
+    {
+      "begrep": "découvrir",
+      "kort": "oppdage"
+    },
+    {
+      "begrep": "Cordialement",
+      "kort": "med vennlig hilsen (e-post)"
+    }
+  ]
 }

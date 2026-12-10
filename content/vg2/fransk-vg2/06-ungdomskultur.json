@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la Fête de la Musique",
+      "kort": "musikkfest i gatene 21. juni hvert år"
+    },
+    {
+      "begrep": "la Ligue 1",
+      "kort": "den øverste fotballigaen i Frankrike"
+    },
+    {
+      "begrep": "le verlan",
+      "kort": "slang der stavelsene byttes om"
+    },
+    {
+      "begrep": "ouf",
+      "kort": "gal, sprø (verlan for fou)"
+    },
+    {
+      "begrep": "chelou",
+      "kort": "rar, mistenkelig (verlan for louche)"
+    },
+    {
+      "begrep": "relou",
+      "kort": "irriterende (verlan for lourd)"
+    },
+    {
+      "begrep": "un pote",
+      "kort": "en kompis"
+    },
+    {
+      "begrep": "kiffer",
+      "kort": "å like (slang)"
+    },
+    {
+      "begrep": "J'y vais.",
+      "kort": "jeg drar dit. (y = à + sted)"
+    },
+    {
+      "begrep": "J'y pense.",
+      "kort": "jeg tenker på det. (y = à + ting)"
+    },
+    {
+      "begrep": "J'en ai deux.",
+      "kort": "jeg har to (av dem). (en = de + noe)"
+    },
+    {
+      "begrep": "Je n'en veux pas.",
+      "kort": "jeg vil ikke ha noe (av det)"
+    },
+    {
+      "begrep": "un correspondant",
+      "kort": "en brevvenn"
+    },
+    {
+      "begrep": "Je fais partie d'un club.",
+      "kort": "jeg er med i en klubb"
+    },
+    {
+      "begrep": "trop bien",
+      "kort": "kjempebra"
+    }
+  ]
 }

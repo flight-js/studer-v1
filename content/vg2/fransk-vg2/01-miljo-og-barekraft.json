@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le réchauffement climatique",
+      "kort": "den globale oppvarmingen"
+    },
+    {
+      "begrep": "l'environnement",
+      "kort": "miljøet"
+    },
+    {
+      "begrep": "le développement durable",
+      "kort": "bærekraftig utvikling"
+    },
+    {
+      "begrep": "les énergies renouvelables",
+      "kort": "fornybare energikilder"
+    },
+    {
+      "begrep": "les déchets",
+      "kort": "avfallet"
+    },
+    {
+      "begrep": "recycler",
+      "kort": "gjenvinne"
+    },
+    {
+      "begrep": "le nucléaire",
+      "kort": "kjernekraften"
+    },
+    {
+      "begrep": "l'Accord de Paris",
+      "kort": "klimaavtalen fra 2015 om å holde oppvarmingen godt under 2 °C"
+    },
+    {
+      "begrep": "la Convention citoyenne pour le climat",
+      "kort": "borgerpanelet for klima med 150 loddtrukne innbyggere"
+    },
+    {
+      "begrep": "Il faut que + subjonctif",
+      "kort": "det er nødvendig at …"
+    },
+    {
+      "begrep": "que je sois",
+      "kort": "subjonctif av être"
+    },
+    {
+      "begrep": "que je fasse",
+      "kort": "subjonctif av faire"
+    },
+    {
+      "begrep": "que j'aie",
+      "kort": "subjonctif av avoir"
+    },
+    {
+      "begrep": "Selon moi, …",
+      "kort": "etter min mening …"
+    },
+    {
+      "begrep": "En conclusion, …",
+      "kort": "avslutningsvis …"
+    }
+  ]
 }
