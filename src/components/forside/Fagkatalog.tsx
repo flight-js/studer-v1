@@ -38,8 +38,9 @@ export function Fagkatalog() {
             <ul className="rise-rask columns-2 lg:columns-1 gap-x-6 text-[15px] leading-snug text-ink-soft">
               {t.fag.map((f) => (
                 <li key={f.id} className="mb-2 break-inside-avoid">
+                  {/* Til den åpne fagsiden (/pensum), som Google også finner. */}
                   <Link
-                    href={`/fag?trinn=${t.id}&fag=${f.id}`}
+                    href={`/pensum/${f.id}`}
                     className="hover:text-primary transition-colors duration-200"
                   >
                     {f.navn}

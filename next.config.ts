@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   // *.trycloudflare.com: en midlertidig Cloudflare-tunnel for å teste fra et
   // annet nett.
   allowedDevOrigins: ["192.168.10.192", "*.trycloudflare.com"],
+  // Prosjektmappen, så de åpne pensumsidene (src/lib/pensumsider.ts) finner
+  // content/ også når `next dev <mappe>` startes fra en annen mappe.
+  env: { STUDER_PROSJEKT: __dirname },
 };
 
 export default nextConfig;

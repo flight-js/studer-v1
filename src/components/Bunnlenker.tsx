@@ -19,6 +19,9 @@ export function Bunnlenker({ className = "", mork = false }: { className?: strin
         aria-label="Om Studer"
         className={`flex flex-wrap gap-x-6 gap-y-2 text-sm ${mork ? "text-background/60" : "text-muted"}`}
       >
+        <Link href="/pensum" className={lenke}>
+          Alle fag
+        </Link>
         <Link href="/hjelp" className={lenke}>
           Spørsmål og svar
         </Link>
