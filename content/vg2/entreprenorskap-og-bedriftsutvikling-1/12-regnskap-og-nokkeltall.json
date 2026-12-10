@@ -429,5 +429,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Årsregnskap",
+      "kort": "oppsummering av året med resultatregnskap og balanse"
+    },
+    {
+      "begrep": "Resultatregnskap",
+      "kort": "viser inntekter, kostnader og overskudd eller underskudd for året"
+    },
+    {
+      "begrep": "Driftsresultat",
+      "kort": "inntekter fra salg minus kostnader til den ordinære virksomheten"
+    },
+    {
+      "begrep": "Avskrivning",
+      "kort": "fordeling av kostnaden for varige eiendeler over levetiden"
+    },
+    {
+      "begrep": "Balanse",
+      "kort": "Øyeblikksbilde av eiendeler, egenkapital og gjeld"
+    },
+    {
+      "begrep": "Anleggsmidler",
+      "kort": "eiendeler som skal brukes lenge"
+    },
+    {
+      "begrep": "Omløpsmidler",
+      "kort": "varelager, kundefordringer og bankinnskudd"
+    },
+    {
+      "begrep": "Kortsiktig gjeld",
+      "kort": "lån og skyldige beløp som forfaller innen ett år"
+    },
+    {
+      "begrep": "Totalkapital",
+      "kort": "summen av eiendelene – lik egenkapital pluss gjeld"
+    },
+    {
+      "begrep": "Resultatgrad",
+      "kort": "driftsresultat delt på driftsinntekter"
+    },
+    {
+      "begrep": "Totalkapitalrentabilitet",
+      "kort": "hvor stor avkastning alle eiendeler i virksomheten gir, målt i prosent"
+    },
+    {
+      "begrep": "Egenkapitalrentabilitet",
+      "kort": "avkastningen til eierne"
+    },
+    {
+      "begrep": "Likviditetsgrad 1",
+      "kort": "omløpsmidler delt på kortsiktig gjeld, som bør være over 2"
+    },
+    {
+      "begrep": "Egenkapitalandel",
+      "kort": "egne midler delt på totale eiendeler, som viser soliditet"
+    },
+    {
+      "begrep": "Soliditet",
+      "kort": "evnen til å tåle tap"
+    },
+    {
+      "begrep": "Regnskapsregisteret",
+      "kort": "offentlig oversikt over årsoppgjørene til blant annet aksjeselskaper"
+    }
+  ]
 }

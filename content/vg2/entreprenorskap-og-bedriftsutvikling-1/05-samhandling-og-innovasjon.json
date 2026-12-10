@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Samhandling",
+      "kort": "at personer og virksomheter påvirker hverandre gjennom samarbeid og kommunikasjon"
+    },
+    {
+      "begrep": "Mangfold i team",
+      "kort": "ulik bakgrunn og kompetanse som gir flere perspektiver"
+    },
+    {
+      "begrep": "Psykologisk trygghet",
+      "kort": "at det er trygt å si ifra, spørre og ta feil"
+    },
+    {
+      "begrep": "Nettverk",
+      "kort": "relasjoner som kan gi kunnskap, kunder, finansiering og partnere"
+    },
+    {
+      "begrep": "Svake bånd",
+      "kort": "bekjente som ofte gir ny informasjon og nye muligheter"
+    },
+    {
+      "begrep": "Åpen innovasjon",
+      "kort": "å hente ideer utenfra og dele egne ideer med andre"
+    },
+    {
+      "begrep": "Brukermedvirkning",
+      "kort": "målgruppen deltar i utviklingen fra starten"
+    },
+    {
+      "begrep": "Klynge",
+      "kort": "virksomheter i samme bransje og område som samarbeider og konkurrerer"
+    },
+    {
+      "begrep": "Inkubator",
+      "kort": "hjelper nye virksomheter med kontorplass, veiledning og nettverk"
+    },
+    {
+      "begrep": "Akselerator",
+      "kort": "intensivt program for rask vekst, ofte med mentorer og investorer"
+    },
+    {
+      "begrep": "Mentor",
+      "kort": "erfaren person som gir råd til gründere"
+    },
+    {
+      "begrep": "Elevbedrift",
+      "kort": "virksomhet som elever driver som en del av undervisningen"
+    },
+    {
+      "begrep": "Ungt Entreprenørskap",
+      "kort": "ideell organisasjon som tilbyr programmer i skolen, som elevbedrift"
+    },
+    {
+      "begrep": "Forretningshemmelighet",
+      "kort": "fortrolig informasjon som gir et konkurransefortrinn"
+    },
+    {
+      "begrep": "Saklig konflikt",
+      "kort": "uenighet om saken som kan gi bedre løsninger"
+    }
+  ]
 }

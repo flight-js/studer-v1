@@ -440,5 +440,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Innovasjon",
+      "kort": "ny idé eller løsning som tas i bruk og skaper verdi"
+    },
+    {
+      "begrep": "Oppfinnelse",
+      "kort": "ny løsning som ennå ikke er tatt i bruk"
+    },
+    {
+      "begrep": "Produktinnovasjon",
+      "kort": "nye eller forbedrede varer og tjenester"
+    },
+    {
+      "begrep": "Prosessinnovasjon",
+      "kort": "nye måter å produsere eller levere på"
+    },
+    {
+      "begrep": "Markedsinnovasjon",
+      "kort": "nye måter å selge eller nå kunder på"
+    },
+    {
+      "begrep": "Inkrementell innovasjon",
+      "kort": "små, gradvise forbedringer av eksisterende produkter"
+    },
+    {
+      "begrep": "Disruptiv innovasjon",
+      "kort": "enkel og billig løsning som etter hvert utkonkurrerer de etablerte"
+    },
+    {
+      "begrep": "Designtenkning",
+      "kort": "empati, definere, idéutvikling, prototyp og testing"
+    },
+    {
+      "begrep": "Prototyp",
+      "kort": "enkel modell av en løsning som kan testes"
+    },
+    {
+      "begrep": "Smidig oppstart",
+      "kort": "bygg, mål og lær: test antakelser raskt og billig"
+    },
+    {
+      "begrep": "Minimumsprodukt",
+      "kort": "enkleste versjon av en vare eller tjeneste som gir læring fra ekte kunder"
+    },
+    {
+      "begrep": "Snuoperasjon",
+      "kort": "å endre retning når antakelsene viser seg å være feil"
+    },
+    {
+      "begrep": "Patent",
+      "kort": "enerett til en teknisk oppfinnelse i inntil 20 år"
+    },
+    {
+      "begrep": "Varemerke",
+      "kort": "beskytter navn og logo"
+    },
+    {
+      "begrep": "Patentstyret",
+      "kort": "statlig etat som behandler søknader om enerett til oppfinnelser, varemerker og design"
+    },
+    {
+      "begrep": "Taushetserklæring",
+      "kort": "avtale om å ikke dele fortrolig informasjon"
+    }
+  ]
 }

@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kreativitet",
+      "kort": "evnen til å komme på nye og nyttige ideer"
+    },
+    {
+      "begrep": "Den kreative prosessen",
+      "kort": "forberedelse, modning, innsikt og vurdering"
+    },
+    {
+      "begrep": "Modning",
+      "kort": "hjernen jobber videre ubevisst med problemet"
+    },
+    {
+      "begrep": "Divergent tenkning",
+      "kort": "å skape mange ideer uten kritikk, med vekt på mengde"
+    },
+    {
+      "begrep": "Konvergent tenkning",
+      "kort": "å vurdere, sortere og velge de beste ideene"
+    },
+    {
+      "begrep": "Idémyldring",
+      "kort": "mange ideer, ingen kritikk, bygg videre på andres ideer"
+    },
+    {
+      "begrep": "Idéskriving",
+      "kort": "deltakerne noterer forslag på papir og sender arket videre i gruppen"
+    },
+    {
+      "begrep": "Omvendt idémyldring",
+      "kort": "å spørre hvordan problemet kan bli verre, og snu svarene"
+    },
+    {
+      "begrep": "SCAMPER",
+      "kort": "sjekkliste for å endre et produkt: erstatte, kombinere, tilpasse og mer"
+    },
+    {
+      "begrep": "Tilfeldig ord",
+      "kort": "teknikk som kobler et vilkårlig valgt begrep til problemet for å få nye assosiasjoner"
+    },
+    {
+      "begrep": "Hull i markedet",
+      "kort": "et behov som ingen dekker i dag"
+    },
+    {
+      "begrep": "Forretningsidé",
+      "kort": "behov, kunder, produkt og hvordan man skiller seg ut"
+    },
+    {
+      "begrep": "Gjennomførbarhet",
+      "kort": "om man har kompetanse, tid og penger til å realisere ideen"
+    },
+    {
+      "begrep": "Vurderingsmatrise",
+      "kort": "tabell der ideer får poeng på ulike kriterier"
+    },
+    {
+      "begrep": "Trend",
+      "kort": "utviklingstrekk i samfunnet som kan gi nye muligheter"
+    }
+  ]
 }

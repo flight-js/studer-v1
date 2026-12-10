@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Selskapsform",
+      "kort": "den juridiske formen en virksomhet organiseres i"
+    },
+    {
+      "begrep": "Enkeltpersonforetak (ENK)",
+      "kort": "eies av ett menneske som hefter med alle sine private eiendeler"
+    },
+    {
+      "begrep": "Ubegrenset ansvar",
+      "kort": "kreditorene kan kreve eierens private eiendeler"
+    },
+    {
+      "begrep": "Aksjeselskap (AS)",
+      "kort": "virksomhet der eierne bare risikerer kapitalen de har skutt inn"
+    },
+    {
+      "begrep": "Aksjekapital",
+      "kort": "pengene eierne skyter inn i et AS, minst 30 000 kr"
+    },
+    {
+      "begrep": "Begrenset ansvar",
+      "kort": "eierne kan som hovedregel bare tape det de har skutt inn"
+    },
+    {
+      "begrep": "Generalforsamling",
+      "kort": "eiernes møte, det øverste organet i et AS"
+    },
+    {
+      "begrep": "Personlig garanti",
+      "kort": "eieren hefter for et lån med egne midler"
+    },
+    {
+      "begrep": "ANS",
+      "kort": "ansvarlig selskap med solidarisk og ubegrenset ansvar"
+    },
+    {
+      "begrep": "Solidarisk ansvar",
+      "kort": "kreditorene kan kreve hele gjelden fra én av deltakerne"
+    },
+    {
+      "begrep": "DA",
+      "kort": "ansvarlig selskap der hver har ansvar for sin andel av gjelden"
+    },
+    {
+      "begrep": "Samvirkeforetak (SA)",
+      "kort": "eies av medlemmene og fremmer deres interesser"
+    },
+    {
+      "begrep": "Stiftelse",
+      "kort": "har ingen eiere og drives for et bestemt formål"
+    },
+    {
+      "begrep": "Organisasjonsnummer",
+      "kort": "nisifret ID en virksomhet får i Enhetsregisteret"
+    },
+    {
+      "begrep": "Merverdiavgiftsregisteret",
+      "kort": "virksomheter må føres inn og kreve moms når omsetningen passerer 50 000 kr"
+    },
+    {
+      "begrep": "Selskapsavtale",
+      "kort": "skriftlig kontrakt mellom deltakerne i et ansvarlig foretak"
+    }
+  ]
 }

@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Entreprenørskap",
+      "kort": "å oppdage eller skape en mulighet og gjøre den om til verdi"
+    },
+    {
+      "begrep": "Entreprenør",
+      "kort": "person som tar initiativ, samler ressurser og tar risiko for å realisere en idé"
+    },
+    {
+      "begrep": "Gründer",
+      "kort": "person som starter en ny virksomhet"
+    },
+    {
+      "begrep": "Sosialt entreprenørskap",
+      "kort": "å løse et samfunnsproblem gjennom en virksomhet, der formålet er viktigere enn profitt"
+    },
+    {
+      "begrep": "Intraprenørskap",
+      "kort": "nyskaping og gründerånd inne i en eksisterende bedrift"
+    },
+    {
+      "begrep": "Entreprenøriell kompetanse",
+      "kort": "kunnskap, ferdigheter og holdninger som gjør det mulig å skape verdi av ideer"
+    },
+    {
+      "begrep": "Risikovilje",
+      "kort": "evnen til å tåle usikkerhet og satse selv om man kan tape"
+    },
+    {
+      "begrep": "Utholdenhet",
+      "kort": "å ikke gi opp ved motgang, men fortsette å jobbe mot målet"
+    },
+    {
+      "begrep": "Læring av feil",
+      "kort": "å se mislykkede forsøk som en naturlig del av utviklingen og bruke dem videre"
+    },
+    {
+      "begrep": "Planleggingslogikk",
+      "kort": "starte med et mål og lage en detaljert plan for å nå det"
+    },
+    {
+      "begrep": "Effektuering",
+      "kort": "starte med egne ressurser og teste seg fram i små steg"
+    },
+    {
+      "begrep": "Akseptabelt tap",
+      "kort": "å bare ta risiko man har råd til å tape"
+    },
+    {
+      "begrep": "Brønnøysundregistrene",
+      "kort": "statlig etat med offentlige oversikter over selskaper, eiere og regnskap"
+    },
+    {
+      "begrep": "Innovasjon Norge",
+      "kort": "statlig virkemiddelaktør som gir råd og finansiering til gründere"
+    },
+    {
+      "begrep": "Verdiskaping",
+      "kort": "å lage noe av økonomisk, sosial, kulturell eller miljømessig betydning"
+    }
+  ]
 }

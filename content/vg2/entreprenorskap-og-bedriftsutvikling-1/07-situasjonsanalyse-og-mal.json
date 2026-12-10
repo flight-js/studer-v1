@@ -419,5 +419,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Situasjonsanalyse",
+      "kort": "kartlegging av egne ressurser og omgivelsene"
+    },
+    {
+      "begrep": "Intern analyse i oppstart",
+      "kort": "kompetanse, kapital, nettverk, tid og produkt"
+    },
+    {
+      "begrep": "PESTEL",
+      "kort": "politiske, økonomiske, sosiale, teknologiske, miljømessige og juridiske forhold"
+    },
+    {
+      "begrep": "Porters fem konkurransekrefter",
+      "kort": "rivalisering, nye aktører, erstatningsprodukter, leverandørmakt og kundemakt"
+    },
+    {
+      "begrep": "Erstatningsprodukt",
+      "kort": "en annen løsning på samme behov"
+    },
+    {
+      "begrep": "Trussel fra nye aktører",
+      "kort": "hvor lett det er for nye å etablere seg i bransjen"
+    },
+    {
+      "begrep": "SWOT",
+      "kort": "styrker, svakheter, muligheter og trusler"
+    },
+    {
+      "begrep": "Ansoffs vekstmatrise",
+      "kort": "fire strategier for å vokse: nytt eller kjent produkt i nytt eller kjent marked"
+    },
+    {
+      "begrep": "Markedspenetrasjon",
+      "kort": "selge mer av dagens produkt til dagens kunder"
+    },
+    {
+      "begrep": "Markedsutvikling",
+      "kort": "selge dagens produkt til nye kundegrupper eller steder"
+    },
+    {
+      "begrep": "Produktutvikling",
+      "kort": "å lage nye varer eller tjenester for dagens kunder"
+    },
+    {
+      "begrep": "Diversifisering",
+      "kort": "nye produkter til nye markeder – høyest risiko"
+    },
+    {
+      "begrep": "SMARTE mål",
+      "kort": "spesifikke, målbare, akseptert, realistiske og tidsbestemte"
+    },
+    {
+      "begrep": "Milepæl",
+      "kort": "viktig steg på veien, som første kunde eller lansering"
+    },
+    {
+      "begrep": "Nullpunkt",
+      "kort": "når inntektene akkurat dekker kostnadene"
+    }
+  ]
 }

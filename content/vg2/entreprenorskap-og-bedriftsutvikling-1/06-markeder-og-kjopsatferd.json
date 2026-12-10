@@ -422,5 +422,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Markedsinformasjon",
+      "kort": "kunnskap om kunder, konkurrenter og etterspørsel som grunnlag for beslutninger"
+    },
+    {
+      "begrep": "Forbrukermarked",
+      "kort": "salg til privatpersoner"
+    },
+    {
+      "begrep": "Bedriftsmarked",
+      "kort": "salg til andre virksomheter eller det offentlige"
+    },
+    {
+      "begrep": "Totalt marked",
+      "kort": "alle som kunne tenkt seg produktet"
+    },
+    {
+      "begrep": "Realistisk marked",
+      "kort": "den delen av kundegrunnlaget virksomheten faktisk kan nå"
+    },
+    {
+      "begrep": "Markedsandel",
+      "kort": "virksomhetens prosent av det totale salget i bransjen"
+    },
+    {
+      "begrep": "Kjøpsatferd",
+      "kort": "hvorfor, hvordan, hvor og når kundene kjøper"
+    },
+    {
+      "begrep": "Kjøpsprosess",
+      "kort": "behov, informasjonssøk, vurdering, kjøp og erfaring etterpå"
+    },
+    {
+      "begrep": "Segmentering",
+      "kort": "å dele markedet i grupper med like behov"
+    },
+    {
+      "begrep": "Nisje",
+      "kort": "et smalt segment der en liten virksomhet kan bli best"
+    },
+    {
+      "begrep": "Sekundærdata",
+      "kort": "informasjon som allerede finnes"
+    },
+    {
+      "begrep": "Primærdata",
+      "kort": "informasjon virksomheten samler inn selv"
+    },
+    {
+      "begrep": "Kundeintervju",
+      "kort": "samtale med mulige kjøpere om deres problemer og behov"
+    },
+    {
+      "begrep": "Validering",
+      "kort": "å teste om antakelsene holder før man satser stort"
+    },
+    {
+      "begrep": "Forhåndsbestilling",
+      "kort": "kunder legger inn ordre før produktet finnes, et sterkt bevis på etterspørsel"
+    }
+  ]
 }

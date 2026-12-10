@@ -435,5 +435,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Variable kostnader",
+      "kort": "utgifter som øker med antall solgte enheter, som råvarer"
+    },
+    {
+      "begrep": "Faste kostnader",
+      "kort": "utgifter som er de samme uansett salg, som husleie"
+    },
+    {
+      "begrep": "Selvkost",
+      "kort": "alle kostnader per enhet – variable pluss andel av faste"
+    },
+    {
+      "begrep": "Påslag",
+      "kort": "prosent som legges på selvkost for å gi fortjeneste"
+    },
+    {
+      "begrep": "Kapitalbehov",
+      "kort": "pengene virksomheten trenger før den tjener nok selv"
+    },
+    {
+      "begrep": "Anleggsmidler",
+      "kort": "eiendeler som skal brukes lenge, som utstyr og maskiner"
+    },
+    {
+      "begrep": "Omløpsmidler",
+      "kort": "varelager, kundefordringer og kontanter"
+    },
+    {
+      "begrep": "Likviditetsreserve",
+      "kort": "buffer av penger for uforutsette utgifter"
+    },
+    {
+      "begrep": "Etableringsbudsjett",
+      "kort": "viser kapitalbehov og finansiering"
+    },
+    {
+      "begrep": "Resultatbudsjett",
+      "kort": "forventede inntekter og kostnader"
+    },
+    {
+      "begrep": "Likviditetsbudsjett",
+      "kort": "innbetalinger og utbetalinger måned for måned"
+    },
+    {
+      "begrep": "Egenkapital",
+      "kort": "penger eierne skyter inn"
+    },
+    {
+      "begrep": "Fremmedkapital",
+      "kort": "lån som skal betales tilbake"
+    },
+    {
+      "begrep": "Leverandørkreditt",
+      "kort": "å få betale for varene en tid etter at man har mottatt dem"
+    },
+    {
+      "begrep": "Folkefinansiering",
+      "kort": "mange privatpersoner bidrar med små beløp"
+    },
+    {
+      "begrep": "Leasing",
+      "kort": "å leie utstyr i stedet for å kjøpe"
+    }
+  ]
 }

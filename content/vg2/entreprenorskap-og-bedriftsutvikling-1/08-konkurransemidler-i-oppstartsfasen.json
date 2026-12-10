@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Konkurransemidler",
+      "kort": "produkt, pris, plass og påvirkning"
+    },
+    {
+      "begrep": "Minimumsprodukt",
+      "kort": "enkel første versjon som løser kjernebehovet"
+    },
+    {
+      "begrep": "Domenenavn",
+      "kort": "adressen til nettsiden, som bør sjekkes og sikres tidlig"
+    },
+    {
+      "begrep": "Introduksjonspris",
+      "kort": "lav startpris for å få kundene til å prøve"
+    },
+    {
+      "begrep": "Skumming",
+      "kort": "høy startpris når produktet er unikt"
+    },
+    {
+      "begrep": "Direkte salg",
+      "kort": "virksomheten selger rett til kunden uten mellomledd"
+    },
+    {
+      "begrep": "Pop-up-butikk",
+      "kort": "midlertidig utsalgssted som er billig å etablere og skaper oppmerksomhet"
+    },
+    {
+      "begrep": "Markedsplass på nett",
+      "kort": "digital handelsplattform der mange selgere når mange kunder"
+    },
+    {
+      "begrep": "Jungeltelegrafen",
+      "kort": "anbefalinger fra fornøyde kunder som sprer seg fra person til person"
+    },
+    {
+      "begrep": "PR i oppstarten",
+      "kort": "gratis omtale i lokale medier"
+    },
+    {
+      "begrep": "Geriljamarkedsføring",
+      "kort": "kreative, overraskende og billige aktiviteter som skaper oppmerksomhet"
+    },
+    {
+      "begrep": "Mikropåvirker",
+      "kort": "innholdsskaper med liten, men engasjert følgerskare"
+    },
+    {
+      "begrep": "Personlig service",
+      "kort": "nærhet og fleksibilitet som konkurransefortrinn for små virksomheter"
+    },
+    {
+      "begrep": "Lanseringsplan",
+      "kort": "oversikt over aktiviteter før, under og etter at produktet kommer på markedet"
+    },
+    {
+      "begrep": "Ambassadør",
+      "kort": "fornøyd kunde som anbefaler virksomheten til andre"
+    }
+  ]
 }

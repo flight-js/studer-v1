@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Etableringsfasen",
+      "kort": "perioden da virksomheten startes og bygges opp"
+    },
+    {
+      "begrep": "Delegering",
+      "kort": "å gi andre ansvar og myndighet"
+    },
+    {
+      "begrep": "Autoritær ledelse",
+      "kort": "lederen bestemmer selv"
+    },
+    {
+      "begrep": "Demokratisk ledelse",
+      "kort": "lederen involverer medarbeiderne"
+    },
+    {
+      "begrep": "Situasjonsbestemt ledelse",
+      "kort": "stilen tilpasses oppgaven og medarbeideren"
+    },
+    {
+      "begrep": "Inspirerende ledelse",
+      "kort": "motiverer gjennom visjon, mening og personlig oppfølging"
+    },
+    {
+      "begrep": "Psykologisk trygghet",
+      "kort": "at det er trygt å si ifra og ta feil"
+    },
+    {
+      "begrep": "Tuckmans faser",
+      "kort": "etablering, konflikt, normering, utførelse og avslutning"
+    },
+    {
+      "begrep": "Konfliktfasen",
+      "kort": "uenigheter om roller og arbeidsmåter, som er normalt i et team"
+    },
+    {
+      "begrep": "Belbins teamroller",
+      "kort": "ni ulike funksjoner som et velfungerende arbeidslag trenger"
+    },
+    {
+      "begrep": "Idéskaper",
+      "kort": "kreativ teamrolle full av ideer og nye løsninger"
+    },
+    {
+      "begrep": "Pådriver",
+      "kort": "teamrolle som presser på og holder tempoet oppe"
+    },
+    {
+      "begrep": "Fullfører",
+      "kort": "teamrolle som passer på detaljer og frister"
+    },
+    {
+      "begrep": "Utfyllende kompetanse",
+      "kort": "teammedlemmer som kan ulike ting og dekker hverandres svakheter"
+    },
+    {
+      "begrep": "Motivasjon i arbeidet",
+      "kort": "selvstendighet, mestring og mening"
+    }
+  ]
 }

@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Forretningsmodell",
+      "kort": "hvordan en virksomhet skaper, leverer og tar betalt for verdi"
+    },
+    {
+      "begrep": "Forretningsmodellkanvas",
+      "kort": "Osterwalders oppsett med ni byggeklosser på ett ark"
+    },
+    {
+      "begrep": "Kundesegmenter",
+      "kort": "hvem virksomheten skaper verdi for"
+    },
+    {
+      "begrep": "Verdiforslag",
+      "kort": "hvilket problem man løser, og hvorfor kundene skal velge en"
+    },
+    {
+      "begrep": "Kanaler",
+      "kort": "hvordan man når og leverer til kundene"
+    },
+    {
+      "begrep": "Inntektsstrømmer",
+      "kort": "hvordan og hvor mye kundene betaler"
+    },
+    {
+      "begrep": "Nøkkelressurser",
+      "kort": "det viktigste virksomheten trenger, som kompetanse og utstyr"
+    },
+    {
+      "begrep": "Nøkkelpartnere",
+      "kort": "leverandører og samarbeidspartnere"
+    },
+    {
+      "begrep": "Kostnadsstruktur",
+      "kort": "de viktigste utgiftene i virksomheten, som lønn, husleie og innkjøp"
+    },
+    {
+      "begrep": "Abonnementsmodell",
+      "kort": "kunden betaler fast per måned eller år"
+    },
+    {
+      "begrep": "Gratis grunnversjon",
+      "kort": "basisen er kostnadsfri, mens ekstrafunksjoner må betales (freemium)"
+    },
+    {
+      "begrep": "Plattformmodell",
+      "kort": "kobler kjøpere og selgere og tar gebyr per handel"
+    },
+    {
+      "begrep": "Annonsefinansiering",
+      "kort": "tjenesten er kostnadsfri for brukerne, mens reklamekjøpere betaler"
+    },
+    {
+      "begrep": "Utleie og deling",
+      "kort": "kunden betaler for bruk, ikke eierskap"
+    },
+    {
+      "begrep": "Sirkulær forretningsmodell",
+      "kort": "inntekter fra reparasjon, bruktsalg eller gjenvinning"
+    }
+  ]
 }
