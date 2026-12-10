@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Utenforskap",
+      "kort": "å ikke være med i fellesskap de fleste andre er en del av"
+    },
+    {
+      "begrep": "Sosial isolasjon",
+      "kort": "objektivt få kontakter og lite samvær"
+    },
+    {
+      "begrep": "Ensomhet",
+      "kort": "subjektiv, smertefull opplevelse av å mangle nære relasjoner"
+    },
+    {
+      "begrep": "Behov for tilhørighet",
+      "kort": "Baumeister og Leary: et grunnleggende ønske om nære og stabile relasjoner"
+    },
+    {
+      "begrep": "Sosial smerte",
+      "kort": "avvisning aktiverer de samme hjerneområdene som fysisk vondt"
+    },
+    {
+      "begrep": "Individuelle årsaker",
+      "kort": "sjenanse, psykiske vansker, funksjonsnedsettelser, svake sosiale ferdigheter"
+    },
+    {
+      "begrep": "Familieårsaker",
+      "kort": "lav inntekt, konflikter og omsorgssvikt"
+    },
+    {
+      "begrep": "Skoleårsaker",
+      "kort": "mobbing, utestengning og dårlig klassemiljø"
+    },
+    {
+      "begrep": "Samfunnsårsaker",
+      "kort": "diskriminering, språkbarrierer, arbeidsledighet"
+    },
+    {
+      "begrep": "Den onde sirkelen",
+      "kort": "ensomhet gjør en mer årvåken for avvisning og mer tilbaketrukket"
+    },
+    {
+      "begrep": "NEET",
+      "kort": "unge som verken er i arbeid, utdanning eller opplæring"
+    },
+    {
+      "begrep": "Risikoatferd",
+      "kort": "søke tilhørighet i negative miljøer"
+    },
+    {
+      "begrep": "Beskyttende faktor",
+      "kort": "for eksempel én god venn eller en voksen som ser deg"
+    },
+    {
+      "begrep": "Trygt og godt skolemiljø",
+      "kort": "elevenes rett etter opplæringsloven"
+    },
+    {
+      "begrep": "Tidlig innsats",
+      "kort": "hjelp før problemene blir store"
+    }
+  ]
 }

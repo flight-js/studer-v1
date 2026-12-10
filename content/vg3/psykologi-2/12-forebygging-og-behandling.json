@@ -430,5 +430,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Helsefremming",
+      "kort": "å styrke det som gir god psykisk trivsel, ikke bare forebygge sykdom"
+    },
+    {
+      "begrep": "Universell forebygging",
+      "kort": "rettet mot alle, for eksempel livsmestring i skolen"
+    },
+    {
+      "begrep": "Selektiv forebygging",
+      "kort": "rettet mot risikogrupper"
+    },
+    {
+      "begrep": "Indikert forebygging",
+      "kort": "rettet mot personer med tidlige symptomer"
+    },
+    {
+      "begrep": "Første linje",
+      "kort": "kommunale tjenester som helsesykepleier, fastlege og kommunepsykolog"
+    },
+    {
+      "begrep": "Andre linje",
+      "kort": "spesialisthelsetjenesten – BUP, DPS og sykehus"
+    },
+    {
+      "begrep": "Henvisning",
+      "kort": "vanligvis fra fastlegen for å komme til spesialisthelsetjenesten"
+    },
+    {
+      "begrep": "Kognitiv atferdsterapi",
+      "kort": "samtalebehandling som endrer negative tankemønstre og handlinger"
+    },
+    {
+      "begrep": "Eksponering",
+      "kort": "gradvis å møte det man frykter"
+    },
+    {
+      "begrep": "Psykodynamisk terapi",
+      "kort": "utforsker ubevisste mønstre og relasjonserfaringer"
+    },
+    {
+      "begrep": "Terapeutisk allianse",
+      "kort": "tillitsforholdet mellom behandler og klient, som påvirker resultatet sterkt"
+    },
+    {
+      "begrep": "SSRI",
+      "kort": "en type antidepressiva"
+    },
+    {
+      "begrep": "Evidensbasert praksis",
+      "kort": "forskning, klinisk erfaring og pasientens ønsker"
+    },
+    {
+      "begrep": "Mental Helses hjelpetelefon",
+      "kort": "116 123 – åpen hele døgnet"
+    }
+  ]
 }

@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Primærkilde",
+      "kort": "forskningsartikkel der forskerne beskriver egen studie"
+    },
+    {
+      "begrep": "Metaanalyse",
+      "kort": "statistisk sammenstilling av mange studier"
+    },
+    {
+      "begrep": "Oversiktsartikkel",
+      "kort": "sammenfatter all forskningen på et felt, som en metaanalyse"
+    },
+    {
+      "begrep": "Fagformidling",
+      "kort": "lærebøker og nettsteder skrevet av eksperter for et bredt publikum"
+    },
+    {
+      "begrep": "Populærpsykologi",
+      "kort": "forenklede påstander om sinnet, ofte basert på enkelthistorier"
+    },
+    {
+      "begrep": "Fagfellevurdering",
+      "kort": "andre eksperter går gjennom en studie før den publiseres"
+    },
+    {
+      "begrep": "Replikasjonskrisen",
+      "kort": "mange kjente funn lot seg ikke gjenskape"
+    },
+    {
+      "begrep": "Publiseringsskjevhet",
+      "kort": "at studier med positive funn oftere blir trykt enn dem uten funn"
+    },
+    {
+      "begrep": "Forhåndsregistrering",
+      "kort": "plan og hypoteser legges ut offentlig før studien gjennomføres"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "sammenheng mellom to variabler – ikke nødvendigvis årsak"
+    },
+    {
+      "begrep": "Kausalitet",
+      "kort": "at én ting forårsaker en annen"
+    },
+    {
+      "begrep": "Tredjevariabel",
+      "kort": "en skjult faktor som påvirker begge størrelsene i en sammenheng"
+    },
+    {
+      "begrep": "Relativ risiko",
+      "kort": "økning i fare som prosent av utgangspunktet, som kan virke større enn den er"
+    },
+    {
+      "begrep": "Oria",
+      "kort": "søketjeneste for fagbøker og artikler i norske bibliotek"
+    },
+    {
+      "begrep": "Abstract",
+      "kort": "kort sammendrag av en forskningsartikkel"
+    }
+  ]
 }

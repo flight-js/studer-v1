@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Problemstilling",
+      "kort": "avgrenset spørsmål som kan undersøkes"
+    },
+    {
+      "begrep": "Hypotese",
+      "kort": "begrunnet forslag til svar som kan testes"
+    },
+    {
+      "begrep": "Kvantitativ metode",
+      "kort": "gir tall og mønstre fra mange personer"
+    },
+    {
+      "begrep": "Kvalitativ metode",
+      "kort": "gir dybdeinnsikt i opplevelser og meninger"
+    },
+    {
+      "begrep": "Uavhengig variabel",
+      "kort": "faktoren forskeren endrer i et eksperiment"
+    },
+    {
+      "begrep": "Avhengig variabel",
+      "kort": "det som måles i et eksperiment"
+    },
+    {
+      "begrep": "Kontrollgruppe",
+      "kort": "deltakerne som ikke får tiltaket, og som de andre sammenlignes med"
+    },
+    {
+      "begrep": "Representativt utvalg",
+      "kort": "speiler populasjonen man vil si noe om"
+    },
+    {
+      "begrep": "Bekvemmelighetsutvalg",
+      "kort": "deltakere som er lette å få tak i, som egne klassekamerater"
+    },
+    {
+      "begrep": "Informert samtykke",
+      "kort": "deltakerne vet hva de er med på og kan trekke seg"
+    },
+    {
+      "begrep": "Debrifing",
+      "kort": "samtale etter studien der deltakerne får full informasjon"
+    },
+    {
+      "begrep": "Reliabilitet",
+      "kort": "pålitelighet: samme resultat ved gjentatt måling"
+    },
+    {
+      "begrep": "Validitet",
+      "kort": "gyldighet – måler det man vil måle"
+    },
+    {
+      "begrep": "Pilotundersøkelse",
+      "kort": "test av skjema eller intervjuguide på få personer"
+    },
+    {
+      "begrep": "Sosial ønskverdighet",
+      "kort": "at folk svarer det de tror er riktig eller akseptert"
+    }
+  ]
 }

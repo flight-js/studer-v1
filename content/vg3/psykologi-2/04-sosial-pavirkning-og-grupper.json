@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Konformitet",
+      "kort": "å endre atferd eller meninger for å passe inn i gruppen"
+    },
+    {
+      "begrep": "Asch",
+      "kort": "eksperimenter med strekvurdering som viste konformitet"
+    },
+    {
+      "begrep": "Normativ påvirkning",
+      "kort": "følge gruppen for å bli likt"
+    },
+    {
+      "begrep": "Informativ påvirkning",
+      "kort": "følge gruppen fordi de antas å vite bedre"
+    },
+    {
+      "begrep": "Milgram",
+      "kort": "eksperimenter om lydighet mot autoritet"
+    },
+    {
+      "begrep": "Normer",
+      "kort": "uskrevne regler for oppførsel i en gruppe"
+    },
+    {
+      "begrep": "Roller",
+      "kort": "forventninger knyttet til en posisjon"
+    },
+    {
+      "begrep": "Gruppetenkning",
+      "kort": "Janis: jakt på enighet hindrer kritisk vurdering og gir dårlige beslutninger"
+    },
+    {
+      "begrep": "Sosial identitet",
+      "kort": "Tajfel: selvfølelse hentet fra gruppene vi tilhører"
+    },
+    {
+      "begrep": "Inngruppe og utgruppe",
+      "kort": "«Vi» og «de»"
+    },
+    {
+      "begrep": "Stereotypi",
+      "kort": "forenklet forestilling om en gruppe"
+    },
+    {
+      "begrep": "Kontakthypotesen",
+      "kort": "Allport: likeverdig samarbeid mellom grupper kan redusere fordommer"
+    },
+    {
+      "begrep": "Holdningens tre komponenter",
+      "kort": "kognitiv, affektiv og atferdsmessig"
+    },
+    {
+      "begrep": "Kognitiv dissonans",
+      "kort": "Festinger: ubehag når handlinger og holdninger krasjer"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "miljø der man bare møter meninger som bekrefter egne"
+    }
+  ]
 }

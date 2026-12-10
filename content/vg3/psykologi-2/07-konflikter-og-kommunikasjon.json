@@ -423,5 +423,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Konflikt",
+      "kort": "når minst én part opplever at en annen hindrer egne mål, behov eller verdier"
+    },
+    {
+      "begrep": "Interessekonflikt",
+      "kort": "uenighet om ressurser"
+    },
+    {
+      "begrep": "Verdikonflikt",
+      "kort": "uenighet om hva som er riktig og viktig"
+    },
+    {
+      "begrep": "Relasjonskonflikt",
+      "kort": "handler om følelser, tillit og behandling"
+    },
+    {
+      "begrep": "Konflikttrappa",
+      "kort": "figur som viser hvordan uenighet eskalerer trinn for trinn"
+    },
+    {
+      "begrep": "Personifisering",
+      "kort": "motparten blir sett på som problemet"
+    },
+    {
+      "begrep": "Fiendebilder",
+      "kort": "motparten blir sett som ond og uforbederlig"
+    },
+    {
+      "begrep": "Friedrich Glasl",
+      "kort": "konfliktforsker med en opptrappingsmodell i ni trinn"
+    },
+    {
+      "begrep": "Samarbeidende stil",
+      "kort": "finner vinn-vinn-løsninger"
+    },
+    {
+      "begrep": "Unnvikende stil",
+      "kort": "trekker seg unna konflikten"
+    },
+    {
+      "begrep": "Du-budskap",
+      "kort": "oppleves som angrep og gjør motparten defensiv"
+    },
+    {
+      "begrep": "Jeg-budskap",
+      "kort": "beskriver egne følelser og behov"
+    },
+    {
+      "begrep": "Aktiv lytting",
+      "kort": "full oppmerksomhet, åpne spørsmål og gjentakelse"
+    },
+    {
+      "begrep": "Mekling",
+      "kort": "nøytral tredjepart hjelper partene å finne en løsning"
+    },
+    {
+      "begrep": "Gjenopprettende samtale",
+      "kort": "fokus på hvem som ble berørt og hvordan skaden kan repareres"
+    }
+  ]
 }

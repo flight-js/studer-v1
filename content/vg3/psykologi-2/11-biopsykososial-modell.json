@@ -422,5 +422,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Biopsykososial modell",
+      "kort": "forklarer helse og atferd som samspill mellom kropp, sinn og omgivelser"
+    },
+    {
+      "begrep": "George Engel",
+      "kort": "lanserte den biopsykososiale modellen i 1977"
+    },
+    {
+      "begrep": "Biomedisinsk modell",
+      "kort": "sykdom forstås bare som noe i kroppen"
+    },
+    {
+      "begrep": "Sårbarhet-stress-modellen",
+      "kort": "psykiske lidelser oppstår når medfødt eller tidlig skjørhet møter store påkjenninger"
+    },
+    {
+      "begrep": "Sårbarhet",
+      "kort": "biologisk, psykologisk eller sosial disposisjon for å utvikle plager"
+    },
+    {
+      "begrep": "Risikofaktor",
+      "kort": "forhold som øker sannsynligheten for psykiske vansker, som mobbing"
+    },
+    {
+      "begrep": "Beskyttende faktor",
+      "kort": "gjør oss mer motstandsdyktige"
+    },
+    {
+      "begrep": "Resiliens",
+      "kort": "evnen til å klare seg bra til tross for belastninger"
+    },
+    {
+      "begrep": "Mestringstro",
+      "kort": "troen på at man kan klare en oppgave"
+    },
+    {
+      "begrep": "Grubling",
+      "kort": "gjentatte negative tanker som kan forsterke nedstemthet"
+    },
+    {
+      "begrep": "Negative barndomserfaringer",
+      "kort": "vold, omsorgssvikt og rus i familien, som øker risikoen senere"
+    },
+    {
+      "begrep": "Epigenetikk",
+      "kort": "miljøet påvirker hvordan gener slås av og på"
+    },
+    {
+      "begrep": "Søvn som inngangspunkt",
+      "kort": "bedre hvile om natta kan bedre humør, konsentrasjon og relasjoner"
+    },
+    {
+      "begrep": "Ond sirkel ved depresjon",
+      "kort": "ensomhet, negative tanker og tilbaketrekning forsterker hverandre"
+    },
+    {
+      "begrep": "Tiltak på flere nivåer",
+      "kort": "forebygging og behandling bør rette seg mot biologi, psykologi og sosiale forhold"
+    }
+  ]
 }

@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Overnaturlige forklaringer",
+      "kort": "Ånder, demoner eller straff fra gudene"
+    },
+    {
+      "begrep": "Hippokrates",
+      "kort": "mente sykdom hadde naturlige årsaker"
+    },
+    {
+      "begrep": "Dårekiste",
+      "kort": "rom eller bur der mennesker med psykiske lidelser ble holdt"
+    },
+    {
+      "begrep": "Philippe Pinel",
+      "kort": "fransk lege som tok til orde for å fjerne lenkene"
+    },
+    {
+      "begrep": "Moralsk behandling",
+      "kort": "respekt, ro og meningsfylt arbeid"
+    },
+    {
+      "begrep": "Sinnssykeloven",
+      "kort": "Norges første lov om psykisk helsevern, fra 1848"
+    },
+    {
+      "begrep": "Gaustad sykehus",
+      "kort": "asyl ved Oslo som åpnet i 1855"
+    },
+    {
+      "begrep": "Lobotomi",
+      "kort": "inngrep i hjernens pannelapp – ga ofte varige skader"
+    },
+    {
+      "begrep": "Psykofarmaka",
+      "kort": "medisiner mot psykiske lidelser – fra 1950-tallet"
+    },
+    {
+      "begrep": "Avinstitusjonalisering",
+      "kort": "overgang fra store asyler til hjelp nær hjemmet"
+    },
+    {
+      "begrep": "Opptrappingsplanen",
+      "kort": "satsing på psykisk helse 1999–2008"
+    },
+    {
+      "begrep": "DPS",
+      "kort": "distriktspsykiatrisk senter"
+    },
+    {
+      "begrep": "Brukermedvirkning",
+      "kort": "pasienten er med på å bestemme egen behandling"
+    },
+    {
+      "begrep": "Recovery",
+      "kort": "bedringsprosess med vekt på et meningsfullt liv"
+    },
+    {
+      "begrep": "Stigma",
+      "kort": "negative holdninger og stempling"
+    }
+  ]
 }

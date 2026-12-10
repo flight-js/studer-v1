@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Biologisk perspektiv",
+      "kort": "forklarer med gener, hjerne og hormoner"
+    },
+    {
+      "begrep": "Kognitivt perspektiv",
+      "kort": "forklarer med tanker og informasjonsbehandling"
+    },
+    {
+      "begrep": "Læringspsykologisk perspektiv",
+      "kort": "forklarer med betinging og forsterkning"
+    },
+    {
+      "begrep": "Psykodynamisk perspektiv",
+      "kort": "forklarer med ubevisste prosesser og tidlige erfaringer"
+    },
+    {
+      "begrep": "Humanistisk perspektiv",
+      "kort": "vekt på fri vilje, verdier og selvaktualisering"
+    },
+    {
+      "begrep": "Sosiokulturelt perspektiv",
+      "kort": "viser hvordan samfunn, tradisjoner og relasjoner former tanker og handlinger"
+    },
+    {
+      "begrep": "Forklaringsnivåer",
+      "kort": "biologisk, psykologisk og sosialt nivå"
+    },
+    {
+      "begrep": "Reduksjonisme",
+      "kort": "å forklare et sammensatt fenomen med én enkel årsak"
+    },
+    {
+      "begrep": "Holisme",
+      "kort": "å se helheten og samspillet mellom faktorene"
+    },
+    {
+      "begrep": "Tvillingstudier",
+      "kort": "sammenligner eneggede og toeggede søsken for å skille arv fra miljø"
+    },
+    {
+      "begrep": "Epigenetikk",
+      "kort": "miljøet påvirker hvordan gener uttrykkes"
+    },
+    {
+      "begrep": "Unngåelse",
+      "kort": "gir kortsiktig lettelse og opprettholder angst"
+    },
+    {
+      "begrep": "Testbarhet",
+      "kort": "at en forklaring i prinsippet kan motbevises"
+    },
+    {
+      "begrep": "Kasusstudie",
+      "kort": "grundig undersøkelse av én person eller en liten gruppe, ofte over tid"
+    },
+    {
+      "begrep": "Biopsykososial modell",
+      "kort": "forklarer helse og atferd som samspill mellom kropp, sinn og omgivelser"
+    }
+  ]
 }

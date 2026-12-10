@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sosial kompetanse",
+      "kort": "kunnskaper, ferdigheter og holdninger som trengs for å mestre samspill med andre"
+    },
+    {
+      "begrep": "Samarbeid",
+      "kort": "å dele, hjelpe og følge felles regler"
+    },
+    {
+      "begrep": "Empati",
+      "kort": "å forstå og vise omsorg for andres følelser"
+    },
+    {
+      "begrep": "Selvhevdelse",
+      "kort": "å si sin mening og stå imot press på en respektfull måte"
+    },
+    {
+      "begrep": "Selvkontroll",
+      "kort": "å regulere følelser og impulser"
+    },
+    {
+      "begrep": "Ansvarlighet",
+      "kort": "å vise respekt og stå for egne handlinger"
+    },
+    {
+      "begrep": "Trygg base",
+      "kort": "en sikker omsorgsperson barnet kan utforske verden fra og vende tilbake til"
+    },
+    {
+      "begrep": "Autoritativ foreldrestil",
+      "kort": "varm og støttende med tydelige grenser"
+    },
+    {
+      "begrep": "Autoritær foreldrestil",
+      "kort": "mye kontroll og lite varme"
+    },
+    {
+      "begrep": "Ettergivende foreldrestil",
+      "kort": "mye varme og få grenser"
+    },
+    {
+      "begrep": "Theory of mind",
+      "kort": "forståelse av at andre har egne tanker og følelser"
+    },
+    {
+      "begrep": "Samregulering",
+      "kort": "voksne hjelper barnet å roe ned sterke følelser"
+    },
+    {
+      "begrep": "Modellæring",
+      "kort": "Bandura: man tilegner seg atferd ved å observere og etterligne andre"
+    },
+    {
+      "begrep": "Temperament",
+      "kort": "medfødte forskjeller i aktivitet, sjenanse og intensitet"
+    },
+    {
+      "begrep": "Situasjonsavhengig",
+      "kort": "hva som er sosialt dyktig, varierer med setting og kultur"
+    }
+  ]
 }

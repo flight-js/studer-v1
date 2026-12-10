@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kommunikasjonsmodell",
+      "kort": "sender, budskap, kanal, mottaker og tilbakemelding"
+    },
+    {
+      "begrep": "Støy",
+      "kort": "alt som forstyrrer kommunikasjonen"
+    },
+    {
+      "begrep": "Livskvalitet",
+      "kort": "opplevelsen av glede, mening, trygghet og tilhørighet"
+    },
+    {
+      "begrep": "Anerkjennende kommunikasjon",
+      "kort": "møte den andre med respekt og ta følelsene på alvor"
+    },
+    {
+      "begrep": "Ikkevoldelig kommunikasjon",
+      "kort": "Rosenberg: observasjon, følelse, behov og anmodning"
+    },
+    {
+      "begrep": "Emosjonell støtte",
+      "kort": "omsorg og trøst"
+    },
+    {
+      "begrep": "Praktisk støtte",
+      "kort": "konkret hjelp"
+    },
+    {
+      "begrep": "Informativ støtte",
+      "kort": "råd og kunnskap"
+    },
+    {
+      "begrep": "Buffer mot stress",
+      "kort": "sosial støtte demper virkningen av belastninger"
+    },
+    {
+      "begrep": "Sosial sammenligning",
+      "kort": "vi vurderer oss selv opp mot andre – Festinger"
+    },
+    {
+      "begrep": "FOMO",
+      "kort": "frykt for å gå glipp av noe"
+    },
+    {
+      "begrep": "Aktiv bruk",
+      "kort": "å kommunisere med andre i sosiale medier"
+    },
+    {
+      "begrep": "Passiv bruk",
+      "kort": "å scrolle og se på andres innhold"
+    },
+    {
+      "begrep": "Emojier",
+      "kort": "erstatter noe av det ikke-verbale, men tolkes ulikt"
+    },
+    {
+      "begrep": "Å være til stede",
+      "kort": "gi den andre full oppmerksomhet"
+    }
+  ]
 }

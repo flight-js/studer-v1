@@ -419,5 +419,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Statistisk normalitet",
+      "kort": "det som er vanlig i befolkningen, regnes som sunt og forventet"
+    },
+    {
+      "begrep": "Sosial normalitet",
+      "kort": "det som følger samfunnets normer"
+    },
+    {
+      "begrep": "Funksjonell normalitet",
+      "kort": "å fungere i hverdagen"
+    },
+    {
+      "begrep": "Subjektivt kriterium",
+      "kort": "om personen selv opplever plager"
+    },
+    {
+      "begrep": "Sosialt konstruert",
+      "kort": "påvirket av kultur og tid"
+    },
+    {
+      "begrep": "Psykisk helse – WHO",
+      "kort": "velvære, bruke evner, håndtere belastninger og bidra i fellesskapet"
+    },
+    {
+      "begrep": "Psykiske vansker",
+      "kort": "symptomer som belaster, men ikke oppfyller diagnosekriterier"
+    },
+    {
+      "begrep": "Psykiske lidelser",
+      "kort": "tilstander som oppfyller kriteriene for en diagnose"
+    },
+    {
+      "begrep": "ICD og DSM",
+      "kort": "diagnosesystemer for psykiske lidelser"
+    },
+    {
+      "begrep": "Funksjonsnedsettelse",
+      "kort": "hvor mye symptomene hindrer hverdagen"
+    },
+    {
+      "begrep": "Kontinuum",
+      "kort": "glidende overgang fra god helse til alvorlig lidelse"
+    },
+    {
+      "begrep": "To-kontinua-modellen",
+      "kort": "psykisk helse og psykisk lidelse er to separate dimensjoner – Keyes"
+    },
+    {
+      "begrep": "Medikalisering",
+      "kort": "normale reaksjoner behandles som sykdom"
+    },
+    {
+      "begrep": "Stigma",
+      "kort": "negative holdninger og stempling knyttet til en diagnose"
+    },
+    {
+      "begrep": "Sykdomsinnsikt",
+      "kort": "evnen til å forstå at man er syk"
+    }
+  ]
 }
