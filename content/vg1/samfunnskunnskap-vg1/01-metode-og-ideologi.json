@@ -197,63 +197,63 @@
   "begreper": [
     {
       "begrep": "Kvantitativ metode",
-      "kort": "tall fra spørreundersøkelser"
+      "kort": "innsamling av data i tallform fra mange enheter, som spørreundersøkelser"
     },
     {
       "begrep": "Kvalitativ metode",
-      "kort": "dybde fra intervjuer"
+      "kort": "dybdekunnskap om få enheter gjennom intervju, observasjon eller tekstanalyse"
     },
     {
       "begrep": "Representativt utvalg",
-      "kort": "ligner gruppen det gjelder"
+      "kort": "en mindre gruppe som speiler hele populasjonen man vil si noe om"
     },
     {
       "begrep": "Validitet",
-      "kort": "måler det du vil måle"
+      "kort": "om undersøkelsen faktisk måler det den skal måle (gyldighet)"
     },
     {
       "begrep": "Reliabilitet",
-      "kort": "gir samme resultat på nytt"
+      "kort": "om målingene er nøyaktige og gir samme resultat ved gjentakelse"
     },
     {
       "begrep": "Interesse",
-      "kort": "det man tjener eller taper"
+      "kort": "det en person eller gruppe kan vinne eller tape på et vedtak"
     },
     {
       "begrep": "Ideologi",
-      "kort": "ideer om hvordan samfunnet bør være"
+      "kort": "sammenhengende sett av ideer og verdier om hvordan samfunnet bør organiseres"
     },
     {
       "begrep": "Liberalisme",
-      "kort": "frihet for enkeltmennesket og marked"
+      "kort": "vektlegger individets frihet, privat eiendomsrett og markedsøkonomi med begrenset stat"
     },
     {
       "begrep": "Konservatisme",
-      "kort": "tradisjoner og gradvis endring"
+      "kort": "vektlegger tradisjon, stabilitet og gradvise endringer framfor raske reformer"
     },
     {
       "begrep": "Sosialisme",
-      "kort": "likhet og fellesskap"
+      "kort": "vektlegger økonomisk likhet, fellesskap og felles eierskap til produksjonsmidlene"
     },
     {
       "begrep": "Sosialdemokrati",
-      "kort": "velferdsstat og omfordeling"
+      "kort": "blandingsøkonomi med sterk velferdsstat, regulert marked og omfordeling gjennom skatt"
     },
     {
       "begrep": "Grønn ideologi",
-      "kort": "naturen først, grenser for vekst"
+      "kort": "setter natur og miljø først og vil begrense økonomisk vekst og forbruk"
     },
     {
       "begrep": "Høyre–venstre-aksen",
-      "kort": "syn på likhet og statens rolle"
+      "kort": "plassering av partier etter syn på økonomisk likhet og statens rolle"
     },
     {
       "begrep": "Fakta og verdier",
-      "kort": "hva som er og bør være"
+      "kort": "skillet mellom det som kan etterprøves, og det som bygger på holdninger"
     },
     {
       "begrep": "SSB",
-      "kort": "offisiell statistikk"
+      "kort": "offentlig etat som lager offisiell statistikk om samfunnet i Norge"
     }
   ],
   "mindmap": {

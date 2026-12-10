@@ -199,63 +199,63 @@
   "begreper": [
     {
       "begrep": "Budsjett",
-      "kort": "oversikt over penger inn og ut"
+      "kort": "oversikt over forventede inntekter og utgifter i en periode"
     },
     {
       "begrep": "Faste utgifter",
-      "kort": "samme beløp hver måned"
+      "kort": "kostnader som er like hver måned, som husleie og abonnementer"
     },
     {
       "begrep": "Variable utgifter",
-      "kort": "endrer seg fra måned til måned"
+      "kort": "kostnader som endrer seg fra måned til måned, som mat og fritid"
     },
     {
       "begrep": "Buffer",
-      "kort": "penger til uventede utgifter"
+      "kort": "sparepenger satt av til uforutsette utgifter og nødsituasjoner"
     },
     {
       "begrep": "Nettolønn",
-      "kort": "utbetalt etter skattetrekk"
+      "kort": "beløpet som faktisk utbetales etter at skattetrekket er tatt"
     },
     {
       "begrep": "Forbrukslån",
-      "kort": "lån uten sikkerhet, med høy rente"
+      "kort": "lån uten sikkerhet, med svært høy rente og stor risiko for gjeldsproblemer"
     },
     {
       "begrep": "Effektiv rente",
-      "kort": "lånekostnad med alle tillegg"
+      "kort": "den reelle årlige kostnaden ved et lån, inkludert gebyrer"
     },
     {
       "begrep": "Inkasso",
-      "kort": "innkreving av ubetalte regninger"
+      "kort": "innkreving av forfalt gjeld, med ekstra salærer og gebyrer"
     },
     {
       "begrep": "Betalingsanmerkning",
-      "kort": "registrert ubetalt gjeld, vanskeliggjør lån"
+      "kort": "registrert mislighold som gjør det vanskelig å få lån eller leie bolig"
     },
     {
       "begrep": "Gjeldsregisteret",
-      "kort": "bankenes oversikt før nye lån"
+      "kort": "oversikt over forbrukslån og kredittkort som bankene sjekker før utlån"
     },
     {
       "begrep": "Influenser",
-      "kort": "påvirker følgere på sosiale medier"
+      "kort": "person i sosiale medier som påvirker følgere, ofte gjennom betalt samarbeid"
     },
     {
       "begrep": "Markedsføringsloven",
-      "kort": "lov om tydelig merket reklame"
+      "kort": "regelverk som blant annet krever at reklame er tydelig merket"
     },
     {
       "begrep": "Retusjeringsmerke",
-      "kort": "viser endret utseende i reklame"
+      "kort": "påbudt symbol på reklame der kropp eller hud er endret digitalt"
     },
     {
       "begrep": "Angrerett",
-      "kort": "returnere nettkjøp innen 14 dager"
+      "kort": "rett til å gå fra et kjøp på nett, vanligvis innen 14 dager"
     },
     {
       "begrep": "Bevisst forbruker",
-      "kort": "vurderer behov og konsekvenser før kjøp"
+      "kort": "kjøper som vurderer behov, kvalitet, pris og konsekvenser før kjøp"
     }
   ],
   "mindmap": {

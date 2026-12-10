@@ -1,8 +1,8 @@
 // Lager de korte forklaringene til begrepmatchen («begreper» i temafilen).
 //
 // Begrepmatch er formelmatch med begreper: eleven kobler et begrep med en kort
-// forklaring. KI skriver for hvert flashcard i temaet et synonym eller et kort
-// sammendrag av forklaringen (så få ord som mulig). Bare begreper som står i
+// forklaring. KI skriver for hvert flashcard i temaet en kort, faglig
+// definisjon (høyst 14 ord). Forklaringene skrives nå helst for hånd. Bare begreper som står i
 // temaets flashcards blir med, og forklaringer som røper begrepet, er for
 // lange eller er like en annen, forkastes. De forkastede sendes tilbake én gang
 // med grunnen, så KI kan prøve igjen. Repetisjonstemaet får begrepene fra
@@ -113,13 +113,12 @@ function rens(liste, kort, fra = []) {
 
 const system = (jobb) => `Du hjelper øveappen Studer for norske elever på ${jobb.trinn} i faget ${jobb.fag}. Appen har en begrepmatch: eleven ser begrepene i et tema og korte forklaringer som løse brikker på tid, og skal koble hvert begrep med forklaringen som hører til.
 
-Skriv en kort forklaring til hvert begrep i flashcardene under:
-- Så få ord som mulig: helst 1–4 ord, aldri over 6. Ikke hele setninger, ingen punktum.
-- Finnes det et godt synonym eller et kjent ord med samme betydning, bruk det (for eksempel «Demokrati» → «folkestyre», «Erosjon» → «nedbryting og transport av løsmasser»).
-- Ellers et kort sammendrag av forklaringen i flashcardet, med det som skiller begrepet fra de andre i temaet. Bare det som står i forklaringen – ikke legg til nye fakta.
-- Skriv slik en god lærer ville sagt det til eleven: vanlige ord og gjerne verb («formet av elv», «går fra hverandre», «informasjon du har samlet inn selv»). Unngå tunge substantiver og byråkratspråk («egeninnsamlet informasjon», «regelverk for arealdisponering og oppføring», «nedbrytende og flyttende naturkrefter»).
-- Står det et kjent eksempel i flashcardet, kan du ta det med etter «som» når det gjør begrepet lett å kjenne igjen («tar aldri slutt, som sol», «begrenset mengde, som olje»).
-- Konkret og kort slår fullstendig: «formet av isbre» er bedre enn «bred, avrundet fordypning etter isbre».
+Skriv en kort, faglig definisjon til hvert begrep i flashcardene under:
+- Vanligvis 6–12 ord, aldri over 14 ord eller 95 tegn. Ikke hele setninger, ingen punktum.
+- Definisjonen skal forberede eleven på å forklare begrepet faglig på en prøve: ta med det som kjennetegner begrepet og skiller det fra de andre i temaet, med riktige fagord (for eksempel «Sosialisering» → «prosessen der vi lærer normer, verdier og ferdigheter i samfunnet», ikke bare «lærer regler»).
+- Bygg på forklaringen i flashcardet. Ikke legg til fakta som ikke stemmer med den.
+- Klart og presist språk. Fagord er bra, byråkratspråk og unødvendig tunge omskrivinger er ikke.
+- Står det et kjent eksempel i flashcardet, kan det tas med etter «som» eller «for eksempel» når det gjør definisjonen tydeligere.
 - Forklaringen kan ikke inneholde begrepet selv, en del av det eller et ord med samme stamme («Kartprojeksjon» → ikke «projeksjon av jorda»). Da blir det for lett.
 - Hver forklaring må være ulik de andre, så bare ett begrep passer. Pass på begreper som ligner (som «Stor målestokk» og «Liten målestokk»), og bruk ikke de samme ordene i forklaringene til to begreper som lett blandes (som en prosess og kraften bak den).
 - Samme språk som flashcardet (bokmål, nynorsk eller engelsk), liten forbokstav med mindre ordet er et navn eller en forkortelse.
@@ -218,7 +217,7 @@ async function lag(jobb) {
           role: "user",
           content: `Disse forklaringene ble forkastet:\n${igjen
             .map((f) => `- ${f.begrep}: «${f.kort}» (${f.grunn})`)
-            .join("\n")}\n\nSkriv nye forklaringer bare for disse begrepene. Høyst seks ord, ingen ord fra begrepet (heller ikke en del av et sammensatt ord), og ulik forklaringene til de andre begrepene. Hopp over et begrep hvis det ikke går.`,
+            .join("\n")}\n\nSkriv nye forklaringer bare for disse begrepene. Høyst 14 ord og 95 tegn, ingen ord fra begrepet (heller ikke en del av et sammensatt ord), og ulik forklaringene til de andre begrepene. Hopp over et begrep hvis det ikke går.`,
         },
       ],
     });

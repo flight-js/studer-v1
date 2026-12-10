@@ -43,16 +43,19 @@ export const erSymbolformel = (f) =>
     (side.match(/[A-Za-zÆØÅæøå]{4,}/g) ?? []).every((ord) => FUNKSJONER.has(ord.toLowerCase()))
   );
 
-// Begrepmatch: den korte forklaringen til et begrep skal være kort (høyst seks
-// ord) og ikke røpe begrepet – verken et ord som begynner som et ord i
+// Begrepmatch: forklaringen til et begrep skal være en kort, faglig definisjon
+// (høyst 14 ord og 95 tegn, så den får plass på en brikke på mobil) og ikke
+// røpe begrepet – verken et ord som begynner som et ord i
 // begrepet («Høydekurver» → «høyde …»), eller et lengre ord som står inni
 // begrepet («Kartprojeksjon» → «projeksjon …»). Gir grunnen, eller null når den
 // er grei. Brukes av lag-begreper.mjs og check-content.mjs.
 const ordI = (s) => s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+export const KORT_MAKS_ORD = 14;
+export const KORT_MAKS_TEGN = 95;
 export function kortForklaringFeil(begrep, kort) {
   const ord = ordI(kort);
   if (!ord.length) return "tom";
-  if (kort.trim().split(/\s+/).length > 6 || kort.length > 55) return "for lang";
+  if (kort.trim().split(/\s+/).length > KORT_MAKS_ORD || kort.length > KORT_MAKS_TEGN) return "for lang";
   const lavBegrep = begrep.toLowerCase();
   const stammer = ordI(begrep)
     .filter((w) => w.length >= 4)

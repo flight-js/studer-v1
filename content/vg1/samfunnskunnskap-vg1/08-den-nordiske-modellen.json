@@ -197,63 +197,63 @@
   "begreper": [
     {
       "begrep": "Industrialisering",
-      "kort": "overgang fra jordbruk til fabrikkproduksjon"
+      "kort": "overgangen fra jordbrukssamfunn til samfunn basert på fabrikkproduksjon"
     },
     {
       "begrep": "Tjenesteytende næringer",
-      "kort": "helse, skole, handel og IT-jobber"
+      "kort": "sektorer som helse, utdanning, handel og IT, der flest jobber i dag"
     },
     {
       "begrep": "Den nordiske modellen",
-      "kort": "styring, organisert arbeidsliv og velferd"
+      "kort": "kombinasjon av styrt økonomi, organisert arbeidsliv og universell velferdsstat"
     },
     {
       "begrep": "Trepartssamarbeid",
-      "kort": "staten, fagforeninger og bedrifter forhandler sammen"
+      "kort": "staten, LO og NHO forhandler sammen om lønn og vilkår"
     },
     {
       "begrep": "Organisasjonsgrad",
-      "kort": "andel arbeidstakere i fagforening"
+      "kort": "andelen arbeidstakere som er medlem av en fagforening"
     },
     {
       "begrep": "Universelle ordninger",
-      "kort": "velferdsordninger som gjelder alle"
+      "kort": "velferdsgoder som gjelder alle, uavhengig av inntekt"
     },
     {
       "begrep": "Folketrygden",
-      "kort": "felles pensjon og stønader siden 1967"
+      "kort": "offentlig ordning fra 1967 som gir pensjon, sykepenger og stønader"
     },
     {
       "begrep": "Tillit",
-      "kort": "regne med at andre holder ord"
+      "kort": "tro på at andre mennesker og myndighetene er til å stole på"
     },
     {
       "begrep": "Eldrebølgen",
-      "kort": "større andel mennesker i høy alder"
+      "kort": "at stadig flere i befolkningen er pensjonister"
     },
     {
       "begrep": "Sysselsetting",
-      "kort": "andel innbyggere med arbeid"
+      "kort": "andelen av befolkningen som er i arbeid"
     },
     {
       "begrep": "Økonomisk vekst",
-      "kort": "mer varer og tjenester blir laget"
+      "kort": "at et samfunn produserer mer varer og tjenester enn før"
     },
     {
       "begrep": "BNP",
-      "kort": "samlet verdi av landets produksjon"
+      "kort": "samlet verdi av alle varer og tjenester som produseres i et land"
     },
     {
       "begrep": "Levestandard",
-      "kort": "materielle forhold, som inntekt og bolig"
+      "kort": "materielle forhold som inntekt, bolig og forbruk"
     },
     {
       "begrep": "Livskvalitet",
-      "kort": "helse, relasjoner, trygghet og tilfredshet"
+      "kort": "hvordan folk har det, med helse, relasjoner, trygghet og tilfredshet"
     },
     {
       "begrep": "Grønn vekst",
-      "kort": "økt produksjon, mindre utslipp og ressursbruk"
+      "kort": "økt verdiskaping samtidig som utslipp og ressursbruk går ned"
     }
   ],
   "mindmap": {

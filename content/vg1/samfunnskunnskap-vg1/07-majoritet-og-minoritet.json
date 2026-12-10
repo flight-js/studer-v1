@@ -203,63 +203,59 @@
   "begreper": [
     {
       "begrep": "Majoritet",
-      "kort": "største eller dominerende gruppe"
+      "kort": "den største eller dominerende gruppen i et samfunn"
     },
     {
       "begrep": "Minoritet",
-      "kort": "mindre gruppe som skiller seg ut"
+      "kort": "mindre gruppe som skiller seg fra flertallet i språk, kultur eller religion"
     },
     {
       "begrep": "Urfolk",
-      "kort": "bodde der før dagens statsgrenser"
+      "kort": "etterkommere av dem som bodde i et område før statsgrensene, som samene"
     },
     {
       "begrep": "Duodji",
-      "kort": "samisk håndverk"
+      "kort": "tradisjonelt samisk håndverk og kunsthåndverk"
     },
     {
       "begrep": "Joik",
-      "kort": "tradisjonell samisk sang"
+      "kort": "tradisjonell samisk sangform som ofte uttrykker en person eller et sted"
     },
     {
       "begrep": "Nasjonale minoriteter",
-      "kort": "jøder, kvener, skogfinner, rom og tatere"
+      "kort": "jøder, kvener/norskfinner, skogfinner, rom og romanifolk/tatere"
     },
     {
       "begrep": "Kvener/norskfinner",
-      "kort": "finsk opprinnelse, særlig i Nord-Norge"
+      "kort": "nasjonal minoritet med finsk opprinnelse, særlig i Nord-Norge"
     },
     {
       "begrep": "Romanifolk/tatere",
-      "kort": "tradisjonelt reisende folk i Norge"
+      "kort": "nasjonal minoritet som ble utsatt for blant annet tvangssterilisering"
     },
     {
       "begrep": "Innvandrer",
-      "kort": "flyttet hit fra et annet land"
+      "kort": "person som er født i utlandet og har flyttet til Norge"
     },
     {
       "begrep": "Norskfødte med innvandrerforeldre",
-      "kort": "født her, mor og far utenfra"
+      "kort": "født i Norge, men både mor og far har flyttet hit fra utlandet"
     },
     {
       "begrep": "Assimilering",
-      "kort": "må gi opp egen kultur"
+      "kort": "at minoriteten må gi opp sin kultur og bli lik majoriteten"
     },
     {
       "begrep": "Integrering",
-      "kort": "deltar i samfunnet, beholder egen kultur"
+      "kort": "at minoriteten deltar fullt i samfunnet og samtidig kan beholde sin kultur"
     },
     {
       "begrep": "Segregering",
-      "kort": "grupper lever atskilt fra hverandre"
+      "kort": "at grupper lever atskilt, for eksempel i ulike boområder og skoler"
     },
     {
       "begrep": "Flerkulturell identitet",
-      "kort": "føler seg hjemme i to verdener"
-    },
-    {
-      "begrep": "6. februar",
-      "kort": "samenes nasjonaldag"
+      "kort": "å føle at man hører hjemme i to eller flere tradisjoner samtidig"
     }
   ],
   "mindmap": {

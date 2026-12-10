@@ -58,10 +58,12 @@ Appen:
 ## Begrepmatch
 
 Formelmatch med begreper (`/begreper`, `Formelmatch` med `modus="begrep"`).
-Et begrep kobles med en kort forklaring eller et synonym (høyst seks ord).
+Et begrep kobles med en kort, faglig definisjon (høyst 14 ord og 95 tegn) som
+eleven kan bruke når begrepet skal forklares på en prøve eller muntlig.
 
-- Innhold: `begreper: [{ begrep, kort }]` i temafilen, laget av
-  `npm run content:begreper -- <fag>` (KI, se `scripts/lag-begreper.mjs`).
+- Innhold: `begreper: [{ begrep, kort }]` i temafilen, skrevet for hånd fra
+  desember 2026 (brukeren foretrekker det framfor KI). `npm run content:begreper -- <fag>`
+  (KI, se `scripts/lag-begreper.mjs`) finnes fortsatt.
   Bare begreper fra temaets flashcards; forklaringer som er for lange eller
   røper begrepet, forkastes (`kortForklaringFeil` i `scripts/lib/pensum-rader.mjs`,
   også sjekket av `content:check`).

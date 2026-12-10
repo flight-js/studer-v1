@@ -200,63 +200,63 @@
   "begreper": [
     {
       "begrep": "Næringsgrunnlag",
-      "kort": "arbeidsplasser stedet lever av"
+      "kort": "bedriftene og arbeidsplassene som et sted lever av"
     },
     {
       "begrep": "Ensidig næringsliv",
-      "kort": "avhengig av én bedrift eller bransje"
+      "kort": "når et sted er avhengig av én bedrift eller bransje"
     },
     {
       "begrep": "Industristed",
-      "kort": "sted bygd opp rundt fabrikker"
+      "kort": "lokalsamfunn som vokste fram rundt en stor fabrikk, som Mo i Rana"
     },
     {
       "begrep": "Innovasjon",
-      "kort": "nye løsninger tatt i bruk"
+      "kort": "nye eller forbedrede produkter, tjenester eller arbeidsmåter som tas i bruk"
     },
     {
       "begrep": "Gründer",
-      "kort": "starter en ny bedrift"
+      "kort": "person som starter og bygger opp en ny bedrift"
     },
     {
       "begrep": "Klynge",
-      "kort": "bedrifter, forskning og utdanning i samarbeid"
+      "kort": "bedrifter, forskning og utdanning som samarbeider i samme region"
     },
     {
       "begrep": "Automatisering",
-      "kort": "maskiner overtar arbeidsoppgaver"
+      "kort": "at maskiner og roboter overtar oppgaver som mennesker gjorde før"
     },
     {
       "begrep": "Digitalisering",
-      "kort": "tjenester flyttes til nettbaserte løsninger"
+      "kort": "at prosesser og tjenester flyttes over på nett og datasystemer"
     },
     {
       "begrep": "Kunstig intelligens",
-      "kort": "datamaskiner løser oppgaver på menneskelignende vis"
+      "kort": "datasystemer som løser oppgaver som vanligvis krever menneskelig tenkning"
     },
     {
       "begrep": "Produktivitet",
-      "kort": "varer laget per arbeidstime"
+      "kort": "hvor mye verdi som skapes per arbeidstime"
     },
     {
       "begrep": "Livslang læring",
-      "kort": "utvikle kunnskap gjennom hele arbeidslivet"
+      "kort": "å fortsette å utvikle kompetansen sin gjennom hele arbeidslivet"
     },
     {
       "begrep": "Det grønne skiftet",
-      "kort": "overgang til lavere utslipp"
+      "kort": "overgangen til et samfunn med lave utslipp og fornybar energi"
     },
     {
       "begrep": "Plattformarbeid",
-      "kort": "oppdrag via apper, som matlevering"
+      "kort": "oppdrag formidlet gjennom apper, som matlevering og taxi"
     },
     {
       "begrep": "Frilanser",
-      "kort": "jobber for flere uten fast ansettelse"
+      "kort": "selvstendig som tar oppdrag for flere uten fast ansettelse"
     },
     {
       "begrep": "Robust lokalsamfunn",
-      "kort": "varierte arbeidsplasser tåler endringer"
+      "kort": "sted med variert næringsliv som tåler at en bedrift legges ned"
     }
   ],
   "mindmap": {

@@ -200,59 +200,59 @@
   "begreper": [
     {
       "begrep": "Konflikt",
-      "kort": "uforenlige mål eller interesser"
+      "kort": "situasjon der parter har uforenlige mål eller interesser"
     },
     {
       "begrep": "Hovedparter",
-      "kort": "de som står direkte mot hverandre"
+      "kort": "de som står direkte mot hverandre i en strid"
     },
     {
       "begrep": "Tredjepart",
-      "kort": "utenforstående som påvirker striden, som FN"
+      "kort": "aktør utenfor striden som påvirker den, som FN"
     },
     {
       "begrep": "Bakenforliggende årsaker",
-      "kort": "langvarige forhold som fattigdom og ulikhet"
+      "kort": "dype grunner som historie, fattigdom og ulik fordeling av ressurser"
     },
     {
       "begrep": "Utløsende årsak",
-      "kort": "hendelsen som satte det i gang"
+      "kort": "en konkret hendelse som får en strid til å bryte ut"
     },
     {
       "begrep": "Ressurskonflikt",
-      "kort": "uenighet om land, vann eller penger"
+      "kort": "strid om land, vann, olje eller andre goder"
     },
     {
       "begrep": "Identitetskonflikt",
-      "kort": "uenighet knyttet til religion eller etnisitet"
+      "kort": "strid knyttet til religion, etnisitet eller nasjonalitet"
     },
     {
       "begrep": "Maktforhold",
-      "kort": "hvem som har størst innflytelse"
+      "kort": "hvem som har mest økonomisk, militær, politisk og mediemakt"
     },
     {
       "begrep": "Eskalering",
-      "kort": "blir mer alvorlig"
+      "kort": "at en strid blir mer alvorlig og omfattende"
     },
     {
       "begrep": "Deeskalering",
-      "kort": "blir mindre alvorlig"
+      "kort": "at en strid blir mindre alvorlig og spenningen dempes"
     },
     {
       "begrep": "Mekling",
-      "kort": "nøytral hjelp til å løse uenighet"
+      "kort": "en nøytral aktør hjelper partene å finne en løsning"
     },
     {
       "begrep": "Kompromiss",
-      "kort": "løsning der begge gir litt"
+      "kort": "løsning der begge parter gir litt for å bli enige"
     },
     {
       "begrep": "Sanksjoner",
-      "kort": "straffetiltak mot en stat, som handelsrestriksjoner"
+      "kort": "straffetiltak mot en stat, for eksempel handelsrestriksjoner"
     },
     {
       "begrep": "Propaganda",
-      "kort": "ensidig informasjon som påvirker holdninger"
+      "kort": "ensidig informasjon som skal påvirke holdninger til fordel for én part"
     }
   ],
   "mindmap": {

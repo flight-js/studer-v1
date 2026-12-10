@@ -5,6 +5,9 @@ import type { Formel } from "./pensum";
 import { stokk } from "./stokk";
 
 export const PER_BRETT = 6;
+// Begrepmatch har faglige definisjoner på opptil 95 tegn. Fire par per brett gjør
+// at brettet får plass på en mobilskjerm uten å scrolle.
+export const PER_BRETT_BEGREP = 4;
 // Repetisjonstemaet kan ha mange formler – én runde tar et tilfeldig utvalg.
 export const MAKS_PER_RUNDE = 12;
 export const MINST = 3;
@@ -34,10 +37,10 @@ function passer(f: Formel, brett: Formel[]) {
   return !tekster.has(lik(f.venstre)) && !tekster.has(lik(f.hoyre)) && lik(f.venstre) !== lik(f.hoyre);
 }
 
-export function lagRunde(alle: Formel[]): Brett[] {
+export function lagRunde(alle: Formel[], perBrett = PER_BRETT): Brett[] {
   const maal = Math.min(alle.length, MAKS_PER_RUNDE);
   // Like store brett: 8 formler blir 4 + 4, ikke 6 + 2.
-  const antall = Math.ceil(maal / PER_BRETT);
+  const antall = Math.ceil(maal / perBrett);
   const storrelse = Math.ceil(maal / antall);
   const brett: Formel[][] = Array.from({ length: antall }, () => []);
   let plassert = 0;

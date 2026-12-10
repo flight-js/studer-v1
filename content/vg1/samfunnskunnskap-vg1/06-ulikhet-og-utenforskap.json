@@ -196,63 +196,63 @@
   "begreper": [
     {
       "begrep": "Sosial ulikhet",
-      "kort": "ulik tilgang til goder"
+      "kort": "systematiske forskjeller mellom grupper i tilgang til inntekt, helse og utdanning"
     },
     {
       "begrep": "Inntekt",
-      "kort": "penger tjent i en periode"
+      "kort": "penger man tjener eller mottar i løpet av en periode, som lønn"
     },
     {
       "begrep": "Formue",
-      "kort": "eiendeler som bolig eller aksjer"
+      "kort": "verdien av det man eier, som bolig, aksjer og sparepenger, minus gjeld"
     },
     {
       "begrep": "Formuesulikhet",
-      "kort": "eiendeler fordelt skjevere enn lønn"
+      "kort": "at verdiene folk eier, er langt skjevere fordelt enn inntektene"
     },
     {
       "begrep": "Helseulikhet",
-      "kort": "høy utdanning gir ofte lengre liv"
+      "kort": "sammenheng mellom utdanning, inntekt og hvor lenge og friskt folk lever"
     },
     {
       "begrep": "Gini-koeffisient",
-      "kort": "ulikhetstall fra 0 til 1"
+      "kort": "mål på inntektsforskjeller fra 0 (helt likt) til 1 (én har alt)"
     },
     {
       "begrep": "Vedvarende lavinntekt",
-      "kort": "husholdning mangler penger år etter år"
+      "kort": "når en husholdning ligger under fattigdomsgrensen over flere år"
     },
     {
       "begrep": "Medianinntekt",
-      "kort": "midtbeløpet i sortert rekke"
+      "kort": "midtverdien når alle sorteres etter hvor mye de tjener"
     },
     {
       "begrep": "Sosial mobilitet",
-      "kort": "bevege seg mellom samfunnslag"
+      "kort": "muligheten til å bevege seg mellom lag i samfunnet, for eksempel via utdanning"
     },
     {
       "begrep": "Sosial arv",
-      "kort": "familiens penger, nettverk og vaner videreføres"
+      "kort": "at økonomi, nettverk og holdninger føres videre fra foreldre til barn"
     },
     {
       "begrep": "Utenforskap",
-      "kort": "ikke del av arbeidsliv eller vennekrets"
+      "kort": "å stå på siden av arbeid, utdanning og sosiale nettverk over tid"
     },
     {
       "begrep": "Ond sirkel",
-      "kort": "problemer som gjør hverandre verre"
+      "kort": "når problemer forsterker hverandre, som dårlig økonomi, helse og isolasjon"
     },
     {
       "begrep": "Omfordeling",
-      "kort": "ressurser flyttes gjennom skatt og velferd"
+      "kort": "å flytte ressurser fra rike til fattige via skatt og velferdsordninger"
     },
     {
       "begrep": "Like muligheter",
-      "kort": "samme sjanser uansett bakgrunn"
+      "kort": "at alle skal ha samme sjanser i livet, uansett bakgrunn"
     },
     {
       "begrep": "Arbeidsinkludering",
-      "kort": "tiltak som får flere i jobb"
+      "kort": "tiltak som hjelper flere ut i jobb og hindrer at folk faller ut"
     }
   ],
   "mindmap": {

@@ -13,6 +13,8 @@ import { Tips } from "@/components/Tips";
 import { Toppliste } from "@/components/konkurranse/Toppliste";
 import {
   MAKS_PER_RUNDE,
+  PER_BRETT,
+  PER_BRETT_BEGREP,
   erPar,
   formelNokkel,
   kanSpilles,
@@ -44,8 +46,9 @@ import { TIPS } from "@/lib/tips";
 // liste for hele faget.
 //
 // Begrepmatch (modus "begrep") er det samme spillet med begreper: et begrep
-// kobles med en kort forklaring eller et synonym, laget av flashcardene. Den har
-// egen toppliste, egen rekord og eget utvalg.
+// kobles med en kort, faglig definisjon av flashcardet. Den har egen toppliste,
+// egen rekord og eget utvalg, og fire par per brett så de lengre definisjonene
+// får plass på mobil.
 
 // Ordene som skiller de to spillene.
 const ORD = {
@@ -158,6 +161,7 @@ export function Formelmatch({
 }) {
   const ord = ORD[modus];
   const begrep = modus === "begrep";
+  const perBrett = begrep ? PER_BRETT_BEGREP : PER_BRETT;
   const lager = lagringsnokkel(temaId, modus);
   const [fase, setFase] = useState<Fase>("start");
   const [runde, setRunde] = useState<Brett[]>([]);
@@ -333,7 +337,7 @@ export function Formelmatch({
             ord={ord}
             begrep={begrep}
             faget={faget}
-            onStart={() => begynn(lagRunde(valgte), alleValgt)}
+            onStart={() => begynn(lagRunde(valgte, perBrett), alleValgt)}
           />
         )}
 
@@ -413,8 +417,8 @@ export function Formelmatch({
             standard={standard}
             ord={ord}
             begrep={begrep}
-            onIgjen={() => begynn(lagRunde(valgte), alleValgt)}
-            onBommet={() => begynn(lagRunde(medBommet(runde.flatMap((r) => r.formler), s.bommet, valgte)), false)}
+            onIgjen={() => begynn(lagRunde(valgte, perBrett), alleValgt)}
+            onBommet={() => begynn(lagRunde(medBommet(runde.flatMap((r) => r.formler), s.bommet, valgte), perBrett), false)}
             onVelg={() => setFase("start")}
             rekordpoeng={avslutning.res?.rekordpoeng ?? 0}
             toppliste={
@@ -451,7 +455,7 @@ function Plass({
   return (
     <span
       className={`flex-1 min-w-0 min-h-14 sm:min-h-16 flex items-center justify-center rounded-xl border-[1.5px] px-3 py-2 text-center font-display ${
-        begrep ? "text-base sm:text-xl" : "text-lg sm:text-2xl"
+        begrep ? "text-sm sm:text-lg" : "text-lg sm:text-2xl"
       } leading-snug break-words transition-[border-color,background-color,color] duration-200 ${
         !brikke
           ? "border-dashed border-border-strong"
@@ -492,7 +496,7 @@ function Brikkeknapp({
       aria-pressed={iLikning}
       aria-label={borte ? `${brikke.tekst}, koblet` : brikke.tekst}
       className={`min-h-[76px] sm:min-h-24 flex items-center justify-center px-3 py-3 rounded-2xl border-[1.5px] text-center font-display ${
-        begrep ? "text-[15px] sm:text-lg" : "text-[17px] sm:text-xl"
+        begrep ? "text-sm sm:text-base" : "text-[17px] sm:text-xl"
       } leading-snug break-words hyphens-auto transition-[border-color,background-color,color,opacity,scale,visibility] duration-200 ease-out-soft ${
         borte
           ? "invisible opacity-0 scale-75"

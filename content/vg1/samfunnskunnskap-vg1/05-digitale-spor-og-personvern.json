@@ -201,63 +201,63 @@
   "begreper": [
     {
       "begrep": "Digitale spor",
-      "kort": "data som blir igjen etter nettbruk"
+      "kort": "informasjon vi etterlater oss når vi bruker nettet og apper"
     },
     {
       "begrep": "Aktive spor",
-      "kort": "det du bevisst deler"
+      "kort": "innhold vi bevisst legger ut selv, som bilder og kommentarer"
     },
     {
       "begrep": "Passive spor",
-      "kort": "data du ikke vet samles inn"
+      "kort": "data som samles inn uten at vi merker det, som posisjon og søk"
     },
     {
       "begrep": "Informasjonskapsler (cookies)",
-      "kort": "små filer som husker nettbruken"
+      "kort": "små filer som lagrer opplysninger om hvordan vi bruker nettsider"
     },
     {
       "begrep": "Databroker",
-      "kort": "selskap som handler med persondata"
+      "kort": "selskap som samler, kjøper og selger persondata"
     },
     {
       "begrep": "Målrettet reklame",
-      "kort": "annonser valgt ut fra nettbruken din"
+      "kort": "annonser tilpasset hver enkelt bruker ut fra innsamlede data om dem"
     },
     {
       "begrep": "Algoritme",
-      "kort": "regler som velger innhold du ser"
+      "kort": "regelsett som styrer hvilket innhold hver bruker får se"
     },
     {
       "begrep": "Ekkokammer",
-      "kort": "bare meninger du allerede støtter"
+      "kort": "situasjon der man stort sett bare møter meninger man allerede deler"
     },
     {
       "begrep": "Cambridge Analytica",
-      "kort": "Facebook-data brukt til politisk påvirkning"
+      "kort": "skandale i 2018 der Facebook-data ble brukt i politisk påvirkning uten samtykke"
     },
     {
       "begrep": "Identitetstyveri",
-      "kort": "bruker data for å være deg"
+      "kort": "at noen misbruker personopplysningene dine for å utgi seg for å være deg"
     },
     {
       "begrep": "Doxing",
-      "kort": "legge ut andres private opplysninger"
+      "kort": "å spre private opplysninger om noen på nett for å skade dem"
     },
     {
       "begrep": "GDPR",
-      "kort": "EUs regler for personvern"
+      "kort": "EUs personvernforordning, som gjelder i Norge fra 2018"
     },
     {
       "begrep": "Innsynsrett",
-      "kort": "vite hvilke data en virksomhet har"
+      "kort": "retten til å få vite hvilke opplysninger en virksomhet har om deg"
     },
     {
       "begrep": "Retten til å bli glemt",
-      "kort": "rett til å få personopplysninger slettet"
+      "kort": "krav om sletting av personopplysninger som ikke lenger trengs"
     },
     {
       "begrep": "Datatilsynet",
-      "kort": "norsk myndighet som passer på privatlivet"
+      "kort": "statlig myndighet som kontrollerer at personvernreglene følges i Norge"
     }
   ],
   "mindmap": {
