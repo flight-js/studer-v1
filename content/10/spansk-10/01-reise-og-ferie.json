@@ -438,5 +438,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "las vacaciones",
+      "kort": "ferien (vanligvis i flertall)"
+    },
+    {
+      "begrep": "el viaje",
+      "kort": "reisen"
+    },
+    {
+      "begrep": "el avión",
+      "kort": "flyet"
+    },
+    {
+      "begrep": "el AVE",
+      "kort": "det spanske høyhastighetstoget"
+    },
+    {
+      "begrep": "el albergue juvenil",
+      "kort": "vandrerhjemmet"
+    },
+    {
+      "begrep": "una habitación doble",
+      "kort": "et dobbeltrom"
+    },
+    {
+      "begrep": "reservar",
+      "kort": "å bestille (rom, bord eller billett)"
+    },
+    {
+      "begrep": "la maleta",
+      "kort": "kofferten"
+    },
+    {
+      "begrep": "Llueve.",
+      "kort": "det regner"
+    },
+    {
+      "begrep": "Hace sol. / Hace calor.",
+      "kort": "det er sol. / Det er varmt"
+    },
+    {
+      "begrep": "hacer senderismo",
+      "kort": "å gå på fottur"
+    },
+    {
+      "begrep": "visitar monumentos",
+      "kort": "å se på severdigheter"
+    },
+    {
+      "begrep": "ir a España",
+      "kort": "å reise til Spania"
+    },
+    {
+      "begrep": "a la playa",
+      "kort": "til stranda"
+    },
+    {
+      "begrep": "ir a + infinitiv",
+      "kort": "skal gjøre noe: Voy a viajar"
+    },
+    {
+      "begrep": "Un abrazo",
+      "kort": "en klem – avslutning på kort og e-post"
+    }
+  ]
 }

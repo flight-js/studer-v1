@@ -439,5 +439,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "aller + infinitiv",
+      "kort": "futur proche: Je vais étudier"
+    },
+    {
+      "begrep": "je vais étudier",
+      "kort": "jeg skal studere"
+    },
+    {
+      "begrep": "je travaillerai",
+      "kort": "jeg skal arbeide (futur simple)"
+    },
+    {
+      "begrep": "je serai / j'aurai / j'irai / je ferai",
+      "kort": "jeg skal være / ha / dra / gjøre"
+    },
+    {
+      "begrep": "le métier",
+      "kort": "yrket"
+    },
+    {
+      "begrep": "Je voudrais être médecin.",
+      "kort": "jeg vil gjerne bli lege (uten artikkel foran yrket)"
+    },
+    {
+      "begrep": "infirmier / infirmière",
+      "kort": "sykepleier"
+    },
+    {
+      "begrep": "ingénieur / ingénieure",
+      "kort": "ingeniør"
+    },
+    {
+      "begrep": "le bac",
+      "kort": "eksamen som avslutter lycée"
+    },
+    {
+      "begrep": "le stage",
+      "kort": "praksisperioden"
+    },
+    {
+      "begrep": "l'apprentissage",
+      "kort": "lærlingordning, yrkesopplæring i bedrift"
+    },
+    {
+      "begrep": "parce que",
+      "kort": "fordi"
+    },
+    {
+      "begrep": "Si …, j'irai …",
+      "kort": "hvis …, skal jeg dra …"
+    },
+    {
+      "begrep": "l'année prochaine",
+      "kort": "neste år"
+    },
+    {
+      "begrep": "dans cinq ans",
+      "kort": "om fem år"
+    },
+    {
+      "begrep": "Je rêve de …",
+      "kort": "jeg drømmer om å …"
+    }
+  ]
 }

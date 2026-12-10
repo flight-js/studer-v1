@@ -446,5 +446,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el móvil / el celular",
+      "kort": "mobilen (Spania / Latin-Amerika)"
+    },
+    {
+      "begrep": "las redes sociales",
+      "kort": "sosiale medier"
+    },
+    {
+      "begrep": "compartir",
+      "kort": "å dele"
+    },
+    {
+      "begrep": "descargar",
+      "kort": "å laste ned"
+    },
+    {
+      "begrep": "subir una foto",
+      "kort": "å legge ut et bilde"
+    },
+    {
+      "begrep": "el mensaje",
+      "kort": "meldingen"
+    },
+    {
+      "begrep": "¿Cuánto tiempo pasas con el móvil?",
+      "kort": "hvor mye tid bruker du på mobilen?"
+    },
+    {
+      "begrep": "Por un lado … por otro lado …",
+      "kort": "på den ene siden … på den andre siden …"
+    },
+    {
+      "begrep": "En mi opinión …",
+      "kort": "etter min mening …"
+    },
+    {
+      "begrep": "la ventaja / la desventaja",
+      "kort": "fordelen / ulempen"
+    },
+    {
+      "begrep": "el ciberacoso",
+      "kort": "mobbing på nett"
+    },
+    {
+      "begrep": "la privacidad",
+      "kort": "personvernet, det å få være i fred"
+    },
+    {
+      "begrep": "guay / chévere",
+      "kort": "kult (Spania / Latin-Amerika)"
+    },
+    {
+      "begrep": "palabras transparentes",
+      "kort": "ord som ligner norsk eller engelsk"
+    },
+    {
+      "begrep": "falsos amigos",
+      "kort": "ord som ligner, men betyr noe annet: embarazada = gravid"
+    },
+    {
+      "begrep": "Instituto Cervantes",
+      "kort": "statlig spansk organ som fremmer språket og kulturen verden over"
+    }
+  ]
 }

@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Persuade",
+      "kort": "to make someone believe or do something"
+    },
+    {
+      "begrep": "Rhetoric",
+      "kort": "the art of using language effectively to persuade"
+    },
+    {
+      "begrep": "Aristotle",
+      "kort": "Greek philosopher who described ethos, pathos and logos"
+    },
+    {
+      "begrep": "Ethos",
+      "kort": "an appeal to the speaker's credibility, expertise and character"
+    },
+    {
+      "begrep": "Pathos",
+      "kort": "an appeal to the audience's emotions, like fear, pity or pride"
+    },
+    {
+      "begrep": "Logos",
+      "kort": "an appeal to logic, facts and reasoning"
+    },
+    {
+      "begrep": "Hyperbole",
+      "kort": "deliberate exaggeration for effect, like “I've told you a million times”"
+    },
+    {
+      "begrep": "Bandwagon",
+      "kort": "the technique of saying that everyone is doing it, so you should too"
+    },
+    {
+      "begrep": "Testimonial",
+      "kort": "a recommendation from a famous person or satisfied customer"
+    },
+    {
+      "begrep": "Inclusive language",
+      "kort": "words like we, us and together that make listeners feel part of it"
+    },
+    {
+      "begrep": "Fear appeal",
+      "kort": "showing what bad things will happen if you don't act"
+    },
+    {
+      "begrep": "Propaganda",
+      "kort": "one-sided information spread to control what people think"
+    },
+    {
+      "begrep": "Straw man",
+      "kort": "twisting the other side's argument and attacking that version"
+    },
+    {
+      "begrep": "Counterargument",
+      "kort": "an opposing view that you present fairly and then answer"
+    },
+    {
+      "begrep": "Opinion piece",
+      "kort": "a text where the writer argues for a view on an issue"
+    }
+  ]
 }

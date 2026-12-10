@@ -494,5 +494,83 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "le portable",
+      "kort": "mobiltelefonen"
+    },
+    {
+      "begrep": "les réseaux sociaux",
+      "kort": "sosiale medier"
+    },
+    {
+      "begrep": "partager",
+      "kort": "å dele"
+    },
+    {
+      "begrep": "télécharger",
+      "kort": "å laste ned"
+    },
+    {
+      "begrep": "publier",
+      "kort": "å legge ut på nett"
+    },
+    {
+      "begrep": "le message",
+      "kort": "meldingen"
+    },
+    {
+      "begrep": "Combien de temps passes-tu sur ton portable ?",
+      "kort": "hvor mye tid bruker du på mobilen?"
+    },
+    {
+      "begrep": "D'un côté … de l'autre côté …",
+      "kort": "på den ene siden … på den andre siden …"
+    },
+    {
+      "begrep": "À mon avis …",
+      "kort": "etter min mening …"
+    },
+    {
+      "begrep": "l'avantage / l'inconvénient",
+      "kort": "fordelen / ulempen"
+    },
+    {
+      "begrep": "le cyberharcèlement",
+      "kort": "mobbing på nett"
+    },
+    {
+      "begrep": "la vie privée",
+      "kort": "privatlivet"
+    },
+    {
+      "begrep": "le verlan",
+      "kort": "ungdomsslang der man snur stavelsene: fou → ouf"
+    },
+    {
+      "begrep": "les mots transparents",
+      "kort": "ord som ligner norsk eller engelsk"
+    },
+    {
+      "begrep": "les faux amis",
+      "kort": "ord som ligner, men betyr noe annet: librairie = bokhandel"
+    },
+    {
+      "begrep": "TV5Monde",
+      "kort": "fransk TV-kanal med gratis ressurser for å lære fransk"
+    },
+    {
+      "begrep": "qui (relativpronomen)",
+      "kort": "«som» når ordet er subjekt: un ami qui fait des vidéos"
+    },
+    {
+      "begrep": "que / qu' (relativpronomen)",
+      "kort": "«som» når ordet er objekt: la série que je regarde"
+    },
+    {
+      "begrep": "où (relativpronomen)",
+      "kort": "«der/da» om sted og tid: le site où je lis les nouvelles"
+    }
+  ]
 }

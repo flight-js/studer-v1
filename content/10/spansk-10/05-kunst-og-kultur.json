@@ -470,5 +470,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Velázquez – Las Meninas",
+      "kort": "berømt maleri fra 1600-tallet i Museo del Prado"
+    },
+    {
+      "begrep": "Goya",
+      "kort": "spansk maler av kongelige portretter og krigsbilder"
+    },
+    {
+      "begrep": "Picasso – Guernica",
+      "kort": "antikrigsmaleri fra 1937 om bombingen av en baskisk by"
+    },
+    {
+      "begrep": "Dalí",
+      "kort": "surrealistisk maler, kjent for smeltende klokker"
+    },
+    {
+      "begrep": "Frida Kahlo",
+      "kort": "meksikansk maler kjent for selvportretter"
+    },
+    {
+      "begrep": "Gaudí",
+      "kort": "arkitekten bak Sagrada Família og Park Güell"
+    },
+    {
+      "begrep": "la Alhambra",
+      "kort": "praktfullt palass i Granada fra den muslimske tiden"
+    },
+    {
+      "begrep": "Don Quijote",
+      "kort": "roman av Cervantes fra 1605"
+    },
+    {
+      "begrep": "García Márquez",
+      "kort": "colombiansk forfatter av Hundre års ensomhet, kjent for magisk realisme"
+    },
+    {
+      "begrep": "Pablo Neruda",
+      "kort": "chilensk poet, Nobelpris i 1971"
+    },
+    {
+      "begrep": "el flamenco",
+      "kort": "sang, gitar og dans fra Andalucía"
+    },
+    {
+      "begrep": "el tango",
+      "kort": "dans og musikk fra Argentina og Uruguay"
+    },
+    {
+      "begrep": "el mariachi",
+      "kort": "tradisjonell musikk fra Mexico"
+    },
+    {
+      "begrep": "Guillermo del Toro",
+      "kort": "meksikansk filmskaper som har vunnet Oscar for beste film"
+    },
+    {
+      "begrep": "El libro trata de …",
+      "kort": "boka handler om …"
+    },
+    {
+      "begrep": "Me parece …",
+      "kort": "jeg synes det er …"
+    }
+  ]
 }

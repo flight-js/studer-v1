@@ -448,5 +448,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Interactivity",
+      "kort": "the player takes part and influences what happens"
+    },
+    {
+      "begrep": "Narrative",
+      "kort": "the story told in a game, with characters, conflict and themes"
+    },
+    {
+      "begrep": "Branching narrative",
+      "kort": "a story where the player's choices lead to different endings"
+    },
+    {
+      "begrep": "World-building",
+      "kort": "creating a believable setting with its own history, rules and culture"
+    },
+    {
+      "begrep": "RPG",
+      "kort": "role-playing game, where you develop a character in a story world"
+    },
+    {
+      "begrep": "Gameplay",
+      "kort": "the rules and actions the player can take"
+    },
+    {
+      "begrep": "Game mechanics",
+      "kort": "the rules and systems that make play work, like points, levels and health"
+    },
+    {
+      "begrep": "Perspective",
+      "kort": "how the player sees the game: first-person, third-person or top-down"
+    },
+    {
+      "begrep": "Cutscene",
+      "kort": "a short film sequence in a game that moves the story forward"
+    },
+    {
+      "begrep": "In-game purchases",
+      "kort": "items or upgrades you buy with real money while playing"
+    },
+    {
+      "begrep": "Loot box",
+      "kort": "a random reward you can buy in a game, often compared to gambling"
+    },
+    {
+      "begrep": "NPC",
+      "kort": "non-player character, a character controlled by the game"
+    },
+    {
+      "begrep": "Jargon",
+      "kort": "special words used by a group, like GG, lag and respawn in gaming"
+    },
+    {
+      "begrep": "Representation",
+      "kort": "how different groups are shown in games and other media"
+    },
+    {
+      "begrep": "E-sports",
+      "kort": "competitive gaming, often with big tournaments"
+    }
+  ]
 }

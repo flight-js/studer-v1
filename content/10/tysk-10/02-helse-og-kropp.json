@@ -450,5 +450,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Kopf",
+      "kort": "hodet"
+    },
+    {
+      "begrep": "der Bauch",
+      "kort": "magen"
+    },
+    {
+      "begrep": "der Rücken",
+      "kort": "ryggen"
+    },
+    {
+      "begrep": "das Bein",
+      "kort": "kroppsdelen mellom hofta og foten"
+    },
+    {
+      "begrep": "der Fuß",
+      "kort": "foten"
+    },
+    {
+      "begrep": "die Hand",
+      "kort": "hånden"
+    },
+    {
+      "begrep": "Ich habe Kopfschmerzen.",
+      "kort": "jeg har hodepine"
+    },
+    {
+      "begrep": "Ich habe Fieber.",
+      "kort": "jeg har feber"
+    },
+    {
+      "begrep": "Mein Bein tut weh.",
+      "kort": "jeg har vondt i leggen eller låret"
+    },
+    {
+      "begrep": "Ich bin erkältet.",
+      "kort": "jeg er forkjølet"
+    },
+    {
+      "begrep": "Gute Besserung!",
+      "kort": "god bedring!"
+    },
+    {
+      "begrep": "der Arzt / die Ärztin",
+      "kort": "legen"
+    },
+    {
+      "begrep": "das Rezept",
+      "kort": "resepten (på medisin)"
+    },
+    {
+      "begrep": "müssen: ich muss",
+      "kort": "å måtte: jeg må"
+    },
+    {
+      "begrep": "sollen: du sollst",
+      "kort": "å skulle, burde: du bør"
+    },
+    {
+      "begrep": "gesund leben",
+      "kort": "å leve sunt"
+    }
+  ]
 }

@@ -447,5 +447,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "l'environnement",
+      "kort": "miljøet"
+    },
+    {
+      "begrep": "le réchauffement climatique",
+      "kort": "den globale oppvarmingen"
+    },
+    {
+      "begrep": "la pollution",
+      "kort": "forurensningen"
+    },
+    {
+      "begrep": "les déchets",
+      "kort": "avfallet"
+    },
+    {
+      "begrep": "trier les déchets",
+      "kort": "å sortere avfallet"
+    },
+    {
+      "begrep": "recycler",
+      "kort": "å gjenvinne"
+    },
+    {
+      "begrep": "le gaspillage",
+      "kort": "sløsingen"
+    },
+    {
+      "begrep": "les énergies renouvelables",
+      "kort": "fornybar energi"
+    },
+    {
+      "begrep": "une éolienne",
+      "kort": "en vindmølle"
+    },
+    {
+      "begrep": "les transports en commun",
+      "kort": "kollektivtransport"
+    },
+    {
+      "begrep": "l'Accord de Paris",
+      "kort": "klimaavtalen fra 2015 om å begrense global oppvarming"
+    },
+    {
+      "begrep": "On devrait …",
+      "kort": "man burde …"
+    },
+    {
+      "begrep": "Je suis pour / contre …",
+      "kort": "jeg er for / mot …"
+    },
+    {
+      "begrep": "la laïcité",
+      "kort": "skillet mellom religion og stat i Frankrike"
+    },
+    {
+      "begrep": "l'Assemblée nationale",
+      "kort": "Frankrikes nasjonalforsamling"
+    },
+    {
+      "begrep": "la manifestation",
+      "kort": "demonstrasjonen"
+    }
+  ]
 }

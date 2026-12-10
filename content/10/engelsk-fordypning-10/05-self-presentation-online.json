@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Online identity",
+      "kort": "the way you present yourself on social media and the internet"
+    },
+    {
+      "begrep": "Consumer",
+      "kort": "someone who reads, watches and scrolls"
+    },
+    {
+      "begrep": "Participant",
+      "kort": "someone who likes, comments and shares"
+    },
+    {
+      "begrep": "Creator",
+      "kort": "someone who posts their own pictures, videos and texts"
+    },
+    {
+      "begrep": "Bystander",
+      "kort": "someone who sees something happen, like bullying, without acting"
+    },
+    {
+      "begrep": "Curate",
+      "kort": "to choose carefully what to show"
+    },
+    {
+      "begrep": "Filter",
+      "kort": "an effect that changes how a picture or video looks"
+    },
+    {
+      "begrep": "Unrealistic ideals",
+      "kort": "images of how people should look or live that are impossible to reach"
+    },
+    {
+      "begrep": "Self-esteem",
+      "kort": "how much you value and like yourself"
+    },
+    {
+      "begrep": "Influencer",
+      "kort": "someone who earns money by promoting products and lifestyles online"
+    },
+    {
+      "begrep": "Sponsored content",
+      "kort": "paid advertising that must be clearly marked"
+    },
+    {
+      "begrep": "Consent",
+      "kort": "permission, for example to post a picture of someone"
+    },
+    {
+      "begrep": "Stereotype",
+      "kort": "a simplified, generalised idea about a group of people"
+    },
+    {
+      "begrep": "Filter bubble",
+      "kort": "when you mostly see content that matches what you already like and think"
+    },
+    {
+      "begrep": "Cyberbullying",
+      "kort": "repeated harassment or exclusion through phones, apps and social media"
+    }
+  ]
 }

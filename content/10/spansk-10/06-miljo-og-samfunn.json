@@ -447,5 +447,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "el medio ambiente",
+      "kort": "miljøet"
+    },
+    {
+      "begrep": "el cambio climático",
+      "kort": "klimaendringene"
+    },
+    {
+      "begrep": "la contaminación",
+      "kort": "forurensningen"
+    },
+    {
+      "begrep": "la sequía",
+      "kort": "tørken"
+    },
+    {
+      "begrep": "los incendios forestales",
+      "kort": "skogbrannene"
+    },
+    {
+      "begrep": "la basura",
+      "kort": "søppelet"
+    },
+    {
+      "begrep": "reciclar",
+      "kort": "å gjenvinne"
+    },
+    {
+      "begrep": "los contenedores",
+      "kort": "containerne for avfall"
+    },
+    {
+      "begrep": "las energías renovables",
+      "kort": "fornybar kraft fra sol, vind og vann"
+    },
+    {
+      "begrep": "la energía solar",
+      "kort": "solenergi"
+    },
+    {
+      "begrep": "el transporte público",
+      "kort": "kollektivtransport"
+    },
+    {
+      "begrep": "Deberíamos …",
+      "kort": "vi burde …"
+    },
+    {
+      "begrep": "Estoy a favor de / en contra de …",
+      "kort": "jeg er for / mot …"
+    },
+    {
+      "begrep": "la deforestación",
+      "kort": "avskogingen"
+    },
+    {
+      "begrep": "la Constitución de 1978",
+      "kort": "Spanias demokratiske grunnlov"
+    },
+    {
+      "begrep": "la dictadura de Franco",
+      "kort": "diktaturet i Spania fra 1939 til 1975"
+    }
+  ]
 }

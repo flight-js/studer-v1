@@ -447,5 +447,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la tête",
+      "kort": "hodet"
+    },
+    {
+      "begrep": "le ventre",
+      "kort": "magen"
+    },
+    {
+      "begrep": "le dos",
+      "kort": "ryggen"
+    },
+    {
+      "begrep": "la jambe",
+      "kort": "beinet"
+    },
+    {
+      "begrep": "le pied",
+      "kort": "foten"
+    },
+    {
+      "begrep": "la main",
+      "kort": "hånden"
+    },
+    {
+      "begrep": "J'ai mal à la tête.",
+      "kort": "jeg har hodepine"
+    },
+    {
+      "begrep": "J'ai mal au ventre.",
+      "kort": "jeg har vondt i magen"
+    },
+    {
+      "begrep": "J'ai de la fièvre.",
+      "kort": "jeg har feber"
+    },
+    {
+      "begrep": "Je suis enrhumé.",
+      "kort": "jeg er forkjølet"
+    },
+    {
+      "begrep": "Bon rétablissement !",
+      "kort": "god bedring!"
+    },
+    {
+      "begrep": "le médecin",
+      "kort": "legen"
+    },
+    {
+      "begrep": "l'ordonnance",
+      "kort": "resepten"
+    },
+    {
+      "begrep": "devoir: je dois",
+      "kort": "å måtte: jeg må"
+    },
+    {
+      "begrep": "il faut …",
+      "kort": "man må …"
+    },
+    {
+      "begrep": "manger équilibré",
+      "kort": "å spise variert og sunt"
+    }
+  ]
 }

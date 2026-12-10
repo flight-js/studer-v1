@@ -449,5 +449,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "die Umwelt",
+      "kort": "miljøet"
+    },
+    {
+      "begrep": "der Umweltschutz",
+      "kort": "miljøvernet"
+    },
+    {
+      "begrep": "der Klimawandel",
+      "kort": "global oppvarming og endringene den fører med seg"
+    },
+    {
+      "begrep": "erneuerbare Energie",
+      "kort": "fornybar kraft fra sol, vind og vann"
+    },
+    {
+      "begrep": "die Windkraft",
+      "kort": "vindkraften"
+    },
+    {
+      "begrep": "der Müll",
+      "kort": "avfallet, søppelet"
+    },
+    {
+      "begrep": "die Mülltrennung",
+      "kort": "kildesorteringen"
+    },
+    {
+      "begrep": "das Pfand",
+      "kort": "panten"
+    },
+    {
+      "begrep": "recyceln",
+      "kort": "å gjenvinne"
+    },
+    {
+      "begrep": "Energie sparen",
+      "kort": "å bruke mindre strøm og drivstoff"
+    },
+    {
+      "begrep": "öffentliche Verkehrsmittel",
+      "kort": "kollektivtransport"
+    },
+    {
+      "begrep": "die Energiewende",
+      "kort": "Tysklands omlegging fra kull og atomkraft til fornybar kraft"
+    },
+    {
+      "begrep": "Man sollte …",
+      "kort": "man burde …"
+    },
+    {
+      "begrep": "Ich finde es wichtig, dass …",
+      "kort": "jeg synes det er viktig at …"
+    },
+    {
+      "begrep": "der Bundestag",
+      "kort": "Tysklands nasjonalforsamling"
+    },
+    {
+      "begrep": "die Einwanderungsgeschichte",
+      "kort": "innvandrerbakgrunn"
+    }
+  ]
 }

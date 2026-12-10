@@ -540,5 +540,87 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Édith Piaf",
+      "kort": "fransk sanger kjent for La vie en rose"
+    },
+    {
+      "begrep": "Stromae",
+      "kort": "belgisk artist, kjent for Alors on danse og Papaoutai"
+    },
+    {
+      "begrep": "Céline Dion",
+      "kort": "sanger fra Québec, en av verdens mest solgte artister"
+    },
+    {
+      "begrep": "Daft Punk",
+      "kort": "elektronisk duo fra Paris"
+    },
+    {
+      "begrep": "Victor Hugo",
+      "kort": "forfatter av Les Misérables og Notre-Dame de Paris"
+    },
+    {
+      "begrep": "Le Petit Prince",
+      "kort": "den lille prinsen av Saint-Exupéry, en av verdens mest oversatte bøker"
+    },
+    {
+      "begrep": "Jules Verne",
+      "kort": "skrev Jorden rundt på 80 dager"
+    },
+    {
+      "begrep": "la bande dessinée",
+      "kort": "tegneserien – «den niende kunst»"
+    },
+    {
+      "begrep": "les frères Lumière",
+      "kort": "viste film for betalende publikum første gang, i 1895"
+    },
+    {
+      "begrep": "le Festival de Cannes",
+      "kort": "kjent filmfestival med hovedprisen la Palme d'or"
+    },
+    {
+      "begrep": "l'impressionnisme",
+      "kort": "kunstretning oppkalt etter et maleri av Claude Monet"
+    },
+    {
+      "begrep": "Rodin – Le Penseur",
+      "kort": "skulpturen Tenkeren"
+    },
+    {
+      "begrep": "Notre-Dame de Paris",
+      "kort": "katedral som brant i 2019 og gjenåpnet i 2024"
+    },
+    {
+      "begrep": "Ça me plaît.",
+      "kort": "jeg liker det"
+    },
+    {
+      "begrep": "Le livre parle de …",
+      "kort": "boka handler om …"
+    },
+    {
+      "begrep": "plus … que",
+      "kort": "mer … enn: filmen er morsommere enn boka"
+    },
+    {
+      "begrep": "moins … que",
+      "kort": "mindre … enn: tegneserien er kortere enn romanen"
+    },
+    {
+      "begrep": "aussi … que",
+      "kort": "like … som: like pen som den andre"
+    },
+    {
+      "begrep": "meilleur",
+      "kort": "bedre/best, komparativ av bon: den beste filmen"
+    },
+    {
+      "begrep": "-ment (adverb)",
+      "kort": "endelse som tilsvarer engelsk -ly: vraiment (virkelig), lentement (sakte)"
+    }
+  ]
 }

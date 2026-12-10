@@ -439,5 +439,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "der Urlaub",
+      "kort": "ferien"
+    },
+    {
+      "begrep": "die Ferien",
+      "kort": "skoleferien"
+    },
+    {
+      "begrep": "die Reise",
+      "kort": "turen, ferden"
+    },
+    {
+      "begrep": "das Flugzeug",
+      "kort": "flyet"
+    },
+    {
+      "begrep": "der Zug",
+      "kort": "toget"
+    },
+    {
+      "begrep": "die Jugendherberge",
+      "kort": "vandrerhjemmet"
+    },
+    {
+      "begrep": "das Doppelzimmer",
+      "kort": "dobbeltrommet"
+    },
+    {
+      "begrep": "buchen",
+      "kort": "å bestille (reise, rom)"
+    },
+    {
+      "begrep": "der Koffer",
+      "kort": "bagen du pakker klærne i på tur"
+    },
+    {
+      "begrep": "Es regnet.",
+      "kort": "det er regnvær ute"
+    },
+    {
+      "begrep": "Die Sonne scheint.",
+      "kort": "sola skinner"
+    },
+    {
+      "begrep": "wandern",
+      "kort": "å gå på fottur"
+    },
+    {
+      "begrep": "Sehenswürdigkeiten besichtigen",
+      "kort": "å se på severdigheter"
+    },
+    {
+      "begrep": "nach Deutschland",
+      "kort": "til Tyskland"
+    },
+    {
+      "begrep": "in die Schweiz",
+      "kort": "til Sveits – land med artikkel får «in die»"
+    },
+    {
+      "begrep": "ans Meer",
+      "kort": "til sjøen"
+    },
+    {
+      "begrep": "Viele Grüße",
+      "kort": "mange hilsener – avslutning på kort og e-post"
+    }
+  ]
 }

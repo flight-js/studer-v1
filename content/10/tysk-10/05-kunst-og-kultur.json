@@ -466,5 +466,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Beethoven – Ode an die Freude",
+      "kort": "melodien fra 9. symfoni er EUs hymne"
+    },
+    {
+      "begrep": "Mozart",
+      "kort": "komponist født i Salzburg i Østerrike"
+    },
+    {
+      "begrep": "Kraftwerk",
+      "kort": "tysk gruppe, pionerer innen elektronisk musikk"
+    },
+    {
+      "begrep": "Rammstein",
+      "kort": "verdenskjent tysk rockeband"
+    },
+    {
+      "begrep": "die Brüder Grimm",
+      "kort": "samlet eventyr som Snøhvit og Rødhette"
+    },
+    {
+      "begrep": "Goethe",
+      "kort": "Tysklands mest kjente forfatter, skrev Faust"
+    },
+    {
+      "begrep": "Franz Kafka",
+      "kort": "skrev på tysk i Praha, blant annet Forvandlingen"
+    },
+    {
+      "begrep": "Michael Ende",
+      "kort": "skrev Den uendelige historien og Momo"
+    },
+    {
+      "begrep": "Bauhaus",
+      "kort": "skole for arkitektur, kunst og design fra 1919"
+    },
+    {
+      "begrep": "Gustav Klimt",
+      "kort": "østerriksk maler som malte Kysset"
+    },
+    {
+      "begrep": "Neuschwanstein",
+      "kort": "eventyrslott i Bayern"
+    },
+    {
+      "begrep": "Im Westen nichts Neues",
+      "kort": "tysk krigsfilm som vant fire Oscar-priser i 2023"
+    },
+    {
+      "begrep": "Das gefällt mir.",
+      "kort": "jeg liker det"
+    },
+    {
+      "begrep": "Das Buch handelt von …",
+      "kort": "boka handler om …"
+    },
+    {
+      "begrep": "Mein Lieblingslied ist …",
+      "kort": "yndlingssangen min er …"
+    }
+  ]
 }

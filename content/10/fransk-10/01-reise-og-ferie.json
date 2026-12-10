@@ -448,5 +448,75 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "les vacances",
+      "kort": "ferien (alltid i flertall)"
+    },
+    {
+      "begrep": "le voyage",
+      "kort": "reisen"
+    },
+    {
+      "begrep": "l'avion",
+      "kort": "flyet"
+    },
+    {
+      "begrep": "le TGV",
+      "kort": "franske høyhastighetstog"
+    },
+    {
+      "begrep": "l'auberge de jeunesse",
+      "kort": "vandrerhjemmet"
+    },
+    {
+      "begrep": "une chambre double",
+      "kort": "et dobbeltrom"
+    },
+    {
+      "begrep": "réserver",
+      "kort": "å bestille, reservere"
+    },
+    {
+      "begrep": "la valise",
+      "kort": "kofferten"
+    },
+    {
+      "begrep": "Il pleut.",
+      "kort": "det regner"
+    },
+    {
+      "begrep": "Il fait beau.",
+      "kort": "det er fint vær"
+    },
+    {
+      "begrep": "faire de la randonnée",
+      "kort": "å gå på fottur"
+    },
+    {
+      "begrep": "visiter des monuments",
+      "kort": "å se på severdigheter"
+    },
+    {
+      "begrep": "en France / en Norvège",
+      "kort": "i eller til Frankrike / Norge (hunkjønnsland)"
+    },
+    {
+      "begrep": "au Canada",
+      "kort": "i eller til hankjønnslandet nord for USA"
+    },
+    {
+      "begrep": "aux États-Unis",
+      "kort": "i eller til USA (flertall)"
+    },
+    {
+      "begrep": "à la mer",
+      "kort": "til sjøen"
+    },
+    {
+      "begrep": "Grosses bises",
+      "kort": "store klemmer – avslutning på kort til venner og familie"
+    }
+  ]
 }

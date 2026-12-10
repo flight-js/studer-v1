@@ -447,5 +447,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "la cabeza",
+      "kort": "hodet"
+    },
+    {
+      "begrep": "el estómago",
+      "kort": "magen"
+    },
+    {
+      "begrep": "la espalda",
+      "kort": "ryggen"
+    },
+    {
+      "begrep": "la pierna",
+      "kort": "beinet"
+    },
+    {
+      "begrep": "el pie",
+      "kort": "foten"
+    },
+    {
+      "begrep": "la mano",
+      "kort": "hånden"
+    },
+    {
+      "begrep": "Me duele la cabeza.",
+      "kort": "jeg har hodepine"
+    },
+    {
+      "begrep": "Me duelen los pies.",
+      "kort": "føttene mine gjør vondt"
+    },
+    {
+      "begrep": "Tengo fiebre.",
+      "kort": "jeg har feber"
+    },
+    {
+      "begrep": "Estoy resfriado / resfriada.",
+      "kort": "jeg er forkjølet"
+    },
+    {
+      "begrep": "¡Que te mejores!",
+      "kort": "god bedring!"
+    },
+    {
+      "begrep": "el médico / la médica",
+      "kort": "legen"
+    },
+    {
+      "begrep": "la receta",
+      "kort": "resepten"
+    },
+    {
+      "begrep": "tener que + infinitiv",
+      "kort": "å måtte: Tengo que descansar"
+    },
+    {
+      "begrep": "hay que …",
+      "kort": "man må …"
+    },
+    {
+      "begrep": "la dieta mediterránea",
+      "kort": "middelhavskosten"
+    }
+  ]
 }

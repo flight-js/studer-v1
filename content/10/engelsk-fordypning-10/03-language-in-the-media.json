@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Medium",
+      "kort": "the channel used to communicate, like a newspaper, podcast or social media"
+    },
+    {
+      "begrep": "Device",
+      "kort": "a language technique used for a particular effect"
+    },
+    {
+      "begrep": "Inverted pyramid",
+      "kort": "a news structure with the most important information first"
+    },
+    {
+      "begrep": "Headline",
+      "kort": "the short title of a news article"
+    },
+    {
+      "begrep": "Tabloid",
+      "kort": "a newspaper with dramatic, emotional language and big headlines"
+    },
+    {
+      "begrep": "Broadsheet",
+      "kort": "a newspaper with more serious, neutral language"
+    },
+    {
+      "begrep": "Hashtag",
+      "kort": "a word or phrase with # that groups posts on social media"
+    },
+    {
+      "begrep": "Engagement",
+      "kort": "likes, comments and shares on social media"
+    },
+    {
+      "begrep": "Imperative",
+      "kort": "a command form of the verb, like “Buy now!”"
+    },
+    {
+      "begrep": "Slogan",
+      "kort": "a short, memorable phrase used in advertising"
+    },
+    {
+      "begrep": "Direct address",
+      "kort": "speaking straight to the audience as “you”"
+    },
+    {
+      "begrep": "Fillers",
+      "kort": "words like um, like and you know in spoken language"
+    },
+    {
+      "begrep": "Rhetorical question",
+      "kort": "something asked for effect, not to get an answer"
+    },
+    {
+      "begrep": "Rule of three",
+      "kort": "listing items in groups of 3 for rhythm and impact"
+    },
+    {
+      "begrep": "British and American English",
+      "kort": "varieties with different spelling and words, like colour/color and flat/apartment"
+    }
+  ]
 }

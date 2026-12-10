@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Digital product",
+      "kort": "something made on a computer that combines text, images, sound or video"
+    },
+    {
+      "begrep": "Media types",
+      "kort": "text, pictures, video, sound, animation and interactive elements"
+    },
+    {
+      "begrep": "Purpose",
+      "kort": "what you want to achieve: inform, explain, tell, persuade or entertain"
+    },
+    {
+      "begrep": "Audience",
+      "kort": "the people your product is made for"
+    },
+    {
+      "begrep": "Message",
+      "kort": "the main thing you want the audience to remember"
+    },
+    {
+      "begrep": "Podcast",
+      "kort": "an audio programme, good for interviews, discussions and stories"
+    },
+    {
+      "begrep": "Infographic",
+      "kort": "a visual presentation of facts and numbers"
+    },
+    {
+      "begrep": "Digital story",
+      "kort": "a short personal narrative told with voice-over, pictures and music"
+    },
+    {
+      "begrep": "Script",
+      "kort": "a written plan of what will be said and shown"
+    },
+    {
+      "begrep": "Storyboard",
+      "kort": "simple sketches of each scene or page"
+    },
+    {
+      "begrep": "Captions",
+      "kort": "text on screen that shows what is said"
+    },
+    {
+      "begrep": "Consistent design",
+      "kort": "using the same fonts, colours and style throughout"
+    },
+    {
+      "begrep": "Accessibility",
+      "kort": "making a product easy for as many people as possible to use"
+    },
+    {
+      "begrep": "Editing",
+      "kort": "cutting, arranging and improving recorded material"
+    },
+    {
+      "begrep": "Consent",
+      "kort": "permission from people who appear in your product"
+    }
+  ]
 }

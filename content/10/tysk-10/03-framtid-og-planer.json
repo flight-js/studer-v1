@@ -433,5 +433,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "werden + infinitiv",
+      "kort": "framtidsform med hjelpeverb: jeg kommer til å studere"
+    },
+    {
+      "begrep": "Ich werde Medizin studieren.",
+      "kort": "jeg skal studere medisin"
+    },
+    {
+      "begrep": "der Beruf",
+      "kort": "yrket"
+    },
+    {
+      "begrep": "Ich möchte Ärztin werden.",
+      "kort": "jeg vil bli lege (uten artikkel foran yrket)"
+    },
+    {
+      "begrep": "der Lehrer / die Lehrerin",
+      "kort": "læreren"
+    },
+    {
+      "begrep": "der Ingenieur / die Ingenieurin",
+      "kort": "fagperson med teknisk høyere utdanning (mann / kvinne)"
+    },
+    {
+      "begrep": "die Ausbildung",
+      "kort": "yrkesutdanningen"
+    },
+    {
+      "begrep": "das Studium",
+      "kort": "utdanningen ved universitet eller høyskole"
+    },
+    {
+      "begrep": "das Abitur",
+      "kort": "eksamen som avslutter Gymnasium"
+    },
+    {
+      "begrep": "das Praktikum",
+      "kort": "praksisperioden"
+    },
+    {
+      "begrep": "weil",
+      "kort": "fordi – verbet flyttes til slutten"
+    },
+    {
+      "begrep": "dass",
+      "kort": "at – verbet flyttes til slutten"
+    },
+    {
+      "begrep": "Ich habe vor, …",
+      "kort": "jeg har planer om å …"
+    },
+    {
+      "begrep": "nächstes Jahr",
+      "kort": "neste år"
+    },
+    {
+      "begrep": "in fünf Jahren",
+      "kort": "om fem år"
+    },
+    {
+      "begrep": "Ich träume davon, …",
+      "kort": "jeg drømmer om å …"
+    }
+  ]
 }

@@ -445,5 +445,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "das Handy",
+      "kort": "mobiltelefonen"
+    },
+    {
+      "begrep": "soziale Medien",
+      "kort": "nettplattformer som Instagram og TikTok"
+    },
+    {
+      "begrep": "posten",
+      "kort": "å legge ut (innlegg)"
+    },
+    {
+      "begrep": "teilen",
+      "kort": "å dele"
+    },
+    {
+      "begrep": "herunterladen",
+      "kort": "å laste ned"
+    },
+    {
+      "begrep": "die Nachricht",
+      "kort": "meldingen, nyheten"
+    },
+    {
+      "begrep": "Wie viel Zeit verbringst du am Handy?",
+      "kort": "hvor mye tid bruker du på mobilen?"
+    },
+    {
+      "begrep": "Einerseits … andererseits …",
+      "kort": "på den ene siden … på den andre siden …"
+    },
+    {
+      "begrep": "Meiner Meinung nach …",
+      "kort": "etter min mening …"
+    },
+    {
+      "begrep": "der Vorteil / der Nachteil",
+      "kort": "fordelen / ulempen"
+    },
+    {
+      "begrep": "das Cybermobbing",
+      "kort": "trakassering på nett"
+    },
+    {
+      "begrep": "der Datenschutz",
+      "kort": "personvern"
+    },
+    {
+      "begrep": "Jugendwort des Jahres",
+      "kort": "årets ungdomsord i Tyskland"
+    },
+    {
+      "begrep": "Skumlesing",
+      "kort": "å lese raskt for å få oversikt"
+    },
+    {
+      "begrep": "Sammensatte ord",
+      "kort": "del dem opp: Handybildschirm = Handy + Bildschirm"
+    },
+    {
+      "begrep": "Deutsche Welle",
+      "kort": "tysk kringkaster med gratis ressurser for å lære tysk"
+    }
+  ]
 }

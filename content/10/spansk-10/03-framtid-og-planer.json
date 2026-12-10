@@ -431,5 +431,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "ir a + infinitiv",
+      "kort": "nær framtid: Voy a estudiar"
+    },
+    {
+      "begrep": "voy a estudiar",
+      "kort": "jeg skal studere"
+    },
+    {
+      "begrep": "trabajaré",
+      "kort": "jeg skal arbeide (futurum)"
+    },
+    {
+      "begrep": "tendré / haré / podré",
+      "kort": "jeg skal ha / gjøre / kunne"
+    },
+    {
+      "begrep": "la profesión",
+      "kort": "yrket"
+    },
+    {
+      "begrep": "Quiero ser médica.",
+      "kort": "jeg vil bli lege (uten artikkel foran yrket)"
+    },
+    {
+      "begrep": "enfermero / enfermera",
+      "kort": "sykepleier"
+    },
+    {
+      "begrep": "ingeniero / ingeniera",
+      "kort": "fagperson med teknisk høyere utdanning (mann / kvinne)"
+    },
+    {
+      "begrep": "el Bachillerato",
+      "kort": "videregående utdanning som forbereder til universitetet"
+    },
+    {
+      "begrep": "la Formación Profesional",
+      "kort": "yrkesfaglig utdanning"
+    },
+    {
+      "begrep": "las prácticas",
+      "kort": "praksisperioden"
+    },
+    {
+      "begrep": "porque",
+      "kort": "fordi"
+    },
+    {
+      "begrep": "Si …, iré …",
+      "kort": "hvis …, skal jeg dra …"
+    },
+    {
+      "begrep": "el año que viene",
+      "kort": "neste år"
+    },
+    {
+      "begrep": "dentro de cinco años",
+      "kort": "om fem år"
+    },
+    {
+      "begrep": "Me gustaría …",
+      "kort": "jeg ville gjerne …"
+    }
+  ]
 }
