@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Livssyn",
+      "kort": "grunnleggende oppfatning av mennesket, livet og hva som er rett og galt"
+    },
+    {
+      "begrep": "Ikke-religiøst livssyn",
+      "kort": "grunnsyn på livet uten tro på gud, guder eller noe overnaturlig"
+    },
+    {
+      "begrep": "Livssynshumanisme",
+      "kort": "verdisyn som setter mennesket, fornuften og menneskeverdet i sentrum, uten religion"
+    },
+    {
+      "begrep": "Menneskeverd",
+      "kort": "tanken om at hvert eneste individ har like stor og ukrenkelig verdi"
+    },
+    {
+      "begrep": "Den gylne regel",
+      "kort": "gjør mot andre det du vil at de skal gjøre mot deg"
+    },
+    {
+      "begrep": "Fornuft og vitenskap",
+      "kort": "humanister mener kunnskap bør bygge på undersøkelser og kritisk tenkning"
+    },
+    {
+      "begrep": "Human-Etisk Forbund",
+      "kort": "norsk organisasjon for livssynshumanister, stiftet i 1956"
+    },
+    {
+      "begrep": "Humanistisk konfirmasjon",
+      "kort": "borgerlig markering for ungdom uten religion, første gang i Norge i 1951"
+    },
+    {
+      "begrep": "Humanistiske seremonier",
+      "kort": "navnefest, konfirmasjon, vigsel og gravferd uten religiøst innhold"
+    },
+    {
+      "begrep": "Protagoras",
+      "kort": "gresk filosof som sa at «mennesket er alle tings mål»"
+    },
+    {
+      "begrep": "Opplysningstiden",
+      "kort": "1700-tallet, da filosofer oppfordret folk til å bruke sin egen fornuft"
+    },
+    {
+      "begrep": "Ateisme",
+      "kort": "overbevisningen om at det ikke finnes noen gud"
+    },
+    {
+      "begrep": "Agnostisisme",
+      "kort": "synet at vi ikke kan vite om det finnes en gud"
+    },
+    {
+      "begrep": "Sekularisering",
+      "kort": "at religion får mindre betydning i samfunnet og for den enkelte"
+    },
+    {
+      "begrep": "Livssynsfrihet",
+      "kort": "retten til å velge, skifte eller avstå fra tro og verdisyn"
+    }
+  ]
 }

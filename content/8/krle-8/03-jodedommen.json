@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jødedommen",
+      "kort": "den eldste av de abrahamittiske religionene, med rundt 15 millioner jøder i verden"
+    },
+    {
+      "begrep": "Pakten",
+      "kort": "avtalen mellom Gud og det jødiske folket, først inngått med Abraham"
+    },
+    {
+      "begrep": "Moses",
+      "kort": "førte israelittene ut av Egypt og fikk loven på Sinai"
+    },
+    {
+      "begrep": "De ti bud",
+      "kort": "grunnleggende regler for forholdet til Gud og til andre mennesker"
+    },
+    {
+      "begrep": "Tanak",
+      "kort": "den hebraiske bibelen: Toraen, Profetene og Skriftene"
+    },
+    {
+      "begrep": "Toraen",
+      "kort": "de fem Mosebøkene, den viktigste delen av Tanak"
+    },
+    {
+      "begrep": "Talmud",
+      "kort": "samling av rabbinernes tolkninger og diskusjoner av loven"
+    },
+    {
+      "begrep": "Shema",
+      "kort": "den viktigste jødiske bønnen: «Hør, Israel! Herren er vår Gud, Herren er én.»"
+    },
+    {
+      "begrep": "Sabbat",
+      "kort": "ukens hviledag, fra fredag kveld til lørdag kveld"
+    },
+    {
+      "begrep": "Synagoge",
+      "kort": "jødenes sted for bønn, lesing og undervisning"
+    },
+    {
+      "begrep": "Kosher",
+      "kort": "mat som følger de jødiske matreglene"
+    },
+    {
+      "begrep": "Bar og bat mitsva",
+      "kort": "overgangsrite der gutter (13) og jenter (12–13) blir religiøst myndige"
+    },
+    {
+      "begrep": "Pesach",
+      "kort": "høytid til minne om utgangen fra Egypt"
+    },
+    {
+      "begrep": "Jom kippur",
+      "kort": "forsoningsdagen, årets helligste dag, med faste og bønn"
+    },
+    {
+      "begrep": "Diaspora",
+      "kort": "at jødene har levd spredt over hele verden, særlig etter år 70"
+    }
+  ]
 }

@@ -446,5 +446,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Islam",
+      "kort": "«underkastelse» eller «hengivelse» til Gud; verdens nest største religion"
+    },
+    {
+      "begrep": "Muslim",
+      "kort": "en som hengir seg til Gud og følger islam"
+    },
+    {
+      "begrep": "Muhammad",
+      "kort": "født i Mekka ca. 570, og regnet som den siste profeten i islam"
+    },
+    {
+      "begrep": "Hijra",
+      "kort": "Muhammads utvandring fra Mekka til Medina i 622, starten på den islamske tidsregningen"
+    },
+    {
+      "begrep": "Koranen",
+      "kort": "islams hellige skrift, som muslimer tror er Guds ord åpenbart på arabisk"
+    },
+    {
+      "begrep": "Sura",
+      "kort": "et kapittel i Koranen; det finnes 114 av dem"
+    },
+    {
+      "begrep": "Sunna og hadith",
+      "kort": "Muhammads eksempel og fortellingene om hva han sa og gjorde"
+    },
+    {
+      "begrep": "Tawhid",
+      "kort": "troen på Guds enhet – at det bare finnes én Gud"
+    },
+    {
+      "begrep": "Shahada",
+      "kort": "trosbekjennelsen: «Det finnes ingen gud utenom Gud, og Muhammad er Guds sendebud.»"
+    },
+    {
+      "begrep": "Salat",
+      "kort": "bønn fem ganger om dagen, vendt mot Mekka"
+    },
+    {
+      "begrep": "Zakat",
+      "kort": "plikten til å gi en del av formuen til fattige"
+    },
+    {
+      "begrep": "Sawm",
+      "kort": "faste fra soloppgang til solnedgang i måneden ramadan"
+    },
+    {
+      "begrep": "Hajj",
+      "kort": "pilegrimsreisen til Mekka, en plikt for dem som har helse og råd"
+    },
+    {
+      "begrep": "Sunni og sjia",
+      "kort": "islams to hovedretninger, som delte seg i striden om hvem som skulle etterfølge Muhammad"
+    },
+    {
+      "begrep": "Id al-fitr",
+      "kort": "høytiden som avslutter fasten i ramadan"
+    }
+  ]
 }

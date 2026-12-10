@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Moral",
+      "kort": "oppfatninger om rett og galt, og hvordan vi faktisk handler"
+    },
+    {
+      "begrep": "Etikk",
+      "kort": "systematisk tenkning om moral: hvorfor noe er rett eller galt"
+    },
+    {
+      "begrep": "Konsekvensetikk",
+      "kort": "handlinger vurderes ut fra følgene de får"
+    },
+    {
+      "begrep": "Utilitarisme",
+      "kort": "den rette handlingen gir størst mulig lykke for flest mulig"
+    },
+    {
+      "begrep": "Bentham og Mill",
+      "kort": "engelske filosofer som utviklet utilitarismen"
+    },
+    {
+      "begrep": "Pliktetikk",
+      "kort": "noen handlinger er rette eller gale i seg selv, uansett følger"
+    },
+    {
+      "begrep": "Immanuel Kant",
+      "kort": "tysk filosof (1724–1804) kjent for pliktetikken og det kategoriske imperativ"
+    },
+    {
+      "begrep": "Det kategoriske imperativ",
+      "kort": "handle bare slik at du kan ville at handlingen blir en allmenn lov"
+    },
+    {
+      "begrep": "Mål i seg selv",
+      "kort": "Kants idé om at mennesker aldri bare skal brukes som middel"
+    },
+    {
+      "begrep": "Dydsetikk",
+      "kort": "teori som spør hva slags menneske man vil være, og vektlegger gode karaktertrekk"
+    },
+    {
+      "begrep": "Aristoteles",
+      "kort": "gresk filosof (384–322 f.Kr.) som grunnla dydsetikken"
+    },
+    {
+      "begrep": "Den gylne middelvei",
+      "kort": "en dyd ligger mellom to ytterpunkter, som mot mellom feighet og dumdristighet"
+    },
+    {
+      "begrep": "Sinnelagsetikk",
+      "kort": "hensikten bak handlingen avgjør om den er god"
+    },
+    {
+      "begrep": "Etisk dilemma",
+      "kort": "et valg mellom handlinger som alle har gode og dårlige sider"
+    },
+    {
+      "begrep": "Aktiv lytting",
+      "kort": "å lytte for å forstå den andre, og vise at man har forstått"
+    }
+  ]
 }

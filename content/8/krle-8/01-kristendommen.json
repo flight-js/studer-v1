@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kristendom",
+      "kort": "verdens største religion, bygd på livet og læren til Jesus fra Nasaret"
+    },
+    {
+      "begrep": "Kristus",
+      "kort": "gresk for «den salvede», tittelen de troende gir Jesus som Guds sønn"
+    },
+    {
+      "begrep": "Bibelen",
+      "kort": "kristendommens hellige skrift, med Det gamle og Det nye testamente"
+    },
+    {
+      "begrep": "Det nye testamente",
+      "kort": "den delen av Bibelen som forteller om Jesus og de første kristne"
+    },
+    {
+      "begrep": "Evangelium",
+      "kort": "«godt budskap»: de fire bøkene i Det nye testamente som forteller om Jesu liv"
+    },
+    {
+      "begrep": "Monoteisme",
+      "kort": "troen på at det finnes én Gud"
+    },
+    {
+      "begrep": "Treenigheten",
+      "kort": "Gud er Fader, Sønn og Den hellige ånd – én Gud i tre personer"
+    },
+    {
+      "begrep": "Inkarnasjonen",
+      "kort": "troen på at Gud ble menneske i Jesus"
+    },
+    {
+      "begrep": "Nåde",
+      "kort": "Guds tilgivelse og kjærlighet, som mennesket får uten å fortjene den"
+    },
+    {
+      "begrep": "Nestekjærlighet",
+      "kort": "å elske og hjelpe andre mennesker som seg selv"
+    },
+    {
+      "begrep": "Sakrament",
+      "kort": "hellig handling der Guds nåde formidles, som dåp og nattverd"
+    },
+    {
+      "begrep": "Påske",
+      "kort": "høytiden for Jesu død og oppstandelse"
+    },
+    {
+      "begrep": "Pinse",
+      "kort": "høytiden der Den hellige ånd kom til disiplene"
+    },
+    {
+      "begrep": "Reformasjonen",
+      "kort": "bruddet med den katolske kirken som Martin Luther satte i gang i 1517"
+    },
+    {
+      "begrep": "Hovedretninger",
+      "kort": "katolsk, ortodoks og protestantisk kristendom"
+    }
+  ]
 }
