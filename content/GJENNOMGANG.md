@@ -99,7 +99,7 @@ Læreplan: [NAT01-05](https://www.udir.no/lk20/nat01-05/kompetansemaal-og-vurder
 
 Læreplan: [NOR01-08](https://www.udir.no/lk20/nor01-08/kompetansemaal-og-vurdering/kv1110)
 
-- 🟡 **Litteraturhistorie i korte trekk** – utkast (461 ord · 19 kort (19 kjerne) · 12 quiz · 15 i miniprøve · 27 noder i tankekart)
+- 🟡 **Litteraturhistorie i korte trekk** – utkast (544 ord · 22 kort (22 kjerne) · 13 quiz · 15 i miniprøve · 31 noder i tankekart)
   - Sjekk: Årstallene for epokene er omtrentlige og varierer mellom læreverk.
 - 🟡 **Romanen og romananalyse** – utkast (349 ord · 15 kort (13 kjerne) · 10 quiz · 15 i miniprøve · 24 noder i tankekart)
 - 🟡 **Bokmål, nynorsk og språkene i Norge** – utkast (352 ord · 15 kort (15 kjerne) · 10 quiz · 15 i miniprøve · 19 noder i tankekart)
