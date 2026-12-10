@@ -3,6 +3,7 @@ import { Fraunces, Instrument_Sans } from "next/font/google";
 import "./globals.css";
 import { Statistikk } from "@/components/Statistikk";
 import { PremiumTema } from "@/components/PremiumTema";
+import { Nyheter } from "@/components/Nyheter";
 import { Poengvarsel } from "@/components/Poengvarsel";
 import { Pomodorolag } from "@/components/metoder/Pomodorolag";
 import { AuthProvider } from "@/lib/auth";
@@ -71,6 +72,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <AuthProvider>
           {children}
           <Poengvarsel />
+          <Nyheter />
           <Pomodorolag />
           <PremiumTema />
         </AuthProvider>
