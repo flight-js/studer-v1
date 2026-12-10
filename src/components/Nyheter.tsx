@@ -172,7 +172,13 @@ export function NyheterDialog({ onLukk }: { onLukk: () => void }) {
   }, []);
 
   return (
-    <div ref={rot} className="fixed inset-0 z-[70] flex items-end sm:items-center justify-center sm:p-6">
+    // data-lenis-prevent: på forsiden styrer Lenis musehjulet for hele siden.
+    // Uten dette ruller ikke dialogen med hjulet, og siden bak ruller i stedet.
+    <div
+      ref={rot}
+      data-lenis-prevent
+      className="fixed inset-0 z-[70] flex items-end sm:items-center justify-center sm:p-6"
+    >
       <div className="absolute inset-0 bg-natt/55 backdrop-blur-[2px]" onClick={onLukk} aria-hidden="true" />
       <div
         data-flate
