@@ -197,64 +197,56 @@
   ],
   "begreper": [
     {
-      "begrep": "8 milliarder",
-      "kort": "verdens folketall i 2022"
-    },
-    {
       "begrep": "Fødselsrate",
-      "kort": "nyfødte per 1000 innbyggere årlig"
+      "kort": "antall levendefødte per 1000 innbyggere per år"
     },
     {
       "begrep": "Dødsrate",
-      "kort": "dødsfall per 1000 innbyggere årlig"
+      "kort": "antall døde per 1000 innbyggere per år"
     },
     {
       "begrep": "Samlet fruktbarhet",
-      "kort": "barn per kvinne i snitt"
-    },
-    {
-      "begrep": "2,1 barn per kvinne",
-      "kort": "nok for stabil befolkning uten innvandring"
+      "kort": "gjennomsnittlig antall barn en kvinne føder i løpet av livet"
     },
     {
       "begrep": "Demografisk overgangsmodell",
-      "kort": "fødsels- og dødsrater når land utvikles"
+      "kort": "teori om hvordan fødsels- og dødsrater endres når et land moderniseres"
     },
     {
       "begrep": "Fase 2 i overgangsmodellen",
-      "kort": "fallende dødsrate, rask vekst"
+      "kort": "dødsraten faller mens fødselsraten er høy, så folketallet vokser raskt"
     },
     {
       "begrep": "Befolkningspyramide",
-      "kort": "diagram over alder og kjønn"
+      "kort": "diagram som viser hvordan innbyggerne fordeler seg på alder og kjønn"
     },
     {
       "begrep": "Aldrende befolkning",
-      "kort": "få barn og mange eldre"
+      "kort": "få fødsler og høy levealder gir mange eldre og smal bunn i pyramiden"
     },
     {
       "begrep": "Push-faktorer",
-      "kort": "får folk til å flytte bort"
+      "kort": "forhold som presser folk bort fra et sted, som krig, fattigdom eller tørke"
     },
     {
       "begrep": "Pull-faktorer",
-      "kort": "trekker folk til et sted"
+      "kort": "forhold som trekker folk til et sted, som jobb, trygghet og utdanning"
     },
     {
       "begrep": "Urbanisering",
-      "kort": "flere bor i byer"
+      "kort": "at en økende andel av befolkningen bor i byer og tettsteder"
     },
     {
       "begrep": "HDI",
-      "kort": "FNs indeks for levealder, utdanning, inntekt"
+      "kort": "FNs indeks for menneskelig utvikling: levealder, utdanning og inntekt"
     },
     {
       "begrep": "Gini-koeffisient",
-      "kort": "mål på inntektsulikhet"
+      "kort": "mål på inntektsulikhet fra 0 (helt likt) til 1 (én har alt)"
     },
     {
       "begrep": "Levekår",
-      "kort": "hvordan folk har det"
+      "kort": "materielle og sosiale forhold som inntekt, bolig, helse og utdanning"
     }
   ],
   "mindmap": {

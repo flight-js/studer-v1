@@ -203,59 +203,59 @@
   "begreper": [
     {
       "begrep": "Naturfare",
-      "kort": "skred, flom eller storm som truer"
+      "kort": "geologisk eller værbasert prosess, som skred, flom eller jordskjelv, som kan skade folk"
     },
     {
       "begrep": "Naturkatastrofe",
-      "kort": "når samfunnet ikke klarer seg selv"
+      "kort": "når skred, flom eller storm rammer så hardt at samfunnet ikke klarer seg selv"
     },
     {
       "begrep": "Sårbarhet",
-      "kort": "hvor lett samfunnet skades"
+      "kort": "hvor lett et samfunn skades av en fare, avhengig av økonomi og beredskap"
     },
     {
       "begrep": "Miljøkatastrofe",
-      "kort": "menneskeskapt skade på naturen"
+      "kort": "omfattende menneskeskapt skade på naturen, som utslipp eller forurensning"
     },
     {
       "begrep": "Tsunami",
-      "kort": "kjempebølger etter jordskjelv under havet"
+      "kort": "serie store bølger, oftest utløst av jordskjelv under havbunnen"
     },
     {
       "begrep": "Tsunamien i Indiahavet",
-      "kort": "2004, rundt 230 000 døde"
+      "kort": "flodbølgene 2. juledag 2004 som krevde rundt 230 000 liv"
     },
     {
       "begrep": "Tropisk syklon",
-      "kort": "orkan eller tyfon over varmt hav"
+      "kort": "kraftig lavtrykksstorm over varmt hav, kalt orkan eller tyfon"
     },
     {
       "begrep": "Stormflo",
-      "kort": "ekstra høy vannstand av vind"
+      "kort": "ekstra høy vannstand når sterk pålandsvind og lavtrykk løfter havet"
     },
     {
       "begrep": "Kvikkleire",
-      "kort": "marin jord som kan flyte ut"
+      "kort": "marine avsetninger som kan bli flytende når de forstyrres, som i Gjerdrum"
     },
     {
       "begrep": "Gjerdrum-skredet",
-      "kort": "kvikkleireskred i 2020"
+      "kort": "kvikkleireskred 30. desember 2020 der 11 mennesker omkom"
     },
     {
       "begrep": "Tsjernobyl",
-      "kort": "atomulykke i 1986"
+      "kort": "atomulykken i Ukraina i 1986 som spredte radioaktivt nedfall over Europa"
     },
     {
       "begrep": "Aralsjøen",
-      "kort": "innsjø tørket inn av bomullsvanning"
+      "kort": "innsjø i Sentral-Asia som nesten tørket inn da elvevannet gikk til bomull"
     },
     {
       "begrep": "Varsom.no",
-      "kort": "nettsted for skred- og flomfare"
+      "kort": "NVEs nettsted med varsler om snøskred, jordskred og flom i Norge"
     },
     {
       "begrep": "Beredskap",
-      "kort": "forberedt på katastrofer"
+      "kort": "planer og ressurser som gjør samfunnet i stand til å håndtere kriser"
     }
   ],
   "mindmap": {

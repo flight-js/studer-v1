@@ -196,63 +196,63 @@
   "begreper": [
     {
       "begrep": "Indre krefter",
-      "kort": "bygger opp landskapet innenfra"
+      "kort": "platebevegelser, jordskjelv og vulkanisme som bygger opp landskapet nedenfra"
     },
     {
       "begrep": "Ytre krefter",
-      "kort": "bryter ned landskapet utenfra"
+      "kort": "vann, is, vind og temperatur som bryter ned og flytter materiale"
     },
     {
       "begrep": "Platetektonikk",
-      "kort": "jordskorpa består av bevegelige biter"
+      "kort": "teorien om at litosfæren er delt i store flak som beveger seg på mantelen"
     },
     {
       "begrep": "Divergerende plategrense",
-      "kort": "går fra hverandre, som ved Island"
+      "kort": "to flak glir fra hverandre og ny havbunn dannes, som midt i Atlanterhavet"
     },
     {
       "begrep": "Konvergerende plategrense",
-      "kort": "går mot hverandre"
+      "kort": "to flak presses mot hverandre, og det dannes fjellkjeder eller dyphavsgroper"
     },
     {
       "begrep": "Subduksjon",
-      "kort": "havplate dykker under en annen"
+      "kort": "en tyngre havplate presses ned under en annen og smelter i mantelen"
     },
     {
       "begrep": "Transformgrense",
-      "kort": "glir sidelengs forbi hverandre"
+      "kort": "to flak glir sidelengs forbi hverandre og gir jordskjelv, som ved San Andreas"
     },
     {
       "begrep": "Den kaledonske fjellkjeden",
-      "kort": "rundt 400 millioner år gammel"
+      "kort": "foldet opp for rundt 400 millioner år siden; Norges høyland er rester av den"
     },
     {
       "begrep": "Frostsprengning",
-      "kort": "is i sprekker knuser berget"
+      "kort": "mekanisk forvitring når vann fryser og utvider seg i sprekker i berget"
     },
     {
       "begrep": "Erosjon",
-      "kort": "materiale fraktes bort"
+      "kort": "at løsmasser og berg slites og transporteres bort av vann, is eller vind"
     },
     {
       "begrep": "U-dal",
-      "kort": "formet av isbre"
+      "kort": "bred dal med bratte sider og flat bunn, formet av en isbre"
     },
     {
       "begrep": "V-dal",
-      "kort": "formet av elv"
+      "kort": "trang dal med spiss bunn, gravd ut av en elv over lang tid"
     },
     {
       "begrep": "Morene",
-      "kort": "rygg av grus fra isbre"
+      "kort": "rygg av usortert stein, grus og sand som en isbre har skjøvet sammen"
     },
     {
       "begrep": "Landheving",
-      "kort": "terrenget stiger når isen forsvinner"
+      "kort": "at landet hever seg sakte etter at vekten fra innlandsisen er borte"
     },
     {
       "begrep": "Delta",
-      "kort": "avsetning ved elvemunning"
+      "kort": "vifteformet avsetning av løsmasser der en elv munner ut i sjø eller hav"
     }
   ],
   "mindmap": {

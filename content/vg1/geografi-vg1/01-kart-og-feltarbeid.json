@@ -196,59 +196,63 @@
   "begreper": [
     {
       "begrep": "Kart",
-      "kort": "forenklet bilde av jordoverflaten"
+      "kort": "forenklet, forminsket og generalisert framstilling av jordoverflaten sett ovenfra"
+    },
+    {
+      "begrep": "Målestokk 1 : 50 000",
+      "kort": "1 cm på kartet tilsvarer 500 m i terrenget"
     },
     {
       "begrep": "Stor målestokk",
-      "kort": "lite område, mange detaljer"
+      "kort": "kart som viser et lite område med mange detaljer, som 1 : 5 000"
     },
     {
       "begrep": "Høydekurver",
-      "kort": "linjer gjennom like høye punkter"
+      "kort": "linjer som binder sammen punkter som ligger like mange meter over havet"
     },
     {
       "begrep": "Ekvidistanse",
-      "kort": "høydeforskjell mellom to kurver"
+      "kort": "den faste høydeforskjellen mellom to nabokurver på et kart"
     },
     {
       "begrep": "Breddegrad",
-      "kort": "avstand nord eller sør for ekvator"
+      "kort": "avstanden i grader nord eller sør for ekvator, fra 0° til 90°"
     },
     {
       "begrep": "Lengdegrad",
-      "kort": "avstand øst eller vest"
+      "kort": "avstanden i grader øst eller vest for nullmeridianen ved Greenwich"
     },
     {
       "begrep": "Kartprojeksjon",
-      "kort": "rund jord gjengitt på flatt ark"
+      "kort": "matematisk metode for å gjengi den runde jorda på et flatt kart"
     },
     {
       "begrep": "Mercatorprojeksjonen",
-      "kort": "riktige vinkler, store områder ved polene"
+      "kort": "vinkelriktig kart som forstørrer arealene nær polene kraftig"
     },
     {
       "begrep": "Topografisk kart",
-      "kort": "terreng, vann, veier og bebyggelse"
+      "kort": "detaljert framstilling av terreng, vann, veier og bebyggelse i et område"
     },
     {
       "begrep": "Tematisk kart",
-      "kort": "viser ett emne, som folketetthet"
+      "kort": "framstilling som viser utbredelsen av ett bestemt tema, som befolkningstetthet"
     },
     {
       "begrep": "GIS",
-      "kort": "digitale datalag oppå hverandre"
+      "kort": "digitalt system der geografiske data lagres og legges i lag oppå hverandre"
     },
     {
       "begrep": "Feltarbeid",
-      "kort": "undersøkelse ute i virkeligheten"
+      "kort": "systematisk undersøkelse og datainnsamling ute i terrenget"
     },
     {
       "begrep": "Primærdata",
-      "kort": "informasjon du har samlet inn selv"
+      "kort": "opplysninger du har samlet inn selv, for eksempel gjennom målinger og intervju"
     },
     {
       "begrep": "Feilkilde",
-      "kort": "noe som gjør dataene unøyaktige"
+      "kort": "forhold som kan gjøre målinger eller data unøyaktige eller misvisende"
     }
   ],
   "mindmap": {

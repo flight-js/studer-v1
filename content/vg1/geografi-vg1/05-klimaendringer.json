@@ -202,59 +202,63 @@
   "begreper": [
     {
       "begrep": "Vær",
-      "kort": "atmosfæren her og nå"
+      "kort": "tilstanden i atmosfæren på et bestemt sted og tidspunkt"
     },
     {
       "begrep": "Klima",
-      "kort": "gjennomsnittsvær over 30 år"
+      "kort": "gjennomsnittlig vær over lang tid i et område, vanligvis 30 år"
     },
     {
       "begrep": "Drivhuseffekten",
-      "kort": "lufta holder på varmen"
+      "kort": "naturlig prosess der gasser i atmosfæren holder på varmestråling fra jorda"
     },
     {
       "begrep": "Drivhusgasser",
-      "kort": "CO₂, metan og lystgass"
+      "kort": "CO₂, metan, lystgass og vanndamp – stoffer som absorberer varmestråling"
     },
     {
       "begrep": "Forsterket drivhuseffekt",
-      "kort": "ekstra oppvarming fra menneskeskapte utslipp"
+      "kort": "økt oppvarming fordi menneskelige utslipp øker mengden klimagasser i lufta"
     },
     {
       "begrep": "IPCC",
-      "kort": "FNs klimapanel"
+      "kort": "FNs klimapanel, som sammenstiller og vurderer forskningen om klimaendringer"
     },
     {
       "begrep": "Havnivåstigning",
-      "kort": "smeltende is og varmere vann"
+      "kort": "at havet stiger fordi isbreer smelter og varmt vann utvider seg"
     },
     {
       "begrep": "Klimarettferdighet",
-      "kort": "minst utslipp, rammes hardest"
+      "kort": "at de som har sluppet ut minst, ofte rammes hardest av endringene"
     },
     {
       "begrep": "Arktis",
-      "kort": "varmes opp raskest i verden"
+      "kort": "polarområdet i nord, som varmes opp flere ganger raskere enn jordas gjennomsnitt"
     },
     {
       "begrep": "Permafrost",
-      "kort": "bakke som aldri tiner"
+      "kort": "bakke som er frossen hele året, og som slipper ut metan når den tiner"
     },
     {
       "begrep": "Styrtregn",
-      "kort": "svært kraftig nedbør på kort tid"
+      "kort": "svært kraftig nedbør på kort tid, som kan gi flom i byer"
     },
     {
       "begrep": "Utslippskutt",
-      "kort": "tiltak som gir mindre drivhusgass"
+      "kort": "tiltak som gir mindre klimagasser i atmosfæren, som elbiler og fornybar energi"
     },
     {
       "begrep": "Klimatilpasning",
-      "kort": "gjøre samfunnet robust mot endringene"
+      "kort": "tiltak som gjør samfunnet bedre rustet mot flom, tørke og havstigning"
     },
     {
       "begrep": "Parisavtalen",
-      "kort": "2015: godt under 2 grader"
+      "kort": "FN-enighet fra 2015 om å holde oppvarmingen godt under 2 grader"
+    },
+    {
+      "begrep": "1,5-gradersmålet",
+      "kort": "ambisjonen om at den globale oppvarmingen ikke skal passere halvannen grad"
     }
   ],
   "mindmap": {

@@ -208,63 +208,63 @@
   "begreper": [
     {
       "begrep": "Interessekonflikt",
-      "kort": "uenighet om bruk av samme område"
+      "kort": "når ulike grupper vil bruke samme område eller ressurs på hver sin måte"
     },
     {
       "begrep": "Arealplan",
-      "kort": "kommunens vedtak om bruk av grunn"
+      "kort": "juridisk bindende plan kommunen vedtar for hvordan områder skal brukes"
     },
     {
       "begrep": "Plan- og bygningsloven",
-      "kort": "regulerer arealbruk og byggesaker"
+      "kort": "regelverket som styrer arealplanlegging og byggesaker i kommunene"
     },
     {
       "begrep": "Naturmangfoldloven",
-      "kort": "skal sikre arter og økosystemer"
+      "kort": "regelverk som skal sikre arter, leveområder og økosystemer for framtiden"
     },
     {
       "begrep": "Sápmi",
-      "kort": "samenes tradisjonelle område"
+      "kort": "samenes tradisjonelle bosettingsområde i Norge, Sverige, Finland og Russland"
     },
     {
       "begrep": "Reindrift",
-      "kort": "samisk næring med store beiteområder"
+      "kort": "samisk næring og kultur som krever store, sammenhengende beiteområder"
     },
     {
       "begrep": "Fosen-saken",
-      "kort": "vindkraft krenket reindriftens kulturrett"
+      "kort": "Høyesterett slo i 2021 fast at vindkraftverkene krenket reindriftssamers kulturrett"
     },
     {
       "begrep": "Det grønne skiftet",
-      "kort": "overgang til lavutslippssamfunn"
+      "kort": "overgangen til et lavutslippssamfunn basert på fornybar energi og sirkulær økonomi"
     },
     {
       "begrep": "Repparfjorden",
-      "kort": "omstridt kobbergruve i Finnmark"
+      "kort": "område i Finnmark med omstridt kobbergruve og planer om sjødeponi"
     },
     {
       "begrep": "Sjødeponi",
-      "kort": "gruveavfall på bunnen av fjorden"
+      "kort": "at gruveavfall dumpes på havbunnen i en fjord og kan skade livet der"
     },
     {
       "begrep": "Nordområdene",
-      "kort": "ressursrike hav- og landområder i Arktis"
+      "kort": "land- og havarealene i nord, med store ressurser og stor geopolitisk betydning"
     },
     {
       "begrep": "Barentshavet",
-      "kort": "rikt på fisk, olje og gass"
+      "kort": "havområde i nord med store fiskebestander og olje- og gassressurser"
     },
     {
       "begrep": "Svalbardtraktaten",
-      "kort": "gir Norge suverenitet over øygruppa"
+      "kort": "avtale fra 1920 som gir Norge suverenitet, men andre land lik rett til næring"
     },
     {
       "begrep": "Villrein",
-      "kort": "trenger store, uforstyrrede fjellområder"
+      "kort": "vilt hjortedyr som trenger store, uforstyrrede fjellområder for å overleve"
     },
     {
       "begrep": "Bit for bit-nedbygging",
-      "kort": "mange små inngrep som spiser natur"
+      "kort": "at mange små inngrep til sammen ødelegger store naturområder"
     }
   ],
   "mindmap": {

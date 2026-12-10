@@ -203,63 +203,63 @@
   "begreper": [
     {
       "begrep": "Naturressurs",
-      "kort": "det mennesker kan utnytte fra jorda"
+      "kort": "alt fra omgivelsene som mennesker kan utnytte, som vann, jord, skog og mineraler"
     },
     {
       "begrep": "Fornybar ressurs",
-      "kort": "tar aldri slutt, som sol"
+      "kort": "energikilde som ikke kan brukes opp, som sol, vind og bølger"
     },
     {
       "begrep": "Betinget fornybar ressurs",
-      "kort": "varer ved god forvaltning, som fisk"
+      "kort": "går tapt ved rovdrift, men vokser igjen ved god forvaltning, som fisk og skog"
     },
     {
       "begrep": "Ikke-fornybar ressurs",
-      "kort": "begrenset mengde, som olje"
+      "kort": "finnes i begrensede mengder og tar millioner av år å danne, som olje"
     },
     {
       "begrep": "Bærekraftig utvikling",
-      "kort": "dagens behov uten å ødelegge framtida"
+      "kort": "å dekke dagens behov uten å ødelegge mulighetene for kommende generasjoner"
     },
     {
       "begrep": "Brundtland-rapporten",
-      "kort": "gjorde bærekraft kjent i 1987"
+      "kort": "FN-kommisjonens utredning fra 1987, «Vår felles framtid», om bærekraftig utvikling"
     },
     {
       "begrep": "Økologisk fotavtrykk",
-      "kort": "areal som trengs for forbruket ditt"
+      "kort": "arealet som trengs for å dekke forbruket og ta hånd om avfall og utslipp"
     },
     {
       "begrep": "Jordas overforbruksdag",
-      "kort": "datoen årets naturbudsjett er oppbrukt"
+      "kort": "datoen da menneskene har brukt opp det naturen fornyer på et år"
     },
     {
       "begrep": "Oljefondet",
-      "kort": "Statens pensjonsfond utland"
+      "kort": "Statens pensjonsfond utland, der statens petroleumsinntekter investeres"
     },
     {
       "begrep": "Vannkraft",
-      "kort": "gir nesten all strøm i Norge"
+      "kort": "fornybar strøm fra fallende vann, som gir nesten all elektrisitet i Norge"
     },
     {
       "begrep": "Lakselus",
-      "kort": "parasitt som plager oppdrettsfisk"
+      "kort": "parasitt som sprer seg fra oppdrettsanlegg og truer villaksen"
     },
     {
       "begrep": "Overfiske",
-      "kort": "å ta mer enn bestanden tåler"
+      "kort": "fangst over det bestanden tåler, slik at den krymper over tid"
     },
     {
       "begrep": "Globale verdikjeder",
-      "kort": "produksjon spredt over mange land"
+      "kort": "produksjon fordelt på mange land, fra råvare til ferdig produkt"
     },
     {
       "begrep": "Tre dimensjoner av bærekraft",
-      "kort": "miljø, økonomi og sosiale forhold"
+      "kort": "miljømessige, økonomiske og sosiale hensyn som må balanseres"
     },
     {
       "begrep": "Gjenbruk og reparasjon",
-      "kort": "måter å redusere forbruket"
+      "kort": "tiltak som forlenger levetiden til ting og reduserer forbruk og avfall"
     }
   ],
   "mindmap": {
