@@ -462,5 +462,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Indigenous peoples",
+      "kort": "descendants of those who lived in an area before colonisation or today's borders"
+    },
+    {
+      "begrep": "First Nations",
+      "kort": "indigenous peoples in Canada, alongside the Inuit and the Métis"
+    },
+    {
+      "begrep": "Aboriginal and Torres Strait Islander peoples",
+      "kort": "the first inhabitants of Australia, with some of the oldest living cultures"
+    },
+    {
+      "begrep": "Māori",
+      "kort": "the indigenous people of New Zealand"
+    },
+    {
+      "begrep": "Sámi",
+      "kort": "the indigenous people of Norway, Sweden, Finland and Russia"
+    },
+    {
+      "begrep": "Colonisation",
+      "kort": "when a country takes control over another area and its people"
+    },
+    {
+      "begrep": "Reservation",
+      "kort": "an area set aside for Native Americans, often after they lost their land"
+    },
+    {
+      "begrep": "Assimilation",
+      "kort": "forcing a minority to give up its culture and adopt the majority's"
+    },
+    {
+      "begrep": "Residential schools",
+      "kort": "boarding institutions in Canada where Indigenous children were forbidden their own languages"
+    },
+    {
+      "begrep": "Stolen Generations",
+      "kort": "Aboriginal children taken from their families in Australia; formal apology in 2008"
+    },
+    {
+      "begrep": "Norwegianisation",
+      "kort": "state policy that pressured the Sámi and Kven to give up language and culture"
+    },
+    {
+      "begrep": "Sámediggi",
+      "kort": "the Sámi Parliament in Norway, opened in 1989"
+    },
+    {
+      "begrep": "Treaty of Waitangi",
+      "kort": "agreement from 1840 between the British Crown and Māori chiefs"
+    },
+    {
+      "begrep": "UN Declaration (2007)",
+      "kort": "global statement on the rights of Indigenous peoples, adopted by the General Assembly"
+    },
+    {
+      "begrep": "Reconciliation",
+      "kort": "recognising past injustice and working for a fairer future"
+    }
+  ]
 }

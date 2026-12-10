@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "50 states",
+      "kort": "the USA is made up of fifty of these, plus the capital district"
+    },
+    {
+      "begrep": "Washington, D.C.",
+      "kort": "the capital of the USA, not part of any state"
+    },
+    {
+      "begrep": "Declaration of Independence",
+      "kort": "document from 1776 in which the colonies broke away from Britain"
+    },
+    {
+      "begrep": "Constitution",
+      "kort": "the basic law of the USA from 1787"
+    },
+    {
+      "begrep": "Civil War",
+      "kort": "war between the northern and southern states, 1861–1865, largely over slavery"
+    },
+    {
+      "begrep": "Segregation",
+      "kort": "separation of people by race, for example in schools and on buses"
+    },
+    {
+      "begrep": "Civil rights movement",
+      "kort": "the struggle for equality for African Americans in the 1950s and 1960s"
+    },
+    {
+      "begrep": "Rosa Parks",
+      "kort": "refused to give up her bus seat in 1955, sparking the Montgomery bus boycott"
+    },
+    {
+      "begrep": "Martin Luther King Jr.",
+      "kort": "civil rights leader known for the “I Have a Dream” speech (1963)"
+    },
+    {
+      "begrep": "Federal republic",
+      "kort": "a country where power is shared between a central government and states"
+    },
+    {
+      "begrep": "Checks and balances",
+      "kort": "the three branches of government control each other"
+    },
+    {
+      "begrep": "Congress",
+      "kort": "the Senate and the House of Representatives, which make federal laws"
+    },
+    {
+      "begrep": "Supreme Court",
+      "kort": "the highest US judicial body, which decides if laws follow the Constitution"
+    },
+    {
+      "begrep": "Melting pot / salad bowl",
+      "kort": "two images of diversity: cultures blending together, or living side by side"
+    },
+    {
+      "begrep": "The American Dream",
+      "kort": "the idea that anyone can succeed through hard work"
+    }
+  ]
 }

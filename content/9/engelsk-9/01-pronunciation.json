@@ -446,5 +446,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Voiceless th",
+      "kort": "tongue between the teeth, no vibration: think, three, month"
+    },
+    {
+      "begrep": "Voiced th",
+      "kort": "tongue between the teeth, with vibration: this, that, mother"
+    },
+    {
+      "begrep": "v",
+      "kort": "top teeth on the lower lip: very, van, vest"
+    },
+    {
+      "begrep": "w",
+      "kort": "rounded lips like a short “u”: we, west, wine"
+    },
+    {
+      "begrep": "z at the end",
+      "kort": "plurals and verbs often end in a buzzing sound: dogs, is, was"
+    },
+    {
+      "begrep": "Silent k",
+      "kort": "know, knife, knee"
+    },
+    {
+      "begrep": "Silent w",
+      "kort": "write, wrong, who"
+    },
+    {
+      "begrep": "Silent b",
+      "kort": "climb, doubt, thumb"
+    },
+    {
+      "begrep": "Silent h",
+      "kort": "hour, honest, honour"
+    },
+    {
+      "begrep": "Word stress",
+      "kort": "one syllable is pronounced louder and longer: ho-TEL"
+    },
+    {
+      "begrep": "RE-cord / re-CORD",
+      "kort": "noun with stress on the first syllable, verb on the second"
+    },
+    {
+      "begrep": "Intonation",
+      "kort": "the melody of speech, usually falling in statements and rising in yes/no questions"
+    },
+    {
+      "begrep": "Shadowing",
+      "kort": "repeating what a speaker says right after them, to practise pronunciation"
+    },
+    {
+      "begrep": "Intelligibility",
+      "kort": "being easy to understand, which matters more than sounding like a native speaker"
+    },
+    {
+      "begrep": "Minimal pair",
+      "kort": "two words that differ in only one sound: vine – wine, ship – chip"
+    }
+  ]
 }

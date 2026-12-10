@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Register",
+      "kort": "how formal or informal language is, adapted to the situation"
+    },
+    {
+      "begrep": "Purpose, receiver, situation",
+      "kort": "three questions that decide how formal a text should be"
+    },
+    {
+      "begrep": "Contraction",
+      "kort": "a short form like I'm, don't, can't, common in informal writing"
+    },
+    {
+      "begrep": "Informal greeting",
+      "kort": "Hi, Hey, Hello Tom"
+    },
+    {
+      "begrep": "Formal greeting, name known",
+      "kort": "Dear Mr Smith / Dear Ms Jones"
+    },
+    {
+      "begrep": "Formal greeting, name unknown",
+      "kort": "Dear Sir or Madam"
+    },
+    {
+      "begrep": "Yours sincerely",
+      "kort": "British formal ending after “Dear Mr Smith”"
+    },
+    {
+      "begrep": "Yours faithfully",
+      "kort": "British formal ending after “Dear Sir or Madam”"
+    },
+    {
+      "begrep": "Kind regards",
+      "kort": "a polite, common ending in emails"
+    },
+    {
+      "begrep": "I would like to…",
+      "kort": "a polite formal phrase for saying what you want"
+    },
+    {
+      "begrep": "I am writing to enquire about…",
+      "kort": "a formal opening for asking for information"
+    },
+    {
+      "begrep": "I look forward to hearing from you.",
+      "kort": "a standard formal closing sentence"
+    },
+    {
+      "begrep": "Application letter",
+      "kort": "a formal message presenting yourself for a job or course"
+    },
+    {
+      "begrep": "Letter of complaint",
+      "kort": "a formal message that explains a problem and what you expect"
+    },
+    {
+      "begrep": "Mixing registers",
+      "kort": "using both formal and informal language in one text, which should be avoided"
+    }
+  ]
 }

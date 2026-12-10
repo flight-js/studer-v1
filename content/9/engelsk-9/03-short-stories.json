@@ -442,5 +442,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Short story",
+      "kort": "brief fiction with few characters, often one setting and a limited time span"
+    },
+    {
+      "begrep": "Protagonist",
+      "kort": "the main character in a story"
+    },
+    {
+      "begrep": "Antagonist",
+      "kort": "a character or force that works against the protagonist"
+    },
+    {
+      "begrep": "External conflict",
+      "kort": "a struggle between a character and another person, nature or society"
+    },
+    {
+      "begrep": "Internal conflict",
+      "kort": "a struggle inside a character's mind"
+    },
+    {
+      "begrep": "Atmosphere",
+      "kort": "the mood or feeling of a story, often created by the setting"
+    },
+    {
+      "begrep": "Theme",
+      "kort": "the main idea or message of a story, such as identity or friendship"
+    },
+    {
+      "begrep": "Symbol",
+      "kort": "an object, place or colour that stands for something more"
+    },
+    {
+      "begrep": "Foreshadowing",
+      "kort": "hints about what will happen later in the story"
+    },
+    {
+      "begrep": "Irony",
+      "kort": "when the opposite of what is expected happens, or words mean the reverse"
+    },
+    {
+      "begrep": "Open ending",
+      "kort": "a conclusion that leaves questions unanswered"
+    },
+    {
+      "begrep": "Indirect characterisation",
+      "kort": "we learn about a person through actions, words and thoughts"
+    },
+    {
+      "begrep": "Round character",
+      "kort": "a complex figure who changes during the story"
+    },
+    {
+      "begrep": "Flat character",
+      "kort": "a simple figure with few traits who does not develop"
+    },
+    {
+      "begrep": "Present tense in analysis",
+      "kort": "describe events as happening now: “The narrator feels lonely.”"
+    }
+  ]
 }

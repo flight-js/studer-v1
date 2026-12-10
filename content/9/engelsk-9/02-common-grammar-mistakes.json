@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Subject–verb agreement",
+      "kort": "the present-tense form must fit the doer: she plays, they play"
+    },
+    {
+      "begrep": "There is / there are",
+      "kort": "the choice depends on the noun after it: is a cat, are two cats"
+    },
+    {
+      "begrep": "Everybody is",
+      "kort": "pronouns like nobody, someone and each take a singular verb"
+    },
+    {
+      "begrep": "The police are",
+      "kort": "collective nouns like people and cattle that always take a plural verb"
+    },
+    {
+      "begrep": "many",
+      "kort": "used with countable nouns, like books or people"
+    },
+    {
+      "begrep": "much",
+      "kort": "used with uncountable nouns, like water or time"
+    },
+    {
+      "begrep": "Uncountable nouns",
+      "kort": "information, advice, furniture, news, homework – no plural and no “a”"
+    },
+    {
+      "begrep": "It or there?",
+      "kort": "first refers back or describes weather and time; second says something exists"
+    },
+    {
+      "begrep": "She is a doctor",
+      "kort": "English uses a/an with jobs"
+    },
+    {
+      "begrep": "good / well",
+      "kort": "adjective for nouns versus adverb for verbs and actions"
+    },
+    {
+      "begrep": "eventually",
+      "kort": "false friend: til slutt"
+    },
+    {
+      "begrep": "actually",
+      "kort": "false friend: faktisk"
+    },
+    {
+      "begrep": "sensible",
+      "kort": "false friend: means fornuftig or reasonable, not «følsom»"
+    },
+    {
+      "begrep": "fabric",
+      "kort": "false friend: means stoff or tekstil, not a factory"
+    },
+    {
+      "begrep": "brave",
+      "kort": "false friend: means modig, not brav"
+    }
+  ]
 }
