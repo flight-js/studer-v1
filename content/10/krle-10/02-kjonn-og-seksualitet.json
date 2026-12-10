@@ -464,5 +464,67 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kjønnsroller",
+      "kort": "forventninger til hvordan kvinner og menn skal oppføre seg og hva de skal gjøre"
+    },
+    {
+      "begrep": "Tolkning",
+      "kort": "hvordan hellige tekster forstås, noe som gir ulike syn på kjønn og seksualitet"
+    },
+    {
+      "begrep": "Ingrid Bjerkås",
+      "kort": "den norske kirkes første kvinnelige prest, ordinert i 1961"
+    },
+    {
+      "begrep": "Rosemarie Köhn",
+      "kort": "den norske kirkes første kvinnelige biskop, fra 1993"
+    },
+    {
+      "begrep": "Mannlige prester",
+      "kort": "den katolske og den ortodokse kirken ordinerer bare menn"
+    },
+    {
+      "begrep": "Muslimsk feminisme",
+      "kort": "troende som leser Koranen på nye måter og krever større likestilling"
+    },
+    {
+      "begrep": "Kvinnelige rabbinere",
+      "kort": "finnes i reformjødedommen, men ikke i ortodoks jødedom"
+    },
+    {
+      "begrep": "Likestilling",
+      "kort": "at kjønn ikke skal avgjøre rettigheter og muligheter"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "et frivillig og tydelig ja"
+    },
+    {
+      "begrep": "Likekjønnet vigsel",
+      "kort": "Den norske kirke åpnet i 2016 for at to kvinner eller to menn vies"
+    },
+    {
+      "begrep": "Katolsk syn på homofili",
+      "kort": "legningen er ikke synd, men likekjønnet samliv regnes som synd"
+    },
+    {
+      "begrep": "Tredje kjønn",
+      "kort": "gammel tradisjon i Sør-Asia med en egen kategori ved siden av mann og kvinne"
+    },
+    {
+      "begrep": "Kjønnsnøytral ekteskapslov",
+      "kort": "siden 2009 kan to kvinner eller to menn gifte seg i Norge"
+    },
+    {
+      "begrep": "Unntak for trossamfunn",
+      "kort": "religiøse fellesskap kan selv bestemme hvem de vier og hvem som kan lede"
+    },
+    {
+      "begrep": "Mangfold innad",
+      "kort": "at troende i samme religion kan ha svært ulike syn"
+    }
+  ]
 }

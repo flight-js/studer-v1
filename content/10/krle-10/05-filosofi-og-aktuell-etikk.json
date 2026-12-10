@@ -466,5 +466,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sokrates",
+      "kort": "gresk filosof som stilte spørsmål for å få folk til å tenke selv"
+    },
+    {
+      "begrep": "«Et uransaket liv er ikke verdt å leve»",
+      "kort": "Sokrates' tanke om at vi må reflektere over vårt eget liv og våre valg"
+    },
+    {
+      "begrep": "Platon",
+      "kort": "Sokrates' elev, som mente det finnes et evig og uforanderlig gode"
+    },
+    {
+      "begrep": "Aristoteles og lykke",
+      "kort": "målet med livet er et godt og meningsfullt liv, nådd gjennom dyder"
+    },
+    {
+      "begrep": "Epikur",
+      "kort": "mente at lykke er fravær av smerte og uro"
+    },
+    {
+      "begrep": "Kant og menneskeverd",
+      "kort": "personer skal behandles som mål i seg selv, aldri bare som middel"
+    },
+    {
+      "begrep": "Skadeprinsippet",
+      "kort": "Mills tanke: friheten bør bare begrenses for å hindre at andre lider overlast"
+    },
+    {
+      "begrep": "Hannah Arendt",
+      "kort": "filosof som skrev om ondskapens banalitet etter Eichmann-rettssaken"
+    },
+    {
+      "begrep": "Ondskapens banalitet",
+      "kort": "at vanlige mennesker kan gjøre store forbrytelser ved å slutte å tenke selv"
+    },
+    {
+      "begrep": "K.E. Løgstrup",
+      "kort": "dansk filosof som skrev om den etiske fordring"
+    },
+    {
+      "begrep": "Den etiske fordring",
+      "kort": "vi har alltid noe av et annet menneskes liv i våre hender"
+    },
+    {
+      "begrep": "Peter Singer",
+      "kort": "filosof som mener dyrs lidelse teller, og at rike plikter å hjelpe fattige"
+    },
+    {
+      "begrep": "Dyreetikk",
+      "kort": "spørsmål om hvordan vi bør behandle dyr"
+    },
+    {
+      "begrep": "KI-etikk",
+      "kort": "spørsmål om ansvar, personvern og menneskeverd ved bruk av kunstig intelligens"
+    },
+    {
+      "begrep": "Å drøfte",
+      "kort": "å veie argumenter fra flere sider og komme fram til en begrunnet konklusjon"
+    }
+  ]
 }

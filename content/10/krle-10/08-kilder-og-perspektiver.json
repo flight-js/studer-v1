@@ -454,5 +454,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kilde",
+      "kort": "alt som gir informasjon om et tema, som skrifter, intervjuer og statistikk"
+    },
+    {
+      "begrep": "Innenfraperspektiv",
+      "kort": "hvordan de troende selv forstår sin religion"
+    },
+    {
+      "begrep": "Utenfraperspektiv",
+      "kort": "hvordan forskere og andre som ikke tilhører religionen, beskriver den"
+    },
+    {
+      "begrep": "Religionsvitenskap",
+      "kort": "forskning som beskriver og sammenligner trossamfunn utenfra"
+    },
+    {
+      "begrep": "Representativ",
+      "kort": "at en kilde viser et bilde som gjelder mange, ikke bare én gruppe"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "å vurdere avsender, formål, tid og ensidighet i et materiale"
+    },
+    {
+      "begrep": "Religionskritikk",
+      "kort": "innvendinger mot påstandene eller praksisen i et trossamfunn"
+    },
+    {
+      "begrep": "Ludwig Feuerbach",
+      "kort": "filosof som mente at gudene er menneskenes egne idealer"
+    },
+    {
+      "begrep": "Karl Marx",
+      "kort": "kalte religion «folkets opium»"
+    },
+    {
+      "begrep": "Ninian Smart",
+      "kort": "religionsforsker som beskrev religioner ut fra sju dimensjoner"
+    },
+    {
+      "begrep": "Religionens dimensjoner",
+      "kort": "lære, fortellinger, etikk, ritualer, erfaring, organisasjon og materielle uttrykk"
+    },
+    {
+      "begrep": "Overgangsrite",
+      "kort": "ritual som markerer en ny fase i livet, som dåp, konfirmasjon og bryllup"
+    },
+    {
+      "begrep": "Ortodoksi og ortopraksi",
+      "kort": "vekt på riktig tro og vekt på riktig handling"
+    },
+    {
+      "begrep": "Fundamentalisme",
+      "kort": "å holde strengt fast på det man ser som religionens opprinnelige grunnlag"
+    },
+    {
+      "begrep": "Polyteisme",
+      "kort": "tro på mange guder"
+    }
+  ]
 }

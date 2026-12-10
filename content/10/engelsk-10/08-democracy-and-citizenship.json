@@ -434,5 +434,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "democracy",
+      "kort": "rule by the people, from Greek demos (people) and kratos (rule)"
+    },
+    {
+      "begrep": "representative democracy",
+      "kort": "a system where citizens elect politicians who make laws for them"
+    },
+    {
+      "begrep": "constitution",
+      "kort": "a country's basic law, which sets out how it is governed"
+    },
+    {
+      "begrep": "checks and balances",
+      "kort": "the branches of government control each other so none becomes too powerful"
+    },
+    {
+      "begrep": "Congress",
+      "kort": "the US law-making body: the Senate and the House of Representatives"
+    },
+    {
+      "begrep": "Supreme Court",
+      "kort": "the highest US judicial body, which decides whether laws follow the Constitution"
+    },
+    {
+      "begrep": "Bill of Rights",
+      "kort": "the first ten amendments to the US Constitution (1791), protecting basic freedoms"
+    },
+    {
+      "begrep": "constitutional monarchy",
+      "kort": "a king or queen is head of state, while parliament holds the real power"
+    },
+    {
+      "begrep": "House of Commons",
+      "kort": "the elected chamber of the British Parliament, with 650 MPs"
+    },
+    {
+      "begrep": "suffragettes",
+      "kort": "British women who campaigned for the vote in the early 1900s"
+    },
+    {
+      "begrep": "civil rights movement",
+      "kort": "the struggle in the USA in the 1950s–60s against racial segregation"
+    },
+    {
+      "begrep": "segregation",
+      "kort": "keeping people apart because of race, for example in schools and on buses"
+    },
+    {
+      "begrep": "citizenship",
+      "kort": "being a member of a country, with both rights and duties"
+    },
+    {
+      "begrep": "who / which",
+      "kort": "relative pronouns: the first for people, the second for things"
+    },
+    {
+      "begrep": "whose",
+      "kort": "possessive relative pronoun: a girl … school was closed"
+    }
+  ]
 }

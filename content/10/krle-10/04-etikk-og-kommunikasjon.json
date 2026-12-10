@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Etisk problemstilling",
+      "kort": "et spørsmål om hva som er rett og galt å gjøre"
+    },
+    {
+      "begrep": "Hvit løgn",
+      "kort": "en liten usannhet for å skåne noen"
+    },
+    {
+      "begrep": "Fortrolighet",
+      "kort": "når noen forteller deg noe i tillit om at du ikke sprer det videre"
+    },
+    {
+      "begrep": "Nettmobbing",
+      "kort": "gjentatt plaging, utestenging eller hets via digitale kanaler"
+    },
+    {
+      "begrep": "Samtykke til deling",
+      "kort": "du må spørre før du deler bilder der andre er hovedmotivet"
+    },
+    {
+      "begrep": "Ryktespredning",
+      "kort": "å spre påstander om andre som kan være usanne eller sårende"
+    },
+    {
+      "begrep": "Anonymitet",
+      "kort": "å ytre seg uten navn, noe som kan beskytte varslere, men gjøre hets lettere"
+    },
+    {
+      "begrep": "Ytringsfrihet og ansvar",
+      "kort": "retten til å si sin mening, kombinert med plikt til å tenke på følgene"
+    },
+    {
+      "begrep": "Meningsbrytning",
+      "kort": "at ulike synspunkter møtes og prøves mot hverandre"
+    },
+    {
+      "begrep": "Dialog og debatt",
+      "kort": "den ene handler om å forstå, den andre ofte om å vinne"
+    },
+    {
+      "begrep": "Perspektivtaking",
+      "kort": "å prøve å forstå hvordan den andre tenker og opplever en sak"
+    },
+    {
+      "begrep": "Jeg-budskap",
+      "kort": "å si hvordan man selv opplever noe, i stedet for å anklage"
+    },
+    {
+      "begrep": "Personangrep",
+      "kort": "å angripe motpartens karakter i stedet for argumentet"
+    },
+    {
+      "begrep": "Stråmann",
+      "kort": "å forvrenge motpartens syn og så angripe den forvrengte versjonen"
+    },
+    {
+      "begrep": "Hersketeknikk",
+      "kort": "måte å undertrykke andre på, som å overse eller latterliggjøre, beskrevet av Berit Ås"
+    }
+  ]
 }

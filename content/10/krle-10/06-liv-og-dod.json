@@ -424,5 +424,63 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Abort",
+      "kort": "at et svangerskap avbrytes, slik at fosteret ikke blir født"
+    },
+    {
+      "begrep": "Selvbestemt abort",
+      "kort": "i Norge kan kvinnen selv avgjøre om svangerskapet skal avbrytes til uke 18"
+    },
+    {
+      "begrep": "Fosterdiagnostikk",
+      "kort": "undersøkelser som ultralyd og blodprøver som kan avdekke sykdom hos det ufødte barnet"
+    },
+    {
+      "begrep": "Sorteringssamfunn",
+      "kort": "bekymring for at foster med sykdom eller funksjonsnedsettelse blir valgt bort"
+    },
+    {
+      "begrep": "Aktiv dødshjelp",
+      "kort": "at en lege avslutter livet til en pasient på dennes ønske, forbudt i Norge"
+    },
+    {
+      "begrep": "Livsforlengende behandling",
+      "kort": "tiltak som holder pasienten i live, som respirator; pasienten kan si nei"
+    },
+    {
+      "begrep": "Lindrende behandling",
+      "kort": "pleie som demper smerte og plager når sykdommen ikke kan kureres"
+    },
+    {
+      "begrep": "Glidebaneargument",
+      "kort": "påstand om at én endring vil føre til stadig større endringer man ikke ønsker"
+    },
+    {
+      "begrep": "Menneskeverd",
+      "kort": "tanken om at alle har lik og ukrenkelig verdi, uansett egenskaper"
+    },
+    {
+      "begrep": "Dommens dag",
+      "kort": "i islam, kristendom og jødedom dagen da Gud dømmer menneskene"
+    },
+    {
+      "begrep": "Shiva",
+      "kort": "den jødiske sorgperioden på sju dager etter en begravelse"
+    },
+    {
+      "begrep": "Kaddish",
+      "kort": "jødisk bønn som de sørgende ber etter et dødsfall"
+    },
+    {
+      "begrep": "Karma",
+      "kort": "i hinduisme og buddhisme: handlingene dine får følger for gjenfødselen"
+    },
+    {
+      "begrep": "Overgangsritual",
+      "kort": "markerer en ny fase i livet, som dåp, konfirmasjon, bryllup og gravferd"
+    }
+  ]
 }

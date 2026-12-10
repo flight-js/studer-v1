@@ -458,5 +458,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Absolutt fattigdom",
+      "kort": "å mangle nok til grunnleggende behov som mat, vann, bolig og helsehjelp"
+    },
+    {
+      "begrep": "Ekstrem fattigdom",
+      "kort": "ifølge Verdensbanken å leve for under 3 dollar om dagen"
+    },
+    {
+      "begrep": "Relativ fattigdom",
+      "kort": "å ha mye mindre enn de fleste andre i samfunnet man bor i"
+    },
+    {
+      "begrep": "Årsaker til fattigdom",
+      "kort": "blant annet krig, korrupsjon, klimaendringer, urettferdig handel og mangel på utdanning"
+    },
+    {
+      "begrep": "Singers druknende barn",
+      "kort": "tankeeksperiment om at vi plikter å hjelpe mennesker i nød, også langt borte"
+    },
+    {
+      "begrep": "Solidaritet",
+      "kort": "å stå sammen med og hjelpe andre, særlig de som har det vanskelig"
+    },
+    {
+      "begrep": "«En av disse mine minste»",
+      "kort": "Jesu ord om at det man gjør mot de svakeste, gjør man mot ham"
+    },
+    {
+      "begrep": "Zakat",
+      "kort": "islamsk plikt til å gi en del av formuen til fattige"
+    },
+    {
+      "begrep": "Rana Plaza",
+      "kort": "fabrikkbygning i Bangladesh som raste sammen i 2013, der over 1100 døde"
+    },
+    {
+      "begrep": "Barnearbeid",
+      "kort": "sysselsetting som hindrer barn i skolegang eller skader helsen deres"
+    },
+    {
+      "begrep": "Kobolt",
+      "kort": "metall til batterier som noen steder utvinnes under farlige forhold"
+    },
+    {
+      "begrep": "Oljefondets etiske retningslinjer",
+      "kort": "regler som gjør at selskaper kan utelukkes ved grove brudd på menneskerettigheter"
+    },
+    {
+      "begrep": "Fairtrade",
+      "kort": "merkeordning som skal sikre bedre lønn og arbeidsforhold for produsenter"
+    },
+    {
+      "begrep": "Klimarettferdighet",
+      "kort": "hvordan byrdene ved global oppvarming og utslippskutt skal fordeles mellom land og folk"
+    },
+    {
+      "begrep": "TV-aksjonen",
+      "kort": "årlig innsamling i Norge til et godt formål"
+    }
+  ]
 }
