@@ -4,30 +4,83 @@
   "trinnId": "vg2",
   "name": "Selskapsformer, ansvar og risiko",
   "intro": "De vanligste selskapsformene i Norge – enkeltpersonforetak, ansvarlig selskap, aksjeselskap og samvirke – og hvordan ansvar, risiko, kapitalkrav og skatt avgjør hvilken form som passer.",
-  "kompetansemaal": [3, 1],
+  "kompetansemaal": [
+    3,
+    1
+  ],
   "sammendrag": "## Hvorfor selskapsform betyr noe\n\nNår noen starter en virksomhet, må de velge **selskapsform**. Valget avgjør hvem som har **ansvar** for gjelden, hvor stor **risiko** eierne tar, hvilke krav som gjelder for **kapital** og regnskap, og hvordan overskuddet **beskattes**. Alle virksomheter registreres i **Enhetsregisteret** og får et **organisasjonsnummer**.\n\n## Enkeltpersonforetak (ENK)\n\nEt **enkeltpersonforetak** eies av én person. Det finnes ikke noe krav til startkapital, og det er enkelt og billig å starte. Til gjengjeld har eieren **ubegrenset personlig ansvar**: Går virksomheten med tap, kan kreditorene kreve å få dekket gjelden av eierens private formue. Overskuddet skattlegges hos eieren som **personinntekt**.\n\n## Ansvarlig selskap (ANS og DA)\n\nI et **ansvarlig selskap** er det to eller flere eiere, kalt **deltakere**, som bør lage en skriftlig **selskapsavtale**.\n\n- **ANS**: Deltakerne har **solidarisk** og ubegrenset ansvar. En kreditor kan kreve hele gjelden av én deltaker, som så må kreve de andre for deres del.\n- **DA**: Deltakerne har **delt** ansvar. Hver deltaker svarer bare for sin **andel** av gjelden, men ubegrenset for den andelen.\n\n## Aksjeselskap (AS og ASA)\n\nEt **aksjeselskap** er et eget rettssubjekt. Eierne, **aksjonærene**, risikerer bare det de har skutt inn: De har **begrenset ansvar**.\n\n- **AS** må ha en **aksjekapital** på minst **30 000 kr**.\n- **ASA** (allmennaksjeselskap) må ha minst **1 million kr** i aksjekapital og kan få aksjene **notert på børs**.\n\nAksjeselskapet betaler selv skatt av overskuddet, og aksjonærene skattlegges når de tar ut **utbytte**. Et AS har strengere krav til styre, regnskap og **innsending av årsregnskap** enn et ENK.\n\n## Samvirkeforetak (SA)\n\nEt **samvirkeforetak** eies av **medlemmene**, som også er kunder eller leverandører, slik som i Coop eller Tine. Målet er å ivareta medlemmenes interesser, og overskudd kan deles ut etter hvor mye hvert medlem har handlet.\n\n## Å velge selskapsform\n\n- Lav risiko og lite kapital: **ENK** er enkelt.\n- Flere eiere som vil samarbeide tett: **ANS** eller **DA**.\n- Stor risiko eller behov for å hente kapital fra mange: **AS** eller **ASA**.\n\nJo større **risiko** og jo mer **kapital** som trengs, desto viktigere blir det å begrense eiernes personlige ansvar.",
   "flashcards": [
-    { "term": "Selskapsform", "def": "Den juridiske formen en virksomhet er organisert i, som avgjør ansvar, risiko, regler og skatt." },
-    { "term": "Enhetsregisteret", "def": "Offentlig register der alle virksomheter registreres og får organisasjonsnummer." },
-    { "term": "Enkeltpersonforetak (ENK)", "def": "Virksomhet som eies av én person med ubegrenset personlig ansvar for gjelden." },
-    { "term": "Ubegrenset ansvar", "def": "Eieren kan måtte dekke virksomhetens gjeld med hele sin private formue." },
-    { "term": "Begrenset ansvar", "def": "Eieren risikerer bare kapitalen som er skutt inn i selskapet." },
-    { "term": "Ansvarlig selskap (ANS)", "def": "Selskap med to eller flere deltakere som har solidarisk og ubegrenset ansvar." },
-    { "term": "Solidarisk ansvar", "def": "En kreditor kan kreve hele gjelden av hvilken som helst av deltakerne." },
-    { "term": "Selskap med delt ansvar (DA)", "def": "Hver deltaker svarer bare for sin andel av gjelden, men ubegrenset for den andelen." },
-    { "term": "Selskapsavtale", "def": "Skriftlig avtale mellom deltakerne i et ansvarlig selskap om eierandeler, ansvar og drift." },
-    { "term": "Aksjeselskap (AS)", "def": "Selskap som er et eget rettssubjekt, der aksjonærene har begrenset ansvar." },
-    { "term": "Aksjekapital", "def": "Kapitalen aksjonærene skyter inn i et aksjeselskap – minst 30 000 kr i et AS." },
-    { "term": "Allmennaksjeselskap (ASA)", "def": "Aksjeselskap med minst 1 million kr i aksjekapital som kan noteres på børs." },
-    { "term": "Utbytte", "def": "Del av overskuddet i et aksjeselskap som deles ut til aksjonærene." },
-    { "term": "Samvirkeforetak (SA)", "def": "Foretak som eies av medlemmene og drives for å ivareta medlemmenes interesser." },
-    { "term": "Rettssubjekt", "def": "Noen som kan ha rettigheter og plikter, for eksempel inngå avtaler og ha gjeld, i eget navn." }
+    {
+      "term": "Selskapsform",
+      "def": "Den juridiske formen en virksomhet er organisert i, som avgjør ansvar, risiko, regler og skatt."
+    },
+    {
+      "term": "Enhetsregisteret",
+      "def": "Offentlig register der alle virksomheter registreres og får organisasjonsnummer."
+    },
+    {
+      "term": "Enkeltpersonforetak (ENK)",
+      "def": "Virksomhet som eies av én person med ubegrenset personlig ansvar for gjelden."
+    },
+    {
+      "term": "Ubegrenset ansvar",
+      "def": "Eieren kan måtte dekke virksomhetens gjeld med hele sin private formue."
+    },
+    {
+      "term": "Begrenset ansvar",
+      "def": "Eieren risikerer bare kapitalen som er skutt inn i selskapet."
+    },
+    {
+      "term": "Ansvarlig selskap (ANS)",
+      "def": "Selskap med to eller flere deltakere som har solidarisk og ubegrenset ansvar."
+    },
+    {
+      "term": "Solidarisk ansvar",
+      "def": "En kreditor kan kreve hele gjelden av hvilken som helst av deltakerne."
+    },
+    {
+      "term": "Selskap med delt ansvar (DA)",
+      "def": "Hver deltaker svarer bare for sin andel av gjelden, men ubegrenset for den andelen."
+    },
+    {
+      "term": "Selskapsavtale",
+      "def": "Skriftlig avtale mellom deltakerne i et ansvarlig selskap om eierandeler, ansvar og drift."
+    },
+    {
+      "term": "Aksjeselskap (AS)",
+      "def": "Selskap som er et eget rettssubjekt, der aksjonærene har begrenset ansvar."
+    },
+    {
+      "term": "Aksjekapital",
+      "def": "Kapitalen aksjonærene skyter inn i et aksjeselskap – minst 30 000 kr i et AS."
+    },
+    {
+      "term": "Allmennaksjeselskap (ASA)",
+      "def": "Aksjeselskap med minst 1 million kr i aksjekapital som kan noteres på børs."
+    },
+    {
+      "term": "Utbytte",
+      "def": "Del av overskuddet i et aksjeselskap som deles ut til aksjonærene."
+    },
+    {
+      "term": "Samvirkeforetak (SA)",
+      "def": "Foretak som eies av medlemmene og drives for å ivareta medlemmenes interesser."
+    },
+    {
+      "term": "Rettssubjekt",
+      "def": "Noen som kan ha rettigheter og plikter, for eksempel inngå avtaler og ha gjeld, i eget navn."
+    }
   ],
   "quiz": [
     {
       "id": "q01",
       "text": "Hvilken selskapsform passer best for én person som vil starte enkelt og uten krav til startkapital?",
-      "options": ["Allmennaksjeselskap", "Aksjeselskap", "Enkeltpersonforetak", "Samvirkeforetak"],
+      "options": [
+        "Allmennaksjeselskap",
+        "Aksjeselskap",
+        "Enkeltpersonforetak",
+        "Samvirkeforetak"
+      ],
       "correct": 2,
       "explain": "Et ENK har én eier og ikke noe krav til startkapital, men eieren har ubegrenset ansvar."
     },
@@ -46,14 +99,24 @@
     {
       "id": "q03",
       "text": "Hva er minstekravet til aksjekapital i et AS?",
-      "options": ["30 000 kr", "100 000 kr", "1 million kr", "Det finnes ikke noe krav"],
+      "options": [
+        "30 000 kr",
+        "100 000 kr",
+        "1 million kr",
+        "Det finnes ikke noe krav"
+      ],
       "correct": 0,
       "explain": "Et AS må ha minst 30 000 kr i aksjekapital, mens et ASA må ha minst 1 million kr."
     },
     {
       "id": "q04",
       "text": "Hvilken selskapsform kan få aksjene sine notert på børs?",
-      "options": ["DA", "ANS", "AS", "ASA"],
+      "options": [
+        "DA",
+        "ANS",
+        "AS",
+        "ASA"
+      ],
       "correct": 3,
       "explain": "Bare allmennaksjeselskaper (ASA) kan noteres på børs."
     },
@@ -96,14 +159,24 @@
     {
       "id": "q08",
       "text": "Tre venner skal starte bedrift sammen. Hver vil bare svare for sin tredjedel av gjelden. Hvilken form passer?",
-      "options": ["ENK", "DA", "ANS", "SA"],
+      "options": [
+        "ENK",
+        "DA",
+        "ANS",
+        "SA"
+      ],
       "correct": 1,
       "explain": "I et DA har deltakerne delt ansvar: Hver svarer for sin andel av gjelden."
     },
     {
       "id": "q09",
       "text": "Hva får en virksomhet når den registreres i Enhetsregisteret?",
-      "options": ["Et organisasjonsnummer", "Et lån fra staten", "Fritak for merverdiavgift", "Rett til å selge aksjer på børs"],
+      "options": [
+        "Et organisasjonsnummer",
+        "Et lån fra staten",
+        "Fritak for merverdiavgift",
+        "Rett til å selge aksjer på børs"
+      ],
       "correct": 0,
       "explain": "Organisasjonsnummeret identifiserer virksomheten overfor myndigheter, kunder og leverandører."
     },
@@ -123,26 +196,126 @@
   "mindmap": {
     "label": "Selskapsformer",
     "children": [
-      { "label": "Enkeltpersonforetak", "children": [{ "label": "Én eier" }, { "label": "Ubegrenset ansvar" }, { "label": "Skatt hos eier" }] },
-      { "label": "Ansvarlig selskap", "children": [{ "label": "ANS: solidarisk ansvar" }, { "label": "DA: delt ansvar" }, { "label": "Selskapsavtale" }] },
-      { "label": "Aksjeselskap", "children": [{ "label": "Begrenset ansvar" }, { "label": "AS: minst 30 000 kr" }, { "label": "ASA: minst 1 mill. kr" }] },
-      { "label": "Samvirke", "children": [{ "label": "Eid av medlemmene" }, { "label": "Overskudd etter handel" }] },
-      { "label": "Valg av form", "children": [{ "label": "Risiko" }, { "label": "Kapitalbehov" }, { "label": "Antall eiere" }] }
+      {
+        "label": "Enkeltpersonforetak",
+        "children": [
+          {
+            "label": "Én eier"
+          },
+          {
+            "label": "Ubegrenset ansvar"
+          },
+          {
+            "label": "Skatt hos eier"
+          }
+        ]
+      },
+      {
+        "label": "Ansvarlig selskap",
+        "children": [
+          {
+            "label": "ANS: solidarisk ansvar"
+          },
+          {
+            "label": "DA: delt ansvar"
+          },
+          {
+            "label": "Selskapsavtale"
+          }
+        ]
+      },
+      {
+        "label": "Aksjeselskap",
+        "children": [
+          {
+            "label": "Begrenset ansvar"
+          },
+          {
+            "label": "AS: minst 30 000 kr"
+          },
+          {
+            "label": "ASA: minst 1 mill. kr"
+          }
+        ]
+      },
+      {
+        "label": "Samvirke",
+        "children": [
+          {
+            "label": "Eid av medlemmene"
+          },
+          {
+            "label": "Overskudd etter handel"
+          }
+        ]
+      },
+      {
+        "label": "Valg av form",
+        "children": [
+          {
+            "label": "Risiko"
+          },
+          {
+            "label": "Kapitalbehov"
+          },
+          {
+            "label": "Antall eiere"
+          }
+        ]
+      }
     ]
   },
   "miniprove": {
     "minutter": 15,
-    "quizRefs": ["q01", "q02", "q03", "q04", "q05", "q06", "q08", "q10"],
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q08",
+      "q10"
+    ],
     "ekstra": [
-      { "id": "m01", "type": "sant-usant", "text": "I et enkeltpersonforetak kan kreditorene kreve eierens private formue for å få dekket gjelden.", "correct": true, "explain": "Eieren av et ENK har ubegrenset personlig ansvar." },
-      { "id": "m02", "type": "sant-usant", "text": "Et AS må ha minst 1 million kr i aksjekapital.", "correct": false, "explain": "Kravet er 30 000 kr for AS; 1 million kr gjelder for ASA." },
-      { "id": "m03", "type": "sant-usant", "text": "I et DA svarer hver deltaker for sin andel av gjelden.", "correct": true, "explain": "Det er det som skiller DA fra ANS, der ansvaret er solidarisk." },
-      { "id": "m04", "type": "sant-usant", "text": "Et aksjeselskap betaler ikke skatt av overskuddet sitt.", "correct": false, "explain": "Aksjeselskapet betaler selv skatt av overskuddet, og aksjonærene skattlegges for utbytte." },
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "I et enkeltpersonforetak kan kreditorene kreve eierens private formue for å få dekket gjelden.",
+        "correct": true,
+        "explain": "Eieren av et ENK har ubegrenset personlig ansvar."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Et AS må ha minst 1 million kr i aksjekapital.",
+        "correct": false,
+        "explain": "Kravet er 30 000 kr for AS; 1 million kr gjelder for ASA."
+      },
+      {
+        "id": "m03",
+        "type": "sant-usant",
+        "text": "I et DA svarer hver deltaker for sin andel av gjelden.",
+        "correct": true,
+        "explain": "Det er det som skiller DA fra ANS, der ansvaret er solidarisk."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Et aksjeselskap betaler ikke skatt av overskuddet sitt.",
+        "correct": false,
+        "explain": "Aksjeselskapet betaler selv skatt av overskuddet, og aksjonærene skattlegges for utbytte."
+      },
       {
         "id": "m05",
         "type": "flervalg",
         "text": "Hvem eier et aksjeselskap?",
-        "options": ["Styret", "Aksjonærene", "De ansatte", "Revisoren"],
+        "options": [
+          "Styret",
+          "Aksjonærene",
+          "De ansatte",
+          "Revisoren"
+        ],
         "correct": 1,
         "explain": "Aksjonærene eier aksjene og dermed selskapet."
       },
@@ -178,39 +351,122 @@
         "id": "s01",
         "text": "Forklar forskjellen på ubegrenset og begrenset ansvar, og gi ett eksempel på en selskapsform med hver av dem.",
         "fasit": "Ved ubegrenset ansvar kan eieren måtte dekke gjelden med privat formue, som i et enkeltpersonforetak eller ANS. Ved begrenset ansvar risikerer eieren bare innskutt kapital, som i et aksjeselskap.",
-        "kriterier": ["Forklarer at ubegrenset ansvar omfatter eierens private formue og begrenset ansvar bare innskutt kapital.", "Gir riktige eksempler på selskapsformer for begge typene ansvar."]
+        "kriterier": [
+          "Forklarer at ubegrenset ansvar omfatter eierens private formue og begrenset ansvar bare innskutt kapital.",
+          "Gir riktige eksempler på selskapsformer for begge typene ansvar."
+        ]
       },
       {
         "id": "s02",
         "text": "Hva er forskjellen på et ANS og et DA når det gjelder ansvaret for gjelden?",
         "fasit": "I et ANS har deltakerne solidarisk ansvar, så en kreditor kan kreve hele gjelden av én deltaker. I et DA svarer hver deltaker bare for sin andel av gjelden.",
-        "kriterier": ["Forklarer solidarisk ansvar i ANS.", "Forklarer delt ansvar etter andel i DA."]
+        "kriterier": [
+          "Forklarer solidarisk ansvar i ANS.",
+          "Forklarer delt ansvar etter andel i DA."
+        ]
       },
       {
         "id": "s03",
         "text": "Ida vil starte en nettbutikk alene og har lite penger. Hvilken selskapsform vil du anbefale, og hvilken ulempe må hun være klar over?",
         "fasit": "Et enkeltpersonforetak passer fordi det er enkelt og ikke har krav til startkapital. Ulempen er at Ida får ubegrenset personlig ansvar for gjelden.",
-        "kriterier": ["Anbefaler ENK med en relevant begrunnelse.", "Nevner ubegrenset personlig ansvar som ulempe."]
+        "kriterier": [
+          "Anbefaler ENK med en relevant begrunnelse.",
+          "Nevner ubegrenset personlig ansvar som ulempe."
+        ]
       },
       {
         "id": "s04",
         "text": "Hvordan skattlegges overskuddet i et aksjeselskap sammenlignet med et enkeltpersonforetak?",
         "fasit": "Aksjeselskapet betaler selv skatt av overskuddet, og aksjonærene skattlegges når de tar ut utbytte. I et enkeltpersonforetak skattlegges overskuddet hos eieren som personinntekt.",
-        "kriterier": ["Forklarer at aksjeselskapet er eget skattesubjekt og at utbytte skattlegges hos aksjonærene.", "Forklarer at overskuddet i et ENK skattlegges hos eieren."]
+        "kriterier": [
+          "Forklarer at aksjeselskapet er eget skattesubjekt og at utbytte skattlegges hos aksjonærene.",
+          "Forklarer at overskuddet i et ENK skattlegges hos eieren."
+        ]
       },
       {
         "id": "s05",
         "text": "Hva er forskjellen på et AS og et ASA? Nevn to forskjeller.",
         "fasit": "Et ASA må ha minst 1 million kr i aksjekapital, mens et AS må ha minst 30 000 kr. Et ASA kan noteres på børs, noe et AS ikke kan.",
-        "kriterier": ["Nevner forskjellen i krav til aksjekapital.", "Nevner at ASA kan noteres på børs."]
+        "kriterier": [
+          "Nevner forskjellen i krav til aksjekapital.",
+          "Nevner at ASA kan noteres på børs."
+        ]
       },
       {
         "id": "s06",
         "text": "Forklar hva et samvirkeforetak er, og gi ett eksempel.",
         "fasit": "Et samvirkeforetak eies av medlemmene, som også er kunder eller leverandører, og drives for å ivareta medlemmenes interesser. Coop og Tine er eksempler.",
-        "kriterier": ["Forklarer at foretaket eies av medlemmene som også handler med det.", "Gir et riktig eksempel."]
+        "kriterier": [
+          "Forklarer at foretaket eies av medlemmene som også handler med det.",
+          "Gir et riktig eksempel."
+        ]
       }
     ]
   },
-  "kvalitet": { "status": "utkast", "merknader": [] }
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  },
+  "begreper": [
+    {
+      "begrep": "Selskapsform",
+      "kort": "den juridiske organiseringen av en virksomhet, som avgjør ansvar, risiko og skatt"
+    },
+    {
+      "begrep": "Enhetsregisteret",
+      "kort": "offentlig oversikt der alle virksomheter føres inn og får organisasjonsnummer"
+    },
+    {
+      "begrep": "Enkeltpersonforetak (ENK)",
+      "kort": "eies av ett menneske som hefter med alle sine private eiendeler"
+    },
+    {
+      "begrep": "Ubegrenset ansvar",
+      "kort": "eieren kan måtte dekke virksomhetens gjeld med hele sin private formue"
+    },
+    {
+      "begrep": "Begrenset ansvar",
+      "kort": "eieren risikerer bare kapitalen som er skutt inn i selskapet"
+    },
+    {
+      "begrep": "Ansvarlig selskap (ANS)",
+      "kort": "to eller flere deltakere hefter solidarisk og ubegrenset for gjelden"
+    },
+    {
+      "begrep": "Solidarisk ansvar",
+      "kort": "en kreditor kan kreve hele gjelden av hvilken som helst av deltakerne"
+    },
+    {
+      "begrep": "Selskap med delt ansvar (DA)",
+      "kort": "hver eier hefter bare for sin andel av gjelden, men fullt for den"
+    },
+    {
+      "begrep": "Selskapsavtale",
+      "kort": "skriftlig kontrakt mellom deltakerne om eierandeler, ansvar og drift"
+    },
+    {
+      "begrep": "Aksjeselskap (AS)",
+      "kort": "virksomhet som er et eget rettssubjekt, der eierne bare risikerer innskutt kapital"
+    },
+    {
+      "begrep": "Aksjekapital",
+      "kort": "pengene eierne skyter inn i et AS, minst 30 000 kr"
+    },
+    {
+      "begrep": "Allmennaksjeselskap (ASA)",
+      "kort": "foretak med minst 1 million kr i innskutt kapital, som kan noteres på børs"
+    },
+    {
+      "begrep": "Utbytte",
+      "kort": "del av overskuddet i et aksjeselskap som deles ut til aksjonærene"
+    },
+    {
+      "begrep": "Samvirkeforetak (SA)",
+      "kort": "virksomhet som eies av medlemmene og drives for deres interesser, som Tine"
+    },
+    {
+      "begrep": "Rettssubjekt",
+      "kort": "noen som kan ha rettigheter og plikter i eget navn, som å inngå avtaler"
+    }
+  ]
 }

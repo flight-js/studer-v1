@@ -400,5 +400,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Interessegruppe",
+      "kort": "aktør som påvirker virksomheten eller blir påvirket av den, som ansatte eller kunder"
+    },
+    {
+      "begrep": "Interne interessegrupper",
+      "kort": "aktører innenfor virksomheten, som eiere og ansatte"
+    },
+    {
+      "begrep": "Eksterne interessegrupper",
+      "kort": "aktører utenfor virksomheten, som kunder, leverandører og myndigheter"
+    },
+    {
+      "begrep": "Eiere",
+      "kort": "aktør som skyter inn kapital og forventer avkastning"
+    },
+    {
+      "begrep": "Långivere",
+      "kort": "aktør, som banker, som forventer renter og tilbakebetaling"
+    },
+    {
+      "begrep": "Myndigheter",
+      "kort": "aktør som forventer at loven følges og at skatter og avgifter betales"
+    },
+    {
+      "begrep": "Lokalsamfunn",
+      "kort": "aktør som forventer arbeidsplasser og hensyn til miljøet rundt virksomheten"
+    },
+    {
+      "begrep": "Interessekonflikt",
+      "kort": "når aktører har motstridende ønsker, som utbytte til eierne mot høyere lønn"
+    },
+    {
+      "begrep": "Samfunnsansvar (CSR)",
+      "kort": "virksomhetens plikt til å ta hensyn til mennesker, miljø og omgivelser"
+    },
+    {
+      "begrep": "Tre bunnlinjer",
+      "kort": "idé om at virksomheten skal skape resultater økonomisk, sosialt og miljømessig"
+    },
+    {
+      "begrep": "Åpenhetsloven",
+      "kort": "krever at større virksomheter vurderer menneskerettigheter og arbeidsforhold hos leverandørene"
+    },
+    {
+      "begrep": "Aktsomhetsvurdering",
+      "kort": "kartlegging av risiko for brudd på menneskerettigheter og arbeidsforhold, med tiltak"
+    },
+    {
+      "begrep": "Leverandørkjede",
+      "kort": "alle ledd fra råvare til butikk som er med på å lage en vare"
+    },
+    {
+      "begrep": "Antikorrupsjon",
+      "kort": "arbeid for å hindre bestikkelser og annen urettmessig påvirkning"
+    },
+    {
+      "begrep": "Omdømme",
+      "kort": "hvordan omverdenen oppfatter virksomheten"
+    }
+  ]
 }

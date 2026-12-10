@@ -410,5 +410,67 @@
     "merknader": [
       "Grensene for å velge bort revisjon i AS er bevisst ikke tallfestet; sjekk om læreboka bruker konkrete tall (per 2025: driftsinntekter under 7 mill. kr, balansesum under 27 mill. kr og under 10 årsverk)."
     ]
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Bokføringsplikt",
+      "kort": "alle næringsdrivende må registrere og dokumentere transaksjoner med bilag"
+    },
+    {
+      "begrep": "Regnskapsplikt",
+      "kort": "krav om å lage årsoppgjør med resultat og balanse, utover vanlig bokføring"
+    },
+    {
+      "begrep": "Bokføringsloven",
+      "kort": "lovverket for hvordan transaksjoner skal registreres og dokumenteres"
+    },
+    {
+      "begrep": "Regnskapsloven",
+      "kort": "bestemmer hvem som må lage årsoppgjør, og hvordan det skal settes opp"
+    },
+    {
+      "begrep": "Regnskapsregisteret",
+      "kort": "oversikt i Brønnøysund der aksjeselskaper sender inn årsoppgjøret, som blir offentlig"
+    },
+    {
+      "begrep": "Regnskapsfører",
+      "kort": "person som bokfører bilag og lager rapporter og årsoppgjør for virksomheten"
+    },
+    {
+      "begrep": "Autorisasjonsplikt",
+      "kort": "den som fører andres regnskap som næring, må godkjennes av Finanstilsynet"
+    },
+    {
+      "begrep": "Finanstilsynet",
+      "kort": "statlig etat som blant annet godkjenner regnskapsførere og revisorer"
+    },
+    {
+      "begrep": "Revisor",
+      "kort": "uavhengig person som kontrollerer at årsregnskapet er riktig og laget etter regelverket"
+    },
+    {
+      "begrep": "Revisjonsberetning",
+      "kort": "den uavhengige kontrollørens skriftlige uttalelse om årsregnskapet"
+    },
+    {
+      "begrep": "Revisjonsplikt",
+      "kort": "krav om at en uavhengig kontrollør går gjennom regnskapet; gjelder i utgangspunktet AS"
+    },
+    {
+      "begrep": "Uavhengighet",
+      "kort": "kontrolløren kan ikke ha bindinger til virksomheten, som å føre dens regnskap"
+    },
+    {
+      "begrep": "God regnskapsskikk",
+      "kort": "normer for bokføring og årsoppgjør utover det som står i loven"
+    },
+    {
+      "begrep": "Statsautorisert revisor",
+      "kort": "tittel for kontrollører med de strengeste kravene til utdanning og praksis"
+    },
+    {
+      "begrep": "Velge bort revisjon",
+      "kort": "små aksjeselskaper under bestemte grenser kan slippe ekstern kontroll"
+    }
+  ]
 }

@@ -392,5 +392,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Budsjettkontroll",
+      "kort": "sammenligning av faktiske tall med planen, gjerne hver måned eller hvert kvartal"
+    },
+    {
+      "begrep": "Avvik",
+      "kort": "regnskap minus budsjett for en post"
+    },
+    {
+      "begrep": "Gunstig avvik",
+      "kort": "differanse som gir bedre resultat enn planlagt, som høyere inntekter"
+    },
+    {
+      "begrep": "Ugunstig avvik",
+      "kort": "differanse som gir dårligere resultat enn planlagt, som høyere kostnader"
+    },
+    {
+      "begrep": "Prosentvis avvik",
+      "kort": "differansen delt på budsjettert beløp, ganget med 100"
+    },
+    {
+      "begrep": "Avviksanalyse",
+      "kort": "undersøkelse av årsakene til forskjeller mellom regnskap og budsjett"
+    },
+    {
+      "begrep": "Mengdeavvik",
+      "kort": "(faktisk antall − budsjettert antall) · budsjettert pris"
+    },
+    {
+      "begrep": "Prisavvik",
+      "kort": "(Faktisk pris − budsjettert pris) · faktisk mengde"
+    },
+    {
+      "begrep": "Vesentlig avvik",
+      "kort": "differanse så stor at den har betydning og bør følges opp"
+    },
+    {
+      "begrep": "Tilfeldig avvik",
+      "kort": "differanse som skyldes en engangshendelse og ikke vil fortsette"
+    },
+    {
+      "begrep": "Varig avvik",
+      "kort": "differanse som skyldes en endring som vil fortsette, og som krever tiltak"
+    },
+    {
+      "begrep": "Revidert budsjett",
+      "kort": "plan som er justert underveis fordi forutsetningene har endret seg"
+    },
+    {
+      "begrep": "Fleksibelt budsjett",
+      "kort": "plan der de variable kostnadene justeres etter faktisk aktivitet"
+    },
+    {
+      "begrep": "Tiltak",
+      "kort": "det virksomheten gjør for å rette opp en negativ differanse, som en kampanje"
+    },
+    {
+      "begrep": "Budsjettfeil",
+      "kort": "differanse som skyldes at planen var urealistisk fra starten"
+    }
+  ]
 }

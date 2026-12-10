@@ -400,5 +400,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Resultatregnskap",
+      "kort": "oversikt over inntekter, kostnader og overskudd for en periode"
+    },
+    {
+      "begrep": "Balanse",
+      "kort": "Øyeblikksbilde av eiendeler, egenkapital og gjeld på et bestemt tidspunkt"
+    },
+    {
+      "begrep": "Driftsresultat",
+      "kort": "inntekter fra salg minus kostnader til den ordinære virksomheten"
+    },
+    {
+      "begrep": "Ordinært resultat før skatt",
+      "kort": "driftsresultat pluss finansinntekter minus finanskostnader"
+    },
+    {
+      "begrep": "Årsresultat",
+      "kort": "det som blir igjen av overskuddet etter skattekostnad"
+    },
+    {
+      "begrep": "Finanskostnad",
+      "kort": "utgift knyttet til lån, for eksempel renter"
+    },
+    {
+      "begrep": "Anleggsmidler",
+      "kort": "eiendeler som skal brukes i flere år, for eksempel bygninger, maskiner og biler"
+    },
+    {
+      "begrep": "Omløpsmidler",
+      "kort": "eiendeler som skifter raskt, for eksempel varer, kundefordringer og bankinnskudd"
+    },
+    {
+      "begrep": "Egenkapital",
+      "kort": "eiernes del av verdiene i virksomheten; eiendeler minus gjeld"
+    },
+    {
+      "begrep": "Langsiktig gjeld",
+      "kort": "lån som forfaller om mer enn ett år, for eksempel pantelån"
+    },
+    {
+      "begrep": "Kortsiktig gjeld",
+      "kort": "skyldige beløp som forfaller innen ett år, som leverandørgjeld og mva"
+    },
+    {
+      "begrep": "Balanseligningen",
+      "kort": "eiendeler = egenkapital + gjeld"
+    },
+    {
+      "begrep": "Avdrag",
+      "kort": "nedbetaling på et lån; reduserer gjeld og bank, men er ikke en kostnad"
+    },
+    {
+      "begrep": "Bokført verdi",
+      "kort": "beløpet en eiendel står oppført med i balansen etter avskrivninger"
+    },
+    {
+      "begrep": "Overskudd",
+      "kort": "positivt resultat: inntektene er større enn kostnadene"
+    }
+  ]
 }

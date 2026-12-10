@@ -403,5 +403,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Handelsbedrift",
+      "kort": "virksomhet som kjøper varer og selger dem videre uten å bearbeide dem"
+    },
+    {
+      "begrep": "Inntakskost",
+      "kort": "innkjøpspris minus rabatter pluss frakt, toll og andre kostnader for å få varen hjem"
+    },
+    {
+      "begrep": "Påslag",
+      "kort": "beløpet som legges på inntakskosten for å finne salgsprisen"
+    },
+    {
+      "begrep": "Påslagsprosent",
+      "kort": "tillegget regnet som andel av inntakskosten"
+    },
+    {
+      "begrep": "Avanse",
+      "kort": "salgspris uten mva minus inntakskost, også kalt bruttofortjeneste"
+    },
+    {
+      "begrep": "Avanseprosent",
+      "kort": "bruttofortjenesten som andel av salgsprisen uten mva"
+    },
+    {
+      "begrep": "Salgspris uten mva",
+      "kort": "inntakskost pluss påslag"
+    },
+    {
+      "begrep": "Selvkostkalkyle",
+      "kort": "prisberegning som dekker alle utgifter, også en andel av de faste, pluss fortjeneste"
+    },
+    {
+      "begrep": "Faste kostnader",
+      "kort": "utgifter som ikke endrer seg med salget på kort sikt, som husleie og lønn"
+    },
+    {
+      "begrep": "Variable kostnader",
+      "kort": "utgifter som øker med salget; i handel først og fremst inntakskosten"
+    },
+    {
+      "begrep": "Bidragskalkyle",
+      "kort": "prisberegning som viser hva hver vare gir til å dekke de faste kostnadene"
+    },
+    {
+      "begrep": "Dekningsbidrag",
+      "kort": "salgspris minus variable kostnader per enhet"
+    },
+    {
+      "begrep": "Dekningsgrad",
+      "kort": "bidraget per enhet som andel av salgsprisen"
+    },
+    {
+      "begrep": "Betalingsvilje",
+      "kort": "hvor mye kundene er villige til å gi for en vare"
+    },
+    {
+      "begrep": "Psykologisk pris",
+      "kort": "beløp som virker lavere enn det er, som 199 kr i stedet for 200"
+    }
+  ]
 }
