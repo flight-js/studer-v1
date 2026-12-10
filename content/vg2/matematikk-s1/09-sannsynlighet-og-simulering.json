@@ -443,5 +443,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Stokastisk forsøk",
+      "kort": "eksperiment der utfallet ikke er kjent på forhånd, som et terningkast"
+    },
+    {
+      "begrep": "Utfallsrom",
+      "kort": "mengden av alle mulige resultater, som {1, 2, 3, 4, 5, 6}"
+    },
+    {
+      "begrep": "P(A) ved like sannsynlige utfall",
+      "kort": "gunstige / mulige"
+    },
+    {
+      "begrep": "Komplementsetningen",
+      "kort": "P(ikke A) = 1 − P(A)"
+    },
+    {
+      "begrep": "Addisjonssetningen",
+      "kort": "P(A eller B) = P(A) + P(B) − P(A og B)"
+    },
+    {
+      "begrep": "Uavhengige hendelser",
+      "kort": "P(A og B) = P(A) · P(B)"
+    },
+    {
+      "begrep": "Betinget sannsynlighet",
+      "kort": "P(A | B) = P(A og B) / P(B)"
+    },
+    {
+      "begrep": "Minst én sekser på fire kast",
+      "kort": "1 − (5/6)⁴ ≈ 0,518"
+    },
+    {
+      "begrep": "Simulering",
+      "kort": "å gjenta et forsøk mange ganger med datamaskin"
+    },
+    {
+      "begrep": "Store talls lov",
+      "kort": "relativ frekvens nærmer seg sannsynligheten ved mange forsøk"
+    },
+    {
+      "begrep": "Stokastisk variabel",
+      "kort": "gir et tall til hvert utfall"
+    },
+    {
+      "begrep": "Forventningsverdi",
+      "kort": "E(X) = Σ x · P(X = x)"
+    },
+    {
+      "begrep": "E(X) for ett terningkast",
+      "kort": "3,5"
+    },
+    {
+      "begrep": "Spillerens feilslutning",
+      "kort": "å tro at tidligere utfall påvirker uavhengige kast"
+    },
+    {
+      "begrep": "Valgtre",
+      "kort": "multipliser langs greinene, adder mellom greinene"
+    }
+  ]
 }

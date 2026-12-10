@@ -424,5 +424,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "f′(x) > 0",
+      "kort": "f vokser"
+    },
+    {
+      "begrep": "f′(x) < 0",
+      "kort": "f avtar"
+    },
+    {
+      "begrep": "Toppunkt",
+      "kort": "f′ skifter fra + til −"
+    },
+    {
+      "begrep": "Bunnpunkt",
+      "kort": "f′ skifter fra − til +"
+    },
+    {
+      "begrep": "Terrassepunkt",
+      "kort": "f′ = 0 uten fortegnsskifte"
+    },
+    {
+      "begrep": "Fortegnslinje",
+      "kort": "viser hvor f′ er positiv og negativ"
+    },
+    {
+      "begrep": "f″(x) > 0",
+      "kort": "grafen krummer opp"
+    },
+    {
+      "begrep": "f″(x) < 0",
+      "kort": "grafen krummer ned"
+    },
+    {
+      "begrep": "Vendepunkt",
+      "kort": "der f″ skifter fortegn – raskest økning eller nedgang"
+    },
+    {
+      "begrep": "Lukket intervall",
+      "kort": "sjekk også endepunktene"
+    },
+    {
+      "begrep": "Globalt maksimum",
+      "kort": "største verdi i hele definisjonsmengden"
+    },
+    {
+      "begrep": "Ekstremalpunkt(f)",
+      "kort": "GeoGebra-kommando for topp- og bunnpunkter"
+    },
+    {
+      "begrep": "Vendepunkt(f)",
+      "kort": "GeoGebra-kommando som finner der grafen skifter krumning"
+    }
+  ]
 }

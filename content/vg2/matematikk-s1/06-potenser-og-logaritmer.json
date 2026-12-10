@@ -494,5 +494,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "aᵐ · aⁿ",
+      "kort": "aᵐ⁺ⁿ"
+    },
+    {
+      "begrep": "a⁻ⁿ",
+      "kort": "1/aⁿ"
+    },
+    {
+      "begrep": "lg x",
+      "kort": "tallet 10 må opphøyes i for å få x"
+    },
+    {
+      "begrep": "lg 1000",
+      "kort": "3"
+    },
+    {
+      "begrep": "lg 0,01",
+      "kort": "−2"
+    },
+    {
+      "begrep": "Definisjonsmengde for lg x",
+      "kort": "x > 0"
+    },
+    {
+      "begrep": "lg(a · b)",
+      "kort": "lg a + lg b"
+    },
+    {
+      "begrep": "lg(a / b)",
+      "kort": "lg a − lg b"
+    },
+    {
+      "begrep": "lg(aˣ)",
+      "kort": "x · lg a"
+    },
+    {
+      "begrep": "Doblingstid ved 5 %",
+      "kort": "lg 2 / lg 1,05 ≈ 14,2 år"
+    },
+    {
+      "begrep": "pH",
+      "kort": "−lg[H₃O⁺]"
+    },
+    {
+      "begrep": "10 dB mer",
+      "kort": "ti ganger så stor lydintensitet"
+    },
+    {
+      "begrep": "Én magnitude mer",
+      "kort": "omtrent ti ganger så store utslag og rundt 30 ganger så mye energi"
+    },
+    {
+      "begrep": "Logaritmisk akse",
+      "kort": "gjør eksponentiell vekst til en rett linje"
+    }
+  ]
 }

@@ -453,5 +453,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kostnadsfunksjon K(x)",
+      "kort": "hva det koster å produsere x enheter"
+    },
+    {
+      "begrep": "Faste kostnader",
+      "kort": "utgifter som ikke avhenger av hvor mye som lages, som husleie"
+    },
+    {
+      "begrep": "Variable kostnader",
+      "kort": "utgifter som øker med produsert mengde, som råvarer"
+    },
+    {
+      "begrep": "Inntektsfunksjon",
+      "kort": "I(x) = p · x ved fast pris"
+    },
+    {
+      "begrep": "Overskudd",
+      "kort": "O(x) = I(x) − K(x)"
+    },
+    {
+      "begrep": "Grensekostnad",
+      "kort": "K′(x): tilleggsutgiften ved å lage én enhet til"
+    },
+    {
+      "begrep": "Grenseinntekt",
+      "kort": "I′(x): ekstra salgsbeløp ved å selge én enhet til"
+    },
+    {
+      "begrep": "Største overskudd",
+      "kort": "når K′(x) = I′(x)"
+    },
+    {
+      "begrep": "Enhetskostnad",
+      "kort": "E(x) = K(x)/x"
+    },
+    {
+      "begrep": "Minste enhetskostnad",
+      "kort": "når K′(x) = E(x)"
+    },
+    {
+      "begrep": "Minste enhetskostnad i eksempelet",
+      "kort": "60 kr ved x = 40"
+    },
+    {
+      "begrep": "Største inntekt og største overskudd",
+      "kort": "ikke det samme – kostnadene må med"
+    },
+    {
+      "begrep": "Definisjonsmengde i optimering",
+      "kort": "bestemmes av situasjonen, som kapasitet"
+    }
+  ]
 }

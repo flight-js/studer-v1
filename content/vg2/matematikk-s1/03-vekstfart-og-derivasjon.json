@@ -452,5 +452,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Gjennomsnittlig vekstfart",
+      "kort": "(f(b) − f(a))/(b − a) – stigningstallet til sekanten"
+    },
+    {
+      "begrep": "Momentan vekstfart",
+      "kort": "stigningstallet til tangenten – den deriverte"
+    },
+    {
+      "begrep": "Definisjonen av f′(a)",
+      "kort": "lim ₕ→₀ (f(a + h) − f(a))/h"
+    },
+    {
+      "begrep": "(xⁿ)′",
+      "kort": "n · xⁿ⁻¹"
+    },
+    {
+      "begrep": "(k)′",
+      "kort": "0"
+    },
+    {
+      "begrep": "(k · f)′",
+      "kort": "k · f′"
+    },
+    {
+      "begrep": "Tangentlikningen",
+      "kort": "y − f(a) = f′(a)(x − a)"
+    },
+    {
+      "begrep": "Grensekostnad",
+      "kort": "K′(x), omtrent hva én ekstra enhet koster å lage"
+    },
+    {
+      "begrep": "Grenseinntekt",
+      "kort": "I′(x), omtrent hvor mye salget av én ekstra enhet gir"
+    },
+    {
+      "begrep": "P′(t) for folketall",
+      "kort": "endring i personer per år"
+    },
+    {
+      "begrep": "f′(x) > 0",
+      "kort": "f vokser"
+    },
+    {
+      "begrep": "Enheten til f′",
+      "kort": "benevning på y delt på benevning på x, som kr per stykk"
+    }
+  ]
 }

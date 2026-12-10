@@ -440,5 +440,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Binomisk forsøk – krav 1",
+      "kort": "n delforsøk"
+    },
+    {
+      "begrep": "Binomisk forsøk – krav 2",
+      "kort": "to utfall i hvert delforsøk"
+    },
+    {
+      "begrep": "Binomisk forsøk – krav 3",
+      "kort": "samme sannsynlighet p hver gang"
+    },
+    {
+      "begrep": "Binomisk forsøk – krav 4",
+      "kort": "uavhengige delforsøk"
+    },
+    {
+      "begrep": "Binomisk sannsynlighet",
+      "kort": "P(X = k) = C(n, k) · pᵏ · (1 − p)ⁿ⁻ᵏ"
+    },
+    {
+      "begrep": "Forventningsverdi i binomisk fordeling",
+      "kort": "E(X) = n · p"
+    },
+    {
+      "begrep": "5 kron på 10 myntkast",
+      "kort": "252/1024 ≈ 0,246"
+    },
+    {
+      "begrep": "P(X ≥ k)",
+      "kort": "1 − P(X ≤ k − 1)"
+    },
+    {
+      "begrep": "Kumulativ sannsynlighet",
+      "kort": "summen av P for alle verdier opp til og med k: P(X ≤ k)"
+    },
+    {
+      "begrep": "Gjetting på 10 spørsmål med 4 alternativer",
+      "kort": "E(X) = 2,5 rette"
+    },
+    {
+      "begrep": "Overbooking",
+      "kort": "anvendelse av binomisk fordeling i flybransjen, der flere billetter selges enn seter"
+    },
+    {
+      "begrep": "Trekk fra liten gruppe uten tilbakelegging",
+      "kort": "bruk hypergeometrisk fordeling"
+    },
+    {
+      "begrep": "Symmetrisk binomisk fordeling",
+      "kort": "når p = 0,5"
+    },
+    {
+      "begrep": "Binomisk(n, p, k, true)",
+      "kort": "GeoGebra-kommando for P(X ≤ k)"
+    }
+  ]
 }

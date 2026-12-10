@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "⇒",
+      "kort": "medfører, gjelder bare én vei"
+    },
+    {
+      "begrep": "⇔",
+      "kort": "er ekvivalent med – gjelder begge veier"
+    },
+    {
+      "begrep": "[2, 5⟩",
+      "kort": "fra og med 2 til, men ikke med, 5"
+    },
+    {
+      "begrep": "Konjugatsetningen",
+      "kort": "a² − b² = (a − b)(a + b)"
+    },
+    {
+      "begrep": "Faktorisering av ax² + bx + c",
+      "kort": "a(x − x₁)(x − x₂), der x₁ og x₂ er nullpunktene"
+    },
+    {
+      "begrep": "x² − 5x + 6",
+      "kort": "(x − 2)(x − 3)"
+    },
+    {
+      "begrep": "Forkorting",
+      "kort": "del teller og nevner med samme faktor"
+    },
+    {
+      "begrep": "Definisjonsmengde for brøkuttrykk",
+      "kort": "nevneren kan ikke være null"
+    },
+    {
+      "begrep": "Addisjonsmetoden",
+      "kort": "legg sammen likningene slik at én ukjent forsvinner"
+    },
+    {
+      "begrep": "Grafisk løsning av likningssett",
+      "kort": "skjæringspunktet mellom linjene"
+    },
+    {
+      "begrep": "Fortegnslinje",
+      "kort": "viser hvor faktorer og produkt er positive og negative"
+    },
+    {
+      "begrep": "x² − x − 6 < 0",
+      "kort": "−2 < x < 3"
+    },
+    {
+      "begrep": "Bevis",
+      "kort": "argument som viser at noe gjelder alltid"
+    },
+    {
+      "begrep": "Moteksempel",
+      "kort": "ett tilfelle som viser at en påstand er usann"
+    },
+    {
+      "begrep": "Oddetall på generell form",
+      "kort": "2n + 1, der n er et helt tall"
+    }
+  ]
 }

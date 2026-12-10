@@ -434,5 +434,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "SSB",
+      "kort": "statistisk sentralbyrå – hovedkilde til norsk statistikk"
+    },
+    {
+      "begrep": "Lineær modell",
+      "kort": "omtrent samme økning hvert år"
+    },
+    {
+      "begrep": "Eksponentiell modell",
+      "kort": "omtrent samme prosentvise økning hvert år"
+    },
+    {
+      "begrep": "Logistisk modell",
+      "kort": "vekst som flater ut mot et tak"
+    },
+    {
+      "begrep": "Polynommodell",
+      "kort": "når utviklingen snur, med topp- eller bunnpunkt"
+    },
+    {
+      "begrep": "R²",
+      "kort": "mål på hvor godt modellen følger dataene – ikke et bevis"
+    },
+    {
+      "begrep": "S′(t) i en salgsmodell",
+      "kort": "endring i salg per år"
+    },
+    {
+      "begrep": "Ekstrapolering",
+      "kort": "å bruke modellen utenfor dataperioden, med usikre svar"
+    },
+    {
+      "begrep": "Faste priser",
+      "kort": "tall justert for prisstigning"
+    },
+    {
+      "begrep": "Løpende priser",
+      "kort": "tall som ikke er justert for prisstigning"
+    },
+    {
+      "begrep": "Korrelasjon",
+      "kort": "at to størrelser varierer sammen – ikke nødvendigvis årsak"
+    },
+    {
+      "begrep": "Aksetitler og enheter",
+      "kort": "må alltid være med i grafer"
+    },
+    {
+      "begrep": "Drøfting",
+      "kort": "vurdering av modellens styrker og svakheter"
+    }
+  ]
 }

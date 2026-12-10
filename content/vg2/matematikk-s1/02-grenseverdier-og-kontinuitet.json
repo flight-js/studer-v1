@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Grenseverdi",
+      "kort": "tallet f(x) nærmer seg når x nærmer seg a"
+    },
+    {
+      "begrep": "Når finnes grenseverdien?",
+      "kort": "når f(x) nærmer seg samme tall fra begge sider av a"
+    },
+    {
+      "begrep": "«0/0» ved innsetting",
+      "kort": "faktoriser og forkort"
+    },
+    {
+      "begrep": "lim ₓ→₃ (x² − 9)/(x − 3)",
+      "kort": "6"
+    },
+    {
+      "begrep": "Grense mot uendelig",
+      "kort": "del med høyeste potens av x"
+    },
+    {
+      "begrep": "Enhetskostnad",
+      "kort": "E(x) = K(x)/x"
+    },
+    {
+      "begrep": "lim ₓ→∞ (500/x + 20)",
+      "kort": "20"
+    },
+    {
+      "begrep": "Vannrett asymptote",
+      "kort": "linjen y = L når f(x) → L når x → ∞"
+    },
+    {
+      "begrep": "Kontinuerlig i a",
+      "kort": "f(a) definert, grensen finnes og er lik f(a)"
+    },
+    {
+      "begrep": "Skjøt",
+      "kort": "punktet der delene i en delt funksjon møtes"
+    },
+    {
+      "begrep": "Sprang",
+      "kort": "venstre og høyre grense er ulike"
+    },
+    {
+      "begrep": "Parkering per påbegynt time",
+      "kort": "diskontinuerlig pris"
+    },
+    {
+      "begrep": "Mengderabatt",
+      "kort": "kan gi sprang i total pris"
+    },
+    {
+      "begrep": "Trinnskatt",
+      "kort": "satsen for ekstra inntekt hopper ved hver grense, så funksjonen er delt definert"
+    },
+    {
+      "begrep": "Polynomfunksjoner",
+      "kort": "kontinuerlige overalt, uten brudd eller hopp"
+    }
+  ]
 }

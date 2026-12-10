@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Multiplikasjonsprinsippet",
+      "kort": "m måter og n måter gir m · n måter"
+    },
+    {
+      "begrep": "Ordnet utvalg",
+      "kort": "rekkefølgen har betydning"
+    },
+    {
+      "begrep": "Uordnet utvalg",
+      "kort": "rekkefølgen har ikke betydning"
+    },
+    {
+      "begrep": "Med tilbakelegging",
+      "kort": "det samme kan velges flere ganger"
+    },
+    {
+      "begrep": "Ordnet med tilbakelegging",
+      "kort": "nʳ"
+    },
+    {
+      "begrep": "Ordnet uten tilbakelegging",
+      "kort": "n!/(n − r)!"
+    },
+    {
+      "begrep": "Uordnet uten tilbakelegging",
+      "kort": "C(n, r) = n!/(r!(n − r)!)"
+    },
+    {
+      "begrep": "n!",
+      "kort": "n · (n − 1) · … · 1"
+    },
+    {
+      "begrep": "0!",
+      "kort": "1"
+    },
+    {
+      "begrep": "5!",
+      "kort": "5·4·3·2·1 = 120"
+    },
+    {
+      "begrep": "PIN-kode med 4 siffer",
+      "kort": "10 000 muligheter"
+    },
+    {
+      "begrep": "Gull, sølv og bronse blant 10",
+      "kort": "720 muligheter"
+    },
+    {
+      "begrep": "C(10, 3)",
+      "kort": "antall måter å velge 3 av 10 når rekkefølgen ikke betyr noe"
+    },
+    {
+      "begrep": "C(34, 7)",
+      "kort": "5 379 616 – antall Lotto-rekker"
+    },
+    {
+      "begrep": "Pascals trekant",
+      "kort": "tabell over binomialkoeffisientene"
+    }
+  ]
 }

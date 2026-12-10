@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypergeometrisk situasjon",
+      "kort": "trekk uten tilbakelegging fra en gruppe med to typer"
+    },
+    {
+      "begrep": "N (hele gruppen)",
+      "kort": "antall elementer totalt i populasjonen"
+    },
+    {
+      "begrep": "M (spesielle)",
+      "kort": "antall elementer med den egenskapen vi teller, som røde kuler"
+    },
+    {
+      "begrep": "n (utvalget)",
+      "kort": "antall som trekkes"
+    },
+    {
+      "begrep": "Hypergeometrisk sannsynlighet",
+      "kort": "C(M, k) · C(N − M, n − k) / C(N, n)"
+    },
+    {
+      "begrep": "Forventningsverdi",
+      "kort": "E(X) = n · M / N"
+    },
+    {
+      "begrep": "2 jenter i komité på 4 (12 J, 8 G)",
+      "kort": "66 · 28 / 4845 ≈ 0,381"
+    },
+    {
+      "begrep": "C(20, 4)",
+      "kort": "4845"
+    },
+    {
+      "begrep": "Ingen defekte av 4 (5 defekte av 50)",
+      "kort": "≈ 0,647"
+    },
+    {
+      "begrep": "3 rette i Lotto",
+      "kort": "≈ 0,114"
+    },
+    {
+      "begrep": "7 rette i Lotto",
+      "kort": "1 / 5 379 616"
+    },
+    {
+      "begrep": "Forskjell fra binomisk",
+      "kort": "p endres underveis fordi vi trekker uten tilbakelegging"
+    },
+    {
+      "begrep": "Tilnærming med binomisk",
+      "kort": "når N er mye større enn n, med p = M/N"
+    },
+    {
+      "begrep": "Tommelfingerregel",
+      "kort": "utvalget under omtrent 10 % av gruppen"
+    },
+    {
+      "begrep": "Fangst–gjenfangst",
+      "kort": "anvendelse i biologi for å anslå bestandsstørrelse"
+    }
+  ]
 }
