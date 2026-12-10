@@ -8,7 +8,7 @@
     13,
     14
   ],
-  "sammendrag": "## Atommodeller gjennom tidene\n\nAtommodellen er et godt eksempel på hvordan **modeller** endres når nye forsøk gir nye resultater.\n\n- **Dalton** (rundt 1800): Alt stoff består av små, udelelige **atomer**.\n- **Thomson** (1897) oppdaget **elektronet**. Han foreslo en modell der negative elektroner satt i en jevnt fordelt positiv masse – «rosinbollemodellen».\n- **Rutherford** (1911) sendte alfapartikler mot tynn **gullfolie**. De fleste gikk rett gjennom, men noen få ble kastet tilbake. Konklusjon: Atomet er for det meste **tomrom**, med en liten, tung, positiv **kjerne**.\n- **Bohr** (1913): Elektronene kan bare ha bestemte **energinivåer**. Modellen forklarte **linjespekteret** til hydrogen.\n- **Kvantemekanisk modell**: Elektronene beskrives som **sannsynlighetsskyer** (orbitaler), ikke som små planeter i baner.\n\n## Fotoner\n\nLys består av **fotoner** – energipakker med energien\n\n**E = h · f = h · c / λ**\n\nder **h = 6,63 · 10⁻³⁴ J·s** er Plancks konstant. Et foton med bølgelengde 500 nm har E ≈ **4,0 · 10⁻¹⁹ J**. Kortere bølgelengde betyr mer energi per foton.\n\nDen **fotoelektriske effekten** viste at lys oppfører seg som partikler: Lys kan slå løs elektroner fra et metall, men bare hvis **frekvensen** er høy nok – uansett hvor sterkt lyset er. **Einstein** forklarte dette i 1905.\n\n## Linjespektre\n\nNår et elektron **faller** fra et høyere til et lavere energinivå, sendes det ut et foton med energi lik **forskjellen** mellom nivåene. Fordi nivåene er bestemte, får vi bare bestemte bølgelengder – et **emisjonsspekter** med lyse linjer. En kald gass foran en lyskilde **absorberer** de samme bølgelengdene og gir mørke linjer – et **absorpsjonsspekter**.\n\nFor hydrogen er energinivåene **Eₙ = −B / n²**, med B = 2,18 · 10⁻¹⁸ J. Overgangen fra n = 3 til n = 2 gir et foton med bølgelengde **656 nm** – rødt lys.\n\nHvert grunnstoff har sitt eget **spektrale fingeravtrykk**. Slik vet vi hva stjernene består av – **helium** ble faktisk oppdaget i solspekteret før det ble funnet på jorda.\n\n## Fusjon\n\nI **fusjon** smelter lette kjerner sammen til tyngre. I sola blir **hydrogen** til **helium** – netto blir fire hydrogenkjerner til én heliumkjerne. Heliumkjernen har litt **mindre masse** enn de fire protonene til sammen, og massedifferansen blir til energi etter **Einsteins formel**:\n\n**E = m · c²**\n\nOmtrent 0,7 % av massen omformes. Sola omformer rundt fire millioner tonn masse til energi hvert sekund.\n\n## Hvordan grunnstoffene ble dannet\n\n- **Big Bang** dannet nesten bare **hydrogen** og **helium** (og litt litium).\n- I **stjerner** fusjoneres lettere grunnstoffer til tyngre: karbon, oksygen, silisium – helt opp til **jern**.\n- Fusjon forbi jern **frigjør ikke** energi, fordi jern har den mest stabile kjernen. Derfor stopper energiproduksjonen der.\n- Grunnstoffer **tyngre enn jern** dannes blant annet i **supernovaer** og når **nøytronstjerner kolliderer**. En slik kollisjon ble observert i 2017, og den viste at det dannes blant annet gull og platina.\n\nKarbonet i kroppen din og jernet i blodet ditt ble altså laget i stjerner – vi består bokstavelig talt av **stjernestøv**.",
+  "sammendrag": "## Atommodeller gjennom tidene\n\nAtommodellen er et godt eksempel på hvordan **modeller** endres når nye forsøk gir nye resultater.\n\n- **Dalton** (rundt 1800): Alt stoff består av små, udelelige **atomer**.\n- **Thomson** (1897) oppdaget **elektronet**. Han foreslo en modell der negative elektroner satt i en jevnt fordelt positiv masse – «rosinbollemodellen».\n- **Rutherford** (1911) sendte alfapartikler mot tynn **gullfolie**. De fleste gikk rett gjennom, men noen få ble kastet tilbake. Konklusjon: Atomet er for det meste **tomrom**, med en liten, tung, positiv **kjerne**.\n- **Bohr** (1913): Elektronene kan bare ha bestemte **energinivåer**. Modellen forklarte **linjespekteret** til hydrogen.\n- **Kvantemekanisk modell**: Elektronene beskrives som **sannsynlighetsskyer** (orbitaler), ikke som små planeter i baner.\n\n## Fotoner\n\nLys består av **fotoner** – energipakker med energien\n\n**E = h · f = h · c / λ**\n\nder **h = 6,63 · 10⁻³⁴ J·s** er Plancks konstant. Et foton med bølgelengde 500 nm har E ≈ **4,0 · 10⁻¹⁹ J**. Kortere bølgelengde betyr mer energi per foton.\n\nDen **fotoelektriske effekten** viste at lys oppfører seg som partikler: Lys kan slå løs elektroner fra et metall, men bare hvis **frekvensen** er høy nok – uansett hvor sterkt lyset er. **Einstein** forklarte dette i 1905.\n\n## Linjespektre\n\nNår et elektron **faller** fra et høyere til et lavere energinivå, sendes det ut et foton med energi lik **forskjellen** mellom nivåene. Fordi nivåene er bestemte, får vi bare bestemte bølgelengder – et **emisjonsspekter** med lyse linjer. En kald gass foran en lyskilde **absorberer** de samme bølgelengdene og gir mørke linjer – et **absorpsjonsspekter**.\n\nFor hydrogen er energinivåene **Eₙ = −B / n²**, med B = 2,18 · 10⁻¹⁸ J. Overgangen fra n = 3 til n = 2 gir et foton med bølgelengde **656 nm** – rødt lys.\n\nHvert grunnstoff har sitt eget **spektrale fingeravtrykk**. Slik vet vi hva stjernene består av – **helium** ble faktisk oppdaget i solspekteret før det ble funnet på jorda.\n\n## Fusjon\n\nI **fusjon** smelter lette kjerner sammen til tyngre. I sola blir **hydrogen** til **helium** – netto blir fire hydrogenkjerner til én heliumkjerne. Heliumkjernen har litt **mindre masse** enn de fire protonene til sammen, og massedifferansen blir til energi etter **Einsteins formel**:\n\n**E = m · c²**\n\nOmtrent 0,7 % av massen omformes. Sola omformer rundt fire millioner tonn masse til energi hvert sekund.\n\n## Fisjon og bindingsenergi\n\nI **fisjon** skjer det motsatte av fusjon: En tung kjerne, for eksempel **uran-235**, blir truffet av et **nøytron** og spaltes i to mellomtunge kjerner og noen nye nøytroner. Også her blir massen litt **mindre**, og massedifferansen blir til energi. Nøytronene kan spalte flere kjerner i en **kjedereaksjon**, som utnyttes i **kjernekraftverk**. Forklaringen på begge prosessene er at **bindingsenergien per nukleon** er størst rundt **jern**.\n\n## Hvordan grunnstoffene ble dannet\n\n- **Big Bang** dannet nesten bare **hydrogen** og **helium** (og litt litium).\n- I **stjerner** fusjoneres lettere grunnstoffer til tyngre: karbon, oksygen, silisium – helt opp til **jern**.\n- Fusjon forbi jern **frigjør ikke** energi, fordi jern har den mest stabile kjernen. Derfor stopper energiproduksjonen der.\n- Grunnstoffer **tyngre enn jern** dannes blant annet i **supernovaer** og når **nøytronstjerner kolliderer**. En slik kollisjon ble observert i 2017, og den viste at det dannes blant annet gull og platina.\n\nKarbonet i kroppen din og jernet i blodet ditt ble altså laget i stjerner – vi består bokstavelig talt av **stjernestøv**.",
   "flashcards": [
     {
       "term": "Thomsons modell",
@@ -70,6 +70,14 @@
       "term": "Nøytronstjernekollisjon",
       "def": "Danner tunge grunnstoffer som gull – observert i 2017.",
       "niva": "eksempel"
+    },
+    {
+      "term": "Fisjon",
+      "def": "En tung kjerne spaltes i to lettere kjerner, og massedifferansen blir til energi."
+    },
+    {
+      "term": "Bindingsenergi per nukleon",
+      "def": "Energien som trengs for å dele en kjerne opp, delt på antall nukleoner. Den er størst rundt jern."
     }
   ],
   "quiz": [
@@ -193,6 +201,18 @@
       ],
       "correct": 1,
       "explain": "Pluss litt litium."
+    },
+    {
+      "id": "q11",
+      "text": "Hvorfor kan både fusjon av lette kjerner og fisjon av tunge kjerner frigjøre energi?",
+      "options": [
+        "Fordi begge øker den totale massen",
+        "Fordi begge skjer bare i stjerner",
+        "Fordi begge gir kjerner nærmere jern, som har størst bindingsenergi per nukleon",
+        "Fordi elektronene faller til lavere energinivåer"
+      ],
+      "correct": 2,
+      "explain": "Kjerner rundt jern er mest stabile. Både sammensmelting og spalting gir mer stabile kjerner og en liten massedifferanse."
     }
   ],
   "formler": [
@@ -278,6 +298,20 @@
           },
           {
             "label": "E = mc²"
+          }
+        ]
+      },
+      {
+        "label": "Fisjon",
+        "children": [
+          {
+            "label": "Uran-235 og nøytroner"
+          },
+          {
+            "label": "Kjedereaksjon"
+          },
+          {
+            "label": "Bindingsenergi per nukleon"
           }
         ]
       },
