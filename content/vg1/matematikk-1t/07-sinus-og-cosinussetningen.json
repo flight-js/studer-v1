@@ -476,5 +476,51 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Side a",
+      "kort": "linjestykket som ligger overfor vinkel A"
+    },
+    {
+      "begrep": "Vinkelsum i trekant",
+      "kort": "180°"
+    },
+    {
+      "begrep": "Bevis for arealsetningen",
+      "kort": "bruk høyden h = b · sin C i formelen T = ½ah"
+    },
+    {
+      "begrep": "Bevis for sinussetningen",
+      "kort": "skriv arealet på to måter med arealsetningen"
+    },
+    {
+      "begrep": "Cosinussetningen når A = 90°",
+      "kort": "blir til Pytagoras: a² = b² + c²"
+    },
+    {
+      "begrep": "To vinkler og én side",
+      "kort": "bruk sinussetningen"
+    },
+    {
+      "begrep": "Tre sider",
+      "kort": "bruk cosinussetningen"
+    },
+    {
+      "begrep": "To sider og vinkelen mellom",
+      "kort": "bruk cosinussetningen eller arealsetningen"
+    },
+    {
+      "begrep": "Tvetydig tilfelle",
+      "kort": "sinussetningen kan gi to mulige vinkler, v og 180° − v"
+    },
+    {
+      "begrep": "Skisse",
+      "kort": "første steg i et sammensatt trigonometriproblem"
+    },
+    {
+      "begrep": "Stump vinkel",
+      "kort": "mellom 90° og 180°; sinus- og cosinussetningen gjelder også da"
+    }
+  ]
 }

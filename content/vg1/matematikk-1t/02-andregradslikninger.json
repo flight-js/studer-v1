@@ -465,5 +465,51 @@
     "merknader": [],
     "nivasjekk": "2026-10-01",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Andregradslikning",
+      "kort": "likhet på formen ax² + bx + c = 0 der a ≠ 0"
+    },
+    {
+      "begrep": "Diskriminant",
+      "kort": "uttrykket b² − 4ac under rottegnet, som avgjør antall løsninger"
+    },
+    {
+      "begrep": "D > 0",
+      "kort": "to reelle løsninger"
+    },
+    {
+      "begrep": "D = 0",
+      "kort": "én løsning"
+    },
+    {
+      "begrep": "D < 0",
+      "kort": "ingen reelle løsninger"
+    },
+    {
+      "begrep": "Produktregelen for null",
+      "kort": "a · b = 0 betyr at a = 0 eller b = 0"
+    },
+    {
+      "begrep": "Fullstendig kvadrat",
+      "kort": "omskriving til formen (x + p)² + q"
+    },
+    {
+      "begrep": "Faktorisering",
+      "kort": "å skrive uttrykket som et produkt, som a(x − x₁)(x − x₂)"
+    },
+    {
+      "begrep": "Parabel",
+      "kort": "grafen til en andregradsfunksjon"
+    },
+    {
+      "begrep": "Symmetrilinje",
+      "kort": "loddrett akse x = −b/(2a) som deler parabelen i to speilvendte halvdeler"
+    },
+    {
+      "begrep": "Fortegnsskjema",
+      "kort": "oversikt over hvor faktorer og produkt er positive og negative"
+    }
+  ]
 }

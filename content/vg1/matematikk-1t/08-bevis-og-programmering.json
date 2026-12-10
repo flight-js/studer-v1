@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Matematisk bevis",
+      "kort": "logisk argumentasjon som viser at en påstand gjelder i alle tilfeller"
+    },
+    {
+      "begrep": "Moteksempel",
+      "kort": "ett enkelt tilfelle som viser at en påstand er usann"
+    },
+    {
+      "begrep": "Direkte bevis",
+      "kort": "går fra kjente fakta til påstanden i logiske steg"
+    },
+    {
+      "begrep": "Partall",
+      "kort": "tall som kan skrives 2m, der m er et helt tall"
+    },
+    {
+      "begrep": "Oddetall",
+      "kort": "tall som kan skrives 2m + 1, der m er et helt tall"
+    },
+    {
+      "begrep": "∎",
+      "kort": "symbol som markerer at et bevis er ferdig"
+    },
+    {
+      "begrep": "Implikasjon ⇒",
+      "kort": "«hvis A, så B»"
+    },
+    {
+      "begrep": "Ekvivalens ⇔",
+      "kort": "A og B følger av hverandre begge veier"
+    },
+    {
+      "begrep": "Algoritme",
+      "kort": "trinnvis oppskrift som løser et problem"
+    },
+    {
+      "begrep": "Dekomponering",
+      "kort": "å dele et problem i mindre, håndterlige deler"
+    },
+    {
+      "begrep": "Abstraksjon",
+      "kort": "å se bort fra unødvendige detaljer"
+    },
+    {
+      "begrep": "while-løkke",
+      "kort": "gjentar kode så lenge en betingelse er sann"
+    },
+    {
+      "begrep": "for-løkke",
+      "kort": "gjentar kode et bestemt antall ganger"
+    },
+    {
+      "begrep": "Halveringsmetoden",
+      "kort": "finner nullpunkt ved å dele et intervall med fortegnsskifte i to gang på gang"
+    },
+    {
+      "begrep": "def i Python",
+      "kort": "lager en egen funksjon"
+    }
+  ]
 }

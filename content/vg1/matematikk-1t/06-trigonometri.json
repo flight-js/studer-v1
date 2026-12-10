@@ -444,5 +444,35 @@
     "merknader": [],
     "nivasjekk": "2026-10-01",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hypotenus",
+      "kort": "den lengste siden i en rettvinklet trekant, motsatt den rette vinkelen"
+    },
+    {
+      "begrep": "sin v",
+      "kort": "motstående katet delt på hypotenusen"
+    },
+    {
+      "begrep": "cos v",
+      "kort": "hosliggende katet delt på hypotenusen"
+    },
+    {
+      "begrep": "tan v",
+      "kort": "motstående katet delt på hosliggende katet"
+    },
+    {
+      "begrep": "tan⁻¹",
+      "kort": "omvendt funksjon som gir vinkelen når tangensverdien er kjent"
+    },
+    {
+      "begrep": "Enhetssirkelen",
+      "kort": "ring med radius 1 og sentrum i origo"
+    },
+    {
+      "begrep": "Punkt på enhetssirkelen",
+      "kort": "(cos v, sin v)"
+    }
+  ]
 }

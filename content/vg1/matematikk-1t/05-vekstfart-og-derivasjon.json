@@ -451,5 +451,43 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Gjennomsnittlig vekstfart",
+      "kort": "stigningstallet til sekanten mellom to punkter på grafen"
+    },
+    {
+      "begrep": "Sekant",
+      "kort": "linje gjennom to punkter på grafen"
+    },
+    {
+      "begrep": "Momentan vekstfart",
+      "kort": "endringen per enhet i ett punkt, lik stigningstallet til tangenten"
+    },
+    {
+      "begrep": "Tangent",
+      "kort": "linje som akkurat berører grafen i ett punkt"
+    },
+    {
+      "begrep": "Den deriverte",
+      "kort": "f′(x), funksjonen som gir den momentane vekstfarten"
+    },
+    {
+      "begrep": "f′(x) > 0",
+      "kort": "f er voksende"
+    },
+    {
+      "begrep": "f′(x) = 0",
+      "kort": "vannrett tangent, mulig topp- eller bunnpunkt"
+    },
+    {
+      "begrep": "Fortegnslinje for f′",
+      "kort": "viser hvor f vokser og avtar, og om et punkt er topp eller bunn"
+    },
+    {
+      "begrep": "s′(t)",
+      "kort": "farten når s(t) er strekningen"
+    }
+  ]
 }

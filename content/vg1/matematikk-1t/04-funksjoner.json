@@ -449,5 +449,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Definisjonsmengde",
+      "kort": "alle x-verdier funksjonen gjelder for"
+    },
+    {
+      "begrep": "Verdimengde",
+      "kort": "alle funksjonsverdier som f(x) kan anta"
+    },
+    {
+      "begrep": "Ekstremalpunkt",
+      "kort": "fellesnavn på topp- og bunnpunkt"
+    },
+    {
+      "begrep": "Asymptote",
+      "kort": "linje grafen nærmer seg mer og mer uten å nå den"
+    },
+    {
+      "begrep": "Polynomfunksjon av grad n",
+      "kort": "høyst n nullpunkter og n − 1 ekstremalpunkter"
+    },
+    {
+      "begrep": "Rasjonal funksjon",
+      "kort": "brøk med polynomer i teller og nevner"
+    },
+    {
+      "begrep": "Vertikal asymptote",
+      "kort": "der nevneren er null og telleren ikke er null"
+    },
+    {
+      "begrep": "Horisontal asymptote ved lik grad",
+      "kort": "forholdet mellom koeffisientene foran høyeste potens"
+    },
+    {
+      "begrep": "Eksponentialfunksjon",
+      "kort": "f(x) = b · aˣ, med x oppe i potensen"
+    },
+    {
+      "begrep": "a > 1 i b · aˣ",
+      "kort": "voksende funksjon"
+    },
+    {
+      "begrep": "0 < a < 1 i b · aˣ",
+      "kort": "avtagende funksjon"
+    },
+    {
+      "begrep": "Potensfunksjon",
+      "kort": "f(x) = a · xᵇ, med x i grunntallet"
+    }
+  ]
 }

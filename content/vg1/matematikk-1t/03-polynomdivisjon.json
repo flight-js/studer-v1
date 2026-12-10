@@ -424,5 +424,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Polynom",
+      "kort": "sum av ledd der x bare har ikke-negative heltall som eksponenter"
+    },
+    {
+      "begrep": "Grad",
+      "kort": "den høyeste eksponenten i et polynom"
+    },
+    {
+      "begrep": "Antall nullpunkter",
+      "kort": "et polynom av grad n skjærer x-aksen høyst n ganger"
+    },
+    {
+      "begrep": "Polynomdivisjon",
+      "kort": "oppstilt deling der man deler, ganger tilbake, trekker fra og gjentar"
+    },
+    {
+      "begrep": "Rest",
+      "kort": "det som blir igjen når divisjonen ikke går opp"
+    },
+    {
+      "begrep": "Faktorsetningen",
+      "kort": "P(a) = 0 betyr at P(x) er delelig med (x − a)"
+    },
+    {
+      "begrep": "Mulige heltallige nullpunkter",
+      "kort": "divisorer i konstantleddet"
+    },
+    {
+      "begrep": "Rasjonalt uttrykk",
+      "kort": "brøk der teller og nevner er polynomer"
+    },
+    {
+      "begrep": "Forkorte rasjonale uttrykk",
+      "kort": "faktoriser og stryk felles faktorer i teller og nevner"
+    },
+    {
+      "begrep": "Definisjonsmengde for brøk",
+      "kort": "nevneren kan ikke være null"
+    },
+    {
+      "begrep": "Fortegnsskjema",
+      "kort": "brukes til å løse ulikheter med faktoriserte polynomer"
+    },
+    {
+      "begrep": "Skrå asymptote",
+      "kort": "kan finnes med polynomdivisjon for rasjonale funksjoner"
+    }
+  ]
 }

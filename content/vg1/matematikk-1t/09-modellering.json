@@ -431,5 +431,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "h′(t)",
+      "kort": "farten i m/s når h er høyden i meter"
+    },
+    {
+      "begrep": "Maksimum med den deriverte",
+      "kort": "løs f′(x) = 0 og sjekk fortegnet rundt punktet"
+    },
+    {
+      "begrep": "RegPoly(liste, 2)",
+      "kort": "andregradsregresjon i GeoGebra"
+    },
+    {
+      "begrep": "RegEksp",
+      "kort": "eksponentiell regresjon i GeoGebra"
+    },
+    {
+      "begrep": "RegPot",
+      "kort": "potensregresjon i GeoGebra"
+    },
+    {
+      "begrep": "Velge modelltype",
+      "kort": "ut fra formen på dataene og kunnskap om situasjonen"
+    },
+    {
+      "begrep": "Gyldighetsområde",
+      "kort": "verdiene der modellen gir mening"
+    },
+    {
+      "begrep": "Premiss",
+      "kort": "antakelse modellen bygger på"
+    },
+    {
+      "begrep": "Prognose",
+      "kort": "beregning av framtidig utvikling med en modell"
+    },
+    {
+      "begrep": "Y-akse som ikke starter på null",
+      "kort": "kan få forskjeller til å se større ut enn de er"
+    },
+    {
+      "begrep": "Median",
+      "kort": "den midterste verdien når dataene er sortert"
+    },
+    {
+      "begrep": "Sammenheng og årsak",
+      "kort": "at to ting opptrer samtidig, betyr ikke at den ene forårsaker den andre"
+    },
+    {
+      "begrep": "Drøfte en modell",
+      "kort": "vurdere premisser, gyldighet, styrker og svakheter"
+    }
+  ]
 }

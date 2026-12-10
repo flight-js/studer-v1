@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Algebraisk uttrykk",
+      "kort": "kombinasjon av tall, variabler og regneoperasjoner uten likhetstegn, som 3x + 2"
+    },
+    {
+      "begrep": "Likning",
+      "kort": "likhet som bare er sann for bestemte verdier av den ukjente"
+    },
+    {
+      "begrep": "Identitet",
+      "kort": "likhet som er sann for alle verdier av variablene"
+    },
+    {
+      "begrep": "Funksjon",
+      "kort": "regel som gir nøyaktig én verdi for hver x"
+    },
+    {
+      "begrep": "Sette prøve",
+      "kort": "å kontrollere svaret ved å erstatte x med løsningen i likningen"
+    },
+    {
+      "begrep": "Brøklikning",
+      "kort": "likhet med x i nevneren; gang alle ledd med fellesnevneren"
+    },
+    {
+      "begrep": "Likningssett",
+      "kort": "to eller flere likheter som skal være oppfylt samtidig"
+    },
+    {
+      "begrep": "Addisjonsmetoden",
+      "kort": "legge sammen likningene slik at én ukjent forsvinner"
+    },
+    {
+      "begrep": "Innsettingsmetoden",
+      "kort": "løse én likning for en ukjent og sette uttrykket inn i den andre"
+    },
+    {
+      "begrep": "Grafisk løsning av likningssett",
+      "kort": "skjæringspunktet mellom linjene"
+    },
+    {
+      "begrep": "Parallelle linjer",
+      "kort": "likningssettet har ingen løsning"
+    },
+    {
+      "begrep": "Ulikhet",
+      "kort": "sammenligning med <, >, ≤ eller ≥"
+    },
+    {
+      "begrep": "Snu ulikhetstegnet",
+      "kort": "nødvendig når man ganger eller deler med et negativt tall"
+    },
+    {
+      "begrep": "Løs(likning, x)",
+      "kort": "CAS-kommando i GeoGebra for å finne løsningen"
+    },
+    {
+      "begrep": "Uendelig mange løsninger",
+      "kort": "når to likninger beskriver samme linje"
+    }
+  ]
 }
