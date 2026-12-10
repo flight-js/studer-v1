@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Demokrati",
+      "kort": "folkestyre – av gresk dēmos (folk) og kratos (makt)"
+    },
+    {
+      "begrep": "Kleisthenes",
+      "kort": "innførte demokratiske reformer i Athen i 508/507 f.Kr"
+    },
+    {
+      "begrep": "Perikles",
+      "kort": "ledende politiker i Athens demokrati på 400-tallet f.Kr"
+    },
+    {
+      "begrep": "Ekklesia",
+      "kort": "folkeforsamlingen i Athen"
+    },
+    {
+      "begrep": "Direkte demokrati",
+      "kort": "borgerne stemmer selv over sakene"
+    },
+    {
+      "begrep": "Boulé",
+      "kort": "rådet av 500 loddtrukne borgere som forberedte sakene"
+    },
+    {
+      "begrep": "Loddtrekning",
+      "kort": "metode for å fordele verv slik at alle borgere hadde lik sjanse"
+    },
+    {
+      "begrep": "Ostrakisme",
+      "kort": "avstemning med potteskår om å forvise noen i ti år"
+    },
+    {
+      "begrep": "Metøker",
+      "kort": "fremmede som bodde i Athen uten politiske rettigheter"
+    },
+    {
+      "begrep": "Borgere i Athen",
+      "kort": "frie menn med foreldre fra bystaten – et mindretall av befolkningen"
+    },
+    {
+      "begrep": "Representativt demokrati",
+      "kort": "innbyggerne velger politikere som styrer på deres vegne"
+    },
+    {
+      "begrep": "Allmenn stemmerett",
+      "kort": "I Norge for menn i 1898 og kvinner i 1913"
+    },
+    {
+      "begrep": "Folkeavstemning",
+      "kort": "innslag av direkte demokrati, som EU-valgene i 1972 og 1994"
+    },
+    {
+      "begrep": "Rettsstat",
+      "kort": "stat der myndighetene er bundet av lover"
+    },
+    {
+      "begrep": "Borgerpanel",
+      "kort": "loddtrukne innbyggere som gir råd i politiske saker"
+    }
+  ]
 }

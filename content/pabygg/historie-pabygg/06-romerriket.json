@@ -428,5 +428,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Republikk",
+      "kort": "styreform uten konge der valgte embetsmenn styrer; i Roma fra 509 f.Kr."
+    },
+    {
+      "begrep": "Senatet",
+      "kort": "rådsforsamling av rike og mektige menn med stor makt i Roma"
+    },
+    {
+      "begrep": "Konsul",
+      "kort": "en av to ledere av den romerske republikken, valgt for ett år av gangen"
+    },
+    {
+      "begrep": "Patrisiere",
+      "kort": "de gamle adelsslektene i Roma"
+    },
+    {
+      "begrep": "Plebeiere",
+      "kort": "vanlige frie borgere i Roma"
+    },
+    {
+      "begrep": "Folketribun",
+      "kort": "embetsmann som skulle verne plebeierne og kunne stanse vedtak"
+    },
+    {
+      "begrep": "De puniske krigene",
+      "kort": "konfliktene mellom Roma og Kartago 264–146 f.Kr., som Roma vant"
+    },
+    {
+      "begrep": "Julius Cæsar",
+      "kort": "romersk hærfører og diktator som ble drept i 44 f.Kr"
+    },
+    {
+      "begrep": "Augustus",
+      "kort": "Cæsars adoptivsønn og Romas første keiser fra 27 f.Kr."
+    },
+    {
+      "begrep": "Pax Romana",
+      "kort": "«Den romerske freden»: rundt 200 år med stabilitet i keisertiden"
+    },
+    {
+      "begrep": "Romersk rett",
+      "kort": "lovverket fra antikkens Roma, som har preget lovene i mange europeiske land"
+    },
+    {
+      "begrep": "Akvedukt",
+      "kort": "romersk vannledning som førte vann inn til byene"
+    },
+    {
+      "begrep": "Folkevandringstiden",
+      "kort": "perioden på 300- og 400-tallet da germanske folk trengte inn i Romerriket"
+    },
+    {
+      "begrep": "Vestromerrikets fall",
+      "kort": "den siste vestlige keiseren ble avsatt i 476, ofte regnet som slutten på antikken"
+    },
+    {
+      "begrep": "Bysants",
+      "kort": "Østromerriket med hovedstad Konstantinopel, som besto til 1453"
+    }
+  ]
 }

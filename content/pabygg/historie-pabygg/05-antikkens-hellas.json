@@ -424,5 +424,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Antikken",
+      "kort": "tiden ca. 800 f.Kr. til 476 e.Kr., preget av gresk og romersk kultur"
+    },
+    {
+      "begrep": "Polis",
+      "kort": "gresk bystat: en by med omland og egne lover, eget styre og egen hær"
+    },
+    {
+      "begrep": "Kolonier",
+      "kort": "nye byer som greske bystater grunnla rundt Middelhavet og Svartehavet fra ca. 750 f.Kr"
+    },
+    {
+      "begrep": "Sparta",
+      "kort": "gresk militærstat med to konger der guttene ble trent til soldater fra sjuårsalderen"
+    },
+    {
+      "begrep": "Heloter",
+      "kort": "ufri befolkning som dyrket jorda for spartanerne"
+    },
+    {
+      "begrep": "Persekrigene",
+      "kort": "greske bystaters seier over persiske invasjoner, blant annet ved Maraton (490 f.Kr.)"
+    },
+    {
+      "begrep": "Det deliske sjøforbund",
+      "kort": "allianse av greske bystater som Athen ledet etter persekrigene"
+    },
+    {
+      "begrep": "Peloponneskrigen",
+      "kort": "konflikten mellom Athen og Sparta 431–404 f.Kr., som Sparta vant"
+    },
+    {
+      "begrep": "Aleksander den store",
+      "kort": "konge av Makedonia (356–323 f.Kr.) som erobret Perserriket og spredte gresk kultur"
+    },
+    {
+      "begrep": "Hellenismen",
+      "kort": "tiden etter Aleksander (323–30 f.Kr.) da gresk språk og kultur spredte seg i Midtøsten"
+    },
+    {
+      "begrep": "Sokrates",
+      "kort": "athensk filosof som utfordret folk med spørsmål; dømt til døden i 399 f.Kr."
+    },
+    {
+      "begrep": "Aristoteles",
+      "kort": "gresk filosof og vitenskapsmann, elev av Platon og lærer for Aleksander den store"
+    },
+    {
+      "begrep": "Herodot",
+      "kort": "gresk historieskriver som kalles historiens far"
+    },
+    {
+      "begrep": "Thukydid",
+      "kort": "skrev om Peloponneskrigen og vurderte kildene sine kritisk"
+    },
+    {
+      "begrep": "Parthenon",
+      "kort": "tempel for gudinnen Athene på Akropolis i Athen"
+    }
+  ]
 }

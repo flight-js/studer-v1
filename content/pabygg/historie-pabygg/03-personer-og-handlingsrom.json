@@ -441,5 +441,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Aktør",
+      "kort": "person eller gruppe som handler og tar valg"
+    },
+    {
+      "begrep": "Struktur",
+      "kort": "forhold som begrenser eller muliggjør handling"
+    },
+    {
+      "begrep": "Handlingsrom",
+      "kort": "de mulighetene en person faktisk hadde"
+    },
+    {
+      "begrep": "Ettermæle",
+      "kort": "hvordan en person blir husket og framstilt senere"
+    },
+    {
+      "begrep": "Elsa Laula Renberg",
+      "kort": "sørsamisk forkjemper, tok initiativ til landsmøtet i 1917"
+    },
+    {
+      "begrep": "Nelson Mandela",
+      "kort": "kjempet mot apartheid og ble Sør-Afrikas president i 1994"
+    },
+    {
+      "begrep": "Apartheid",
+      "kort": "raseskillepolitikk i Sør-Afrika 1948–1994, der hvite hadde all makt"
+    },
+    {
+      "begrep": "Motstand",
+      "kort": "aktiv eller passiv kamp mot okkupanten"
+    },
+    {
+      "begrep": "Sivil ulydighet",
+      "kort": "å bevisst bryte regler i protest, uten vold"
+    },
+    {
+      "begrep": "Lærerstriden 1942",
+      "kort": "de fleste i skoleverket nektet å melde seg inn i NS' organisasjon"
+    },
+    {
+      "begrep": "Tilpasning",
+      "kort": "å leve videre og klare seg under okkupasjonen"
+    },
+    {
+      "begrep": "Kollaborasjon",
+      "kort": "samarbeid med okkupanten"
+    },
+    {
+      "begrep": "Nasjonal Samling",
+      "kort": "norsk nazistparti under ledelse av Vidkun Quisling"
+    },
+    {
+      "begrep": "Gråsone",
+      "kort": "situasjon der det er uklart hva som er rett og galt"
+    },
+    {
+      "begrep": "Kontrafaktisk tenkning",
+      "kort": "å spørre «hva om?» for å vurdere betydningen av valg"
+    }
+  ]
 }

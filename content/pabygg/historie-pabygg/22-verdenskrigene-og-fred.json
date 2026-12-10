@@ -436,5 +436,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Militarisme",
+      "kort": "opprustning og stor innflytelse for hæren og offiserene i politikken"
+    },
+    {
+      "begrep": "Allianser før 1914",
+      "kort": "Trippelententen mot Sentralmaktene"
+    },
+    {
+      "begrep": "Franz Ferdinand",
+      "kort": "Østerriksk tronfølger drept i Sarajevo i 1914"
+    },
+    {
+      "begrep": "Skyttergravskrig",
+      "kort": "krigføring fra gravde stillinger på vestfronten"
+    },
+    {
+      "begrep": "Versaillestraktaten",
+      "kort": "fredsavtalen fra 1919 som la skylden på Tyskland"
+    },
+    {
+      "begrep": "Folkeforbundet",
+      "kort": "organisasjon for fred opprettet etter første verdenskrig"
+    },
+    {
+      "begrep": "Diktatfred",
+      "kort": "en fred som oppleves som påtvunget og urettferdig"
+    },
+    {
+      "begrep": "Ettergivenhetspolitikken",
+      "kort": "å gå med på Hitlers krav på 1930-tallet i håp om å unngå krig"
+    },
+    {
+      "begrep": "Ikke-angrepspakten 1939",
+      "kort": "avtale mellom Tyskland og Sovjetunionen før krigen"
+    },
+    {
+      "begrep": "FN",
+      "kort": "de forente nasjoner, opprettet i 1945"
+    },
+    {
+      "begrep": "Nürnbergprosessen",
+      "kort": "rettssakene mot nazistiske krigsforbrytere"
+    },
+    {
+      "begrep": "Marshallhjelpen",
+      "kort": "amerikansk økonomisk støtte til gjenoppbyggingen av Vest-Europa"
+    },
+    {
+      "begrep": "Den kalde krigen",
+      "kort": "konflikten mellom USA og Sovjetunionen 1947–1991"
+    },
+    {
+      "begrep": "Stedfortrederkrig",
+      "kort": "krig der stormakter støtter hver sin side uten å kjempe direkte mot hverandre"
+    },
+    {
+      "begrep": "Forsoning",
+      "kort": "å erkjenne urett og bygge tillit mellom tidligere fiender"
+    },
+    {
+      "begrep": "Sannhets- og forsoningskommisjonen",
+      "kort": "statlig gransking som i 2023 la fram rapport om fornorskingen og uretten mot minoriteter"
+    }
+  ]
 }

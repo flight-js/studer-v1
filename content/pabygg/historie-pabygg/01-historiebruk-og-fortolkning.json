@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Historiebevissthet",
+      "kort": "forståelse av sammenhengen mellom fortid, nåtid og framtid"
+    },
+    {
+      "begrep": "Historiebruk",
+      "kort": "hvordan og hvorfor fortiden brukes av ulike aktører"
+    },
+    {
+      "begrep": "Klas-Göran Karlsson",
+      "kort": "svensk historiker som beskrev typer av historiebruk"
+    },
+    {
+      "begrep": "Vitenskapelig historiebruk",
+      "kort": "kritisk og metodisk undersøkelse av fortiden"
+    },
+    {
+      "begrep": "Eksistensiell historiebruk",
+      "kort": "fortiden gir identitet og tilhørighet"
+    },
+    {
+      "begrep": "Moralsk historiebruk",
+      "kort": "fortiden brukes til å vise hva som er rett og galt"
+    },
+    {
+      "begrep": "Ideologisk historiebruk",
+      "kort": "fortiden brukes for å rettferdiggjøre makt, et regime eller et verdensbilde"
+    },
+    {
+      "begrep": "Politisk-pedagogisk historiebruk",
+      "kort": "makthavere viser til fortiden for å forklare eller vinne støtte til en sak"
+    },
+    {
+      "begrep": "Kommersiell historiebruk",
+      "kort": "fortiden brukes til å selge produkter og opplevelser"
+    },
+    {
+      "begrep": "Ikke-bruk",
+      "kort": "at deler av fortiden forsøkes glemt eller fortiet"
+    },
+    {
+      "begrep": "Legitimere",
+      "kort": "å rettferdiggjøre makt eller handlinger slik at de oppfattes som riktige"
+    },
+    {
+      "begrep": "Miljøhistorie",
+      "kort": "studiet av samspillet mellom mennesker og natur gjennom tidene"
+    },
+    {
+      "begrep": "Minnesmerke",
+      "kort": "monument reist til ære for en person eller hendelse"
+    },
+    {
+      "begrep": "Fiendebilde",
+      "kort": "negativ forestilling om en annen gruppe"
+    },
+    {
+      "begrep": "Å tenke historisk",
+      "kort": "å forstå fortidens forutsetninger og egen tids påvirkning"
+    }
+  ]
 }

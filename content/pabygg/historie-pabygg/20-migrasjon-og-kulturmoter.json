@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Migrasjon",
+      "kort": "at mennesker flytter for å bosette seg et annet sted"
+    },
+    {
+      "begrep": "Emigrasjon",
+      "kort": "utvandring fra et land"
+    },
+    {
+      "begrep": "Immigrasjon",
+      "kort": "innvandring til et land"
+    },
+    {
+      "begrep": "Push-faktorer",
+      "kort": "forhold som skyver folk bort, som fattigdom og krig"
+    },
+    {
+      "begrep": "Pull-faktorer",
+      "kort": "forhold som trekker folk til et nytt sted, som arbeid og frihet"
+    },
+    {
+      "begrep": "Tvungen migrasjon",
+      "kort": "flytting folk ikke har valgt selv, som slavehandelen"
+    },
+    {
+      "begrep": "Utvandringen til Amerika",
+      "kort": "rundt 800 000 nordmenn reiste over Atlanteren mellom 1825 og 1930"
+    },
+    {
+      "begrep": "Amerika-brev",
+      "kort": "post fra utvandrere som lokket flere til å reise"
+    },
+    {
+      "begrep": "Arbeidsinnvandring",
+      "kort": "flytting til Norge for å ta lønnet jobb"
+    },
+    {
+      "begrep": "Innvandringsstoppen 1975",
+      "kort": "midlertidig stans i arbeidsinnvandringen til Norge"
+    },
+    {
+      "begrep": "Flyktning",
+      "kort": "person som har måttet forlate hjemlandet på grunn av krig eller forfølgelse"
+    },
+    {
+      "begrep": "Assimilering",
+      "kort": "minoriteten skal gi opp egen kultur og tilpasse seg helt"
+    },
+    {
+      "begrep": "Integrering",
+      "kort": "minoriteten deltar i samfunnet og beholder deler av sin kultur"
+    },
+    {
+      "begrep": "Segregering",
+      "kort": "grupper lever atskilt"
+    },
+    {
+      "begrep": "Andre generasjon",
+      "kort": "barn av innvandrere, født i det nye landet"
+    }
+  ]
 }

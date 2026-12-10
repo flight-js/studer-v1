@@ -444,5 +444,71 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Folkemord",
+      "kort": "handlinger med hensikt å ødelegge en nasjonal, etnisk, rasemessig eller religiøs gruppe"
+    },
+    {
+      "begrep": "Raphael Lemkin",
+      "kort": "polsk-jødisk jurist som skapte ordet folkemord (genocide) i 1944"
+    },
+    {
+      "begrep": "Folkemordkonvensjonen",
+      "kort": "FN-avtale fra 1948 som forbyr og krever straff for genocid"
+    },
+    {
+      "begrep": "Totalitært regime",
+      "kort": "styre som vil kontrollere alle sider av menneskers liv"
+    },
+    {
+      "begrep": "Antisemittisme",
+      "kort": "hat og fordommer mot jøder"
+    },
+    {
+      "begrep": "Nürnberglovene",
+      "kort": "lover fra 1935 som fratok jøder rettigheter i Tyskland"
+    },
+    {
+      "begrep": "Krystallnatten",
+      "kort": "angrep på synagoger og jødiske butikker i 1938"
+    },
+    {
+      "begrep": "Wannsee-konferansen",
+      "kort": "møte i 1942 der utryddelsen av jødene ble koordinert"
+    },
+    {
+      "begrep": "Holocaust",
+      "kort": "nazistenes folkemord på om lag seks millioner jøder"
+    },
+    {
+      "begrep": "Donau",
+      "kort": "skipet som fraktet over 500 jøder fra Oslo 26. november 1942"
+    },
+    {
+      "begrep": "Gulag",
+      "kort": "Sovjetunionens system av arbeidsleirer"
+    },
+    {
+      "begrep": "Holodomor",
+      "kort": "hungersnøden i Ukraina 1932–33, forårsaket av Stalins politikk"
+    },
+    {
+      "begrep": "Dehumanisering",
+      "kort": "å framstille mennesker som dyr eller noe umenneskelig"
+    },
+    {
+      "begrep": "Ondskapens banalitet",
+      "kort": "Hannah Arendts tanke om at vanlige mennesker kan delta i grusomheter"
+    },
+    {
+      "begrep": "Terror",
+      "kort": "vold mot sivile for å skape frykt og oppnå politiske mål"
+    },
+    {
+      "begrep": "Den internasjonale straffedomstolen",
+      "kort": "rettsinstans i Haag som kan dømme enkeltpersoner for folkemord og krigsforbrytelser"
+    }
+  ]
 }

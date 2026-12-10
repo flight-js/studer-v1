@@ -435,5 +435,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hansaen",
+      "kort": "sammenslutning av nordtyske handelsbyer som dominerte handelen i Nord-Europa"
+    },
+    {
+      "begrep": "Bryggen i Bergen",
+      "kort": "hanseatenes kontor fra midten av 1300-tallet"
+    },
+    {
+      "begrep": "Tørrfisk mot korn",
+      "kort": "hovedhandelen mellom Nord-Norge og hanseatene"
+    },
+    {
+      "begrep": "Handelsprivilegier",
+      "kort": "særrettigheter til å kjøpe og selge, gitt av kongen til byer eller kjøpmenn"
+    },
+    {
+      "begrep": "Trekanthandelen",
+      "kort": "varer til Afrika, slaver til Amerika, råvarer til Europa"
+    },
+    {
+      "begrep": "12 millioner",
+      "kort": "omtrent så mange afrikanere ble fraktet over Atlanterhavet som slaver"
+    },
+    {
+      "begrep": "Dansk Vestindia",
+      "kort": "Danmark-Norges kolonier i Karibia, blant annet St. Croix"
+    },
+    {
+      "begrep": "Merkantilisme",
+      "kort": "politikk om å eksportere mer enn man importerer og samle gull og sølv"
+    },
+    {
+      "begrep": "Adam Smith",
+      "kort": "skrev Nasjonenes velstand (1776) om frihandel og markedsøkonomi"
+    },
+    {
+      "begrep": "Den usynlige hånd",
+      "kort": "Adam Smiths bilde på hvordan markedet gir velstand når alle følger egeninteressen"
+    },
+    {
+      "begrep": "Kapitalisme",
+      "kort": "privat eierskap, konkurranse og profitt"
+    },
+    {
+      "begrep": "Det kommunistiske manifest",
+      "kort": "skrift av Marx og Engels fra 1848"
+    },
+    {
+      "begrep": "Planøkonomi",
+      "kort": "staten eier produksjonen og bestemmer hva som produseres"
+    },
+    {
+      "begrep": "Blandingsøkonomi",
+      "kort": "kombinasjon av marked og sterk stat"
+    },
+    {
+      "begrep": "Globalisering",
+      "kort": "at verden knyttes tettere sammen gjennom handel og kommunikasjon"
+    }
+  ]
 }

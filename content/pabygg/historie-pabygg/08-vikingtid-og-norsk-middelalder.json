@@ -409,5 +409,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vikingtiden",
+      "kort": "perioden ca. 793–1066 da nordboere drev plyndring, handel og bosetting i Europa"
+    },
+    {
+      "begrep": "Lindisfarne",
+      "kort": "kloster i England som ble angrepet i 793, ofte regnet som starten på vikingtiden"
+    },
+    {
+      "begrep": "Langskip",
+      "kort": "raskt og grunt vikingskip som kunne seile både på havet og opp elver"
+    },
+    {
+      "begrep": "Treller",
+      "kort": "ufrie mennesker i vikingtiden som kunne kjøpes og selges"
+    },
+    {
+      "begrep": "Ting",
+      "kort": "møte der frie menn avgjorde tvister og vedtok lover"
+    },
+    {
+      "begrep": "Ætt",
+      "kort": "slekta, som ga vern og hadde stor betydning for ære og rettigheter"
+    },
+    {
+      "begrep": "Harald Hårfagre",
+      "kort": "konge som ifølge sagaene samlet store deler av Norge etter slaget i Hafrsfjord"
+    },
+    {
+      "begrep": "Rikssamlingen",
+      "kort": "prosessen der Norge ble samlet til ett kongerike i vikingtid og tidlig middelalder"
+    },
+    {
+      "begrep": "Slaget på Stiklestad",
+      "kort": "kampen i 1030 der Olav Haraldsson falt; han ble senere dyrket som helgen"
+    },
+    {
+      "begrep": "Kristningen",
+      "kort": "skiftet fra norrøn tro til læren om Jesus, innført av kongene med tvang"
+    },
+    {
+      "begrep": "Nidaros",
+      "kort": "erkebispesete fra 1152/1153 i dagens Trondheim"
+    },
+    {
+      "begrep": "Borgerkrigstiden",
+      "kort": "ca. 1130–1240, da ulike kongsemner kjempet om tronen i Norge"
+    },
+    {
+      "begrep": "Landsloven",
+      "kort": "felles lov for hele Norge, innført av Magnus Lagabøte i 1274"
+    },
+    {
+      "begrep": "Ødegårder",
+      "kort": "gårdsbruk som ble forlatt etter svartedauden fordi det manglet folk til å drive dem"
+    },
+    {
+      "begrep": "Kalmarunionen",
+      "kort": "statsforbund fra 1397 mellom Danmark, Norge og Sverige under én monark"
+    }
+  ]
 }
