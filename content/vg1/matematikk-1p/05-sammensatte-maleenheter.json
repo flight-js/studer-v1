@@ -454,5 +454,51 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Sammensatt måleenhet",
+      "kort": "mål bygd opp av to størrelser, som km/h eller kr/kg"
+    },
+    {
+      "begrep": "Fart",
+      "kort": "strekning delt på tid, v = s/t"
+    },
+    {
+      "begrep": "km/h til m/s",
+      "kort": "del på 3,6"
+    },
+    {
+      "begrep": "m/s til km/h",
+      "kort": "gang med 3,6"
+    },
+    {
+      "begrep": "Tetthet",
+      "kort": "masse delt på volum, for eksempel g/cm³"
+    },
+    {
+      "begrep": "Tettheten til vann",
+      "kort": "omtrent 1 g/cm³, altså 1 kg per liter"
+    },
+    {
+      "begrep": "Enhetspris",
+      "kort": "pris per kilo, liter eller stykk, nyttig for å sammenligne tilbud"
+    },
+    {
+      "begrep": "kWh",
+      "kort": "energienhet: effekt i kilowatt ganget med tid i timer"
+    },
+    {
+      "begrep": "1 mil",
+      "kort": "10 km"
+    },
+    {
+      "begrep": "Liter per mil",
+      "kort": "vanlig enhet for drivstofforbruk i Norge"
+    },
+    {
+      "begrep": "Befolkningstetthet",
+      "kort": "antall innbyggere per km²"
+    }
+  ]
 }

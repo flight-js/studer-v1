@@ -439,5 +439,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Matematisk modell",
+      "kort": "forenklet beskrivelse av en del av virkeligheten med formler og funksjoner"
+    },
+    {
+      "begrep": "Prognose",
+      "kort": "beregning av hvordan noe vil utvikle seg framover"
+    },
+    {
+      "begrep": "Premiss",
+      "kort": "antakelse en modell bygger på"
+    },
+    {
+      "begrep": "Modelleringsprosessen",
+      "kort": "forstå, forenkle, sette opp, bruke, tolke, vurdere og presentere"
+    },
+    {
+      "begrep": "Regresjon",
+      "kort": "å finne funksjonen som passer best til et sett med data"
+    },
+    {
+      "begrep": "RegLin",
+      "kort": "GeoGebra-kommando for lineær regresjon"
+    },
+    {
+      "begrep": "RegEksp",
+      "kort": "GeoGebra-kommando for eksponentiell regresjon"
+    },
+    {
+      "begrep": "Lineær modell",
+      "kort": "passer når data øker med omtrent samme antall per periode"
+    },
+    {
+      "begrep": "Eksponentiell modell",
+      "kort": "passer når data øker med omtrent samme prosent per periode"
+    },
+    {
+      "begrep": "Gyldighetsområde",
+      "kort": "verdiene der modellen gir rimelige svar"
+    },
+    {
+      "begrep": "Ekstrapolering",
+      "kort": "å bruke modellen utenfor området dataene dekker"
+    },
+    {
+      "begrep": "SSB",
+      "kort": "Statistisk sentralbyrå, kilde til offisiell norsk statistikk"
+    },
+    {
+      "begrep": "Selvstendig arbeid",
+      "kort": "eget prosjekt med modellering innenfor et samfunnsfaglig tema"
+    },
+    {
+      "begrep": "Vurdere en modell",
+      "kort": "sjekke om den stemmer med data og virkelighet"
+    }
+  ]
 }

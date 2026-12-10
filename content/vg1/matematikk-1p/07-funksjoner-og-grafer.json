@@ -435,5 +435,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Funksjon",
+      "kort": "sammenheng der hver x-verdi gir nøyaktig én y-verdi"
+    },
+    {
+      "begrep": "f(x)",
+      "kort": "funksjonsverdien for en gitt x"
+    },
+    {
+      "begrep": "Definisjonsmengde",
+      "kort": "de x-verdiene funksjonen gjelder for"
+    },
+    {
+      "begrep": "Lineær funksjon",
+      "kort": "f(x) = ax + b, med en rett linje som graf"
+    },
+    {
+      "begrep": "Stigningstall",
+      "kort": "hvor mye y endrer seg når x øker med 1"
+    },
+    {
+      "begrep": "Konstantledd",
+      "kort": "verdien når x = 0, der grafen skjærer y-aksen"
+    },
+    {
+      "begrep": "Eksponentialfunksjon",
+      "kort": "f(x) = b · aˣ, med fast prosentvis endring per enhet"
+    },
+    {
+      "begrep": "Lineær vs. eksponentiell vekst",
+      "kort": "fast tall per enhet mot fast prosent per enhet"
+    },
+    {
+      "begrep": "Nullpunkt",
+      "kort": "x-verdi der grafen skjærer x-aksen"
+    },
+    {
+      "begrep": "Skjæringspunkt",
+      "kort": "der to grafer møtes"
+    },
+    {
+      "begrep": "Toppunkt",
+      "kort": "der grafen er høyest i et område"
+    },
+    {
+      "begrep": "Parabel",
+      "kort": "grafen til en andregradsfunksjon"
+    },
+    {
+      "begrep": "Nullpunkt(f)",
+      "kort": "GeoGebra-kommando som finner der grafen krysser x-aksen"
+    },
+    {
+      "begrep": "Skjæring(f, g)",
+      "kort": "GeoGebra-kommando som finner der to grafer krysser hverandre"
+    }
+  ]
 }

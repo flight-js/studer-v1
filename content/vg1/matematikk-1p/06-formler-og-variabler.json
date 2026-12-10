@@ -466,5 +466,43 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Variabel",
+      "kort": "størrelse som kan endre seg og ofte skrives med en bokstav"
+    },
+    {
+      "begrep": "Konstant",
+      "kort": "tall som er fast i situasjonen, som startprisen"
+    },
+    {
+      "begrep": "Formel",
+      "kort": "uttrykk som viser sammenhengen mellom størrelser"
+    },
+    {
+      "begrep": "KMI",
+      "kort": "kroppsmasseindeks: vekt i kg delt på høyden i meter i andre"
+    },
+    {
+      "begrep": "Snu en formel",
+      "kort": "å løse uttrykket med hensyn på en annen størrelse, som t = s/v"
+    },
+    {
+      "begrep": "Generalisere",
+      "kort": "å finne en sammenheng som gjelder alle tilfeller"
+    },
+    {
+      "begrep": "Bruttolønn",
+      "kort": "lønn før skatt og andre trekk"
+    },
+    {
+      "begrep": "Nettolønn",
+      "kort": "lønn etter skattetrekk, det som faktisk utbetales"
+    },
+    {
+      "begrep": "Vurdere svaret",
+      "kort": "å sjekke at enhet og størrelse er rimelige"
+    }
+  ]
 }

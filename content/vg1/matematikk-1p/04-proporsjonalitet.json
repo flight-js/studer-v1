@@ -436,5 +436,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Proporsjonale størrelser",
+      "kort": "to variabler der forholdet y/x alltid er det samme"
+    },
+    {
+      "begrep": "Proporsjonalitetskonstant",
+      "kort": "tallet k i y = kx eller y = k/x"
+    },
+    {
+      "begrep": "Graf ved proporsjonalitet",
+      "kort": "rett linje gjennom origo"
+    },
+    {
+      "begrep": "Omvendt proporsjonale størrelser",
+      "kort": "to variabler der produktet x · y alltid er det samme"
+    },
+    {
+      "begrep": "Hyperbel",
+      "kort": "krum graf for omvendt proporsjonalitet som nærmer seg aksene uten å treffe dem"
+    },
+    {
+      "begrep": "Dobling ved proporsjonalitet",
+      "kort": "når x blir dobbelt så stor, blir også y det"
+    },
+    {
+      "begrep": "Dobling ved omvendt proporsjonalitet",
+      "kort": "når x blir dobbelt så stor, halveres y"
+    },
+    {
+      "begrep": "Forhold",
+      "kort": "sammenligning av to størrelser ved divisjon, som 3 : 2"
+    },
+    {
+      "begrep": "Målestokk",
+      "kort": "forholdet mellom avstand på kart eller tegning og i virkeligheten"
+    },
+    {
+      "begrep": "1 : 50 000",
+      "kort": "1 cm på kartet er 500 m i virkeligheten"
+    },
+    {
+      "begrep": "Blandingsforhold 1 : 4",
+      "kort": "1 del av det ene og 4 deler av det andre"
+    },
+    {
+      "begrep": "Arbeidstimer",
+      "kort": "antall personer ganget med tiden hver bruker, ofte konstant for en jobb"
+    },
+    {
+      "begrep": "Lineær, men ikke proporsjonal",
+      "kort": "grafen er en rett linje som skjærer y-aksen et annet sted enn origo"
+    }
+  ]
 }

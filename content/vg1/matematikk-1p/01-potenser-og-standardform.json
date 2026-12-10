@@ -473,5 +473,43 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Potens",
+      "kort": "kort skrivemåte for et tall ganget med seg selv flere ganger, som 2⁵"
+    },
+    {
+      "begrep": "Grunntall og eksponent",
+      "kort": "tallet som ganges med seg selv, og antallet ganger det ganges"
+    },
+    {
+      "begrep": "Kvadratrot",
+      "kort": "det positive tallet som ganget med seg selv gir tallet, som √49 = 7"
+    },
+    {
+      "begrep": "Tredjerot",
+      "kort": "tallet som ganget med seg selv tre ganger gir tallet, som ∛27 = 3"
+    },
+    {
+      "begrep": "Standardform",
+      "kort": "skrivemåte a · 10ⁿ der 1 ≤ a < 10"
+    },
+    {
+      "begrep": "Multiplikasjon på standardform",
+      "kort": "gang tallfaktorene for seg og legg sammen tierpotensenes eksponenter"
+    },
+    {
+      "begrep": "Kilo, mega, giga",
+      "kort": "prefikser for 10³, 10⁶ og 10⁹"
+    },
+    {
+      "begrep": "Milli, mikro, nano",
+      "kort": "prefikser for 10⁻³, 10⁻⁶ og 10⁻⁹"
+    },
+    {
+      "begrep": "1,5E8 på kalkulatoren",
+      "kort": "slik regnemaskinen viser 1,5 · 10⁸"
+    }
+  ]
 }

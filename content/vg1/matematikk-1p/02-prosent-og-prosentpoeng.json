@@ -434,5 +434,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Prosent",
+      "kort": "hundredeler, slik at 25 % betyr 25 av 100, altså 0,25"
+    },
+    {
+      "begrep": "Finne prosentdelen",
+      "kort": "gang det hele med p/100, for eksempel 0,30 · 800"
+    },
+    {
+      "begrep": "Finne prosenten",
+      "kort": "del delen på det hele og gang med 100"
+    },
+    {
+      "begrep": "Finne det hele",
+      "kort": "del delen på prosenten som desimaltall, som 60 / 0,15"
+    },
+    {
+      "begrep": "Prosentvis endring",
+      "kort": "differansen mellom ny og gammel verdi delt på den gamle, ganget med 100 %"
+    },
+    {
+      "begrep": "Prosentpoeng",
+      "kort": "den absolutte forskjellen mellom to andeler oppgitt i %"
+    },
+    {
+      "begrep": "Prosent vs. prosentpoeng",
+      "kort": "fra 20 % til 25 %: absolutt endring 5, relativ endring 25 %"
+    },
+    {
+      "begrep": "Promille",
+      "kort": "tusendeler, slik at 3 ‰ betyr 0,003"
+    },
+    {
+      "begrep": "Promillegrensen for bilkjøring",
+      "kort": "0,2 ‰ i Norge"
+    },
+    {
+      "begrep": "Merverdiavgift (moms)",
+      "kort": "skatt på varer og tjenester som i Norge generelt er 25 %"
+    },
+    {
+      "begrep": "Legge til 25 % moms",
+      "kort": "gang prisen uten avgift med 1,25"
+    },
+    {
+      "begrep": "Trekke fra 25 % moms",
+      "kort": "del prisen med avgift på 1,25"
+    },
+    {
+      "begrep": "Rabatt på 30 %",
+      "kort": "gang prisen med 0,70"
+    },
+    {
+      "begrep": "+10 % og så −10 %",
+      "kort": "gir 1 % nedgang, fordi 1,10 · 0,90 = 0,99"
+    }
+  ]
 }

@@ -429,5 +429,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vekstfaktor ved økning",
+      "kort": "1 + p/100, for eksempel 1,08 når noe øker med 8 %"
+    },
+    {
+      "begrep": "Vekstfaktor ved nedgang",
+      "kort": "1 − p/100, for eksempel 0,85 når noe synker med 15 %"
+    },
+    {
+      "begrep": "Ny verdi",
+      "kort": "startbeløpet ganget med vekstfaktoren"
+    },
+    {
+      "begrep": "Opprinnelig verdi",
+      "kort": "sluttbeløpet delt på vekstfaktoren"
+    },
+    {
+      "begrep": "Flere endringer",
+      "kort": "gang vekstfaktorene med hverandre"
+    },
+    {
+      "begrep": "Renters rente",
+      "kort": "at opptjent avkastning legges til beløpet og selv gir avkastning"
+    },
+    {
+      "begrep": "Verdifall",
+      "kort": "at noe blir mindre verdt over tid, for eksempel en bil"
+    },
+    {
+      "begrep": "Avdrag",
+      "kort": "nedbetaling av selve lånebeløpet, uten renter"
+    },
+    {
+      "begrep": "Terminbeløp",
+      "kort": "renter pluss avdrag som betales for hver periode"
+    },
+    {
+      "begrep": "Serielån",
+      "kort": "lån med like store avdrag, slik at terminbeløpet synker"
+    },
+    {
+      "begrep": "Annuitetslån",
+      "kort": "lån med like store terminbeløp gjennom hele nedbetalingstiden"
+    },
+    {
+      "begrep": "Effektiv rente",
+      "kort": "den reelle årlige lånekostnaden, inkludert gebyrer og andre kostnader"
+    },
+    {
+      "begrep": "Forbrukslån",
+      "kort": "lån uten sikkerhet, ofte med svært høy rente"
+    },
+    {
+      "begrep": "Premiss",
+      "kort": "antakelse en beregning bygger på, som rente og tid"
+    }
+  ]
 }
