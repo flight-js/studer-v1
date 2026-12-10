@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jegere og sankere",
+      "kort": "mennesker som levde av jakt, fangst, fiske og sanking"
+    },
+    {
+      "begrep": "Den neolittiske revolusjon",
+      "kort": "overgangen til jordbruk for rundt 10 000 år siden"
+    },
+    {
+      "begrep": "Den fruktbare halvmåne",
+      "kort": "område i Midtøsten der jordbruket først oppsto"
+    },
+    {
+      "begrep": "Bofast",
+      "kort": "å slå seg ned på ett sted i stedet for å flytte rundt"
+    },
+    {
+      "begrep": "Overskudd",
+      "kort": "mer mat enn man trenger selv – grunnlag for handel og arbeidsdeling"
+    },
+    {
+      "begrep": "Arbeidsdeling",
+      "kort": "at ulike mennesker har ulike oppgaver"
+    },
+    {
+      "begrep": "Jordbruk i Norge",
+      "kort": "kom for rundt 6000 år siden"
+    },
+    {
+      "begrep": "Tørrfisk",
+      "kort": "viktig eksportvare fra Lofoten i middelalderen"
+    },
+    {
+      "begrep": "Uår",
+      "kort": "år med dårlige avlinger som kunne gi hungersnød"
+    },
+    {
+      "begrep": "Poteten",
+      "kort": "kom til Norge på 1700-tallet og reduserte sult"
+    },
+    {
+      "begrep": "Landbruksrevolusjonen",
+      "kort": "store økninger i avlingene på 1700- og 1800-tallet"
+    },
+    {
+      "begrep": "Den grønne revolusjon",
+      "kort": "nye sorter, kunstgjødsel og vanning fra 1960-tallet"
+    },
+    {
+      "begrep": "Kunstgjødsel",
+      "kort": "industrielt framstilt næring til jorda, som økte avlingene kraftig fra 1900-tallet"
+    },
+    {
+      "begrep": "Matsvinn",
+      "kort": "spiselig mat som kastes"
+    },
+    {
+      "begrep": "Matjord",
+      "kort": "det øverste jordlaget som er egnet til dyrking"
+    }
+  ]
 }

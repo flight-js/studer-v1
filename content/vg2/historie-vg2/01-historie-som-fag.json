@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Primærkilde",
+      "kort": "materiale fra den tiden som undersøkes, som brev og lover"
+    },
+    {
+      "begrep": "Sekundærkilde",
+      "kort": "senere framstilling, som lærebøker og forskning"
+    },
+    {
+      "begrep": "Beretning",
+      "kort": "det en kilde forteller om noe"
+    },
+    {
+      "begrep": "Levning",
+      "kort": "det en kilde viser om tiden den ble til i"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "vurdering av hvem som laget et dokument, når, hvorfor og hvor pålitelig det er"
+    },
+    {
+      "begrep": "Førstehåndskilde",
+      "kort": "beretning fra en som selv opplevde det som beskrives"
+    },
+    {
+      "begrep": "Taus kilde",
+      "kort": "grupper som har etterlatt seg lite skriftlig materiale, som fattige og kvinner"
+    },
+    {
+      "begrep": "Arkeologi",
+      "kort": "studiet av fortiden gjennom gjenstander og spor i jorda"
+    },
+    {
+      "begrep": "Periodisering",
+      "kort": "inndeling av fortiden i avgrensede tidsrom med felles kjennetegn"
+    },
+    {
+      "begrep": "Antikken",
+      "kort": "perioden ca. 800 f.Kr.–500 e.Kr., da gresk og romersk kultur preget Europa"
+    },
+    {
+      "begrep": "Middelalderen",
+      "kort": "perioden ca. 500–1500 i europeisk historie, mellom antikken og tidlig nytid"
+    },
+    {
+      "begrep": "Tidlig nytid",
+      "kort": "perioden ca. 1500–1800, med reformasjon, oppdagelsesreiser og enevelde"
+    },
+    {
+      "begrep": "Eurosentrisme",
+      "kort": "å se verden og fortiden ut fra europeiske verdier, med Europa som midtpunkt"
+    },
+    {
+      "begrep": "Glidende overganger",
+      "kort": "at perioder går gradvis over i hverandre"
+    },
+    {
+      "begrep": "Historisk spørsmål",
+      "kort": "utgangspunktet for å utforske fortiden"
+    }
+  ]
 }

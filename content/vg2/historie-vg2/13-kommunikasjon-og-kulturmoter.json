@@ -448,5 +448,63 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kileskrift",
+      "kort": "tegn trykket i leirtavler i Mesopotamia for over 5000 år siden"
+    },
+    {
+      "begrep": "Runer",
+      "kort": "tegn brukt til innskrifter i Norden fra rundt 200 e.Kr"
+    },
+    {
+      "begrep": "Johannes Gutenberg",
+      "kort": "utviklet boktrykk med løse typer omkring 1450"
+    },
+    {
+      "begrep": "Boktrykk og reformasjonen",
+      "kort": "trykte skrifter spredte Luthers ideer raskt over hele Europa"
+    },
+    {
+      "begrep": "Telegraf",
+      "kort": "gjorde det mulig å sende beskjeder på sekunder over store avstander"
+    },
+    {
+      "begrep": "NRK radio",
+      "kort": "startet i 1933"
+    },
+    {
+      "begrep": "NRK TV",
+      "kort": "ordinære fjernsynssendinger fra 1960"
+    },
+    {
+      "begrep": "World Wide Web",
+      "kort": "lansert i 1991 av Tim Berners-Lee ved CERN"
+    },
+    {
+      "begrep": "Kulturmøte",
+      "kort": "når mennesker med ulik bakgrunn, tro og skikker møtes og påvirker hverandre"
+    },
+    {
+      "begrep": "Vikingtiden",
+      "kort": "ca. 800–1050 – handel, plyndring og bosetting"
+    },
+    {
+      "begrep": "Den colombianske utvekslingen",
+      "kort": "spredning av planter, dyr og sykdommer mellom Amerika og Europa etter 1492"
+    },
+    {
+      "begrep": "Fornorsking",
+      "kort": "statens politikk for å assimilere samer, kvener og skogfinner i majoritetskulturen"
+    },
+    {
+      "begrep": "Flerkulturelt samfunn",
+      "kort": "land der mange språk, religioner og tradisjoner lever side om side"
+    },
+    {
+      "begrep": "Polarisering",
+      "kort": "at meninger og grupper trekkes lenger fra hverandre"
+    }
+  ]
 }

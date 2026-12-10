@@ -443,5 +443,55 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Minnekultur",
+      "kort": "måtene et samfunn husker og markerer fortiden på"
+    },
+    {
+      "begrep": "Minnesmerke",
+      "kort": "statue, stein eller tavle reist til ære for en person eller hendelse"
+    },
+    {
+      "begrep": "Nasjonsbygging",
+      "kort": "å skape felles identitet, symboler og historie for et folk"
+    },
+    {
+      "begrep": "Motstandskampen",
+      "kort": "innsatsen mot okkupantene under andre verdenskrig, sentral i norsk minnekultur"
+    },
+    {
+      "begrep": "Sammensatt historie",
+      "kort": "at fortiden har flere sider enn den enkle fortellingen"
+    },
+    {
+      "begrep": "Snublesteiner",
+      "kort": "messingplater i fortauet til minne om ofre for Holocaust"
+    },
+    {
+      "begrep": "Holocaust-senteret",
+      "kort": "institusjon i Oslo for studier av folkemord og minoriteter, i Villa Grande"
+    },
+    {
+      "begrep": "Glemte grupper",
+      "kort": "befolkningslag som sjelden har blitt minnet, som kvinner, arbeidere og minoriteter"
+    },
+    {
+      "begrep": "Sannhets- og forsoningskommisjonen",
+      "kort": "granskingen som i 2023 la fram rapport om fornorskingen av samer, kvener og skogfinner"
+    },
+    {
+      "begrep": "Edward Colston",
+      "kort": "slavehandler fra 1600-tallet hvis statue i Bristol ble revet ned i 2020"
+    },
+    {
+      "begrep": "Vanskelig fortid",
+      "kort": "deler av historien som er smertefulle eller skamfulle"
+    },
+    {
+      "begrep": "Lokal minnekultur",
+      "kort": "bygdetun, museer i nærmiljøet, plaketter og stedsnavn som holder fortiden levende"
+    }
+  ]
 }

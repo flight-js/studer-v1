@@ -429,5 +429,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Middelalderen",
+      "kort": "tiden mellom antikken og nytiden, fra ca. 500 til 1500"
+    },
+    {
+      "begrep": "Føydalisme",
+      "kort": "system der kongen ga jord (len) til adelsmenn mot troskap og militærtjeneste"
+    },
+    {
+      "begrep": "Len",
+      "kort": "jord eller rettigheter som en vasall fikk av kongen eller en annen herre"
+    },
+    {
+      "begrep": "Vasall",
+      "kort": "en som fikk len av en herre og lovet troskap og militærtjeneste til gjengjeld"
+    },
+    {
+      "begrep": "Livegne",
+      "kort": "bønder som var bundet til jorda og måtte arbeide for godseieren"
+    },
+    {
+      "begrep": "Stendersamfunnet",
+      "kort": "inndeling i presteskapet som ba, adelen som kjempet og bøndene som arbeidet"
+    },
+    {
+      "begrep": "Tiende",
+      "kort": "avgift til kirken på en tidel av avlingen"
+    },
+    {
+      "begrep": "Paven",
+      "kort": "lederen av den katolske kirken, med sete i Roma"
+    },
+    {
+      "begrep": "Kloster",
+      "kort": "fellesskap av munker eller nonner under faste regler, som kopierte bøker og drev skoler"
+    },
+    {
+      "begrep": "Det store skisma",
+      "kort": "delingen av kirken i en katolsk og en ortodoks del i 1054"
+    },
+    {
+      "begrep": "Korstogene",
+      "kort": "kristne krigstog for å erobre Jerusalem og Det hellige land, fra 1096 til 1291"
+    },
+    {
+      "begrep": "Hansaforbundet",
+      "kort": "sammenslutning av nordtyske handelsbyer som dominerte handelen i Østersjøen og Nordsjøen"
+    },
+    {
+      "begrep": "Laug",
+      "kort": "sammenslutning av håndverkere i samme fag i en by"
+    },
+    {
+      "begrep": "Karl den store",
+      "kort": "konge av Frankerriket som ble kronet til keiser av paven i år 800"
+    },
+    {
+      "begrep": "Svartedauden",
+      "kort": "pestepidemi fra 1347 som drepte en tredjedel til halvparten av Europas befolkning"
+    }
+  ]
 }

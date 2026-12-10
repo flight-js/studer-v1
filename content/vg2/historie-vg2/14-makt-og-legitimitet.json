@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Legitimitet",
+      "kort": "at makten blir sett på som rettmessig"
+    },
+    {
+      "begrep": "Føydalisme",
+      "kort": "system der kongen ga jord (len) til adelsmenn mot lojalitet og militær støtte"
+    },
+    {
+      "begrep": "Len",
+      "kort": "jord gitt av kongen til en adelsmann"
+    },
+    {
+      "begrep": "Tiende",
+      "kort": "skatt til kirken – en tidel av avlingen"
+    },
+    {
+      "begrep": "«Av Guds nåde»",
+      "kort": "uttrykk for at kongens makt kom fra Gud"
+    },
+    {
+      "begrep": "Borgerkrigstiden",
+      "kort": "ca. 1130–1240 – kamper om kongemakten i Norge"
+    },
+    {
+      "begrep": "Magnus Erlingsson",
+      "kort": "første norske konge som ble kronet av kirken (1160-årene)"
+    },
+    {
+      "begrep": "Magnus Lagabøtes landslov",
+      "kort": "felles lov for hele Norge fra 1274"
+    },
+    {
+      "begrep": "Sentralisering",
+      "kort": "at makten samles hos statens ledelse"
+    },
+    {
+      "begrep": "Eneveldet",
+      "kort": "kongen hadde all makt – innført i Danmark-Norge i 1660"
+    },
+    {
+      "begrep": "Kongeloven",
+      "kort": "eneveldets grunnlov fra 1665, som ga monarken all makt"
+    },
+    {
+      "begrep": "Thomas Hobbes",
+      "kort": "skrev Leviathan (1651) om behovet for en sterk hersker"
+    },
+    {
+      "begrep": "John Locke",
+      "kort": "filosof som mente mennesker har naturlige rettigheter"
+    },
+    {
+      "begrep": "Montesquieu",
+      "kort": "filosof som ville dele makten i tre (1748)"
+    },
+    {
+      "begrep": "Folkesuverenitet",
+      "kort": "prinsippet om at all legitim makt kommer fra innbyggerne"
+    }
+  ]
 }

@@ -421,5 +421,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dansketiden",
+      "kort": "perioden da Norge var i union med Danmark, 1380–1814"
+    },
+    {
+      "begrep": "Riksrådet",
+      "kort": "forsamlingen av norske stormenn og biskoper, avskaffet i 1536"
+    },
+    {
+      "begrep": "Reformasjonen i Danmark-Norge",
+      "kort": "overgangen til luthersk kristendom i 1536/1537, da kongen ble leder av kirken"
+    },
+    {
+      "begrep": "Christian 4.",
+      "kort": "konge 1588–1648 som grunnla Kristiansand, gjenreiste Oslo og startet sølvverket på Kongsberg"
+    },
+    {
+      "begrep": "Eneveldet",
+      "kort": "styreformen fra 1660 der kongen hadde all makt"
+    },
+    {
+      "begrep": "Kongeloven",
+      "kort": "grunnloven for eneveldet fra 1665: monarken var bundet bare av troen og rikets enhet"
+    },
+    {
+      "begrep": "Embetsmenn",
+      "kort": "kongens tjenestemenn, som prester, fogder og amtmenn, som styrte landet"
+    },
+    {
+      "begrep": "Christian 5.s Norske Lov",
+      "kort": "felles lov for Norge fra 1687"
+    },
+    {
+      "begrep": "Trelast",
+      "kort": "tømmer og bord, en av Norges viktigste eksportvarer i dansketiden"
+    },
+    {
+      "begrep": "Oppgangssag",
+      "kort": "vanndrevet sag som skar tømmer til bord for eksport"
+    },
+    {
+      "begrep": "Leilending",
+      "kort": "bonde som leide gården og betalte avgift til jordeieren"
+    },
+    {
+      "begrep": "Selveier",
+      "kort": "bonde som eier gården sin selv"
+    },
+    {
+      "begrep": "Pietismen",
+      "kort": "religiøs retning på 1700-tallet som la vekt på personlig tro; ga konfirmasjon i 1736"
+    },
+    {
+      "begrep": "Kieltraktaten",
+      "kort": "fredsavtalen 14. januar 1814 der den danske kongen måtte gi Norge til Sveriges konge"
+    },
+    {
+      "begrep": "Firehundreårsnatten",
+      "kort": "nasjonalromantisk betegnelse på dansketiden som en mørk tid for Norge"
+    }
+  ]
 }

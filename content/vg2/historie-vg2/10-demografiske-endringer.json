@@ -439,5 +439,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Demografi",
+      "kort": "læren om befolkningen: antall, alder, fødsler, dødsfall og flytting"
+    },
+    {
+      "begrep": "Svartedauden",
+      "kort": "pestepidemi som kom til Norge i 1349 og tok livet av rundt halvparten"
+    },
+    {
+      "begrep": "Ødegårder",
+      "kort": "gårdsbruk som ble lagt øde etter svartedauden"
+    },
+    {
+      "begrep": "«Freden, vaksinen og poteten»",
+      "kort": "biskop Tegnérs forklaring på den store befolkningsveksten på 1800-tallet"
+    },
+    {
+      "begrep": "Koppevaksine",
+      "kort": "beskyttelse mot en dødelig virussykdom, påbudt i Norge fra 1810"
+    },
+    {
+      "begrep": "Restauration",
+      "kort": "sluppen som i 1825 startet den organiserte utvandringen til Amerika"
+    },
+    {
+      "begrep": "Push- og pull-faktorer",
+      "kort": "forhold som presser folk ut og trekker dem til et nytt sted"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "at en større andel bor i byer"
+    },
+    {
+      "begrep": "Fallende fødselstall",
+      "kort": "følge av lavere barnedødelighet, utdanning, kvinner i arbeid og prevensjon"
+    },
+    {
+      "begrep": "Arbeidsinnvandring",
+      "kort": "flytting til Norge for å ta jobb, for eksempel fra Pakistan på 1970-tallet"
+    },
+    {
+      "begrep": "EU-utvidelsen 2004",
+      "kort": "ga mye arbeidsinnvandring fra Polen og Litauen"
+    },
+    {
+      "begrep": "Eldrebølgen",
+      "kort": "at andelen gamle i befolkningen øker fordi vi lever lenger og får færre barn"
+    },
+    {
+      "begrep": "Demografisk overgang",
+      "kort": "skiftet fra høye til lave fødsels- og dødsrater når et samfunn moderniseres"
+    }
+  ]
 }

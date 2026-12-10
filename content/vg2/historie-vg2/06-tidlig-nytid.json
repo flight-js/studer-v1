@@ -416,5 +416,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Tidlig nytid",
+      "kort": "tiden fra ca. 1500 til slutten av 1700-tallet"
+    },
+    {
+      "begrep": "Renessansen",
+      "kort": "«Gjenfødelse»: kulturell bevegelse fra Italia som tok opp igjen idealer fra antikken"
+    },
+    {
+      "begrep": "Humanisme",
+      "kort": "retning i renessansen som studerte antikke tekster og satte mennesket i sentrum"
+    },
+    {
+      "begrep": "Boktrykkerkunsten",
+      "kort": "teknikk med løse metalltyper, tatt i bruk av Johann Gutenberg rundt 1450"
+    },
+    {
+      "begrep": "Oppdagelsesreisene",
+      "kort": "europeiske sjøferder fra 1400-tallet som førte til kolonisering av andre verdensdeler"
+    },
+    {
+      "begrep": "Kolonisering",
+      "kort": "når en stat tar kontroll over og bosetter et område utenfor sitt eget land"
+    },
+    {
+      "begrep": "Atlantisk slavehandel",
+      "kort": "tvangstransporten av millioner av afrikanere til plantasjene i Amerika, 1500–1800-tallet"
+    },
+    {
+      "begrep": "Reformasjonen",
+      "kort": "bruddet med den katolske kirken som startet med Martin Luther i 1517"
+    },
+    {
+      "begrep": "Martin Luther",
+      "kort": "tysk munk som i 1517 kritiserte avlatshandelen og la grunnlaget for den protestantiske kirken"
+    },
+    {
+      "begrep": "Avlat",
+      "kort": "brev fra kirken som skulle gi tilgivelse for synder, ofte mot betaling"
+    },
+    {
+      "begrep": "Motreformasjonen",
+      "kort": "den katolske kirkens svar på Luthers brudd, med Tridentinerkonsilet og jesuittene"
+    },
+    {
+      "begrep": "Den vitenskapelige revolusjonen",
+      "kort": "overgangen på 1500- og 1600-tallet til kunnskap bygd på observasjon, eksperiment og matematikk"
+    },
+    {
+      "begrep": "Enevelde",
+      "kort": "styreform der kongen har all makt og ikke er bundet av andre institusjoner"
+    },
+    {
+      "begrep": "Gudsnåde",
+      "kort": "tanken om at kongens makt er gitt av Gud"
+    },
+    {
+      "begrep": "Trettiårskrigen",
+      "kort": "krig i Europa 1618–1648, delvis mellom katolikker og protestanter"
+    }
+  ]
 }
