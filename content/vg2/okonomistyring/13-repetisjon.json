@@ -1,0 +1,726 @@
+{
+  "id": "repetisjon",
+  "fagId": "okonomistyring",
+  "trinnId": "vg2",
+  "name": "Repetisjon av hele faget",
+  "intro": "Det viktigste fra alle temaene samlet – fint å gå gjennom før tentamen og eksamen.",
+  "kompetansemaal": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "sammendrag": "Økonomistyring handler om å holde orden på pengene i en virksomhet: velge riktig selskapsform, føre og avslutte regnskapet, analysere tallene, sette priser og planlegge og følge opp med budsjetter. Faget viser også hvordan teknologi, bærekraft og samfunnsansvar påvirker virksomhetenes økonomi.\n\n## Selskapsformer, ansvar og risiko\n\nValget av **selskapsform** avgjør hvem som har **ansvar** for gjelden, hvor stor **risiko** eierne tar, og hvordan overskuddet skattlegges. I et **enkeltpersonforetak (ENK)** har eieren **ubegrenset personlig ansvar**, men det er enkelt å starte og krever ingen startkapital. I et **ANS** har deltakerne **solidarisk** ansvar, mens de i et **DA** har **delt** ansvar for sin andel. Et **AS** krever minst **30 000 kr** i aksjekapital og et **ASA** minst **1 million kr**, og aksjonærene har **begrenset ansvar**. Et **samvirkeforetak (SA)** eies av medlemmene. Jo større risiko og kapitalbehov, desto viktigere er det å begrense eiernes ansvar.\n\n## Regnskapsfører og revisor\n\nAlle som driver næring, har **bokføringsplikt**, og mange har også **regnskapsplikt** og må lage et årsregnskap. Den som fører regnskap for andre som næring, må være **autorisert regnskapsfører**, godkjent av **Finanstilsynet**. **Revisoren** kontrollerer at regnskapet gir et riktig bilde, og skriver en **revisjonsberetning**. Revisoren må være **uavhengig**, arbeider med **stikkprøver** og vurderer **internkontrollen**. Aksjeselskaper har i utgangspunktet **revisjonsplikt**, men små AS kan velge den bort. Et ASA kan aldri velge bort revisjon.\n\n## Bilag og bokføring\n\nHver transaksjon dokumenteres med et **bilag** og føres etter **dobbelt bokholderi** på minst to kontoer i **Norsk Standard kontoplan**. Summen av **debet** er alltid lik summen av **kredit**. **Eiendeler** og **kostnader** øker på debet, mens **gjeld**, **egenkapital** og **inntekter** øker på kredit. **Journalen** viser transaksjonene i tidsrekkefølge, **hovedboka** sorterer dem per konto, og **saldobalansen** viser om debet og kredit stemmer. Regnskapsmaterialet skal som hovedregel oppbevares i fem år.\n\n## Merverdiavgift og varehandel\n\n**Merverdiavgift** legges på salg av de fleste varer og tjenester, og det er **sluttforbrukeren** som bærer den. Satsene er **25 %** (alminnelig), **15 %** (næringsmidler) og **12 %** (blant annet persontransport og kino). Virksomheten må registreres når omsetningen passerer **50 000 kr** på tolv måneder. **Utgående mva** på salget minus **inngående mva** på kjøpene gir beløpet i **mva-meldingen**. Med 25 % mva ganger du med **1,25** for å finne pris med mva, og mva-delen av et beløp med mva er **20 %**. Salgsinntekter og varekjøp føres alltid **uten mva**.\n\n## Årsoppgjøret\n\nI **årsoppgjøret** justeres regnskapet slik at resultatet og balansen per **31. desember** blir riktige. Det bygger på regnskapsprinsipper som **opptjeningsprinsippet**, **sammenstillingsprinsippet** og **forsiktighetsprinsippet**. Viktige **årsoppgjørsdisposisjoner** er **periodisering** av forskuddsbetalte og påløpte kostnader, **avskrivninger** av driftsmidler, **varetelling** og **tap på fordringer**. Ved **lineær avskrivning** er årlig avskrivning (anskaffelseskost − utrangeringsverdi) / levetid. I et ENK overføres årsresultatet til egenkapitalen, og **privatuttak** reduserer egenkapitalen.\n\n## Resultatregnskap og balanse\n\n**Resultatregnskapet** viser inntekter og kostnader for en periode: driftsinntekter − driftskostnader = **driftsresultat**, og etter finansinntekter og finanskostnader får vi **ordinært resultat før skatt**. **Balansen** er et **øyeblikksbilde** av eiendeler, egenkapital og gjeld, og **eiendeler = egenkapital + gjeld**. Eiendelene deles i **anleggsmidler** og **omløpsmidler**, og gjelden i **langsiktig** og **kortsiktig**. Kjøp av en maskin og avdrag på lån påvirker ikke resultatet, mens **avskrivninger** og **renter** gjør det. Et overskudd betyr ikke nødvendigvis penger i banken.\n\n## Regnskapsanalyse og nøkkeltall\n\nI en **regnskapsanalyse** regner man ut **nøkkeltall** for **lønnsomhet**, **likviditet** og **soliditet**. **Totalkapitalrentabilitet**, **egenkapitalrentabilitet** og **resultatgrad** måler lønnsomheten. **Likviditetsgrad 1** (omløpsmidler / kortsiktig gjeld) bør være over **2**, og **likviditetsgrad 2** (uten varelager) over **1**. **Egenkapitalandelen** og **gjeldsgraden** viser hvor solid virksomheten er. Nøkkeltallene må alltid sammenlignes med **tidligere år** og med virksomheter i **samme bransje**, og tommelfingerreglene er bare veiledende.\n\n## Priskalkulasjon\n\nPrisen i en handelsbedrift tar utgangspunkt i **inntakskosten**: innkjøpspris minus rabatter pluss frakt og toll. **Påslagsprosenten** regnes av inntakskosten og **avanseprosenten** av salgsprisen uten mva, så påslaget er alltid høyest i prosent. En **selvkostkalkyle** fordeler alle kostnader og legger til fortjeneste, mens en **bidragskalkyle** ser på **dekningsbidraget**: salgspris minus variable kostnader. **Dekningsgraden** er dekningsbidraget i prosent av salgsprisen. Til slutt må prisen vurderes mot **konkurrentene** og kundenes **betalingsvilje**.\n\n## Budsjettering\n\nEt **budsjett** er en plan uttrykt i tall som brukes til **planlegging**, **koordinering**, **motivasjon** og **kontroll**, og arbeidet starter som regel med **salgsbudsjettet**. **Resultatbudsjettet** viser inntekter og kostnader uten mva i den perioden de hører til, og avskrivninger er med. **Likviditetsbudsjettet** viser inn- og utbetalinger **med mva** når pengene faktisk kommer og går: inngående likviditet + innbetalinger − utbetalinger = utgående likviditet. **Kreditt**, **mva**, **avskrivninger** og **lån** gjør at budsjettene blir forskjellige, og en virksomhet kan ha overskudd og likevel gå tom for penger.\n\n## Budsjettkontroll\n\nI **budsjettkontrollen** sammenlignes regnskapet med budsjettet, og **avvik = regnskap − budsjett**. Et positivt avvik er **gunstig** for inntekter, men **ugunstig** for kostnader. I en **avviksanalyse** finner man årsakene, for eksempel pris, mengde, ytre forhold eller budsjettfeil. Et avvik i salgsinntekten kan deles i **mengdeavvik** og **prisavvik**. Virksomheten bør prioritere **vesentlige** avvik, vurdere om de er tilfeldige eller varige, og sette inn **tiltak** eller **revidere** budsjettet.\n\n## Teknologi, innovasjon og bærekraft\n\n**Skybaserte** regnskapsprogram, **EHF**-fakturaer, automatisk **bankavstemming** og **kunstig intelligens** gjør regnskapsarbeidet raskere og gir færre feil, og regnskapsførere bruker mer tid på **rådgivning**. En **forretningsmodell** beskriver hvordan virksomheten skaper verdi og tjener penger, for eksempel med **abonnement**, **plattform**, **delingsøkonomi** eller **produkt som tjeneste**. **Sirkulær økonomi** og bedre logistikk kan gjøre modellene mer **bærekraftige** økonomisk, sosialt og miljømessig, men virksomheter må unngå **grønnvasking**.\n\n## Interessegrupper og samfunnsansvar\n\n**Interessegrupper** er alle som påvirker eller blir påvirket av virksomheten: eiere, ansatte, kunder, leverandører, långivere, myndigheter og lokalsamfunnet. Interessene kan **kollidere**, og ledelsen må balansere dem. **Samfunnsansvar** betyr å ta ansvar for mennesker, samfunn og miljø også ut over det loven krever, for eksempel for arbeidsforholdene i **leverandørkjeden**. **Åpenhetsloven** krever at større virksomheter gjør **aktsomhetsvurderinger**. Samfunnsansvar kan koste på kort sikt, men gir ofte bedre **omdømme**.\n\n## Sammenhenger i faget\n\nTemaene henger sammen som en kjede. **Selskapsformen** avgjør ansvar, skatt og krav til regnskap og revisjon. **Bilagene** bokføres med **mva**, og i **årsoppgjøret** blir de til et **resultatregnskap** og en **balanse**. Disse tallene brukes i **regnskapsanalysen**, som igjen gir grunnlag for **priser** og **budsjetter**. **Budsjettkontrollen** sammenligner planene med regnskapet og fører til nye tiltak. Gjennom hele kjeden må virksomheten ta hensyn til **teknologi**, **bærekraft** og **interessegruppene**. Et viktig skille går mellom **resultat** (inntekter og kostnader) og **likviditet** (inn- og utbetalinger).\n\n## Huskeliste før prøven\n\n- Forklar ansvar og risiko i ENK, ANS, DA, AS og ASA.\n- Skill mellom regnskapsfører og revisor, og vit hvem som har revisjonsplikt.\n- Før enkle bilag med debet og kredit, også med inngående og utgående mva.\n- Regn med mva: × 1,25 for pris med mva og × 0,2 for mva-delen.\n- Gjør årsoppgjørsdisposisjoner: periodisering, avskrivninger, varetelling og tap på fordringer.\n- Sett opp resultatregnskap og balanse, og vit hvordan endringer påvirker dem.\n- Regn ut og tolk nøkkeltall for lønnsomhet, likviditet og soliditet.\n- Regn påslag, avanse, dekningsbidrag og dekningsgrad.\n- Sett opp resultatbudsjett og likviditetsbudsjett, og forklar forskjellene.\n- Beregn avvik, mengdeavvik og prisavvik, og foreslå tiltak.\n- Gi eksempler på nye forretningsmodeller, bærekraft og samfunnsansvar.",
+  "flashcards": [
+    {
+      "term": "Ubegrenset personlig ansvar",
+      "def": "Eieren må dekke virksomhetens gjeld med egen formue, som i ENK og ANS."
+    },
+    {
+      "term": "Solidarisk ansvar",
+      "def": "En kreditor kan kreve hele gjelden av én deltaker i et ANS."
+    },
+    {
+      "term": "Begrenset ansvar",
+      "def": "Aksjonærene i AS og ASA risikerer bare det de har skutt inn."
+    },
+    {
+      "term": "Autorisasjonsplikt",
+      "def": "Den som fører regnskap for andre som næring, må være autorisert av Finanstilsynet."
+    },
+    {
+      "term": "Revisjonsberetning",
+      "def": "Revisorens uttalelse om at årsregnskapet gir et riktig bilde og følger regelverket."
+    },
+    {
+      "term": "Dobbelt bokholderi",
+      "def": "Hver transaksjon føres på minst to kontoer, og debet er alltid lik kredit."
+    },
+    {
+      "term": "Saldobalanse",
+      "def": "Liste over alle kontoene med saldo. Summen av debet skal være lik summen av kredit."
+    },
+    {
+      "term": "Utgående mva",
+      "def": "Mva virksomheten legger på salget og skylder staten (konto 2700)."
+    },
+    {
+      "term": "Inngående mva",
+      "def": "Mva virksomheten betaler ved kjøp og får fradrag for (konto 2710)."
+    },
+    {
+      "term": "Periodisering",
+      "def": "Å føre inntekter og kostnader i den perioden de hører til, uansett når de betales."
+    },
+    {
+      "term": "Lineær avskrivning",
+      "def": "(anskaffelseskost − utrangeringsverdi) / levetid. Like stor avskrivning hvert år."
+    },
+    {
+      "term": "Balanseligningen",
+      "def": "Eiendeler = egenkapital + gjeld."
+    },
+    {
+      "term": "Driftsresultat",
+      "def": "Driftsinntekter minus driftskostnader."
+    },
+    {
+      "term": "Likviditetsgrad 1",
+      "def": "Omløpsmidler / kortsiktig gjeld. Bør etter tommelfingerregelen være over 2."
+    },
+    {
+      "term": "Egenkapitalandel",
+      "def": "Egenkapital / totalkapital · 100. Jo høyere, desto mer solid."
+    },
+    {
+      "term": "Påslag og avanse",
+      "def": "Påslag regnes i prosent av inntakskosten, avanse i prosent av salgsprisen uten mva."
+    },
+    {
+      "term": "Dekningsbidrag",
+      "def": "Salgspris minus variable kostnader per enhet."
+    },
+    {
+      "term": "Likviditetsbudsjett",
+      "def": "Viser inn- og utbetalinger med mva når pengene faktisk kommer og går."
+    },
+    {
+      "term": "Avvik",
+      "def": "Regnskap minus budsjett. Positivt avvik er gunstig for inntekter og ugunstig for kostnader."
+    },
+    {
+      "term": "Samfunnsansvar",
+      "def": "Å ta ansvar for mennesker, samfunn og miljø også ut over det loven krever."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q01",
+      "text": "Hvilken selskapsform gir eierne begrenset ansvar?",
+      "options": [
+        "Enkeltpersonforetak (ENK)",
+        "Ansvarlig selskap (ANS)",
+        "Aksjeselskap (AS)",
+        "Selskap med delt ansvar (DA)"
+      ],
+      "correct": 2,
+      "explain": "Aksjonærene risikerer bare det de har skutt inn."
+    },
+    {
+      "id": "q02",
+      "text": "Hva er hovedoppgaven til en revisor?",
+      "options": [
+        "Å kontrollere at regnskapet gir et riktig bilde",
+        "Å føre regnskapet for virksomheten",
+        "Å beregne skatten til eierne",
+        "Å lage budsjettet"
+      ],
+      "correct": 0,
+      "explain": "Det er regnskapsføreren som fører regnskapet."
+    },
+    {
+      "id": "q03",
+      "text": "Hvordan føres et varekjøp på kreditt med 25 % mva?",
+      "options": [
+        "Debet bank, kredit varekjøp",
+        "Debet varekjøp og inngående mva, kredit leverandørgjeld",
+        "Debet leverandørgjeld, kredit varekjøp",
+        "Debet salgsinntekt, kredit bank"
+      ],
+      "correct": 1,
+      "explain": "Varekjøpet føres uten mva, og mva-en føres som inngående mva."
+    },
+    {
+      "id": "q04",
+      "text": "En vare koster 800 kr uten mva. Hva koster den med 25 % mva?",
+      "options": [
+        "820 kr",
+        "880 kr",
+        "960 kr",
+        "1 000 kr"
+      ],
+      "correct": 3,
+      "explain": "800 · 1,25 = 1 000 kr."
+    },
+    {
+      "id": "q05",
+      "text": "Hvilken mva-sats gjelder for mat og drikke i butikk?",
+      "options": [
+        "25 %",
+        "12 %",
+        "15 %",
+        "0 %"
+      ],
+      "correct": 2,
+      "explain": "15 % gjelder næringsmidler."
+    },
+    {
+      "id": "q06",
+      "text": "En maskin koster 200 000 kr, har levetid på fire år og ingen utrangeringsverdi. Hva er årlig lineær avskrivning?",
+      "options": [
+        "50 000 kr",
+        "40 000 kr",
+        "80 000 kr",
+        "200 000 kr"
+      ],
+      "correct": 0,
+      "explain": "200 000 / 4 = 50 000 kr."
+    },
+    {
+      "id": "q07",
+      "text": "Hvordan påvirker et avdrag på et lån resultatet?",
+      "options": [
+        "Resultatet går ned med hele avdraget",
+        "Resultatet påvirkes ikke",
+        "Resultatet går opp",
+        "Resultatet går ned med halve avdraget"
+      ],
+      "correct": 1,
+      "explain": "Bank og gjeld minker like mye. Det er rentene som er en kostnad."
+    },
+    {
+      "id": "q08",
+      "text": "Hva viser balansen?",
+      "options": [
+        "Inntekter og kostnader for et år",
+        "Inn- og utbetalinger per måned",
+        "Planlagte tall for neste år",
+        "Eiendeler, egenkapital og gjeld på et bestemt tidspunkt"
+      ],
+      "correct": 3,
+      "explain": "Balansen er et øyeblikksbilde, vanligvis per 31. desember."
+    },
+    {
+      "id": "q09",
+      "text": "Likviditetsgrad 1 er 1,2. Hva kan det tyde på?",
+      "options": [
+        "At virksomheten er svært lønnsom",
+        "At virksomheten har lite egenkapital",
+        "At virksomheten kan få problemer med å betale regningene i tide",
+        "At virksomheten har for lite varelager"
+      ],
+      "correct": 2,
+      "explain": "Tommelfingerregelen er at likviditetsgrad 1 bør være over 2."
+    },
+    {
+      "id": "q10",
+      "text": "Inntakskosten er 300 kr og påslaget 40 %. Hva er salgsprisen uten mva?",
+      "options": [
+        "420 kr",
+        "340 kr",
+        "375 kr",
+        "525 kr"
+      ],
+      "correct": 0,
+      "explain": "300 · 1,4 = 420 kr."
+    },
+    {
+      "id": "q11",
+      "text": "Hva er dekningsbidrag?",
+      "options": [
+        "Salgspris minus alle kostnader",
+        "Salgspris minus variable kostnader",
+        "Faste kostnader delt på antall enheter",
+        "Fortjenesten etter skatt"
+      ],
+      "correct": 1,
+      "explain": "Dekningsbidraget skal dekke de faste kostnadene og gi fortjeneste."
+    },
+    {
+      "id": "q12",
+      "text": "Hvilken post står bare i resultatbudsjettet?",
+      "options": [
+        "Avdrag på lån",
+        "Kjøp av maskin",
+        "Mva til staten",
+        "Avskrivninger"
+      ],
+      "correct": 3,
+      "explain": "Avskrivninger er en kostnad, men ingen utbetaling."
+    },
+    {
+      "id": "q13",
+      "text": "Kostnadene ble 20 000 kr høyere enn budsjettert. Hva slags avvik er det?",
+      "options": [
+        "Et gunstig avvik",
+        "Et prisavvik på inntektene",
+        "Et ugunstig avvik",
+        "Ikke noe avvik"
+      ],
+      "correct": 2,
+      "explain": "Høyere kostnader enn planlagt er ugunstig."
+    },
+    {
+      "id": "q14",
+      "text": "Hva er grønnvasking?",
+      "options": [
+        "Å framstille seg som mer miljøvennlig enn man er",
+        "Å resirkulere produkter",
+        "Å kutte utslipp fra transport",
+        "Å rapportere etter åpenhetsloven"
+      ],
+      "correct": 0,
+      "explain": "Villedende miljøpåstander i reklame er i strid med markedsføringsloven."
+    }
+  ],
+  "mindmap": {
+    "label": "Økonomistyring",
+    "children": [
+      {
+        "label": "Selskapsformer",
+        "children": [
+          {
+            "label": "ENK, ANS, DA"
+          },
+          {
+            "label": "AS og ASA: begrenset ansvar"
+          },
+          {
+            "label": "Risiko og kapital"
+          }
+        ]
+      },
+      {
+        "label": "Regnskapsfører og revisor",
+        "children": [
+          {
+            "label": "Autorisasjonsplikt"
+          },
+          {
+            "label": "Revisjonsberetning"
+          },
+          {
+            "label": "Revisjonsplikt"
+          }
+        ]
+      },
+      {
+        "label": "Bilag og bokføring",
+        "children": [
+          {
+            "label": "Debet = kredit"
+          },
+          {
+            "label": "Kontoplan"
+          },
+          {
+            "label": "Saldobalanse"
+          }
+        ]
+      },
+      {
+        "label": "Merverdiavgift",
+        "children": [
+          {
+            "label": "25, 15 og 12 %"
+          },
+          {
+            "label": "Utgående − inngående mva"
+          },
+          {
+            "label": "× 1,25 og × 0,2"
+          }
+        ]
+      },
+      {
+        "label": "Årsoppgjøret",
+        "children": [
+          {
+            "label": "Periodisering"
+          },
+          {
+            "label": "Avskrivninger"
+          },
+          {
+            "label": "Varetelling og tap på fordringer"
+          }
+        ]
+      },
+      {
+        "label": "Resultat og balanse",
+        "children": [
+          {
+            "label": "Driftsresultat"
+          },
+          {
+            "label": "Eiendeler = egenkapital + gjeld"
+          },
+          {
+            "label": "Resultat er ikke likviditet"
+          }
+        ]
+      },
+      {
+        "label": "Regnskapsanalyse",
+        "children": [
+          {
+            "label": "Lønnsomhet"
+          },
+          {
+            "label": "Likviditet"
+          },
+          {
+            "label": "Soliditet"
+          }
+        ]
+      },
+      {
+        "label": "Priskalkulasjon",
+        "children": [
+          {
+            "label": "Påslag og avanse"
+          },
+          {
+            "label": "Selvkost og bidrag"
+          },
+          {
+            "label": "Markedet"
+          }
+        ]
+      },
+      {
+        "label": "Budsjettering",
+        "children": [
+          {
+            "label": "Resultatbudsjett"
+          },
+          {
+            "label": "Likviditetsbudsjett"
+          },
+          {
+            "label": "Kreditt og mva"
+          }
+        ]
+      },
+      {
+        "label": "Budsjettkontroll",
+        "children": [
+          {
+            "label": "Avvik = regnskap − budsjett"
+          },
+          {
+            "label": "Mengde- og prisavvik"
+          },
+          {
+            "label": "Tiltak"
+          }
+        ]
+      },
+      {
+        "label": "Teknologi og bærekraft",
+        "children": [
+          {
+            "label": "Automatisering"
+          },
+          {
+            "label": "Nye forretningsmodeller"
+          },
+          {
+            "label": "Sirkulær økonomi"
+          }
+        ]
+      },
+      {
+        "label": "Interessegrupper og samfunnsansvar",
+        "children": [
+          {
+            "label": "Interessekonflikter"
+          },
+          {
+            "label": "Åpenhetsloven"
+          },
+          {
+            "label": "Lokalt og globalt"
+          }
+        ]
+      }
+    ]
+  },
+  "miniprove": {
+    "minutter": 45,
+    "quizRefs": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q06",
+      "q07",
+      "q08",
+      "q09",
+      "q10",
+      "q11",
+      "q12",
+      "q13",
+      "q14"
+    ],
+    "ekstra": [
+      {
+        "id": "m01",
+        "type": "sant-usant",
+        "text": "I et ANS kan en kreditor kreve hele gjelden av én deltaker.",
+        "correct": true,
+        "explain": "Deltakerne har solidarisk ansvar."
+      },
+      {
+        "id": "m02",
+        "type": "sant-usant",
+        "text": "Et ASA kan velge bort revisjon hvis det er lite.",
+        "correct": false,
+        "explain": "Det er bare små AS som kan velge bort revisjon. Et ASA kan aldri gjøre det."
+      },
+      {
+        "id": "m03",
+        "type": "flervalg",
+        "text": "Hvor stor er mva-delen av 1 250 kr inkludert 25 % mva?",
+        "options": [
+          "312,50 kr",
+          "250 kr",
+          "200 kr",
+          "125 kr"
+        ],
+        "correct": 1,
+        "explain": "1 250 · 0,2 = 250 kr."
+      },
+      {
+        "id": "m04",
+        "type": "sant-usant",
+        "text": "Et overskudd i resultatregnskapet betyr alltid at virksomheten har mye penger i banken.",
+        "correct": false,
+        "explain": "Salg på kreditt, investeringer og avdrag kan gjøre at det er lite penger selv med overskudd."
+      },
+      {
+        "id": "m05",
+        "type": "flervalg",
+        "text": "Hva er avanseprosenten når salgsprisen uten mva er 500 kr og inntakskosten 400 kr?",
+        "options": [
+          "25 %",
+          "10 %",
+          "20 %",
+          "80 %"
+        ],
+        "correct": 2,
+        "explain": "Avansen er 100 kr, og 100 / 500 = 20 %."
+      },
+      {
+        "id": "m06",
+        "type": "sant-usant",
+        "text": "Åpenhetsloven krever at større virksomheter gjør aktsomhetsvurderinger i leverandørkjeden.",
+        "correct": true,
+        "explain": "De må også svare på spørsmål om arbeidsforhold og menneskerettigheter."
+      }
+    ],
+    "skriv": [
+      {
+        "id": "s01",
+        "text": "To venner vil starte et firma som leier ut utstyr til festivaler. Investeringen er stor, og de vil kanskje ta inn flere eiere senere. Vurder hvilken selskapsform de bør velge.",
+        "fasit": "ENK passer ikke fordi de er to eiere. I ANS og DA har de ubegrenset ansvar, i ANS solidarisk, noe som er risikabelt når investeringen er stor. Et AS gir begrenset ansvar, krever minst 30 000 kr i aksjekapital og gjør det enkelt å ta inn nye eiere ved å selge aksjer. Ulempen er strengere krav til styre, regnskap og eventuelt revisjon. AS er derfor det beste valget.",
+        "kriterier": [
+          "Vurderer ansvar og risiko i minst to selskapsformer.",
+          "Begrunner valget med risiko, kapitalbehov og nye eiere."
+        ],
+        "temaer": [
+          "selskapsformer"
+        ]
+      },
+      {
+        "id": "s02",
+        "text": "Forklar forskjellen på en regnskapsfører og en revisor, og hvorfor revisoren må være uavhengig.",
+        "fasit": "Regnskapsføreren lager regnskapet: bokfører bilag, beregner mva og setter opp årsregnskapet. Den som fører regnskap for andre som næring, må være autorisert av Finanstilsynet. Revisoren kontrollerer at regnskapet gir et riktig bilde, og skriver en revisjonsberetning. Revisoren må være uavhengig for at eiere, banker og myndigheter skal kunne stole på kontrollen, og kan derfor ikke kontrollere et regnskap revisoren selv har ført.",
+        "kriterier": [
+          "Forklarer oppgavene til begge.",
+          "Begrunner kravet om uavhengighet."
+        ],
+        "temaer": [
+          "regnskapsforer-og-revisor"
+        ]
+      },
+      {
+        "id": "s03",
+        "text": "Før disse transaksjonene med debet og kredit og riktige kontoer: a) Kontantsalg av varer for 20 000 kr + 25 % mva. b) Varekjøp på kreditt for 8 000 kr + 25 % mva. c) Betaling av leverandørgjelden i b).",
+        "fasit": "a) Debet 1920 Bank 25 000, kredit 3000 Salgsinntekt 20 000 og kredit 2700 Utgående mva 5 000. b) Debet 4300 Varekjøp 8 000, debet 2710 Inngående mva 2 000 og kredit 2400 Leverandørgjeld 10 000. c) Debet 2400 Leverandørgjeld 10 000, kredit 1920 Bank 10 000.",
+        "kriterier": [
+          "Fører alle tre transaksjonene med riktige kontoer og beløp.",
+          "Fører salgsinntekt og varekjøp uten mva og mva-en på egne kontoer."
+        ],
+        "temaer": [
+          "bilag-og-bokforing",
+          "merverdiavgift-og-varehandel"
+        ]
+      },
+      {
+        "id": "s04",
+        "text": "En virksomhet har 60 000 kr i utgående mva og 38 000 kr i inngående mva i en periode. Regn ut mva-oppgjøret, og forklar hvorfor det er sluttforbrukeren som bærer avgiften.",
+        "fasit": "60 000 − 38 000 = 22 000 kr skal betales til staten. Hvert ledd i kjeden får fradrag for mva på kjøpene og betaler bare avgift av verdiøkningen sin. Sluttforbrukeren får ikke fradrag, så hele avgiften ligger i prisen forbrukeren betaler.",
+        "kriterier": [
+          "Regner ut oppgjøret riktig.",
+          "Forklarer fradragsretten og hvorfor sluttforbrukeren bærer avgiften."
+        ],
+        "temaer": [
+          "merverdiavgift-og-varehandel"
+        ]
+      },
+      {
+        "id": "s05",
+        "text": "Forklar tre årsoppgjørsdisposisjoner og hvorfor de er nødvendige for å få riktig resultat.",
+        "fasit": "Periodisering: Husleie for januar betalt i desember er en forskuddsbetalt kostnad og en eiendel, ikke en kostnad i år. Avskrivninger: Kostnaden for driftsmidler fordeles over levetiden. Varetelling: Varekostnaden blir inngående beholdning + varekjøp − utgående beholdning. Tap på fordringer kan også nevnes. Disposisjonene er nødvendige fordi opptjenings- og sammenstillingsprinsippet krever at inntekter og kostnader føres i riktig periode.",
+        "kriterier": [
+          "Forklarer tre disposisjoner med eksempler.",
+          "Knytter dem til regnskapsprinsippene og riktig resultat."
+        ],
+        "temaer": [
+          "arsoppgjoret"
+        ]
+      },
+      {
+        "id": "s06",
+        "text": "Et ENK har egenkapital på 250 000 kr per 1.1., årsresultat på 180 000 kr og privatuttak på 120 000 kr. Regn ut egenkapitalen per 31.12., og forklar hvorfor privatuttaket ikke påvirker resultatet.",
+        "fasit": "250 000 + 180 000 − 120 000 = 310 000 kr. Privatuttak er eierens uttak av verdier fra virksomheten og ikke en kostnad ved driften. Det reduserer egenkapitalen og banken, men ikke resultatet.",
+        "kriterier": [
+          "Regner ut egenkapitalen riktig.",
+          "Forklarer at privatuttak ikke er en kostnad."
+        ],
+        "temaer": [
+          "arsoppgjoret",
+          "resultatregnskap-og-balanse"
+        ]
+      },
+      {
+        "id": "s07",
+        "text": "Forklar hvordan disse hendelsene påvirker resultat og balanse: kjøp av en varebil med bankpenger, avskrivning av varebilen og betaling av renter på et lån.",
+        "fasit": "Kjøpet: Varebilen (anleggsmiddel) øker og banken minker like mye, så resultatet påvirkes ikke. Avskrivningen: en kostnad som gjør resultatet lavere, og bilens bokførte verdi minker. Rentene: en finanskostnad som gjør resultatet lavere, og banken minker.",
+        "kriterier": [
+          "Forklarer virkningen på resultatet for alle tre hendelsene.",
+          "Forklarer virkningen på balansen for alle tre hendelsene."
+        ],
+        "temaer": [
+          "resultatregnskap-og-balanse"
+        ]
+      },
+      {
+        "id": "s08",
+        "text": "En virksomhet har omløpsmidler på 900 000 kr, hvorav varelager 500 000 kr, og kortsiktig gjeld på 400 000 kr. Regn ut likviditetsgrad 1 og 2, og vurder likviditeten.",
+        "fasit": "Likviditetsgrad 1 = 900 000 / 400 000 = 2,25, altså over tommelfingerregelen på 2. Likviditetsgrad 2 = 400 000 / 400 000 = 1,0, akkurat på grensen. Likviditeten ser tilfredsstillende ut, men mye er bundet i varelager. Tallene bør sammenlignes med tidligere år og med bransjen.",
+        "kriterier": [
+          "Regner ut begge nøkkeltallene riktig.",
+          "Vurderer likviditeten ut fra tommelfingerreglene og varelageret."
+        ],
+        "temaer": [
+          "regnskapsanalyse"
+        ]
+      },
+      {
+        "id": "s09",
+        "text": "Hvorfor bør nøkkeltall sammenlignes med tidligere år og med andre virksomheter i samme bransje? Gi eksempler.",
+        "fasit": "Ett nøkkeltall alene gir ikke hele bildet. Sammenligning med tidligere år viser om utviklingen går riktig vei, for eksempel om egenkapitalandelen synker. Normalt nivå varierer mellom bransjer: En dagligvarebutikk har lav resultatgrad, men stort salg, mens en konsulentbedrift kan ha høy resultatgrad. Tommelfingerreglene er bare veiledende.",
+        "kriterier": [
+          "Forklarer hvorfor utvikling over tid er viktig.",
+          "Forklarer bransjeforskjeller med et eksempel."
+        ],
+        "temaer": [
+          "regnskapsanalyse",
+          "resultatregnskap-og-balanse"
+        ]
+      },
+      {
+        "id": "s10",
+        "text": "En butikk har en inntakskost på 600 kr for en jakke og bruker 60 % påslag. Regn ut salgspris uten mva, avanse, avanseprosent og pris med 25 % mva.",
+        "fasit": "Salgspris uten mva: 600 · 1,6 = 960 kr. Avanse: 960 − 600 = 360 kr. Avanseprosent: 360 / 960 · 100 = 37,5 %. Pris med mva: 960 · 1,25 = 1 200 kr.",
+        "kriterier": [
+          "Regner ut alle fire størrelsene riktig.",
+          "Viser at avanseprosenten regnes av salgsprisen."
+        ],
+        "temaer": [
+          "priskalkulasjon"
+        ]
+      },
+      {
+        "id": "s11",
+        "text": "Sammenlign selvkostkalkyle og bidragskalkyle. Når passer hver av dem best?",
+        "fasit": "En selvkostkalkyle legger alle kostnader, også en andel av de faste, til inntakskosten og legger til fortjeneste. Den sikrer at alle kostnader blir dekket ved planlagt salg, men det er vanskelig å fordele de faste kostnadene riktig. Den passer når man setter en normalpris. En bidragskalkyle ser på dekningsbidraget, salgspris minus variable kostnader, og passer ved tilbud, kampanjer og kortsiktige beslutninger. I begge tilfeller må markedet og konkurrentene vurderes.",
+        "kriterier": [
+          "Forklarer begge metodene.",
+          "Vurderer når hver metode passer best."
+        ],
+        "temaer": [
+          "priskalkulasjon"
+        ]
+      },
+      {
+        "id": "s12",
+        "text": "En butikk regner med salg på 80 000 kr uten mva i mars, og kundene betaler i april. Forklar hvordan salget føres i resultatbudsjettet og i likviditetsbudsjettet.",
+        "fasit": "I resultatbudsjettet føres 80 000 kr som salgsinntekt i mars, uten mva og i perioden salget hører til. I likviditetsbudsjettet blir det ingen innbetaling i mars, men en innbetaling på 100 000 kr i april, med 25 % mva. Forskjellen skyldes kreditt og mva.",
+        "kriterier": [
+          "Fører salget riktig i begge budsjettene.",
+          "Forklarer forskjellen med kreditt og mva."
+        ],
+        "temaer": [
+          "budsjettering"
+        ]
+      },
+      {
+        "id": "s13",
+        "text": "Forklar hvorfor en virksomhet kan budsjettere med overskudd og likevel gå tom for penger.",
+        "fasit": "Resultatbudsjettet viser inntekter og kostnader, mens likviditetsbudsjettet viser når pengene kommer inn og går ut. Kunder som kjøper på kreditt, betaler senere. Investeringer og avdrag er utbetalinger, men ikke kostnader, og mva må betales til staten. Varelager binder også penger. Derfor kan det bli negativ likviditet selv med overskudd, og virksomheten trenger begge budsjettene.",
+        "kriterier": [
+          "Forklarer forskjellen på resultat og likviditet.",
+          "Gir minst to konkrete årsaker."
+        ],
+        "temaer": [
+          "budsjettering",
+          "resultatregnskap-og-balanse"
+        ]
+      },
+      {
+        "id": "s14",
+        "text": "Budsjettet var salg av 2 000 enheter à 150 kr. Faktisk ble det solgt 2 200 enheter à 140 kr. Regn ut totalt avvik, mengdeavvik og prisavvik, og forklar hva avvikene betyr.",
+        "fasit": "Budsjett: 300 000 kr. Faktisk: 308 000 kr. Totalt avvik: +8 000 kr (gunstig). Mengdeavvik: (2 200 − 2 000) · 150 = +30 000 kr (gunstig). Prisavvik: (140 − 150) · 2 200 = −22 000 kr (ugunstig). Summen blir +8 000 kr. Butikken solgte flere enheter, men til lavere pris, for eksempel på grunn av en kampanje.",
+        "kriterier": [
+          "Regner ut alle tre avvikene riktig.",
+          "Tolker hva avvikene betyr for virksomheten."
+        ],
+        "temaer": [
+          "budsjettkontroll"
+        ]
+      },
+      {
+        "id": "s15",
+        "text": "Hvordan har ny teknologi endret regnskapsarbeidet, og hvilke muligheter og utfordringer gir det? Gi også ett eksempel på en bærekraftig forretningsmodell.",
+        "fasit": "EHF-fakturaer leses rett inn, bankavstemming skjer automatisk, kunstig intelligens foreslår konto, og rapportene kommer i sanntid. Det sparer tid, gir færre feil og gjør at regnskapsførere kan bruke mer tid på rådgivning. Utfordringene er datasikkerhet, personvern og at jobbene endrer seg. Et eksempel på en bærekraftig modell er en klesbutikk som leier ut og reparerer klær, i tråd med sirkulær økonomi.",
+        "kriterier": [
+          "Beskriver konkrete endringer og både muligheter og utfordringer.",
+          "Gir et relevant eksempel på en bærekraftig forretningsmodell."
+        ],
+        "temaer": [
+          "teknologi-og-barekraft"
+        ]
+      },
+      {
+        "id": "s16",
+        "text": "En klesbutikkjede vil kutte kostnader ved å bytte til en leverandør med lavere priser i et land med lave lønninger. Drøft saken ut fra interessegruppene og samfunnsansvaret.",
+        "fasit": "Eierne kan få høyere overskudd, og kundene lavere priser. Samtidig kan arbeidsforholdene hos den nye leverandøren være dårlige. Åpenhetsloven krever at større virksomheter gjør aktsomhetsvurderinger i leverandørkjeden, og avsløringer kan skade omdømmet og føre til at kunder og ansatte forsvinner. Kjeden bør undersøke leverandøren, stille krav til arbeidsforholdene og følge dem opp før den bestemmer seg.",
+        "kriterier": [
+          "Drøfter saken fra flere interessegruppers ståsted.",
+          "Trekker inn samfunnsansvar og åpenhetsloven.",
+          "Kommer fram til en begrunnet konklusjon."
+        ],
+        "temaer": [
+          "interessegrupper-og-samfunnsansvar",
+          "teknologi-og-barekraft"
+        ]
+      }
+    ]
+  },
+  "kvalitet": {
+    "status": "utkast",
+    "merknader": []
+  }
+}
