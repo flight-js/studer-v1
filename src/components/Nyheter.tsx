@@ -63,7 +63,7 @@ const NYHETER: Nyhet[] = [
   {
     ikon: Pokal,
     tittel: "Poeng, rangeringer og merker",
-    tekst: "Konkurrer med skolen din, hold rekka og bruk poengene på ting som temaet Sakura.",
+    tekst: "Konkurrer med skolen din, hold rekka og bruk poengene på temaer som Nordlys og Galakse, flammer og merker.",
     href: "/konkurranse",
   },
   {
