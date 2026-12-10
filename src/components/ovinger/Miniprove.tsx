@@ -105,7 +105,9 @@ export function Miniprove({
 
   // Ny prøve hver gang: KI lager nye skriveoppgaver per nivå (se
   // hentNyMiniprove). aktivProve er prøven som tas nå (null: oppgavebanken).
-  const kanNy = kanLageNy(temaId);
+  // Har eleven valgt bare noen temaer i repetisjonen (lagre: false), brukes
+  // oppgavebanken – KI-prøven dekker hele faget.
+  const kanNy = kanLageNy(temaId) && lagre;
   const [nye, setNye] = useState<Partial<Record<Vanskelighet, NyProve>>>({});
   const [aktivProve, setAktivProve] = useState<string | null>(null);
   const aktivProveRef = useRef<string | null>(null);

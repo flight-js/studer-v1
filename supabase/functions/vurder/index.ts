@@ -130,7 +130,8 @@ async function generertOppgave(
     .eq("tema_id", temaId)
     .eq("status", "klar")
     .maybeSingle();
-  type Oppgave = { nokkel: string; tekst: string; fasit: string; kriterier: string[] };
+  // kilder: i repetisjonen av hele faget, temaet oppgaven handler om.
+  type Oppgave = { nokkel: string; tekst: string; fasit: string; kriterier: string[]; kilder?: string[] };
   const prove = data as unknown as { niva: Vanskelighet; oppgaver: Oppgave[] | null; temaer: Rad["temaer"] } | null;
   const oppgave = prove?.oppgaver?.find((o) => o.nokkel === nokkel);
   if (!prove || !oppgave) return null;
@@ -139,7 +140,7 @@ async function generertOppgave(
     fasit: oppgave.fasit,
     kriterier: oppgave.kriterier ?? [],
     vanskelighet: prove.niva,
-    temaer: prove.temaer,
+    temaer: { ...prove.temaer, navn: oppgave.kilder?.[0] ?? prove.temaer.navn },
   };
 }
 

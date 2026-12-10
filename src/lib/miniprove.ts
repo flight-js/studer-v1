@@ -66,7 +66,8 @@ export function tilgjengeligeNivaer(temaId: string, skriv: Skriveoppgave[], nye 
 // Ny miniprøve hver gang (serverfunksjonen «ny-miniprove»): KI lager nye
 // skriveoppgaver til eleven for temaet og nivået. Eleven har én aktiv prøve per
 // tema og nivå – den leverte lages det en ny av, den som ikke er levert, får
-// eleven igjen. Bare vanlige temaer, ikke repetisjonen eller egne temaer.
+// eleven igjen. Vanlige temaer og repetisjonen av hele faget (der hører hver
+// oppgave til ett tema, kilder), ikke egne temaer.
 //   henter – spørsmålet er sendt
 //   lager  – KI-en jobber (spør igjen om litt)
 //   klar   – prøven er klar
@@ -78,7 +79,7 @@ export type NyProve =
   | { status: "grense"; grunn: string }
   | { status: "klar"; id: string; skriv: Skriveoppgave[] };
 
-export const kanLageNy = (temaId: string) => !erEgetTema(temaId) && temaId.split(":")[1] !== REPETISJON;
+export const kanLageNy = (temaId: string) => !erEgetTema(temaId);
 
 // levert: id-en til prøven eleven nettopp leverte, så neste kan lages.
 export async function hentNyMiniprove(temaId: string, niva: Vanskelighet, levert?: string): Promise<NyProve> {
@@ -89,12 +90,23 @@ export async function hentNyMiniprove(temaId: string, niva: Vanskelighet, levert
     // går ikke over av seg selv.
     return res instanceof Response && [400, 401, 403, 404, 503].includes(res.status) ? { status: "av" } : { status: "feil" };
   }
-  const d = data as { status?: string; id?: string; grunn?: string; oppgaver?: { nokkel: string; tekst: string }[] };
+  const d = data as {
+    status?: string;
+    id?: string;
+    grunn?: string;
+    oppgaver?: { nokkel: string; tekst: string; kilder?: string[] }[];
+  };
   if (d?.status === "klar" && d.id && Array.isArray(d.oppgaver) && d.oppgaver.length) {
     return {
       status: "klar",
       id: d.id,
-      skriv: d.oppgaver.map((o) => ({ nokkel: o.nokkel, tekst: o.tekst, kjerne: true, kilder: null, vanskelighet: niva })),
+      skriv: d.oppgaver.map((o) => ({
+        nokkel: o.nokkel,
+        tekst: o.tekst,
+        kjerne: true,
+        kilder: o.kilder ?? null,
+        vanskelighet: niva,
+      })),
     };
   }
   if (d?.status === "lager") return { status: "lager" };

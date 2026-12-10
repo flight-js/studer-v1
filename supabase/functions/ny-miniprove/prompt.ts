@@ -5,8 +5,10 @@ export type Vanskelighet = "enkel" | "middels" | "vanskelig";
 
 export const NIVAER: Vanskelighet[] = ["enkel", "middels", "vanskelig"];
 
-// Antall skriveoppgaver per nivå – samme som i src/lib/miniprove.ts (ANTALL).
+// Antall skriveoppgaver per nivå – samme som i src/lib/miniprove.ts (ANTALL og
+// ANTALL_REPETISJON). Repetisjonen av hele faget er en lengre prøve.
 export const ANTALL: Record<Vanskelighet, number> = { enkel: 5, middels: 5, vanskelig: 4 };
+export const ANTALL_REPETISJON: Record<Vanskelighet, number> = { enkel: 10, middels: 10, vanskelig: 8 };
 const MAKS_KRITERIER: Record<Vanskelighet, number> = { enkel: 3, middels: 3, vanskelig: 4 };
 
 export type Tema = {
@@ -20,7 +22,12 @@ export type Tema = {
 
 export type Eksempel = { tekst: string; fasit: string; vanskelighet: Vanskelighet };
 
-export type Oppgave = { nokkel: string; tekst: string; fasit: string; kriterier: string[] };
+// kilder: i repetisjonen, temaet oppgaven handler om.
+export type Utkast = { tekst: string; fasit: string; kriterier: string[]; kilder?: string[] };
+export type Oppgave = Utkast & { nokkel: string };
+
+// Ett tema i repetisjonen av hele faget.
+export type Del = { navn: string; intro: string; kompetansemaal: string[]; sammendrag: string };
 
 const NIVA: Record<Vanskelighet, string> = {
   enkel:
@@ -79,6 +86,55 @@ export function lagMelding(t: Tema, niva: Vanskelighet, eksempler: Eksempel[], t
   return deler.filter(Boolean).join("\n\n");
 }
 
+// Repetisjonen av hele faget: én oppgave per plass, om temaet som står der.
+// plasser er temaene i rekkefølge (samme tema kan stå flere ganger). Hvert
+// tema beskrives én gang, med et kortere utdrag av sammendraget.
+export function lagRepetisjonsmelding(
+  f: { trinn: string; fag: string },
+  niva: Vanskelighet,
+  plasser: Del[],
+  eksempler: Eksempel[],
+  tidligere: string[]
+) {
+  const vis = (e: Eksempel) => `${kutt(e.tekst, 500)}\n  Fasit: ${kutt(e.fasit, 700)}`;
+  const temaer = [...new Set(plasser)];
+  const plass = Math.floor(12000 / temaer.length);
+  const samme = eksempler.filter((e) => e.vanskelighet === niva).slice(0, 4);
+  const andre = eksempler.filter((e) => e.vanskelighet !== niva).slice(0, samme.length ? 2 : 4);
+  const deler = [
+    `Trinn: ${f.trinn}`,
+    `Fag: ${f.fag}`,
+    "Dette er en repetisjon av hele faget, som en tentamen. Oppgavene skal handle om ulike temaer i faget.",
+    `Nivå: ${NIVA[niva]}`,
+    `Lag nøyaktig ${plasser.length} oppgaver, én for hver plass under og i samme rekkefølge. Hver oppgave handler om temaet på sin plass. Står samme tema på flere plasser, skal oppgavene ta for seg ulike deler av det.\n${plasser
+      .map((p, i) => `${i + 1}. ${p.navn}`)
+      .join("\n")}`,
+    `Kriterier per oppgave: 1–${MAKS_KRITERIER[niva]}`,
+    `Temaene:\n\n${temaer
+      .map(
+        (t) =>
+          `## ${t.navn}\n${t.intro}${
+            t.kompetansemaal.length ? `\nKompetansemål:\n${t.kompetansemaal.map((k) => `- ${k}`).join("\n")}` : ""
+          }\nUtdrag av sammendraget:\n"""\n${kutt(t.sammendrag, plass)}\n"""`
+      )
+      .join("\n\n")}`,
+    samme.length
+      ? `Oppgaver på dette nivået fra oppgavebanken – mal for nivå og form, ikke gjenbruk dem:\n${samme
+          .map((e) => `- ${vis(e)}`)
+          .join("\n")}`
+      : "",
+    andre.length
+      ? `Oppgaver på andre nivåer – for å se forskjellen på nivåene, ikke gjenbruk dem:\n${andre
+          .map((e) => `- [${e.vanskelighet}] ${vis(e)}`)
+          .join("\n")}`
+      : "",
+    tidligere.length
+      ? `Oppgaver eleven har hatt før på dette nivået – lag andre:\n${tidligere.map((s) => `- ${kutt(s, 200)}`).join("\n")}`
+      : "",
+  ];
+  return deler.filter(Boolean).join("\n\n");
+}
+
 export const FORMAT = {
   type: "json_schema",
   json_schema: {
@@ -130,18 +186,19 @@ const ryddTekst = (v: unknown) =>
         .trim()
     : "";
 
-// Godkjenner modellens oppgaver. Gir nøyaktig ANTALL[niva] oppgaver med nøkler
-// g1, g2, …, eller null hvis det er for få gyldige.
-export function ryddOppgaver(r: Record<string, unknown> | null, niva: Vanskelighet): Oppgave[] | null {
+// De gyldige oppgavene i modellens svar. kilder: temaet for hver plass, i samme
+// rekkefølge som oppgavene (repetisjonen) – settes før ugyldige fjernes.
+export function gyldigeOppgaver(r: Record<string, unknown> | null, niva: Vanskelighet, kilder?: string[]): Utkast[] {
   const liste = Array.isArray(r?.oppgaver) ? (r.oppgaver as Record<string, unknown>[]) : [];
-  const gyldige = liste
-    .map((o) => ({
+  return liste
+    .map((o, i) => ({
       tekst: ryddTekst(o?.tekst),
       fasit: ryddTekst(o?.fasit),
       kriterier: (Array.isArray(o?.kriterier) ? o.kriterier : [])
         .map(ryddTekst)
         .filter((k) => k.length >= 3 && k.length <= 300)
         .slice(0, MAKS_KRITERIER[niva]),
+      ...(kilder?.[i] ? { kilder: [kilder[i]] } : {}),
     }))
     .filter(
       (o) =>
@@ -152,7 +209,16 @@ export function ryddOppgaver(r: Record<string, unknown> | null, niva: Vanskeligh
         o.kriterier.length >= 1 &&
         !LATEX.test(o.tekst + o.fasit)
     );
-  const unike = gyldige.filter((o, i) => gyldige.findIndex((p) => p.tekst === o.tekst) === i);
-  if (unike.length < ANTALL[niva]) return null;
-  return unike.slice(0, ANTALL[niva]).map((o, i) => ({ nokkel: `g${i + 1}`, ...o }));
 }
+
+// Fjerner like oppgaver og gir dem nøklene g1, g2, … Høyst antall oppgaver,
+// eller null hvis det er færre enn minst.
+export function nummerer(liste: Utkast[], antall: number, minst = antall): Oppgave[] | null {
+  const unike = liste.filter((o, i) => liste.findIndex((p) => p.tekst === o.tekst) === i);
+  if (unike.length < minst) return null;
+  return unike.slice(0, antall).map((o, i) => ({ nokkel: `g${i + 1}`, ...o }));
+}
+
+// Godkjenner modellens oppgaver for et vanlig tema: nøyaktig ANTALL[niva].
+export const ryddOppgaver = (r: Record<string, unknown> | null, niva: Vanskelighet) =>
+  nummerer(gyldigeOppgaver(r, niva), ANTALL[niva]);

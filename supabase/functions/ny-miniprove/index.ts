@@ -12,8 +12,10 @@
 // Eleven har høyst én aktiv prøve per tema og nivå. Er den ikke levert, får
 // eleven den samme igjen – det lages ingen ny før den er levert. En ny prøve
 // lages i bakgrunnen (EdgeRuntime.waitUntil). Fasiten sendes aldri herfra –
-// den kommer fra «vurder» sammen med rettingen. Bare vanlige temaer (ikke
-// repetisjonen av hele faget eller egne temaer). Krever abonnement.
+// den kommer fra «vurder» sammen med rettingen. Gjelder vanlige temaer og
+// repetisjonen av hele faget (ikke egne temaer). I repetisjonen trekkes
+// temaene fra hele faget og fordeles på oppgavene, og prøven lages i to kall
+// samtidig. Krever abonnement.
 //
 // Hemmeligheter og innstillinger (i tillegg til AI_API_KEY og AI_BASE_URL fra «chat»):
 //   AI_MODELL_MINIPROVE          standard AI_MODELL, ellers gpt-6-luna
@@ -25,11 +27,17 @@
 
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
 import {
+  ANTALL_REPETISJON,
+  type Del,
   type Eksempel,
   FORMAT,
+  gyldigeOppgaver,
   lagMelding,
+  lagRepetisjonsmelding,
   lesJson,
   NIVAER,
+  nummerer,
+  type Oppgave,
   ryddOppgaver,
   SYSTEM,
   type Vanskelighet,
@@ -79,21 +87,41 @@ async function sha256(tekst: string) {
 }
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
-// '<fag>:<slug>' – ikke egne temaer («egne:<uuid>») eller repetisjonen.
+// '<fag>:<slug>' – også repetisjonen ('<fag>:repetisjon'), ikke egne temaer («egne:<uuid>»).
 const TEMA = /^[a-z0-9-]+:[a-z0-9-]+$/;
-const erVanligTema = (id: string) => TEMA.test(id) && !id.startsWith("egne:") && !id.endsWith(":repetisjon");
+const REPETISJON = ":repetisjon";
+const erTema = (id: string) => TEMA.test(id) && !id.startsWith("egne:");
 
-type Lagret = { nokkel: string; tekst: string };
+type Lagret = { nokkel: string; tekst: string; kilder?: string[] };
 const utenFasit = (oppgaver: unknown): Lagret[] =>
-  (Array.isArray(oppgaver) ? oppgaver : []).map((o: Lagret) => ({ nokkel: o.nokkel, tekst: o.tekst }));
+  (Array.isArray(oppgaver) ? oppgaver : []).map((o: Lagret) => ({
+    nokkel: o.nokkel,
+    tekst: o.tekst,
+    ...(o.kilder ? { kilder: o.kilder } : {}),
+  }));
 
+type Maal = { nr: number; kort: string }[] | null;
+type FagRad = { navn: string; kompetansemaal: Maal; trinn: { navn: string } };
 type TemaRad = {
   navn: string;
   intro: string;
   publisert: boolean;
   kompetansemaal: number[] | null;
-  fag: { navn: string; kompetansemaal: { nr: number; kort: string }[] | null; trinn: { navn: string } };
+  fag: FagRad;
 };
+
+// Kompetansemålene et tema peker på (nummer), med teksten fra faget.
+const maalFor = (nr: number[] | null, fag: Maal) =>
+  (nr ?? []).map((n) => (fag ?? []).find((k) => k.nr === n)?.kort).filter((k): k is string => !!k);
+
+function stokk<T>(liste: T[]): T[] {
+  const a = [...liste];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
 
 // Oppgavebanken for temaet. Uten kolonnen vanskelighet (migrasjonen
 // miniprove_vanskelighet er ikke kjørt, 42703) er alle «enkel».
@@ -143,6 +171,106 @@ async function spor(system: string, melding: string, sikkerhetsId: string): Prom
   return typeof svarfraKi?.content === "string" ? svarfraKi.content : "";
 }
 
+// Et vanlig tema: oppgavene bygger på temaets sammendrag.
+async function forTema(
+  admin: SupabaseClient,
+  temaId: string,
+  niva: Vanskelighet,
+  bank: Eksempel[],
+  tidligere: string[],
+  sikkerhetsId: string
+): Promise<Oppgave[] | null> {
+  const [temaSvar, innholdSvar] = await Promise.all([
+    admin
+      .from("temaer")
+      .select("navn, intro, publisert, kompetansemaal, fag(navn, kompetansemaal, trinn(navn))")
+      .eq("id", temaId)
+      .maybeSingle(),
+    admin.from("tema_innhold").select("sammendrag").eq("tema_id", temaId).maybeSingle(),
+  ]);
+  const tema = temaSvar.data as unknown as TemaRad | null;
+  if (!tema?.publisert) throw new Error("temaet finnes ikke eller er ikke publisert");
+  const melding = lagMelding(
+    {
+      trinn: tema.fag.trinn.navn,
+      fag: tema.fag.navn,
+      tema: tema.navn,
+      intro: tema.intro,
+      kompetansemaal: maalFor(tema.kompetansemaal, tema.fag.kompetansemaal),
+      sammendrag: (innholdSvar.data as { sammendrag: string } | null)?.sammendrag ?? "",
+    },
+    niva,
+    bank,
+    tidligere
+  );
+  return ryddOppgaver(lesJson(await spor(SYSTEM, melding, sikkerhetsId)), niva);
+}
+
+// Repetisjonen av hele faget: temaene trekkes tilfeldig og fordeles på
+// oppgavene (har faget færre temaer enn oppgaver, får noen temaer flere), så
+// hver prøve dekker faget litt annerledes. Oppgavene står i temaenes
+// rekkefølge. Prøven lages i to kall samtidig, så den blir klar raskere og
+// holder seg innenfor tidsgrensen.
+async function forRepetisjon(
+  admin: SupabaseClient,
+  temaId: string,
+  niva: Vanskelighet,
+  bank: Eksempel[],
+  tidligere: string[],
+  sikkerhetsId: string
+): Promise<Oppgave[] | null> {
+  const fagId = temaId.slice(0, -REPETISJON.length);
+  const [repSvar, temaerSvar] = await Promise.all([
+    admin.from("temaer").select("publisert, fag(navn, kompetansemaal, trinn(navn))").eq("id", temaId).maybeSingle(),
+    admin
+      .from("temaer")
+      .select("id, navn, intro, kompetansemaal")
+      .eq("fag_id", fagId)
+      .eq("publisert", true)
+      .neq("slug", "repetisjon")
+      .order("sortering"),
+  ]);
+  const rep = repSvar.data as unknown as { publisert: boolean; fag: FagRad } | null;
+  if (!rep?.publisert) throw new Error("temaet finnes ikke eller er ikke publisert");
+  type Rad = { id: string; navn: string; intro: string; kompetansemaal: number[] | null };
+  const alle = (temaerSvar.data ?? []) as Rad[];
+  if (!alle.length) throw new Error("faget har ingen publiserte temaer");
+
+  const antall = ANTALL_REPETISJON[niva];
+  const stokket = stokk(alle);
+  const valgte = Array.from({ length: antall }, (_, i) => stokket[i % stokket.length]).sort(
+    (a, b) => alle.indexOf(a) - alle.indexOf(b)
+  );
+  const ider = [...new Set(valgte.map((t) => t.id))];
+  const { data: innhold } = await admin.from("tema_innhold").select("tema_id, sammendrag").in("tema_id", ider);
+  const sammendrag = new Map(
+    ((innhold ?? []) as { tema_id: string; sammendrag: string }[]).map((r) => [r.tema_id, r.sammendrag])
+  );
+  const deler = new Map<string, Del>(
+    alle
+      .filter((t) => ider.includes(t.id))
+      .map((t) => [
+        t.id,
+        {
+          navn: t.navn,
+          intro: t.intro,
+          kompetansemaal: maalFor(t.kompetansemaal, rep.fag.kompetansemaal),
+          sammendrag: sammendrag.get(t.id) ?? "",
+        },
+      ])
+  );
+  const plasser = valgte.map((t) => deler.get(t.id)!);
+  const halv = Math.ceil(plasser.length / 2);
+  const biter = [plasser.slice(0, halv), plasser.slice(halv)];
+  const fag = { trinn: rep.fag.trinn.navn, fag: rep.fag.navn };
+  const svarene = await Promise.all(
+    biter.map((bit) => spor(SYSTEM, lagRepetisjonsmelding(fag, niva, bit, bank, tidligere), sikkerhetsId))
+  );
+  const utkast = svarene.flatMap((s, i) => gyldigeOppgaver(lesJson(s), niva, biter[i].map((p) => p.navn)));
+  // Én oppgave kan falle bort (for eksempel med LaTeX) uten at hele prøven må lages på nytt.
+  return nummerer(utkast, antall, antall - 1);
+}
+
 // Lager prøven. Kjører etter at svaret er sendt. Feiler noe, merkes prøven som
 // feilet (teller ikke mot grensen), og appen bruker oppgavebanken.
 async function lag(
@@ -154,13 +282,7 @@ async function lag(
   sikkerhetsId: string
 ) {
   try {
-    const [temaSvar, innholdSvar, bank, tidligereSvar] = await Promise.all([
-      admin
-        .from("temaer")
-        .select("navn, intro, publisert, kompetansemaal, fag(navn, kompetansemaal, trinn(navn))")
-        .eq("id", temaId)
-        .maybeSingle(),
-      admin.from("tema_innhold").select("sammendrag").eq("tema_id", temaId).maybeSingle(),
+    const [bank, tidligereSvar] = await Promise.all([
       hentBank(admin, temaId),
       admin
         .from("genererte_miniprover")
@@ -173,30 +295,12 @@ async function lag(
         .order("opprettet", { ascending: false })
         .limit(2),
     ]);
-    const tema = temaSvar.data as unknown as TemaRad | null;
-    if (!tema?.publisert) throw new Error("temaet finnes ikke eller er ikke publisert");
-    const mal = tema.fag.kompetansemaal ?? [];
-    const kompetansemaal = (tema.kompetansemaal ?? [])
-      .map((nr) => mal.find((k) => k.nr === nr)?.kort)
-      .filter((k): k is string => !!k);
     const tidligere = ((tidligereSvar.data ?? []) as { oppgaver: unknown }[]).flatMap((r) =>
       utenFasit(r.oppgaver).map((o) => o.tekst)
     );
-
-    const melding = lagMelding(
-      {
-        trinn: tema.fag.trinn.navn,
-        fag: tema.fag.navn,
-        tema: tema.navn,
-        intro: tema.intro,
-        kompetansemaal,
-        sammendrag: (innholdSvar.data as { sammendrag: string } | null)?.sammendrag ?? "",
-      },
-      niva,
-      bank,
-      tidligere
-    );
-    const oppgaver = ryddOppgaver(lesJson(await spor(SYSTEM, melding, sikkerhetsId)), niva);
+    const oppgaver = temaId.endsWith(REPETISJON)
+      ? await forRepetisjon(admin, temaId, niva, bank, tidligere, sikkerhetsId)
+      : await forTema(admin, temaId, niva, bank, tidligere, sikkerhetsId);
     if (!oppgaver) throw new Error("for få gyldige oppgaver fra modellen");
 
     const { error } = await admin
@@ -235,7 +339,7 @@ Deno.serve(async (req) => {
     return svar(400, { feil: "ugyldig" });
   }
   if (
-    typeof temaId !== "string" || temaId.length > 200 || !erVanligTema(temaId) ||
+    typeof temaId !== "string" || temaId.length > 200 || !erTema(temaId) ||
     typeof niva !== "string" || !NIVAER.includes(niva as Vanskelighet) ||
     (levert !== undefined && levert !== null && (typeof levert !== "string" || !UUID.test(levert)))
   ) {
