@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Analyse",
+      "kort": "å undersøke hvordan teksten er bygd opp"
+    },
+    {
+      "begrep": "Tolkning",
+      "kort": "å finne ut hva teksten betyr – tema og budskap"
+    },
+    {
+      "begrep": "Komposisjon",
+      "kort": "hvordan handlingen er bygd opp"
+    },
+    {
+      "begrep": "Synsvinkel",
+      "kort": "hvem sitt perspektiv handlingen fortelles fra"
+    },
+    {
+      "begrep": "Indirekte karakteristikk",
+      "kort": "personen beskrives gjennom handlinger og replikker"
+    },
+    {
+      "begrep": "Motiv",
+      "kort": "den konkrete situasjonen i teksten"
+    },
+    {
+      "begrep": "Tema",
+      "kort": "det overordnede emnet teksten handler om"
+    },
+    {
+      "begrep": "Lyrisk jeg",
+      "kort": "stemmen som taler i et dikt"
+    },
+    {
+      "begrep": "Besjeling",
+      "kort": "ting eller natur får menneskelige egenskaper"
+    },
+    {
+      "begrep": "Tekstnær lesning",
+      "kort": "tolkning som bygger bare på verket selv, uten kontekst"
+    },
+    {
+      "begrep": "Biografisk lesning",
+      "kort": "tolkning som trekker inn forfatterens liv"
+    },
+    {
+      "begrep": "Kontekstuell lesning",
+      "kort": "verket tolkes i lys av tiden og samfunnet det ble skrevet i"
+    },
+    {
+      "begrep": "Sammenligningsgrunnlag",
+      "kort": "det to tekster har felles og kan holdes opp mot hverandre ut fra"
+    },
+    {
+      "begrep": "Punkt for punkt",
+      "kort": "sammenligning aspekt for aspekt"
+    },
+    {
+      "begrep": "Litterær presens",
+      "kort": "man bruker nåtid når man skriver om handlingen i en tekst"
+    }
+  ]
 }

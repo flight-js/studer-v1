@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Essay",
+      "kort": "utforskende og reflekterende tekst med personlig stemme"
+    },
+    {
+      "begrep": "Forsøk",
+      "kort": "betydningen av ordet essay"
+    },
+    {
+      "begrep": "Michel de Montaigne",
+      "kort": "franskmann som ga ut Essais i 1580"
+    },
+    {
+      "begrep": "Personlig stemme",
+      "kort": "skriveren bruker «jeg» og viser egen undring"
+    },
+    {
+      "begrep": "Utforskende tekst",
+      "kort": "skriving som prøver ut tanker og perspektiver uten å konkludere"
+    },
+    {
+      "begrep": "Konkret og allment",
+      "kort": "essayet beveger seg mellom egne erfaringer og store spørsmål"
+    },
+    {
+      "begrep": "Assosiativ tankegang",
+      "kort": "ideene går fra det ene til det andre, men med en rød tråd"
+    },
+    {
+      "begrep": "Rød tråd",
+      "kort": "sammenhengen som leseren kan følge gjennom teksten"
+    },
+    {
+      "begrep": "Åpen avslutning",
+      "kort": "teksten ender med refleksjon eller et spørsmål, ikke en fast konklusjon"
+    },
+    {
+      "begrep": "Fagartikkel",
+      "kort": "saklig tekst som greier ut og drøfter med konklusjon"
+    },
+    {
+      "begrep": "Kåseri",
+      "kort": "personlig og humoristisk tekst som skal underholde"
+    },
+    {
+      "begrep": "Inngang",
+      "kort": "konkret start som vekker nysgjerrighet"
+    },
+    {
+      "begrep": "Referat",
+      "kort": "gjenfortelling, som ikke bør dominere et essay"
+    },
+    {
+      "begrep": "Refleksjon",
+      "kort": "å tenke gjennom og vurdere noe fra flere sider"
+    },
+    {
+      "begrep": "Perspektiv",
+      "kort": "en måte å se et tema på"
+    }
+  ]
 }

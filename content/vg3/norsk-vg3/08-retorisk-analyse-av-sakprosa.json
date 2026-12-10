@@ -432,5 +432,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Retorisk analyse",
+      "kort": "undersøkelse av hvordan en tekst prøver å overbevise, og om den lykkes"
+    },
+    {
+      "begrep": "Retorisk situasjon",
+      "kort": "avsender, mottaker, formål, kanal og kontekst"
+    },
+    {
+      "begrep": "Etos",
+      "kort": "appell gjennom avsenderens troverdighet"
+    },
+    {
+      "begrep": "Patos",
+      "kort": "appell til følelser"
+    },
+    {
+      "begrep": "Logos",
+      "kort": "appell til fornuften med fakta og logikk"
+    },
+    {
+      "begrep": "Kairos",
+      "kort": "rett tidspunkt og tilpasning til situasjonen"
+    },
+    {
+      "begrep": "Hovedpåstand",
+      "kort": "det teksten vil at leseren skal mene"
+    },
+    {
+      "begrep": "Belegg",
+      "kort": "det som støtter en påstand"
+    },
+    {
+      "begrep": "Hjemmel",
+      "kort": "den ofte uuttalte forutsetningen som knytter belegg og påstand"
+    },
+    {
+      "begrep": "Stråmann",
+      "kort": "å angripe en forvrengt versjon av motpartens syn"
+    },
+    {
+      "begrep": "Personangrep",
+      "kort": "å gå løs på motdebattanten i stedet for argumentene"
+    },
+    {
+      "begrep": "Falsk dilemma",
+      "kort": "å late som det bare finnes to alternativer"
+    },
+    {
+      "begrep": "Glidebaneargument",
+      "kort": "å påstå at ett steg uunngåelig fører til katastrofe"
+    },
+    {
+      "begrep": "Konnotasjon",
+      "kort": "assosiasjonene et ord vekker utover den egentlige betydningen"
+    },
+    {
+      "begrep": "Retorisk spørsmål",
+      "kort": "en henvendelse som ikke krever svar, men som skal få tilhøreren til å tenke"
+    }
+  ]
 }

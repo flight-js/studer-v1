@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Utforskende samtale",
+      "kort": "deltakerne tenker sammen for å forstå noe bedre"
+    },
+    {
+      "begrep": "Diskusjon",
+      "kort": "deltakerne argumenterer for ulike standpunkter"
+    },
+    {
+      "begrep": "Aktiv lytting",
+      "kort": "å følge med og bygge videre på det andre sier"
+    },
+    {
+      "begrep": "Åpent spørsmål",
+      "kort": "henvendelse som ikke kan besvares med ja eller nei"
+    },
+    {
+      "begrep": "Imøtegå",
+      "kort": "å svare på et motargument"
+    },
+    {
+      "begrep": "Avgrensning",
+      "kort": "å snevre inn et emne slik at det blir håndterlig"
+    },
+    {
+      "begrep": "Problemstilling",
+      "kort": "spørsmålet presentasjonen skal svare på"
+    },
+    {
+      "begrep": "Fordypning",
+      "kort": "å gå grundig inn i et avgrenset emne"
+    },
+    {
+      "begrep": "Primærtekst",
+      "kort": "verket du skriver eller snakker om, til forskjell fra fagstoff om det"
+    },
+    {
+      "begrep": "Stikkord",
+      "kort": "korte notater som gjør det lettere å snakke fritt"
+    },
+    {
+      "begrep": "Overgang",
+      "kort": "setning som binder sammen delene i en presentasjon"
+    },
+    {
+      "begrep": "Blikkontakt",
+      "kort": "å se på publikum mens man snakker"
+    },
+    {
+      "begrep": "Tidsramme",
+      "kort": "tiden presentasjonen skal holde seg innenfor"
+    },
+    {
+      "begrep": "Fagspråk",
+      "kort": "presise fagbegreper brukt riktig"
+    },
+    {
+      "begrep": "Dybdekunnskap",
+      "kort": "grundig forståelse som vises i samtalen etter presentasjonen"
+    }
+  ]
 }

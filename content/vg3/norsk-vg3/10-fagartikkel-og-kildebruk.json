@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fagartikkel",
+      "kort": "saklig tekst som greier ut om og drøfter et faglig emne"
+    },
+    {
+      "begrep": "Greie ut",
+      "kort": "å forklare begreper, fakta og sammenhenger"
+    },
+    {
+      "begrep": "Drøfte",
+      "kort": "å vurdere en sak fra flere sider før man konkluderer"
+    },
+    {
+      "begrep": "Problemstilling",
+      "kort": "spørsmålet artikkelen skal svare på"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "vurdering av hvem som har laget en opplysning, når, hvorfor og hvordan"
+    },
+    {
+      "begrep": "Sitat",
+      "kort": "nøyaktig gjengivelse av andres ord i anførselstegn"
+    },
+    {
+      "begrep": "Parafrase",
+      "kort": "andres tanker gjengitt med egne ord"
+    },
+    {
+      "begrep": "Kildehenvisning",
+      "kort": "opplysning i teksten om hvor noe er hentet fra"
+    },
+    {
+      "begrep": "APA-stilen",
+      "kort": "vanlig henvisningsstil: (Etternavn, år, s. 12)"
+    },
+    {
+      "begrep": "Litteraturliste",
+      "kort": "oversikt over alle kildene til slutt i teksten"
+    },
+    {
+      "begrep": "Plagiat",
+      "kort": "å bruke andres tekst eller tanker uten å oppgi kilden"
+    },
+    {
+      "begrep": "Temasetning",
+      "kort": "innledende utsagn, ofte først i avsnittet, som sier hva resten handler om"
+    },
+    {
+      "begrep": "Nyansert språk",
+      "kort": "formuleringer som viser grader av sikkerhet, som «trolig» og «kanskje»"
+    },
+    {
+      "begrep": "Særskriving",
+      "kort": "feil der sammensatte ord deles, som «sjokolade kake»"
+    },
+    {
+      "begrep": "Sidemål",
+      "kort": "den av bokmål og nynorsk som ikke er hovedmålet ditt"
+    }
+  ]
 }

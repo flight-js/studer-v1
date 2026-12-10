@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Realismen",
+      "kort": "litterær retning som vil skildre virkeligheten slik den er"
+    },
+    {
+      "begrep": "Georg Brandes",
+      "kort": "dansk kritiker som i 1871 krevde at litteraturen skulle sette problemer under debatt"
+    },
+    {
+      "begrep": "Det moderne gjennombruddet",
+      "kort": "overgangen til realistisk problemlitteratur i Norden fra 1870-tallet"
+    },
+    {
+      "begrep": "Problemlitteratur",
+      "kort": "skjønnlitteratur som setter samfunnsspørsmål under debatt, særlig på 1870–80-tallet"
+    },
+    {
+      "begrep": "Objektiv fortellemåte",
+      "kort": "forfatteren holder seg i bakgrunnen og kommenterer lite"
+    },
+    {
+      "begrep": "Dobbeltmoral",
+      "kort": "ulike krav til ulike grupper, for eksempel strengere regler for kvinner enn menn"
+    },
+    {
+      "begrep": "Camilla Collett",
+      "kort": "forløper for realismen, skrev Amtmandens Døttre"
+    },
+    {
+      "begrep": "Amtmandens Døttre",
+      "kort": "roman fra 1854–55 om kvinners rett til å velge ektefelle"
+    },
+    {
+      "begrep": "Et dukkehjem",
+      "kort": "Ibsens drama fra 1879 der Nora forlater mann og barn"
+    },
+    {
+      "begrep": "Gengangere",
+      "kort": "Ibsens drama fra 1881 om arvelig sykdom og dobbeltmoral"
+    },
+    {
+      "begrep": "En folkefiende",
+      "kort": "Ibsens drama fra 1882 om en mann som forteller en ubehagelig sannhet"
+    },
+    {
+      "begrep": "En hanske",
+      "kort": "Bjørnsons drama fra 1883 om lik seksualmoral for kvinner og menn"
+    },
+    {
+      "begrep": "Alexander Kielland",
+      "kort": "ironisk realist fra Stavanger, skrev Garman & Worse"
+    },
+    {
+      "begrep": "Jonas Lie",
+      "kort": "realist som skrev Familjen paa Gilje"
+    },
+    {
+      "begrep": "Tendensroman",
+      "kort": "fortelling som vil påvirke leserens syn på en samfunnssak"
+    }
+  ]
 }
