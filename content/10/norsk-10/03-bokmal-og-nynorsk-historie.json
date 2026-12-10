@@ -437,5 +437,59 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Norrønt",
+      "kort": "skriftspråket i Norge i middelalderen"
+    },
+    {
+      "begrep": "Dansk skriftspråk i Norge",
+      "kort": "den offisielle rettskrivingen i om lag 400 år under unionen"
+    },
+    {
+      "begrep": "Ivar Aasen",
+      "kort": "samlet dialekter og lagde landsmålet, grunnlaget for nynorsk"
+    },
+    {
+      "begrep": "Landsmål",
+      "kort": "Aasens skriftnorm bygd på norske dialekter, grunnlaget for nynorsk"
+    },
+    {
+      "begrep": "Knud Knudsen",
+      "kort": "ville fornorske dansk gradvis; linjen hans førte til riksmål og bokmål"
+    },
+    {
+      "begrep": "Riksmål",
+      "kort": "fornorsket dansk skriftspråk som ble grunnlaget for bokmål"
+    },
+    {
+      "begrep": "Jamstillingsvedtaket 1885",
+      "kort": "Stortinget likestilte landsmålet med det dansk-norske skriftspråket"
+    },
+    {
+      "begrep": "Samnorsk",
+      "kort": "ideen om å slå sammen bokmål og nynorsk til ett språk, senere oppgitt"
+    },
+    {
+      "begrep": "Språkloven",
+      "kort": "lov i kraft fra 2022: norsk er hovedspråket, og bokmål og nynorsk er likestilte"
+    },
+    {
+      "begrep": "Samisk",
+      "kort": "urfolksspråk i Norge, likestilt med norsk"
+    },
+    {
+      "begrep": "Nasjonale minoritetsspråk",
+      "kort": "kvensk, romani, romanes og skogfinsk"
+    },
+    {
+      "begrep": "Hovedmål og sidemål",
+      "kort": "målformen eleven bruker mest, og den andre som også skal læres"
+    },
+    {
+      "begrep": "Rettskrivingsreformer",
+      "kort": "de siste store: bokmål i 2005 og nynorsk i 2012"
+    }
+  ]
 }

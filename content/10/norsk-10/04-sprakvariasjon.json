@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dialekt",
+      "kort": "geografisk variant av et språk, med egne trekk i uttale, ord og bøying"
+    },
+    {
+      "begrep": "Fire dialektgrupper",
+      "kort": "østnorsk, vestnorsk, trøndersk og nordnorsk"
+    },
+    {
+      "begrep": "Skarre-r",
+      "kort": "bakre r-lyd, vanlig på Sør- og Vestlandet"
+    },
+    {
+      "begrep": "Tjukk l",
+      "kort": "en særegen l-lyd i mange østnorske og trønderske dialekter"
+    },
+    {
+      "begrep": "Sosiolekt",
+      "kort": "språkvariant knyttet til en sosial gruppe, som yrke eller samfunnslag"
+    },
+    {
+      "begrep": "Etnolekt",
+      "kort": "språkvariant knyttet til en etnisk gruppe"
+    },
+    {
+      "begrep": "Multietnolekt",
+      "kort": "språkvariant som oppstår der unge med mange språkbakgrunner vokser opp sammen"
+    },
+    {
+      "begrep": "Idiolekt",
+      "kort": "den personlige måten hver enkelt snakker på"
+    },
+    {
+      "begrep": "Kodeveksling",
+      "kort": "å bytte mellom språkvarianter eller språk etter situasjonen"
+    },
+    {
+      "begrep": "Standardtalemål",
+      "kort": "en offisiell «riktig» uttale, noe Norge ikke har"
+    },
+    {
+      "begrep": "Lånord",
+      "kort": "ord hentet fra andre språk, i dag særlig fra engelsk"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "at flere flytter til byer, noe som påvirker og jevner ut dialektene"
+    },
+    {
+      "begrep": "Språkholdninger",
+      "kort": "meninger om dialekter og måter å snakke på, ofte knyttet til status og fordommer"
+    },
+    {
+      "begrep": "Beskrivende syn på språk",
+      "kort": "forskere kartlegger hvordan folk faktisk snakker, uten å rangere dialekter"
+    },
+    {
+      "begrep": "wolla",
+      "kort": "ord fra multietnolekt som betyr «jeg sverger»"
+    }
+  ]
 }

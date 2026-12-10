@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Formål",
+      "kort": "hvorfor teksten skrives: informere, forklare, argumentere eller reflektere"
+    },
+    {
+      "begrep": "Mottaker",
+      "kort": "den teksten er skrevet for, som påvirker språk og innhold"
+    },
+    {
+      "begrep": "Medium",
+      "kort": "der teksten publiseres, for eksempel avis, nettside eller sosiale medier"
+    },
+    {
+      "begrep": "Fagartikkel",
+      "kort": "en saklig tekst som forklarer et emne og bygger på kilder"
+    },
+    {
+      "begrep": "Problemstilling",
+      "kort": "et spørsmål teksten skal undersøke eller svare på"
+    },
+    {
+      "begrep": "Drøfte",
+      "kort": "å se en sak fra flere sider og vurdere argumenter før man konkluderer"
+    },
+    {
+      "begrep": "Konklusjon",
+      "kort": "det svaret teksten kommer fram til, basert på drøftingen"
+    },
+    {
+      "begrep": "Nyansert konklusjon",
+      "kort": "avslutning som tar hensyn til at saken har flere sider"
+    },
+    {
+      "begrep": "Debattinnlegg",
+      "kort": "en tekst som skal overbevise leseren om et standpunkt"
+    },
+    {
+      "begrep": "Leserinnlegg",
+      "kort": "et kort debattinnlegg sendt inn av en vanlig avisleser"
+    },
+    {
+      "begrep": "Påstand",
+      "kort": "synspunktet en debattekst forsvarer og vil overbevise om"
+    },
+    {
+      "begrep": "Belegg",
+      "kort": "fakta, eksempler og kilder som støtter et argument"
+    },
+    {
+      "begrep": "Essay",
+      "kort": "en reflekterende og personlig tekst som undrer seg over et tema"
+    },
+    {
+      "begrep": "Drøftingsord",
+      "kort": "ord som «på den ene siden», «likevel» og «derfor» som viser resonnementet"
+    },
+    {
+      "begrep": "Muntlig presentasjon",
+      "kort": "tydelig struktur, fagspråk, kontakt med publikum og stikkord"
+    }
+  ]
 }

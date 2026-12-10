@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Muntlig skriftkultur",
+      "kort": "meldinger og chat som ligner talt språk i form og tone"
+    },
+    {
+      "begrep": "Forkortelse",
+      "kort": "en kortform av ord eller uttrykk: lol, btw, mvh"
+    },
+    {
+      "begrep": "Emoji",
+      "kort": "bildesymbol som uttrykker følelser og tone i digitale meldinger"
+    },
+    {
+      "begrep": "Lydskrift på nett",
+      "kort": "å skrive slik man snakker, ofte på dialekt: «ka du gjør?»"
+    },
+    {
+      "begrep": "Kodeveksling",
+      "kort": "å skifte mellom uformelt og formelt register etter situasjonen"
+    },
+    {
+      "begrep": "Tone i meldinger",
+      "kort": "uten stemmebruk og kroppsspråk kan korte tekster lett misforstås"
+    },
+    {
+      "begrep": "Algoritme (sosiale medier)",
+      "kort": "program som velger innhold ut fra hva du har likt og klikket på"
+    },
+    {
+      "begrep": "Ekkokammer",
+      "kort": "når du mest møter meninger som ligner dine egne"
+    },
+    {
+      "begrep": "Filterboble",
+      "kort": "når algoritmer bare viser deg et begrenset utvalg av virkeligheten"
+    },
+    {
+      "begrep": "Engasjement",
+      "kort": "likerklikk, delinger og kommentarer; innhold som skaper reaksjoner, spres mer"
+    },
+    {
+      "begrep": "Netthets",
+      "kort": "trakassering og hets på nett"
+    },
+    {
+      "begrep": "Samtykke",
+      "kort": "at noen frivillig har sagt ja, for eksempel til at et bilde deles"
+    },
+    {
+      "begrep": "Falske nyheter",
+      "kort": "oppdiktede eller villedende saker presentert som journalistikk"
+    },
+    {
+      "begrep": "Ytringsfrihet",
+      "kort": "retten til å si sin mening, med grenser mot trusler og hatefulle utsagn"
+    },
+    {
+      "begrep": "Meme",
+      "kort": "et bilde eller en video med tekst som spres og endres av mange brukere"
+    }
+  ]
 }

@@ -429,5 +429,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Hokjønn på nynorsk",
+      "kort": "alltid i bruk: ei bok – boka – bøker – bøkene"
+    },
+    {
+      "begrep": "Hankjønn fleirtal",
+      "kort": "-ar og -ane, som bilar – bilane, ikkje «bilene»"
+    },
+    {
+      "begrep": "Inkjekjønn bestemt fleirtal",
+      "kort": "endinga -a: husa, trea, barna"
+    },
+    {
+      "begrep": "a-verb",
+      "kort": "snakke – snakkar – snakka – har snakka"
+    },
+    {
+      "begrep": "Svakt e-verb",
+      "kort": "høyre – høyrer – høyrde – har høyrt"
+    },
+    {
+      "begrep": "Sterkt verb",
+      "kort": "lese – les – las – har lese. Ofte inga ending i presens"
+    },
+    {
+      "begrep": "bli-passiv",
+      "kort": "den vanlegaste forma: Huset blir bygt (hjelpeverb + perfektum partisipp)"
+    },
+    {
+      "begrep": "s-passiv på nynorsk",
+      "kort": "berre etter modalverb: Huset skal byggjast"
+    },
+    {
+      "begrep": "nokon og noko",
+      "kort": "nynorsk for «noen» og «noe»"
+    },
+    {
+      "begrep": "byrje",
+      "kort": "nynorsk for «begynne» (begynne er òg tillate)"
+    },
+    {
+      "begrep": "spørje",
+      "kort": "nynorsk for «spørre»"
+    },
+    {
+      "begrep": "heime",
+      "kort": "nynorsk for «hjemme»"
+    },
+    {
+      "begrep": "kjærleik",
+      "kort": "nynorsk ord med endinga -leik for bokmålets -lighet"
+    },
+    {
+      "begrep": "fridom",
+      "kort": "nynorsk for «frihet»"
+    },
+    {
+      "begrep": "forståing",
+      "kort": "nynorsk ord med endinga -ing for bokmålets -else"
+    }
+  ]
 }

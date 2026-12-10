@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Roman",
+      "kort": "en lang skjønnlitterær fortelling på prosa, ofte med flere personer og handlingstråder"
+    },
+    {
+      "begrep": "Handlingstråd",
+      "kort": "en av flere historier som går parallelt i en roman"
+    },
+    {
+      "begrep": "Utviklingsroman",
+      "kort": "følger hovedpersonen fra barndom eller ungdom mot voksenlivet"
+    },
+    {
+      "begrep": "Samfunnsroman",
+      "kort": "langfortelling som viser og kritiserer sosiale forhold og maktstrukturer"
+    },
+    {
+      "begrep": "Historisk roman",
+      "kort": "foregår i en tidligere tid, gjerne med virkelige hendelser i bakgrunnen"
+    },
+    {
+      "begrep": "Selvbiografisk roman",
+      "kort": "bygger på forfatterens eget liv, men er skjønnlitteratur"
+    },
+    {
+      "begrep": "Komposisjon",
+      "kort": "hvordan handlingen er satt sammen, for eksempel kronologisk eller med tilbakeblikk"
+    },
+    {
+      "begrep": "Kronologisk",
+      "kort": "handlingen fortelles i den rekkefølgen tingene skjer"
+    },
+    {
+      "begrep": "Rammefortelling",
+      "kort": "en ytre historie som omslutter en eller flere indre historier"
+    },
+    {
+      "begrep": "Indre monolog",
+      "kort": "gjengir en persons tanker direkte, slik de farer gjennom hodet"
+    },
+    {
+      "begrep": "Dialog",
+      "kort": "replikkveksling mellom personer som gjør scener levende"
+    },
+    {
+      "begrep": "Fortellertempo",
+      "kort": "hvor raskt tiden går i teksten: detaljerte scener mot store tidshopp"
+    },
+    {
+      "begrep": "Utdrag",
+      "kort": "et stykke av en lengre tekst som må ses i sammenheng med helheten"
+    },
+    {
+      "begrep": "Belegg",
+      "kort": "sitater og eksempler fra teksten som støtter tolkningen din"
+    },
+    {
+      "begrep": "Ikke gjenfortell alt",
+      "kort": "i en analyse oppsummeres handlingen kort; vekten ligger på tolkning og virkemidler"
+    }
+  ]
 }

@@ -547,5 +547,95 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Epoke",
+      "kort": "en periode i litteraturhistorien med felles trekk, som romantikken eller realismen"
+    },
+    {
+      "begrep": "Norrøn tid",
+      "kort": "ca. 800–1350, med eddadikt, skaldedikt og sagaer"
+    },
+    {
+      "begrep": "Snorre Sturlason",
+      "kort": "islandsk forfatter som skrev kongesagaene i Heimskringla på 1200-tallet"
+    },
+    {
+      "begrep": "Folkediktning",
+      "kort": "muntlig overlevert litteratur som eventyr, sagn, ballader og ordtak"
+    },
+    {
+      "begrep": "Asbjørnsen og Moe",
+      "kort": "samlet og ga ut norske folkeeventyr fra 1841"
+    },
+    {
+      "begrep": "Romantikken",
+      "kort": "ca. 1800–1850, med vekt på følelser, fantasi, natur og fortiden"
+    },
+    {
+      "begrep": "Nasjonalromantikk",
+      "kort": "norsk retning på 1840-tallet som dyrket bondekultur, folkediktning og fedrelandet"
+    },
+    {
+      "begrep": "Henrik Wergeland",
+      "kort": "romantikkens store dikter (1808–1845), som kjempet for jøders rettigheter"
+    },
+    {
+      "begrep": "Realismen",
+      "kort": "ca. 1870–1890, skildret samfunnet som det var og satte problemer under debatt"
+    },
+    {
+      "begrep": "Det moderne gjennombrudd",
+      "kort": "navn på overgangen til realismen, der litteraturen skulle debattere samfunnsproblemer"
+    },
+    {
+      "begrep": "Et dukkehjem",
+      "kort": "skuespill av Henrik Ibsen fra 1879 om Nora, som bryter ut av ekteskapet"
+    },
+    {
+      "begrep": "Naturalismen",
+      "kort": "en enda mer usminket form for realisme, med Amalie Skram som norsk eksempel"
+    },
+    {
+      "begrep": "Nyromantikken",
+      "kort": "1890-tallet; vendte blikket mot sjelelivet, drømmer og det uforklarlige"
+    },
+    {
+      "begrep": "Sult",
+      "kort": "Knut Hamsuns roman fra 1890 om en utsultet forfatter i Kristiania"
+    },
+    {
+      "begrep": "Modernismen",
+      "kort": "1900-tallets brudd med tradisjonelle former, med frie vers og fragmentert stil"
+    },
+    {
+      "begrep": "Drama",
+      "kort": "tekst skrevet for å framføres på en scene: replikker og sceneanvisninger"
+    },
+    {
+      "begrep": "Replikk",
+      "kort": "det en person sier i et skuespill"
+    },
+    {
+      "begrep": "Sceneanvisning",
+      "kort": "tekst i et skuespill som forteller hvor vi er, og hva personene gjør"
+    },
+    {
+      "begrep": "Retrospektiv teknikk",
+      "kort": "fortiden avsløres litt etter litt og driver handlingen framover – typisk for Ibsen"
+    },
+    {
+      "begrep": "Barokken",
+      "kort": "epoke på 1600-tallet med religiøs diktning, sterke kontraster og pyntede språkbilder"
+    },
+    {
+      "begrep": "Opplysningstiden",
+      "kort": "1700-tallet: tro på fornuft og folkeopplysning, med Holberg som største forfatter"
+    },
+    {
+      "begrep": "Ludvig Holberg",
+      "kort": "forfatter født i Bergen i 1684 som skrev komedier som «Jeppe på Bjerget»"
+    }
+  ]
 }
