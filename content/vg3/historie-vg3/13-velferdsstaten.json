@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fattigvesenet",
+      "kort": "offentlig hjelp til de aller trengende før velferdsstaten"
+    },
+    {
+      "begrep": "Sosialforsikring",
+      "kort": "trygd som sikrer mot tap av inntekt"
+    },
+    {
+      "begrep": "Ulykkestrygden 1894",
+      "kort": "første ordning for fabrikkarbeidere i Norge, med erstatning ved skader på jobb"
+    },
+    {
+      "begrep": "Syketrygden 1909",
+      "kort": "ordning med pengestøtte ved sykdom for lavtlønte"
+    },
+    {
+      "begrep": "Kriseforliket 1935",
+      "kort": "avtale mellom Arbeiderpartiet og Bondepartiet"
+    },
+    {
+      "begrep": "Hovedavtalen 1935",
+      "kort": "overenskomst mellom LO og arbeidsgiverne om samarbeid og konfliktregler"
+    },
+    {
+      "begrep": "Alderstrygden 1936",
+      "kort": "tidlig pensjonsordning for eldre"
+    },
+    {
+      "begrep": "Fellesprogrammet",
+      "kort": "partienes samlede plan for gjenreisning etter krigen, fra 1945"
+    },
+    {
+      "begrep": "Einar Gerhardsen",
+      "kort": "statsminister for Arbeiderpartiet i 17 år, kalt «landsfaderen»"
+    },
+    {
+      "begrep": "Barnetrygd",
+      "kort": "innført i 1946"
+    },
+    {
+      "begrep": "Folketrygden",
+      "kort": "én felles ordning for pensjon og stønader for alle innbyggere fra 1967"
+    },
+    {
+      "begrep": "Universelle ytelser",
+      "kort": "støtte som gjelder alle, ikke bare de fattigste"
+    },
+    {
+      "begrep": "Trepartssamarbeid",
+      "kort": "samspillet mellom bedriftene, fagbevegelsen og staten om lønn og politikk"
+    },
+    {
+      "begrep": "Sosial mobilitet",
+      "kort": "mulighet til å få et annet liv enn foreldrene"
+    },
+    {
+      "begrep": "Eldrebølgen",
+      "kort": "økende andel gamle som gjør velferden dyrere"
+    }
+  ]
 }

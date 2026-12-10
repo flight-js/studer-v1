@@ -438,5 +438,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Nasjon",
+      "kort": "fellesskap som opplever tilhørighet gjennom historie, språk og kultur"
+    },
+    {
+      "begrep": "Forestilte fellesskap",
+      "kort": "Benedict Andersons betegnelse på nasjoner, der folk føler samhørighet uten å kjenne hverandre"
+    },
+    {
+      "begrep": "Nasjonalromantikken",
+      "kort": "1800-tallets søken etter det «ekte norske»"
+    },
+    {
+      "begrep": "P.A. Munch",
+      "kort": "historiker som framstilte sagatiden som en storhetstid"
+    },
+    {
+      "begrep": "Firehundreårsnatten",
+      "kort": "negativ betegnelse på dansketiden"
+    },
+    {
+      "begrep": "Asbjørnsen og Moe",
+      "kort": "samlet norske folkeeventyr"
+    },
+    {
+      "begrep": "Ivar Aasen",
+      "kort": "laget landsmålet, dagens nynorsk"
+    },
+    {
+      "begrep": "Brudeferden i Hardanger",
+      "kort": "Tidemand og Gudes idealiserte maleri av bonde og natur, et symbol på nasjonalromantikken"
+    },
+    {
+      "begrep": "Fornorskingspolitikk",
+      "kort": "statens forsøk på å assimilere samer, kvener og skogfinner i majoritetskulturen"
+    },
+    {
+      "begrep": "Internatskoler",
+      "kort": "boligskoler der mange samiske barn bodde borte fra familien"
+    },
+    {
+      "begrep": "Jordsalgsloven 1902",
+      "kort": "gjorde det vanskelig for folk som ikke kunne norsk, å kjøpe jord i Finnmark"
+    },
+    {
+      "begrep": "Romanifolket",
+      "kort": "nasjonal minoritet, også kalt tatere, utsatt for tvangsassimilering"
+    },
+    {
+      "begrep": "Tvangsassimilering",
+      "kort": "å tvinge en gruppe til å gi opp sin kultur"
+    },
+    {
+      "begrep": "Nasjonale minoriteter",
+      "kort": "kvener, skogfinner, romanifolket, rom og jøder"
+    },
+    {
+      "begrep": "Fredsnasjonen",
+      "kort": "del av Norges selvbilde etter 1945"
+    }
+  ]
 }

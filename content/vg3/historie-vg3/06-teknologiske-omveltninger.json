@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Den industrielle revolusjonen",
+      "kort": "overgangen til fabrikkproduksjon med maskiner, startet i Storbritannia på 1700-tallet"
+    },
+    {
+      "begrep": "Dampmaskinen",
+      "kort": "kraftkilde forbedret av James Watt, som drev fabrikker, tog og skip"
+    },
+    {
+      "begrep": "Urbanisering",
+      "kort": "at folk flytter fra landet til byene"
+    },
+    {
+      "begrep": "Arbeiderklassen",
+      "kort": "lønnsarbeidere i fabrikker og industri"
+    },
+    {
+      "begrep": "Barnearbeid",
+      "kort": "mindreårige som jobbet lange dager, vanlig i tidlig industri"
+    },
+    {
+      "begrep": "Den andre industrielle revolusjonen",
+      "kort": "elektrisitet, forbrenningsmotor og kjemiske fabrikker fra slutten av 1800-tallet"
+    },
+    {
+      "begrep": "Vannkraft",
+      "kort": "elektrisitet fra fossefall, grunnlaget for norsk tungindustri"
+    },
+    {
+      "begrep": "Norsk Hydro",
+      "kort": "industriselskap grunnlagt i 1905 basert på vannkraft"
+    },
+    {
+      "begrep": "Samlebånd",
+      "kort": "produksjonsmetode der varen flyttes mellom arbeidere, kjent fra Fords bilfabrikker"
+    },
+    {
+      "begrep": "Den digitale revolusjonen",
+      "kort": "overgangen til datamaskiner, internett og smarttelefoner fra slutten av 1900-tallet"
+    },
+    {
+      "begrep": "Automatisering",
+      "kort": "maskiner og programmer overtar arbeid mennesker gjorde"
+    },
+    {
+      "begrep": "Maskinstormere",
+      "kort": "engelske arbeidere (ludditter) som knuste vevstoler som tok jobbene deres"
+    },
+    {
+      "begrep": "Fremskrittstro",
+      "kort": "troen på at teknologi gir et stadig bedre liv"
+    },
+    {
+      "begrep": "Desinformasjon",
+      "kort": "bevisst falske påstander som spres for å villede"
+    },
+    {
+      "begrep": "Verdensutstillingene",
+      "kort": "internasjonale messer fra 1851 der land viste fram nye oppfinnelser"
+    }
+  ]
 }

@@ -452,5 +452,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Jegere og sankere",
+      "kort": "mennesker som levde av det naturen ga"
+    },
+    {
+      "begrep": "Utmark",
+      "kort": "beite- og skogområder utenfor innmarka, ofte brukt i fellesskap"
+    },
+    {
+      "begrep": "Overbeskatning",
+      "kort": "at en ressurs brukes raskere enn den fornyes"
+    },
+    {
+      "begrep": "Hvalfangst",
+      "kort": "norsk storindustri på 1900-tallet som reduserte hvalbestandene kraftig"
+    },
+    {
+      "begrep": "Sildekollapsen",
+      "kort": "den norske vårgytende silda nesten forsvant på slutten av 1960-tallet"
+    },
+    {
+      "begrep": "Sur nedbør",
+      "kort": "regn med svovelsyre fra industriutslipp i Europa, som drepte fisk på Sørlandet"
+    },
+    {
+      "begrep": "Ekofisk",
+      "kort": "oljefeltet i Nordsjøen som ble funnet i 1969 og startet oljealderen"
+    },
+    {
+      "begrep": "Bravo-utblåsningen",
+      "kort": "ukontrollert oljeutslipp fra en plattform på Ekofisk i 1977"
+    },
+    {
+      "begrep": "Naturvernloven",
+      "kort": "lov fra 1970 som ga grunnlag for nasjonalparker og fredning"
+    },
+    {
+      "begrep": "Mardøla-aksjonen",
+      "kort": "sivil ulydighet i 1970 mot regulering av en foss i Romsdal"
+    },
+    {
+      "begrep": "Miljøverndepartementet",
+      "kort": "opprettet i 1972"
+    },
+    {
+      "begrep": "Vår felles framtid",
+      "kort": "Brundtland-kommisjonens rapport fra 1987 som definerte bærekraftig utvikling"
+    },
+    {
+      "begrep": "Montrealprotokollen",
+      "kort": "avtale fra 1987 som forbød stoffer som ødela ozonlaget"
+    },
+    {
+      "begrep": "Fredning",
+      "kort": "forbud mot å fange eller bruke en art eller et område"
+    },
+    {
+      "begrep": "Tradisjonell kunnskap",
+      "kort": "erfaringsbasert innsikt om naturen, for eksempel samisk reindrift"
+    }
+  ]
 }

@@ -434,5 +434,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Opplysningstiden",
+      "kort": "1700-tallets idéstrømning der fornuften skulle styre"
+    },
+    {
+      "begrep": "John Locke",
+      "kort": "mente at mennesker har naturlige rettigheter til liv, frihet og eiendom"
+    },
+    {
+      "begrep": "Montesquieu",
+      "kort": "foreslo maktfordeling"
+    },
+    {
+      "begrep": "Uavhengighetserklæringen",
+      "kort": "det amerikanske dokumentet fra 1776 om løsrivelse fra Storbritannia"
+    },
+    {
+      "begrep": "Den franske revolusjonen",
+      "kort": "omveltningen fra 1789 som avskaffet eneveldet"
+    },
+    {
+      "begrep": "Liberalisme",
+      "kort": "ideologi som vektlegger individets frihet og begrenset stat"
+    },
+    {
+      "begrep": "Konservatisme",
+      "kort": "ideologi som vil bevare tradisjoner og endre gradvis"
+    },
+    {
+      "begrep": "Nasjonalisme",
+      "kort": "ideen om at hvert folk bør ha sin egen stat"
+    },
+    {
+      "begrep": "Sosialisme",
+      "kort": "ideologi som vil ha likhet og mer til arbeiderne"
+    },
+    {
+      "begrep": "Karl Marx",
+      "kort": "mente at historien drives av klassekamp"
+    },
+    {
+      "begrep": "Sosialdemokrati",
+      "kort": "ideologi som vil skape likhet gjennom valg og reformer, ikke revolusjon"
+    },
+    {
+      "begrep": "Fascisme",
+      "kort": "antidemokratisk ideologi som setter nasjonen og føreren over individet"
+    },
+    {
+      "begrep": "Den russiske revolusjonen",
+      "kort": "kommunistene tok makten i Russland i 1917"
+    },
+    {
+      "begrep": "Berlinmurens fall",
+      "kort": "1989 – kommuniststyrene i Øst-Europa brøt sammen"
+    },
+    {
+      "begrep": "Den arabiske våren",
+      "kort": "opprør for demokrati i Nord-Afrika og Midtøsten fra 2010–2011"
+    }
+  ]
 }

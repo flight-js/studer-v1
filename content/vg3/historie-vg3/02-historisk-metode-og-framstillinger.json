@@ -428,5 +428,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Problemstilling",
+      "kort": "åpent og avgrenset spørsmål som styrer undersøkelsen"
+    },
+    {
+      "begrep": "Primærkilde",
+      "kort": "materiale fra selve tiden eller hendelsen som undersøkes"
+    },
+    {
+      "begrep": "Sekundærkilde",
+      "kort": "framstilling laget i ettertid av noen som har studert primærmaterialet"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "vurdering av opphav, formål, nærhet, tendens og samsvar"
+    },
+    {
+      "begrep": "Tendens",
+      "kort": "at en kilde har interesse i å framstille noe på en bestemt måte"
+    },
+    {
+      "begrep": "Beretning",
+      "kort": "kilden brukes for hva den forteller om en hendelse"
+    },
+    {
+      "begrep": "Levning",
+      "kort": "kilden brukes for hva den avslører om tiden og menneskene som laget den"
+    },
+    {
+      "begrep": "Slutning",
+      "kort": "konklusjon som er begrunnet i kildene"
+    },
+    {
+      "begrep": "Ståsted",
+      "kort": "opphavspersonens bakgrunn, syn og erfaringer"
+    },
+    {
+      "begrep": "Kontekst",
+      "kort": "tiden og situasjonen en framstilling ble laget i"
+    },
+    {
+      "begrep": "Nasjonal historieskrivning",
+      "kort": "framstilling av fortiden som skal styrke folkets felles identitet"
+    },
+    {
+      "begrep": "Grunnlovens paragraf 2",
+      "kort": "stengte jøder ute fra riket i 1814; opphevet i 1851"
+    },
+    {
+      "begrep": "Materielle kilder",
+      "kort": "gjenstander som bygninger, verktøy og klær"
+    },
+    {
+      "begrep": "Muntlige kilder",
+      "kort": "intervjuer og fortellinger fra øyenvitner"
+    },
+    {
+      "begrep": "Alternativ forklaring",
+      "kort": "en annen mulig tolkning av kildene"
+    }
+  ]
 }

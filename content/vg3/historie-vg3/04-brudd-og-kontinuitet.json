@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Brudd",
+      "kort": "plutselig eller dyp endring"
+    },
+    {
+      "begrep": "Kontinuitet",
+      "kort": "at noe fortsetter eller endrer seg gradvis"
+    },
+    {
+      "begrep": "Periodisering",
+      "kort": "inndeling av fortiden i avgrensede tidsrom med felles kjennetegn"
+    },
+    {
+      "begrep": "Periodeskille",
+      "kort": "hendelse eller årstall som markerer overgangen fra ett tidsrom til et annet"
+    },
+    {
+      "begrep": "Konstruksjon",
+      "kort": "noe mennesker har laget for å ordne virkeligheten"
+    },
+    {
+      "begrep": "1814 som brudd",
+      "kort": "ny grunnlov, eget storting og slutt på 400 år med dansk styre"
+    },
+    {
+      "begrep": "1814 som kontinuitet",
+      "kort": "embetsmennene styrte videre, og bøndene levde som før"
+    },
+    {
+      "begrep": "Kriseforliket 1935",
+      "kort": "avtale mellom Arbeiderpartiet og Bondepartiet som la grunnlaget for ny politikk"
+    },
+    {
+      "begrep": "Historisk betydning",
+      "kort": "hvor viktig en hendelse er, vurdert ut fra kriterier"
+    },
+    {
+      "begrep": "Omfang",
+      "kort": "hvor mange som ble berørt"
+    },
+    {
+      "begrep": "Dybde",
+      "kort": "hvor dypt en hendelse endret folks liv"
+    },
+    {
+      "begrep": "Varighet",
+      "kort": "hvor lenge virkningene varte"
+    },
+    {
+      "begrep": "Relevans i dag",
+      "kort": "om hendelsen hjelper oss å forstå nåtiden"
+    },
+    {
+      "begrep": "Symbolverdi",
+      "kort": "om hendelsen lever videre som et sinnbilde, for eksempel i feiringer"
+    },
+    {
+      "begrep": "Nyansert vurdering",
+      "kort": "konklusjon som tar hensyn til flere sider"
+    }
+  ]
 }
