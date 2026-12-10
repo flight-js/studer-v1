@@ -554,5 +554,83 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Mol",
+      "kort": "enheten for stoffmengde, 6,022·10²³ partikler"
+    },
+    {
+      "begrep": "Stoffmengde (n)",
+      "kort": "hvor mange partikler en prøve består av, oppgitt i mol"
+    },
+    {
+      "begrep": "Avogadros konstant (N_A)",
+      "kort": "6,022 · 10²³ mol⁻¹ – antall partikler i én mol"
+    },
+    {
+      "begrep": "Atommasse (u)",
+      "kort": "vekten av ett atom i enheten u, der 1 u er 1/12 av karbon-12"
+    },
+    {
+      "begrep": "Molar masse (M)",
+      "kort": "vekten av én mol av et stoff i g/mol, summen av atommassene i formelen"
+    },
+    {
+      "begrep": "Loven om massebevaring",
+      "kort": "total vekt er lik før og etter en reaksjon, fordi ingen atomer forsvinner"
+    },
+    {
+      "begrep": "Koeffisient",
+      "kort": "tallet foran en formel i en reaksjonslikning, som viser antall mol"
+    },
+    {
+      "begrep": "Balansert reaksjonslikning",
+      "kort": "like mange atomer av hvert slag og lik ladning på begge sider av pilen"
+    },
+    {
+      "begrep": "Molforhold",
+      "kort": "sammenhengen mellom stoffmengdene i en reaksjon, gitt av koeffisientene"
+    },
+    {
+      "begrep": "Reaktant",
+      "kort": "stoff som forbrukes i en reaksjon og står til venstre for pilen"
+    },
+    {
+      "begrep": "Produkt",
+      "kort": "stoff som dannes i en reaksjon og står til høyre for pilen"
+    },
+    {
+      "begrep": "Støkiometri",
+      "kort": "beregning av mengdeforholdene mellom stoffene som reagerer og dannes i kjemiske reaksjoner"
+    },
+    {
+      "begrep": "Begrensende reaktant",
+      "kort": "utgangsstoffet som brukes opp først og bestemmer hvor mye produkt som dannes"
+    },
+    {
+      "begrep": "Overskudd",
+      "kort": "utgangsstoff som er til stede i større mengde enn nødvendig og blir igjen"
+    },
+    {
+      "begrep": "Teoretisk utbytte",
+      "kort": "den største mengden produkt som kan dannes, beregnet ut fra den begrensende reaktanten"
+    },
+    {
+      "begrep": "Utbytte i prosent",
+      "kort": "faktisk mengde produkt delt på teoretisk mengde, ganget med 100 %"
+    },
+    {
+      "begrep": "Molvolum",
+      "kort": "plassen én mol gass tar, rundt 24,5 L ved 25 °C og 1 atm"
+    },
+    {
+      "begrep": "Masseprosent",
+      "kort": "vekten av ett stoff delt på totalvekten, ganget med 100 %"
+    },
+    {
+      "begrep": "Gjeldende siffer",
+      "kort": "de sikre sifrene pluss det første usikre; ved ganging styrer tallet med færrest"
+    }
+  ]
 }

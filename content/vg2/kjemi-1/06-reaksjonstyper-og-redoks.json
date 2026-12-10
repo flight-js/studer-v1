@@ -549,5 +549,91 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fellingsreaksjon",
+      "kort": "ioner i løsning danner et tungtløselig salt som faller ut som bunnfall"
+    },
+    {
+      "begrep": "Bunnfall",
+      "kort": "fast stoff som dannes i en løsning og etter hvert synker til bunns"
+    },
+    {
+      "begrep": "Tungtløselig salt",
+      "kort": "forbindelse som løser seg svært lite i vann, som AgCl, BaSO₄ og CaCO₃"
+    },
+    {
+      "begrep": "Ionelikning",
+      "kort": "viser bare partiklene som faktisk reagerer, som Ag⁺ + Cl⁻ → AgCl"
+    },
+    {
+      "begrep": "Tilskuerion",
+      "kort": "ion som er til stede, men ikke deltar i reaksjonen, og som utelates"
+    },
+    {
+      "begrep": "Syre-base-reaksjon",
+      "kort": "et proton (H⁺) overføres fra en protongiver til en protonmottaker"
+    },
+    {
+      "begrep": "Nøytralisering",
+      "kort": "reaksjon mellom en syre og en base: H₃O⁺ + OH⁻ → 2H₂O"
+    },
+    {
+      "begrep": "Redoksreaksjon",
+      "kort": "overføring av elektroner fra ett stoff til et annet: oksidasjon pluss reduksjon"
+    },
+    {
+      "begrep": "Oksidasjon",
+      "kort": "et stoff avgir elektroner, og ladningstallet øker"
+    },
+    {
+      "begrep": "Reduksjon",
+      "kort": "et stoff tar opp elektroner. Oksidasjonstallet minker"
+    },
+    {
+      "begrep": "Oksidasjonsmiddel",
+      "kort": "stoff som tar opp elektroner fra et annet stoff, og som selv blir redusert"
+    },
+    {
+      "begrep": "Reduksjonsmiddel",
+      "kort": "stoff som gir fra seg elektroner og selv blir oksidert"
+    },
+    {
+      "begrep": "Halvreaksjon",
+      "kort": "den ene delen av en redoksprosess, med elektronene: Zn → Zn²⁺ + 2e⁻"
+    },
+    {
+      "begrep": "Oksidasjonstall",
+      "kort": "tenkt ladning et atom ville hatt om alle bindinger var ioniske"
+    },
+    {
+      "begrep": "Oksidasjonstall i fri form",
+      "kort": "ubundne grunnstoffer som Fe, O₂ og Cl₂ har verdien 0"
+    },
+    {
+      "begrep": "Oksidasjonstall for O og H",
+      "kort": "oksygen har vanligvis −2 og hydrogen vanligvis +1 i forbindelser"
+    },
+    {
+      "begrep": "Summen av oksidasjonstall",
+      "kort": "er 0 i en nøytral forbindelse og lik ionets ladning i et sammensatt ion"
+    },
+    {
+      "begrep": "Spenningsrekka",
+      "kort": "metallene ordnet etter hvor lett de avgir elektroner"
+    },
+    {
+      "begrep": "Uedelt metall",
+      "kort": "grunnstoff som lett avgir elektroner og oksideres, som sink, jern og magnesium"
+    },
+    {
+      "begrep": "Edelt metall",
+      "kort": "grunnstoff som vanskelig oksideres, som kobber, sølv og gull"
+    },
+    {
+      "begrep": "Forbrenning",
+      "kort": "redoksreaksjon der et stoff reagerer med oksygen og avgir energi"
+    }
+  ]
 }

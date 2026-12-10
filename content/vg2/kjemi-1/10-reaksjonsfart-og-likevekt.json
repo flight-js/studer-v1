@@ -527,5 +527,87 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Reaksjonsfart",
+      "kort": "hvor raskt reaktanter brukes opp eller produkter dannes, som endring i mol/L per sekund"
+    },
+    {
+      "begrep": "Kollisjonsteorien",
+      "kort": "partikler reagerer bare når de støter sammen med nok energi og i riktig vinkel"
+    },
+    {
+      "begrep": "Aktiveringsenergi (Ea)",
+      "kort": "terskelen partiklene må overvinne når de kolliderer, for at reaksjonen skal skje"
+    },
+    {
+      "begrep": "Konsentrasjon og fart",
+      "kort": "flere partikler per volum gir flere kollisjoner per sekund og raskere reaksjon"
+    },
+    {
+      "begrep": "Temperatur og fart",
+      "kort": "varmere stoffer gir raskere partikler og flere kollisjoner over aktiveringsenergien"
+    },
+    {
+      "begrep": "Overflate og fart",
+      "kort": "finfordelte faste stoffer har større kontaktflate, flere kollisjoner og reagerer raskere"
+    },
+    {
+      "begrep": "Katalysator",
+      "kort": "stoff som gir en reaksjonsvei med lavere aktiveringsenergi, uten selv å brukes opp"
+    },
+    {
+      "begrep": "Enzym",
+      "kort": "protein som virker som katalysator i levende organismer"
+    },
+    {
+      "begrep": "Reversibel reaksjon",
+      "kort": "prosess som kan gå begge veier, skrevet med dobbeltpil ⇌"
+    },
+    {
+      "begrep": "Kjemisk likevekt",
+      "kort": "tilstanden der forover- og bakoverreaksjonen går like fort, så konsentrasjonene er konstante"
+    },
+    {
+      "begrep": "Dynamisk likevekt",
+      "kort": "begge reaksjoner pågår hele tiden; bare den samlede endringen er null"
+    },
+    {
+      "begrep": "Likevektskonstant (K)",
+      "kort": "forholdet mellom produkt- og reaktantkonsentrasjoner i balanse, opphøyd i koeffisientene"
+    },
+    {
+      "begrep": "Stor og liten K",
+      "kort": "høy verdi: mest produkter ved likevekt; lav verdi: mest reaktanter"
+    },
+    {
+      "begrep": "Le Châteliers prinsipp",
+      "kort": "når en likevekt forstyrres, forskyver den seg slik at den motvirker forstyrrelsen"
+    },
+    {
+      "begrep": "Tilsette reaktant",
+      "kort": "likevekten forskyves mot høyre, mot produktene"
+    },
+    {
+      "begrep": "Fjerne produkt",
+      "kort": "likevekten forskyves mot høyre, så mer dannes"
+    },
+    {
+      "begrep": "Øke trykket",
+      "kort": "likevekten forskyves mot siden med færrest gassmolekyler"
+    },
+    {
+      "begrep": "Øke temperaturen",
+      "kort": "likevekten forskyves i den endoterme retningen, og K endres"
+    },
+    {
+      "begrep": "Katalysator og likevekt",
+      "kort": "flytter ikke balansepunktet, men gjør at det innstiller seg raskere"
+    },
+    {
+      "begrep": "Haber–Bosch-prosessen",
+      "kort": "industriell framstilling av ammoniakk: N₂ + 3H₂ ⇌ 2NH₃, med høyt trykk og jernkatalysator"
+    }
+  ]
 }

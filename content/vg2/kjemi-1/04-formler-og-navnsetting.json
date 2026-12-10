@@ -582,5 +582,95 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Molekylformel",
+      "kort": "viser det faktiske antallet atomer av hvert grunnstoff, som C₆H₁₂O₆"
+    },
+    {
+      "begrep": "Empirisk formel",
+      "kort": "viser det enkleste heltallsforholdet mellom atomene i et stoff, for eksempel CH₂O for glukose"
+    },
+    {
+      "begrep": "Strukturformel",
+      "kort": "viser hvilke atomer som er bundet til hverandre, og med hvilke bindinger"
+    },
+    {
+      "begrep": "Tilstandssymboler",
+      "kort": "(s) fast stoff, (l) væske, (g) gass, (aq) løst i vann"
+    },
+    {
+      "begrep": "Endelsen -id",
+      "kort": "brukes om enkle anioner: klorid Cl⁻, oksid O²⁻, sulfid S²⁻"
+    },
+    {
+      "begrep": "Romertall i navn",
+      "kort": "viser ladningen når metallet kan ha flere, som jern(III)klorid = FeCl₃"
+    },
+    {
+      "begrep": "Hydroksid",
+      "kort": "OH⁻"
+    },
+    {
+      "begrep": "Nitrat",
+      "kort": "NO₃⁻"
+    },
+    {
+      "begrep": "Sulfat",
+      "kort": "SO₄²⁻"
+    },
+    {
+      "begrep": "Karbonat",
+      "kort": "CO₃²⁻"
+    },
+    {
+      "begrep": "Hydrogenkarbonat",
+      "kort": "HCO₃⁻"
+    },
+    {
+      "begrep": "Fosfat",
+      "kort": "PO₄³⁻"
+    },
+    {
+      "begrep": "Ammonium",
+      "kort": "NH₄⁺ – et positivt sammensatt ion"
+    },
+    {
+      "begrep": "Acetat",
+      "kort": "CH₃COO⁻ – anionet fra eddiksyre"
+    },
+    {
+      "begrep": "Permanganat",
+      "kort": "MnO₄⁻, som finnes i kaliumpermanganat, KMnO₄"
+    },
+    {
+      "begrep": "Greske tallprefikser",
+      "kort": "mono, di, tri, tetra, penta, heksa: 1–6 i navn på molekylforbindelser"
+    },
+    {
+      "begrep": "Karbonmonoksid",
+      "kort": "CO – giftig gass som dannes ved ufullstendig forbrenning"
+    },
+    {
+      "begrep": "Saltsyre",
+      "kort": "HCl løst i vann"
+    },
+    {
+      "begrep": "Salpetersyre",
+      "kort": "HNO₃"
+    },
+    {
+      "begrep": "Svovelsyre",
+      "kort": "H₂SO₄"
+    },
+    {
+      "begrep": "Fosforsyre",
+      "kort": "H₃PO₄"
+    },
+    {
+      "begrep": "Hydrat",
+      "kort": "salt med vannmolekyler bundet inn i krystallen, for eksempel CuSO₄ · 5H₂O"
+    }
+  ]
 }

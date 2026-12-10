@@ -569,5 +569,103 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kjemisk binding",
+      "kort": "elektrostatisk tiltrekning som holder atomer eller ioner sammen"
+    },
+    {
+      "begrep": "Ionebinding",
+      "kort": "tiltrekning mellom positive og negative ioner, når et metall gir e⁻ til et ikke-metall"
+    },
+    {
+      "begrep": "Ionegitter",
+      "kort": "regelmessig tredimensjonalt mønster av positive og negative ioner, som i natriumklorid"
+    },
+    {
+      "begrep": "Kovalent binding",
+      "kort": "to atomer deler ett eller flere elektronpar, vanlig mellom ikke-metaller"
+    },
+    {
+      "begrep": "Dobbeltbinding",
+      "kort": "to atomer deler to elektronpar, altså fire elektroner"
+    },
+    {
+      "begrep": "Upolar kovalent binding",
+      "kort": "elektronene deles likt fordi atomene har lik elektronegativitet, som i H₂"
+    },
+    {
+      "begrep": "Polar kovalent binding",
+      "kort": "elektronene trekkes mot det mest elektronegative atomet, så det oppstår δ+ og δ−"
+    },
+    {
+      "begrep": "Delladning (δ+ og δ−)",
+      "kort": "svak pluss- eller minusside på atomene i en polar binding, mindre enn hos ioner"
+    },
+    {
+      "begrep": "Metallbinding",
+      "kort": "positive atomrester holdes sammen av et hav av frie valenselektroner"
+    },
+    {
+      "begrep": "Lewisstruktur",
+      "kort": "tegning av et molekyl der valenselektronene vises som bindingsstreker og frie elektronpar"
+    },
+    {
+      "begrep": "Fritt elektronpar",
+      "kort": "to valenselektroner som ikke inngår i en binding, men påvirker molekylformen"
+    },
+    {
+      "begrep": "Oktettregelen",
+      "kort": "atomer i hovedgruppene søker åtte elektroner i ytterskallet når de binder seg; hydrogen to"
+    },
+    {
+      "begrep": "VSEPR-modellen",
+      "kort": "elektronparene rundt sentralatomet frastøter hverandre og spres lengst mulig fra hverandre"
+    },
+    {
+      "begrep": "Lineær form",
+      "kort": "molekylform med bindingsvinkel 180°, for eksempel CO₂"
+    },
+    {
+      "begrep": "Plan trigonal form",
+      "kort": "tre elektronområder i samme flate med 120° mellom seg, som BF₃"
+    },
+    {
+      "begrep": "Tetraedrisk form",
+      "kort": "fire elektronområder med 109,5° mellom seg, for eksempel CH₄"
+    },
+    {
+      "begrep": "Trigonal pyramidal form",
+      "kort": "tre bindinger og ett fritt elektronpar rundt sentralatomet, for eksempel NH₃ (omtrent 107°)"
+    },
+    {
+      "begrep": "Vinklet form",
+      "kort": "to bindinger og to frie elektronpar rundt sentralatomet, for eksempel H₂O (omtrent 104,5°)"
+    },
+    {
+      "begrep": "Polart molekyl",
+      "kort": "partikkel med en positiv og en negativ ende fordi delladningene ikke oppheves, som H₂O"
+    },
+    {
+      "begrep": "Intermolekylære krefter",
+      "kort": "tiltrekning mellom partikler, svakere enn bindingene inni, men avgjør smelte- og kokepunkt"
+    },
+    {
+      "begrep": "London-krefter",
+      "kort": "svak tiltrekning mellom alle molekyler fra midlertidige dipoler; øker med molekylstørrelsen"
+    },
+    {
+      "begrep": "Dipol-dipol-krefter",
+      "kort": "tiltrekning mellom pluss-enden på ett polart molekyl og minus-enden på et annet"
+    },
+    {
+      "begrep": "Hydrogenbinding",
+      "kort": "sterk dipolkraft fra H på N/O/F mot et fritt elektronpar i nabomolekylet"
+    },
+    {
+      "begrep": "Kovalent nettverk",
+      "kort": "stoff der alle atomene er bundet sammen i én kjempestruktur, som diamant og kvarts"
+    }
+  ]
 }

@@ -541,5 +541,83 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Entalpi (H)",
+      "kort": "mål på kjemisk energi i et stoff ved konstant trykk; bare ΔH kan måles"
+    },
+    {
+      "begrep": "Entalpiendring (ΔH)",
+      "kort": "H(produkter) − H(reaktanter), oppgitt i kJ eller kJ/mol"
+    },
+    {
+      "begrep": "Eksoterm reaksjon",
+      "kort": "prosess som avgir varme til omgivelsene, så ΔH < 0"
+    },
+    {
+      "begrep": "Endoterm reaksjon",
+      "kort": "prosess som tar opp varme fra omgivelsene, så ΔH > 0"
+    },
+    {
+      "begrep": "System og omgivelser",
+      "kort": "stoffene som reagerer, og alt rundt dem, som vannet og begeret"
+    },
+    {
+      "begrep": "Termokjemisk likning",
+      "kort": "balansert reaksjonslikning med tilstandssymboler og ΔH for stoffmengdene"
+    },
+    {
+      "begrep": "Å bryte bindinger",
+      "kort": "krever alltid energi – er endotermt"
+    },
+    {
+      "begrep": "Å danne bindinger",
+      "kort": "frigjør alltid energi – er eksotermt"
+    },
+    {
+      "begrep": "Bindingsenergi",
+      "kort": "arbeidet for å splitte 1 mol av et bundet atompar i gassfase, som H–H"
+    },
+    {
+      "begrep": "ΔH fra bindingsenergier",
+      "kort": "det som kreves for å bryte koblingene, minus det som frigjøres når nye dannes"
+    },
+    {
+      "begrep": "Entalpidiagram",
+      "kort": "figur som viser H for reaktanter og produkter; ved eksoterm reaksjon ligger produktene lavest"
+    },
+    {
+      "begrep": "Hess' lov",
+      "kort": "ΔH er den samme uansett hvilken vei eller hvor mange trinn reaksjonen går i"
+    },
+    {
+      "begrep": "Snu en termokjemisk likning",
+      "kort": "ΔH skifter fortegn"
+    },
+    {
+      "begrep": "Gange en termokjemisk likning",
+      "kort": "da må ΔH multipliseres med det samme tallet"
+    },
+    {
+      "begrep": "Standard dannelsesentalpi (ΔHf°)",
+      "kort": "ΔH når 1 mol av et stoff lages fra grunnstoffene; 0 for rene grunnstoffer"
+    },
+    {
+      "begrep": "Forbrenningsentalpi",
+      "kort": "ΔH når 1 mol av et stoff reagerer fullstendig med oksygen, alltid negativ"
+    },
+    {
+      "begrep": "Kalorimeter",
+      "kort": "isolert beholder der man måler temperaturendringen i vann for å finne reaksjonsvarmen"
+    },
+    {
+      "begrep": "Spesifikk varmekapasitet (c)",
+      "kort": "energi for å øke 1 g med 1 °C; for vann 4,18 J/(g·°C)"
+    },
+    {
+      "begrep": "Kuldepose",
+      "kort": "salt som ammoniumnitrat løses i vann endotermt, så posen blir kald"
+    }
+  ]
 }

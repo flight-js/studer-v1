@@ -538,5 +538,83 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Løsning",
+      "kort": "jevn blanding av et løst stoff og et løsemiddel"
+    },
+    {
+      "begrep": "Løst stoff",
+      "kort": "det som løses opp, for eksempel salt i saltvann"
+    },
+    {
+      "begrep": "Løsemiddel",
+      "kort": "stoffet som det løste stoffet fordeles i, oftest vann"
+    },
+    {
+      "begrep": "Stoffmengdekonsentrasjon (c)",
+      "kort": "antall mol per liter løsning: c = n/V, enhet mol/L"
+    },
+    {
+      "begrep": "Masseprosent",
+      "kort": "vekten av det oppløste delt på vekten av hele løsningen, ganget med 100 %"
+    },
+    {
+      "begrep": "Volumprosent",
+      "kort": "milliliter oppløst stoff per 100 mL løsning, som for alkohol i drikker"
+    },
+    {
+      "begrep": "Massekonsentrasjon",
+      "kort": "gram oppløst stoff per liter løsning, som g/L eller mg/L"
+    },
+    {
+      "begrep": "ppm",
+      "kort": "milliontedeler: 1 mg per kg, omtrent 1 mg per liter i fortynnede vannløsninger"
+    },
+    {
+      "begrep": "ppb",
+      "kort": "milliardtedeler: 1 µg per kg, brukt for svært små mengder som miljøgifter"
+    },
+    {
+      "begrep": "Ionekonsentrasjon",
+      "kort": "mengden av hvert ion per liter: 0,10 mol/L CaCl₂ gir 0,20 mol/L Cl⁻"
+    },
+    {
+      "begrep": "Målekolbe",
+      "kort": "glassbeholder med merke på halsen for et nøyaktig volum, brukt til å lage løsninger"
+    },
+    {
+      "begrep": "Fortynning",
+      "kort": "å tilsette mer løsemiddel så konsentrasjonen synker, mens stoffmengden er uendret"
+    },
+    {
+      "begrep": "Løselighet",
+      "kort": "hvor mye stoff som kan oppløses i en gitt mengde væske ved gitt temperatur"
+    },
+    {
+      "begrep": "Mettet løsning",
+      "kort": "blanding som ikke kan ta opp mer av stoffet ved den temperaturen"
+    },
+    {
+      "begrep": "Likt løser likt",
+      "kort": "polare stoffer og salter oppløses i polare væsker, upolare i upolare"
+    },
+    {
+      "begrep": "Hydratisering",
+      "kort": "at ioner eller polare molekyler blir omgitt av vannmolekyler når de løses i vann"
+    },
+    {
+      "begrep": "Polart løsemiddel",
+      "kort": "væske med en pluss- og en minusende i molekylene, som vann og etanol"
+    },
+    {
+      "begrep": "Upolart løsemiddel",
+      "kort": "væske uten ladningsforskjeller i molekylene, som heksan, som oppløser fett og olje"
+    },
+    {
+      "begrep": "Gassers løselighet",
+      "kort": "O₂ og CO₂ oppløses dårligere i varmt vann, motsatt av de fleste faste stoffer"
+    }
+  ]
 }

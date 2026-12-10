@@ -517,5 +517,83 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Grønn kjemi",
+      "kort": "å utforme produkter og prosesser så farlige stoffer brukes og dannes minst mulig"
+    },
+    {
+      "begrep": "De tolv prinsippene",
+      "kort": "retningslinjer for grønn kjemi, formulert av Paul Anastas og John Warner i 1998"
+    },
+    {
+      "begrep": "Forebygge avfall",
+      "kort": "det første prinsippet: bedre å unngå rester enn å rydde opp etterpå"
+    },
+    {
+      "begrep": "Atomøkonomi",
+      "kort": "andelen av reaktantenes masse som ender i det ønskede produktet"
+    },
+    {
+      "begrep": "Addisjonsreaksjon og atomøkonomi",
+      "kort": "når alle atomene i reaktantene havner i ett produkt, blir utnyttelsen 100 %"
+    },
+    {
+      "begrep": "Biprodukt",
+      "kort": "stoff som dannes i tillegg til det ønskede, og som ofte blir avfall"
+    },
+    {
+      "begrep": "E-faktor",
+      "kort": "masse avfall delt på masse produkt; jo lavere, desto grønnere prosess"
+    },
+    {
+      "begrep": "Utbytte og atomøkonomi",
+      "kort": "første: hva du fikk; andre: hvor mye av reaktantene som kan bli produkt"
+    },
+    {
+      "begrep": "Tryggere løsemidler",
+      "kort": "å erstatte giftige væsker med vann, etanol eller superkritisk CO₂"
+    },
+    {
+      "begrep": "Superkritisk CO₂",
+      "kort": "CO₂ under høyt trykk og temperatur, mellom gass og væske; fjerner koffein fra kaffe"
+    },
+    {
+      "begrep": "Energieffektivitet",
+      "kort": "å gjennomføre reaksjoner ved romtemperatur og vanlig trykk for å spare ressurser"
+    },
+    {
+      "begrep": "Fornybart råstoff",
+      "kort": "materiale som gjenskapes i naturen, som stivelse og cellulose, i motsetning til olje"
+    },
+    {
+      "begrep": "Katalyse i grønn kjemi",
+      "kort": "gir raskere reaksjoner ved lavere temperatur og kan gjenbrukes, så det blir mindre avfall"
+    },
+    {
+      "begrep": "Nedbrytbare produkter",
+      "kort": "varer som omdannes til ufarlige stoffer i naturen i stedet for å hopes opp"
+    },
+    {
+      "begrep": "Færre reaksjonstrinn",
+      "kort": "hvert steg gir tap, avfall og energibruk, så korte synteser er grønnere"
+    },
+    {
+      "begrep": "Sanntidsanalyse",
+      "kort": "å måle underveis i prosessen, så farlige stoffer kan stoppes før de oppstår"
+    },
+    {
+      "begrep": "Sikrere kjemi",
+      "kort": "å velge stoffer og betingelser med minst mulig risiko for brann, eksplosjon og utslipp"
+    },
+    {
+      "begrep": "Bærekraftig utvikling",
+      "kort": "å dekke dagens behov uten å ødelegge mulighetene for kommende generasjoner"
+    },
+    {
+      "begrep": "Livsløpsanalyse",
+      "kort": "vurdering av miljøbelastningen fra råstoff og produksjon til bruk og avfall"
+    }
+  ]
 }

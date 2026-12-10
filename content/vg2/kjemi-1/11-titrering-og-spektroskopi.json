@@ -553,5 +553,95 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Titrering",
+      "kort": "metode der en løsning med kjent konsentrasjon tilsettes til reaksjonen er fullført"
+    },
+    {
+      "begrep": "Titrerløsning",
+      "kort": "væsken med kjent konsentrasjon som tilsettes fra byretten"
+    },
+    {
+      "begrep": "Byrette",
+      "kort": "langt glassrør med skala og kran som gir nøyaktig avlesning av tilsatt volum"
+    },
+    {
+      "begrep": "Ekvivalenspunkt",
+      "kort": "der stoffene har reagert i nøyaktig det forholdet likningen viser"
+    },
+    {
+      "begrep": "Endepunkt",
+      "kort": "der indikatoren skifter farge, helst nær ekvivalenspunktet"
+    },
+    {
+      "begrep": "Volumetrisk titrering",
+      "kort": "mengden tilsatt løsning bestemmes ved å lese av en byrette"
+    },
+    {
+      "begrep": "Gravimetrisk titrering",
+      "kort": "mengden tilsatt løsning bestemmes ved veiing, ofte mer nøyaktig"
+    },
+    {
+      "begrep": "Titrerkurve",
+      "kort": "graf av pH mot tilsatt volum, med et bratt sprang rundt ekvivalenspunktet"
+    },
+    {
+      "begrep": "Redokstitrering",
+      "kort": "analyse basert på elektronoverføring, som med KMnO₄, som er sin egen indikator"
+    },
+    {
+      "begrep": "Tilfeldig feil",
+      "kort": "usikkerhet som gjør at gjentatte målinger spriker; reduseres med parallelle forsøk"
+    },
+    {
+      "begrep": "Systematisk feil",
+      "kort": "avvik som trekker alle resultatene samme vei, som en titrerløsning med gal konsentrasjon"
+    },
+    {
+      "begrep": "Parallelle målinger",
+      "kort": "å gjenta forsøket flere ganger og bruke gjennomsnittet for å redusere tilfeldig usikkerhet"
+    },
+    {
+      "begrep": "Energinivå",
+      "kort": "bestemt verdi et elektron i et atom kan ha; andre verdier er ikke mulig"
+    },
+    {
+      "begrep": "Emisjonsspekter",
+      "kort": "lyse linjer ved bestemte bølgelengder når elektroner faller til lavere nivåer"
+    },
+    {
+      "begrep": "Absorpsjonsspekter",
+      "kort": "mørke linjer der atomer har tatt opp lys med bestemte bølgelengder"
+    },
+    {
+      "begrep": "Flammeprøve",
+      "kort": "påviser metaller ut fra fargen i brenneren: natrium gul, kalium lilla, kobber grønn"
+    },
+    {
+      "begrep": "Bølgelengde og energi",
+      "kort": "jo kortere λ, desto høyere fotonenergi: UV har mer enn rødt lys"
+    },
+    {
+      "begrep": "Spektrofotometri",
+      "kort": "måling av hvor mye lys en løsning absorberer, for å finne konsentrasjonen"
+    },
+    {
+      "begrep": "Beer–Lamberts lov",
+      "kort": "absorbansen er proporsjonal med konsentrasjonen av stoffet som tar opp lyset"
+    },
+    {
+      "begrep": "Standardkurve",
+      "kort": "graf av absorbans mot kjente konsentrasjoner, brukt til å finne ukjente"
+    },
+    {
+      "begrep": "IR-spektroskopi",
+      "kort": "viser hvilke bindinger og funksjonelle grupper et molekyl har ut fra infrarød absorpsjon"
+    },
+    {
+      "begrep": "Massespektrometri",
+      "kort": "molekyler gjøres til ioner og sorteres etter vekt, som gir molekylmasse og struktur"
+    }
+  ]
 }

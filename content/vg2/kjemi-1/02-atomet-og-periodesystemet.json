@@ -582,5 +582,99 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Proton",
+      "kort": "positivt ladd partikkel i kjernen; antallet bestemmer hvilket grunnstoff atomet er"
+    },
+    {
+      "begrep": "Nøytron",
+      "kort": "uladd partikkel i atomkjernen med omtrent samme masse som et proton"
+    },
+    {
+      "begrep": "Elektron",
+      "kort": "negativt ladd partikkel med svært liten masse som befinner seg rundt atomkjernen"
+    },
+    {
+      "begrep": "Atomnummer (Z)",
+      "kort": "antall protoner i kjernen, som periodesystemet er ordnet etter"
+    },
+    {
+      "begrep": "Massetall (A)",
+      "kort": "summen av protoner og nøytroner i kjernen"
+    },
+    {
+      "begrep": "Isotoper",
+      "kort": "atomer av samme grunnstoff med ulikt antall nøytroner, og dermed ulikt massetall"
+    },
+    {
+      "begrep": "Ion",
+      "kort": "atom eller atomgruppe med ladning fordi antall elektroner og protoner er ulikt"
+    },
+    {
+      "begrep": "Kation",
+      "kort": "positivt ladd partikkel som dannes når et atom gir fra seg elektroner, som Na⁺"
+    },
+    {
+      "begrep": "Anion",
+      "kort": "negativt ladd partikkel som dannes når et atom tar opp elektroner, som Cl⁻"
+    },
+    {
+      "begrep": "Elektronskall",
+      "kort": "energinivå rundt kjernen; nivå n rommer høyst 2n² partikler"
+    },
+    {
+      "begrep": "Orbital",
+      "kort": "område rundt kjernen der et elektron sannsynligvis finnes; rommer høyst to"
+    },
+    {
+      "begrep": "Elektronkonfigurasjon",
+      "kort": "fordelingen av e⁻ i skall og orbitaler, som 1s² 2s² 2p⁶ 3s¹ for natrium"
+    },
+    {
+      "begrep": "Valenselektroner",
+      "kort": "partiklene i det ytterste skallet, som avgjør hvordan atomet binder seg"
+    },
+    {
+      "begrep": "Edelgasskonfigurasjon",
+      "kort": "fullt ytterskall, en svært stabil fordeling mange atomer oppnår ved å danne ioner"
+    },
+    {
+      "begrep": "Periode",
+      "kort": "vannrett rad i tabellen over grunnstoffene; nummeret tilsvarer antall skall i bruk"
+    },
+    {
+      "begrep": "Gruppe",
+      "kort": "loddrett kolonne der grunnstoffene har like mange valenselektroner og lignende egenskaper"
+    },
+    {
+      "begrep": "Alkalimetaller",
+      "kort": "grunnstoffene i gruppe 1 unntatt hydrogen: svært reaktive med ett valenselektron"
+    },
+    {
+      "begrep": "Halogener",
+      "kort": "gruppe 17, som fluor og klor: reaktive ikke-metaller med sju valenselektroner"
+    },
+    {
+      "begrep": "Edelgasser",
+      "kort": "grunnstoffene i gruppe 18, med fullt ytterskall, som reagerer svært lite"
+    },
+    {
+      "begrep": "Effektiv kjerneladning",
+      "kort": "netto tiltrekning fra protonene på valenselektronene, etter skjerming fra indre elektroner"
+    },
+    {
+      "begrep": "Atomradius",
+      "kort": "mål på atomets størrelse; minker bortover en periode og øker nedover en gruppe"
+    },
+    {
+      "begrep": "Ioniseringsenergi",
+      "kort": "arbeidet for å fjerne det løsest bundne elektronet; øker bortover en periode"
+    },
+    {
+      "begrep": "Elektronegativitet",
+      "kort": "et atoms evne til å trekke bindingselektronene mot seg; fluor har høyest"
+    }
+  ]
 }

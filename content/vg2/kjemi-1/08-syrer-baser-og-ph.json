@@ -571,5 +571,95 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Syre (Brønsted)",
+      "kort": "stoff som gir fra seg et proton (H⁺)"
+    },
+    {
+      "begrep": "Base (Brønsted)",
+      "kort": "stoff som tar opp et proton (H⁺)"
+    },
+    {
+      "begrep": "Protolyse",
+      "kort": "overføring av H⁺ fra syre til base, som når HCl løses i vann"
+    },
+    {
+      "begrep": "Oksoniumion",
+      "kort": "H₃O⁺: et vannmolekyl som har tatt opp et proton og gjør løsningen sur"
+    },
+    {
+      "begrep": "Korresponderende syre-base-par",
+      "kort": "to partikler som skiller seg med ett H⁺, som NH₄⁺/NH₃ og CH₃COOH/CH₃COO⁻"
+    },
+    {
+      "begrep": "Amfolytt",
+      "kort": "stoff som både kan gi og ta opp protoner, som H₂O og HCO₃⁻"
+    },
+    {
+      "begrep": "Sterk syre",
+      "kort": "protolyseres fullstendig i vann, som HCl, HNO₃ og H₂SO₄"
+    },
+    {
+      "begrep": "Svak syre",
+      "kort": "protolyseres bare delvis i vann, som eddiksyre og karbonsyre"
+    },
+    {
+      "begrep": "Sterk base",
+      "kort": "tar opp protoner fullstendig, som OH⁻ fra NaOH og KOH"
+    },
+    {
+      "begrep": "Svak base",
+      "kort": "tar bare delvis opp protoner fra vann, som ammoniakk (NH₃)"
+    },
+    {
+      "begrep": "Syrekonstant (Ka)",
+      "kort": "likevektskonstanten for protolysen av en syre; jo mindre, desto svakere"
+    },
+    {
+      "begrep": "Autoprotolyse",
+      "kort": "vann reagerer litt med seg selv: 2H₂O ⇌ H₃O⁺ + OH⁻"
+    },
+    {
+      "begrep": "Kw",
+      "kort": "vannets ionekonstant: [H₃O⁺] · [OH⁻] = 1,0 · 10⁻¹⁴ ved 25 °C"
+    },
+    {
+      "begrep": "pH",
+      "kort": "−log[H₃O⁺]: under 7 er surt, 7 nøytralt og over 7 basisk ved 25 °C"
+    },
+    {
+      "begrep": "pOH",
+      "kort": "pOH = −log[OH⁻]. Ved 25 °C er pH + pOH = 14"
+    },
+    {
+      "begrep": "Nøytral løsning",
+      "kort": "[H₃O⁺] = [OH⁻], som gir pH 7 ved 25 °C"
+    },
+    {
+      "begrep": "Logaritmisk skala",
+      "kort": "når pH endres med 1, endres [H₃O⁺] med en faktor 10"
+    },
+    {
+      "begrep": "Syre-base-indikator",
+      "kort": "fargestoff som skifter farge ved en bestemt pH"
+    },
+    {
+      "begrep": "Bromtymolblått",
+      "kort": "gul i sur løsning, grønn nær nøytral og blå i basisk"
+    },
+    {
+      "begrep": "Fenolftalein",
+      "kort": "indikator som er fargeløs i sur og nøytral løsning og rosa i basisk løsning"
+    },
+    {
+      "begrep": "Syre + uedelt metall",
+      "kort": "gir et salt og hydrogengass, for eksempel Mg + 2HCl → MgCl₂ + H₂"
+    },
+    {
+      "begrep": "Syre + karbonat",
+      "kort": "gir et salt, vann og CO₂, som bruser"
+    }
+  ]
 }

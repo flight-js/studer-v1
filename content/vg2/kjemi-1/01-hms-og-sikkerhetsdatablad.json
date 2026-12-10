@@ -404,5 +404,67 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "HMS",
+      "kort": "helse, miljø og sikkerhet"
+    },
+    {
+      "begrep": "CLP-forordningen",
+      "kort": "EU-regelverket for klassifisering, merking og emballering av kjemikalier, bygd på FNs GHS"
+    },
+    {
+      "begrep": "Farepiktogram",
+      "kort": "svart symbol i en rød rute som viser hvilken type risiko et kjemikalie har"
+    },
+    {
+      "begrep": "Signalord",
+      "kort": "«Fare» for de alvorligste farene og «Advarsel» for de mindre alvorlige"
+    },
+    {
+      "begrep": "H-setning",
+      "kort": "standardisert tekst som beskriver faren, som H225 «Meget brannfarlig væske og damp»"
+    },
+    {
+      "begrep": "P-setning",
+      "kort": "standardisert råd om hvordan du forebygger og håndterer faren, som å bruke øyevern"
+    },
+    {
+      "begrep": "Sikkerhetsdatablad",
+      "kort": "dokument med 16 faste punkter om farer, førstehjelp, håndtering, verneutstyr og avfall"
+    },
+    {
+      "begrep": "Stoffkartotek",
+      "kort": "samling av sikkerhetsdatablad for de farlige kjemikaliene en skole eller bedrift bruker"
+    },
+    {
+      "begrep": "Risikovurdering",
+      "kort": "analyse av hva som kan gå galt, hvor sannsynlig og hvor alvorlig det er"
+    },
+    {
+      "begrep": "Substitusjon",
+      "kort": "å bytte ut et farlig stoff med et mindre farlig, eller bruke lavere konsentrasjon"
+    },
+    {
+      "begrep": "Avtrekkskap",
+      "kort": "skap med vifte som suger ut gasser og damp fra arbeidsflaten"
+    },
+    {
+      "begrep": "Personlig verneutstyr",
+      "kort": "briller, labfrakk og hansker, det siste tiltaket etter at farene er redusert"
+    },
+    {
+      "begrep": "«Syre i vann»",
+      "kort": "tilsett det etsende stoffet til H₂O, aldri omvendt, fordi blandingen blir varm og spruter"
+    },
+    {
+      "begrep": "Farlig avfall",
+      "kort": "rester som tungmetaller og løsemidler, som samles og leveres separat, ikke i vasken"
+    },
+    {
+      "begrep": "Etsende (piktogram)",
+      "kort": "viser at stoffet kan gi alvorlige skader på hud og øyne og angripe metaller"
+    }
+  ]
 }
