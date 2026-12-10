@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Source-critical",
+      "kort": "asking questions about where information comes from before trusting it"
+    },
+    {
+      "begrep": "Who, what, when, where, why",
+      "kort": "five questions for evaluating a source"
+    },
+    {
+      "begrep": "Purpose",
+      "kort": "why a text was made: to inform, entertain, persuade or sell"
+    },
+    {
+      "begrep": "Fake news",
+      "kort": "invented stories presented as real journalism"
+    },
+    {
+      "begrep": "Bias",
+      "kort": "a one-sided presentation of information"
+    },
+    {
+      "begrep": "Clickbait",
+      "kort": "exaggerated headlines designed to make you open a link"
+    },
+    {
+      "begrep": "Lateral reading",
+      "kort": "checking what other sources say about a website or claim, in new tabs"
+    },
+    {
+      "begrep": "Fact-checking",
+      "kort": "investigating whether a claim is true, often using specialised sites"
+    },
+    {
+      "begrep": "Quoting",
+      "kort": "using someone's exact words in quotation marks, with a reference"
+    },
+    {
+      "begrep": "Paraphrasing",
+      "kort": "expressing someone's ideas in your own words, still with a reference"
+    },
+    {
+      "begrep": "Summarising",
+      "kort": "giving the main points of a longer text briefly"
+    },
+    {
+      "begrep": "Signal phrase",
+      "kort": "words that introduce a source: According to…, As … argues…"
+    },
+    {
+      "begrep": "List of references",
+      "kort": "an overview of all sources used, with author, title, date and URL"
+    },
+    {
+      "begrep": "Plagiarism",
+      "kort": "presenting someone else's work or ideas as your own"
+    },
+    {
+      "begrep": "AI and sources",
+      "kort": "AI tools can invent facts and references, so always check and be open"
+    }
+  ]
 }

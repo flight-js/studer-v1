@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Argumentative essay",
+      "kort": "a text that takes a position and supports it with reasons and evidence"
+    },
+    {
+      "begrep": "Hook",
+      "kort": "an opening that catches the reader's interest: a question, fact or example"
+    },
+    {
+      "begrep": "Thesis statement",
+      "kort": "one clear line in the introduction that presents your position"
+    },
+    {
+      "begrep": "Body paragraph",
+      "kort": "a section in the main part that presents one argument"
+    },
+    {
+      "begrep": "PEEL",
+      "kort": "Point, Evidence, Explanation, Link – a model for body paragraphs"
+    },
+    {
+      "begrep": "Topic sentence",
+      "kort": "the opening line of a paragraph, presenting its main point"
+    },
+    {
+      "begrep": "Evidence",
+      "kort": "facts, examples, statistics or quotes that support a point"
+    },
+    {
+      "begrep": "Counterargument",
+      "kort": "an opposing view that you present fairly and then refute"
+    },
+    {
+      "begrep": "Refute",
+      "kort": "to show that an argument is wrong or weaker than yours"
+    },
+    {
+      "begrep": "Conclusion",
+      "kort": "sums up the main points and restates the thesis without new arguments"
+    },
+    {
+      "begrep": "furthermore / moreover",
+      "kort": "linking words for adding a point"
+    },
+    {
+      "begrep": "however / nevertheless",
+      "kort": "linking words for contrast"
+    },
+    {
+      "begrep": "therefore / consequently",
+      "kort": "linking words for cause and effect"
+    },
+    {
+      "begrep": "Hedging",
+      "kort": "careful language like “may”, “suggest”, “it is likely that”"
+    },
+    {
+      "begrep": "Call to action",
+      "kort": "an ending that encourages the reader to do or think something"
+    }
+  ]
 }

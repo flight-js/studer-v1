@@ -424,5 +424,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Active voice",
+      "kort": "the subject does the action: The chef cooked the meal"
+    },
+    {
+      "begrep": "Passive voice",
+      "kort": "focus on what the action is done to: The meal was cooked"
+    },
+    {
+      "begrep": "Forming the passive",
+      "kort": "be + past participle: is made, was built, has been sold"
+    },
+    {
+      "begrep": "When to use the passive",
+      "kort": "if the doer is unknown, unimportant or obvious, as in news and science"
+    },
+    {
+      "begrep": "Zero conditional",
+      "kort": "always true: If you heat ice, it melts"
+    },
+    {
+      "begrep": "First conditional",
+      "kort": "real future possibility: If it rains, we will stay inside"
+    },
+    {
+      "begrep": "Second conditional",
+      "kort": "unreal now: If I had money, I would travel"
+    },
+    {
+      "begrep": "Third conditional",
+      "kort": "unreal past: If she had studied, she would have passed"
+    },
+    {
+      "begrep": "No “would” in the if-clause",
+      "kort": "the condition part takes past simple only: If I had money, I…"
+    },
+    {
+      "begrep": "If I were you",
+      "kort": "formal form used with all persons in the second conditional"
+    },
+    {
+      "begrep": "Direct speech",
+      "kort": "someone's exact words in quotation marks: “I am tired.”"
+    },
+    {
+      "begrep": "Reported speech",
+      "kort": "retelling what someone said: She said she was tired"
+    },
+    {
+      "begrep": "Backshift",
+      "kort": "in reported speech, verbs move one tense back: will → would, is → was"
+    },
+    {
+      "begrep": "tomorrow → the next day",
+      "kort": "time words change in reported speech"
+    },
+    {
+      "begrep": "Reported yes/no questions",
+      "kort": "use if or whether: He asked if I liked football"
+    }
+  ]
 }

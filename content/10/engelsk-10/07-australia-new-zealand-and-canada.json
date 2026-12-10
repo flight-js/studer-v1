@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Commonwealth",
+      "kort": "an association of countries mostly with historical ties to Britain"
+    },
+    {
+      "begrep": "Canberra",
+      "kort": "the capital of Australia"
+    },
+    {
+      "begrep": "Outback",
+      "kort": "the dry, sparsely populated interior of Australia"
+    },
+    {
+      "begrep": "1901 (Australia)",
+      "kort": "the colonies joined as one federal nation, the Commonwealth"
+    },
+    {
+      "begrep": "Aboriginal and Torres Strait Islander peoples",
+      "kort": "Australia's Indigenous population, with some of the oldest living cultures on Earth"
+    },
+    {
+      "begrep": "Wellington",
+      "kort": "the capital of New Zealand"
+    },
+    {
+      "begrep": "Auckland",
+      "kort": "the largest city in New Zealand"
+    },
+    {
+      "begrep": "Treaty of Waitangi",
+      "kort": "1840 agreement between the British Crown and Māori chiefs"
+    },
+    {
+      "begrep": "Te reo Māori",
+      "kort": "the language of New Zealand's Indigenous people, an official language there"
+    },
+    {
+      "begrep": "1893 (New Zealand)",
+      "kort": "first country to give women the vote in national elections"
+    },
+    {
+      "begrep": "Ottawa",
+      "kort": "the capital of Canada"
+    },
+    {
+      "begrep": "Bilingual Canada",
+      "kort": "English and French are both official languages"
+    },
+    {
+      "begrep": "Quebec",
+      "kort": "Canadian province where French is the majority language"
+    },
+    {
+      "begrep": "First Nations, Inuit, Métis",
+      "kort": "the indigenous peoples of Canada"
+    },
+    {
+      "begrep": "Cultural mosaic",
+      "kort": "Canada's image of many groups keeping their identities side by side"
+    }
+  ]
 }

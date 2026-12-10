@@ -453,5 +453,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Young adult fiction (YA)",
+      "kort": "novels written mainly for readers aged about 12–18, with teenage protagonists"
+    },
+    {
+      "begrep": "Coming-of-age story",
+      "kort": "a narrative where the main character grows up and changes"
+    },
+    {
+      "begrep": "Bildungsroman",
+      "kort": "another term for a coming-of-age novel"
+    },
+    {
+      "begrep": "Dystopian fiction",
+      "kort": "stories about a frightening, oppressive future society"
+    },
+    {
+      "begrep": "Realistic fiction",
+      "kort": "stories about everyday life that could really happen"
+    },
+    {
+      "begrep": "The Catcher in the Rye",
+      "kort": "novel by J.D. Salinger (1951) about a teenager's alienation"
+    },
+    {
+      "begrep": "The Outsiders",
+      "kort": "novel by S.E. Hinton (1967) about rival gangs and loyalty"
+    },
+    {
+      "begrep": "The Hunger Games",
+      "kort": "dystopian novel by Suzanne Collins (2008)"
+    },
+    {
+      "begrep": "Wonder",
+      "kort": "novel by R.J. Palacio (2012) about a boy with a facial difference starting school"
+    },
+    {
+      "begrep": "The Hate U Give",
+      "kort": "novel by Angie Thomas (2017) about racism and police violence"
+    },
+    {
+      "begrep": "First-person voice",
+      "kort": "common in YA; makes the reader feel close to the narrator"
+    },
+    {
+      "begrep": "Book review",
+      "kort": "a text that presents a novel and evaluates it, without spoilers"
+    },
+    {
+      "begrep": "Spoiler",
+      "kort": "information that reveals important plot twists or the ending"
+    },
+    {
+      "begrep": "Personal response",
+      "kort": "your own reflection on what the book made you think or feel, and why"
+    },
+    {
+      "begrep": "Present tense",
+      "kort": "used when writing about what happens in a story"
+    }
+  ]
 }

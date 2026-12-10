@@ -440,5 +440,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "In my opinion…",
+      "kort": "a phrase for presenting your personal view"
+    },
+    {
+      "begrep": "I see what you mean, but…",
+      "kort": "a polite way to disagree"
+    },
+    {
+      "begrep": "Sorry to interrupt, but…",
+      "kort": "a polite way to break in when someone is speaking"
+    },
+    {
+      "begrep": "Could you give an example?",
+      "kort": "a phrase for asking for clarification"
+    },
+    {
+      "begrep": "Follow-up question",
+      "kort": "builds on what someone just said, like Why do you think so?"
+    },
+    {
+      "begrep": "Open question",
+      "kort": "starts with why, how or what and invites a longer answer"
+    },
+    {
+      "begrep": "Closed question",
+      "kort": "can be answered with yes or no"
+    },
+    {
+      "begrep": "Signposting",
+      "kort": "phrases that guide listeners: First… Moving on to… Finally…"
+    },
+    {
+      "begrep": "Keyword notes",
+      "kort": "short cues instead of a full script, so you can speak freely"
+    },
+    {
+      "begrep": "Fluency",
+      "kort": "speaking smoothly without too many long pauses"
+    },
+    {
+      "begrep": "Fillers",
+      "kort": "words like “well” and “let me think” that give you time to think"
+    },
+    {
+      "begrep": "I'm on the fence",
+      "kort": "I haven't decided yet"
+    },
+    {
+      "begrep": "That makes sense",
+      "kort": "I understand and agree with the logic"
+    },
+    {
+      "begrep": "It's up to you",
+      "kort": "you decide"
+    },
+    {
+      "begrep": "Intonation",
+      "kort": "the melody of speech; varying it keeps listeners interested"
+    }
+  ]
 }

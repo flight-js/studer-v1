@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Cultural expression",
+      "kort": "films, music, art, games and other creative works that reflect a society's identity"
+    },
+    {
+      "begrep": "Genre",
+      "kort": "a category of film, music or literature, like comedy, thriller or documentary"
+    },
+    {
+      "begrep": "Close-up",
+      "kort": "a camera image of a face or detail at short distance, often showing emotion"
+    },
+    {
+      "begrep": "Long shot",
+      "kort": "a camera image that shows the whole setting"
+    },
+    {
+      "begrep": "Point-of-view shot",
+      "kort": "shows what a character sees"
+    },
+    {
+      "begrep": "Low angle",
+      "kort": "camera looks up at a character, making them look powerful"
+    },
+    {
+      "begrep": "High angle",
+      "kort": "camera looks down at a character, making them look small or weak"
+    },
+    {
+      "begrep": "Soundtrack",
+      "kort": "the music in a film, which creates mood and tension"
+    },
+    {
+      "begrep": "Editing",
+      "kort": "how shots are put together; fast cuts create energy"
+    },
+    {
+      "begrep": "Lyrics",
+      "kort": "the words of a song"
+    },
+    {
+      "begrep": "Chorus",
+      "kort": "the repeated part of a song, often carrying its main message"
+    },
+    {
+      "begrep": "Protest song",
+      "kort": "a piece of music that criticises injustice or supports a cause"
+    },
+    {
+      "begrep": "Review",
+      "kort": "a text that presents and evaluates a film, album, book or game"
+    },
+    {
+      "begrep": "Gripping / predictable",
+      "kort": "adjectives for reviews: very exciting / easy to guess"
+    },
+    {
+      "begrep": "Rating",
+      "kort": "a score, like stars, given at the end of a review"
+    }
+  ]
 }
