@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Learning strategy",
+      "kort": "a conscious method that helps you understand, remember and use a language"
+    },
+    {
+      "begrep": "Context",
+      "kort": "the words and sentences around a word, which help you understand its meaning"
+    },
+    {
+      "begrep": "Spaced repetition",
+      "kort": "reviewing words with growing gaps: after a day, a few days, a week"
+    },
+    {
+      "begrep": "Active vocabulary",
+      "kort": "words you can use yourself when you speak and write"
+    },
+    {
+      "begrep": "Passive vocabulary",
+      "kort": "words you understand when you read or hear them, but do not use yourself"
+    },
+    {
+      "begrep": "English–English dictionary",
+      "kort": "a reference book that explains words in the same language"
+    },
+    {
+      "begrep": "Translation tool",
+      "kort": "useful, but often works word by word and may pick the wrong meaning"
+    },
+    {
+      "begrep": "Synonym",
+      "kort": "a word with a similar meaning: big – large – huge"
+    },
+    {
+      "begrep": "Antonym",
+      "kort": "a word with the opposite meaning: happy – sad"
+    },
+    {
+      "begrep": "Collocation",
+      "kort": "words that naturally go together: heavy rain, make a mistake"
+    },
+    {
+      "begrep": "Idiom",
+      "kort": "an expression whose meaning is different from its individual words"
+    },
+    {
+      "begrep": "It's raining cats and dogs",
+      "kort": "it is pouring down; very heavy rain"
+    },
+    {
+      "begrep": "Piece of cake",
+      "kort": "something very easy"
+    },
+    {
+      "begrep": "Break a leg",
+      "kort": "good luck (often said before a performance)"
+    },
+    {
+      "begrep": "Overused words",
+      "kort": "nice, good and said: replace them with more precise vocabulary"
+    }
+  ]
 }

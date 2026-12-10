@@ -405,5 +405,63 @@
   "kvalitet": {
     "status": "utkast",
     "merknader": []
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "adjective",
+      "kort": "A word that describes a noun: a cold day, an exciting film"
+    },
+    {
+      "begrep": "adverb",
+      "kort": "a word that describes a verb or adjective: She drives carefully"
+    },
+    {
+      "begrep": "comparative",
+      "kort": "the form for two things: taller, more interesting"
+    },
+    {
+      "begrep": "superlative",
+      "kort": "the form used to compare three or more things: the tallest, the most interesting"
+    },
+    {
+      "begrep": "good – better – best",
+      "kort": "irregular comparison of the opposite of bad"
+    },
+    {
+      "begrep": "bad – worse – worst",
+      "kort": "irregular comparison of the opposite of good"
+    },
+    {
+      "begrep": "more / most",
+      "kort": "used instead of -er/-est with long adjectives like beautiful and interesting"
+    },
+    {
+      "begrep": "than",
+      "kort": "links the two things after a comparative: She is older ___ me"
+    },
+    {
+      "begrep": "as … as",
+      "kort": "shows that two things are equal: as tall as his father"
+    },
+    {
+      "begrep": "-ly",
+      "kort": "common ending that turns an adjective into an adverb: quick → quickly"
+    },
+    {
+      "begrep": "well",
+      "kort": "the adverb form of good: He sings ___"
+    },
+    {
+      "begrep": "hardly",
+      "kort": "almost not; a false friend, since it does not mean «hard»"
+    },
+    {
+      "begrep": "adverb of frequency",
+      "kort": "tells how often: always, sometimes, never; placed before the main verb, after be"
+    },
+    {
+      "begrep": "linking verb",
+      "kort": "be, seem, look, feel: followed by an adjective, as in «It tastes good»"
+    }
+  ]
 }

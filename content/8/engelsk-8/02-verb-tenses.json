@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Present simple",
+      "kort": "habits, routines and facts: I walk to school every day"
+    },
+    {
+      "begrep": "Third person -s",
+      "kort": "he, she and it add -s in the present simple: she walks, he goes"
+    },
+    {
+      "begrep": "Present continuous",
+      "kort": "am/is/are + -ing, for things happening now: I am reading"
+    },
+    {
+      "begrep": "Past simple",
+      "kort": "finished actions at a specific time before now: I visited London last year"
+    },
+    {
+      "begrep": "Regular past",
+      "kort": "add -ed: play – played, walk – walked"
+    },
+    {
+      "begrep": "Present perfect",
+      "kort": "have/has + past participle, linking past and now: I have visited London"
+    },
+    {
+      "begrep": "Present perfect + since/for",
+      "kort": "used about a period lasting until now: I have lived here for five years"
+    },
+    {
+      "begrep": "Not with finished time",
+      "kort": "after «yesterday» or «last week», use past simple: I saw him yesterday"
+    },
+    {
+      "begrep": "will",
+      "kort": "predictions and decisions made on the spot: It'll rain; I'll help you!"
+    },
+    {
+      "begrep": "be going to",
+      "kort": "intentions and predictions based on what we see: Look at those clouds!"
+    },
+    {
+      "begrep": "go – went – gone",
+      "kort": "irregular verb meaning to travel or move"
+    },
+    {
+      "begrep": "see – saw – seen",
+      "kort": "irregular verb meaning to notice with your eyes"
+    },
+    {
+      "begrep": "buy – bought – bought",
+      "kort": "irregular verb meaning to pay money for something"
+    },
+    {
+      "begrep": "write – wrote – written",
+      "kort": "irregular verb meaning to put words on paper or a screen"
+    },
+    {
+      "begrep": "Stative verbs",
+      "kort": "know, like, want: rarely used with -ing, so not «I am knowing»"
+    }
+  ]
 }

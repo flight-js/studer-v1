@@ -445,5 +445,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "First language",
+      "kort": "the tongue a person learns as a small child, also called mother tongue"
+    },
+    {
+      "begrep": "Second language",
+      "kort": "a tongue used in daily life besides one's mother tongue"
+    },
+    {
+      "begrep": "Lingua franca",
+      "kort": "a shared language used between people with different first languages"
+    },
+    {
+      "begrep": "British Empire",
+      "kort": "territories ruled from London from the 1600s to the 1900s, spreading English worldwide"
+    },
+    {
+      "begrep": "Why English spread",
+      "kort": "the British Empire, and later the economic and cultural power of the USA"
+    },
+    {
+      "begrep": "Official language",
+      "kort": "a tongue with legal status in a country, like English in India and Nigeria"
+    },
+    {
+      "begrep": "Accent",
+      "kort": "the way people pronounce a language"
+    },
+    {
+      "begrep": "Dialect",
+      "kort": "a variety of a language with its own words, grammar and pronunciation"
+    },
+    {
+      "begrep": "colour / color",
+      "kort": "British and American spelling of the same word"
+    },
+    {
+      "begrep": "flat / apartment",
+      "kort": "British and American words for “leilighet”"
+    },
+    {
+      "begrep": "autumn / fall",
+      "kort": "British and American words for “høst”"
+    },
+    {
+      "begrep": "Be consistent",
+      "kort": "stick to either British or American spelling in one text"
+    },
+    {
+      "begrep": "Domain loss",
+      "kort": "when a language like Norwegian is pushed aside in a field such as research"
+    },
+    {
+      "begrep": "Loanword",
+      "kort": "a word borrowed from another language, like “weekend” in Norwegian"
+    },
+    {
+      "begrep": "eventually",
+      "kort": "false friend: means «til slutt», not «kanskje, om nødvendig»"
+    }
+  ]
 }

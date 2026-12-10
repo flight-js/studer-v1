@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Noun",
+      "kort": "a word that names a person, place, thing or idea: teacher, Oslo, happiness"
+    },
+    {
+      "begrep": "Verb",
+      "kort": "a word that shows an action or a state: run, think, be"
+    },
+    {
+      "begrep": "Adjective",
+      "kort": "describes a noun, as in «a tall building», and never takes a plural -s"
+    },
+    {
+      "begrep": "Adverb",
+      "kort": "describes a verb, adjective or sentence: how, when or where; often ends in -ly"
+    },
+    {
+      "begrep": "Pronoun",
+      "kort": "a word that replaces a noun: I, you, she, they, them"
+    },
+    {
+      "begrep": "Preposition",
+      "kort": "shows relation in place or time: in, on, at, under, after"
+    },
+    {
+      "begrep": "Conjunction",
+      "kort": "joins words and clauses: and, but, or, because"
+    },
+    {
+      "begrep": "Determiner",
+      "kort": "comes before a noun: a, the, this, my, some"
+    },
+    {
+      "begrep": "a or an?",
+      "kort": "“a” before a consonant sound, “an” before a vowel sound: an hour, a university"
+    },
+    {
+      "begrep": "S-V-O",
+      "kort": "subject – verb – object, the basic English word order: Emma likes pizza"
+    },
+    {
+      "begrep": "Time expression first",
+      "kort": "English keeps S-V: “Yesterday I went”, not “Yesterday went I”"
+    },
+    {
+      "begrep": "do-support",
+      "kort": "questions and negatives with most verbs use do/does/did: Do you like it?"
+    },
+    {
+      "begrep": "Clause",
+      "kort": "a group of words with a subject and a verb"
+    },
+    {
+      "begrep": "Main clause",
+      "kort": "subject + verb that can stand alone as a complete sentence"
+    },
+    {
+      "begrep": "Subordinate clause",
+      "kort": "a part with subject and verb that cannot stand alone: because it was raining"
+    }
+  ]
 }

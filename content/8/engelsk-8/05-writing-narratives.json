@@ -439,5 +439,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Narrative",
+      "kort": "a text that tells a story, real or made up"
+    },
+    {
+      "begrep": "Character",
+      "kort": "a person or creature in a story"
+    },
+    {
+      "begrep": "Setting",
+      "kort": "where and when a story takes place"
+    },
+    {
+      "begrep": "Plot",
+      "kort": "what happens in the story; the sequence of events"
+    },
+    {
+      "begrep": "Conflict",
+      "kort": "the problem or struggle that drives the story forward"
+    },
+    {
+      "begrep": "Climax",
+      "kort": "the most exciting moment and turning point of the story"
+    },
+    {
+      "begrep": "Resolution",
+      "kort": "the ending, where the problem is solved or the story is rounded off"
+    },
+    {
+      "begrep": "In medias res",
+      "kort": "starting a story in the middle of the action"
+    },
+    {
+      "begrep": "First-person narrator",
+      "kort": "the story is told by a character using “I”"
+    },
+    {
+      "begrep": "Third-person narrator",
+      "kort": "the story is told about “he”, “she” or “they”"
+    },
+    {
+      "begrep": "Show, don't tell",
+      "kort": "reveal feelings through actions and details instead of naming them"
+    },
+    {
+      "begrep": "Dialogue",
+      "kort": "characters speaking; use quotation marks and a new line for each speaker"
+    },
+    {
+      "begrep": "Linking words",
+      "kort": "first, suddenly, meanwhile, finally: they connect sentences and create flow"
+    },
+    {
+      "begrep": "Past tense in stories",
+      "kort": "most narratives use the preterite; keep the same verb form throughout"
+    },
+    {
+      "begrep": "Revise",
+      "kort": "improve a text after feedback: content, structure, language and spelling"
+    }
+  ]
 }

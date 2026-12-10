@@ -453,5 +453,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "The United Kingdom (UK)",
+      "kort": "England, Scotland, Wales and Northern Ireland"
+    },
+    {
+      "begrep": "Great Britain",
+      "kort": "the largest island: England, Scotland and Wales"
+    },
+    {
+      "begrep": "British Isles",
+      "kort": "geographical name for Great Britain, Ireland and the smaller islands around them"
+    },
+    {
+      "begrep": "Republic of Ireland",
+      "kort": "an independent country, not part of the UK"
+    },
+    {
+      "begrep": "Capitals",
+      "kort": "London (England and UK), Edinburgh (Scotland), Cardiff (Wales), Belfast (Northern Ireland)"
+    },
+    {
+      "begrep": "Constitutional monarchy",
+      "kort": "a king or queen is head of state, but elected politicians govern"
+    },
+    {
+      "begrep": "Parliament",
+      "kort": "the UK's law-making body, with the House of Commons and the House of Lords"
+    },
+    {
+      "begrep": "House of Commons",
+      "kort": "the elected chamber of Parliament"
+    },
+    {
+      "begrep": "Prime Minister",
+      "kort": "the head of government, usually the leader of the largest party in the Commons"
+    },
+    {
+      "begrep": "Brexit",
+      "kort": "the UK leaving the EU after the 2016 referendum; it left in 2020"
+    },
+    {
+      "begrep": "Referendum",
+      "kort": "a vote where all voters decide on a single question"
+    },
+    {
+      "begrep": "Welsh",
+      "kort": "a Celtic language spoken by many in Wales"
+    },
+    {
+      "begrep": "Union Jack",
+      "kort": "the UK flag, combining the crosses of England, Scotland and Ireland"
+    },
+    {
+      "begrep": "Multicultural",
+      "kort": "a society with people from many different backgrounds, faiths and traditions"
+    },
+    {
+      "begrep": "BBC",
+      "kort": "the British Broadcasting Corporation, the UK's public broadcaster"
+    }
+  ]
 }
