@@ -427,5 +427,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Erstatning",
+      "kort": "økonomisk kompensasjon for tap noen andre er ansvarlig for"
+    },
+    {
+      "begrep": "Reparasjon",
+      "kort": "skadelidte stilles økonomisk som om skaden ikke hadde skjedd"
+    },
+    {
+      "begrep": "Prevensjon",
+      "kort": "risikoen for å betale gjør folk forsiktige"
+    },
+    {
+      "begrep": "Tre grunnvilkår",
+      "kort": "ansvarsgrunnlag, økonomisk tap og årsakssammenheng"
+    },
+    {
+      "begrep": "Culpa",
+      "kort": "skyldansvar: uaktsomhet eller forsett"
+    },
+    {
+      "begrep": "Objektivt ansvar",
+      "kort": "plikt til å betale uten å ha gjort noe galt, som for bileiere"
+    },
+    {
+      "begrep": "Arbeidsgiveransvar",
+      "kort": "bedriften svarer for skader de ansatte gjør uaktsomt i jobben (§ 2-1)"
+    },
+    {
+      "begrep": "Adekvat årsakssammenheng",
+      "kort": "tapet er en påregnelig følge av handlingen"
+    },
+    {
+      "begrep": "Nødvendig betingelse",
+      "kort": "tapet ville ikke skjedd uten handlingen"
+    },
+    {
+      "begrep": "Barns ansvar",
+      "kort": "mindreårige kan bli erstatningspliktige så langt det er rimelig (§ 1-1)"
+    },
+    {
+      "begrep": "Foreldreansvar",
+      "kort": "mor og far svarer ved forsømt tilsyn, og for en begrenset sum uten skyld"
+    },
+    {
+      "begrep": "Medvirkning",
+      "kort": "skadelidtes egen uaktsomhet kan redusere erstatningen (§ 5-1)"
+    },
+    {
+      "begrep": "Lemping",
+      "kort": "erstatningen kan settes ned hvis den virker urimelig tungt – § 5-2"
+    },
+    {
+      "begrep": "Oppreisning",
+      "kort": "kompensasjon for ikke-økonomisk skade"
+    },
+    {
+      "begrep": "Ansvarsforsikring",
+      "kort": "dekker erstatningsansvar – ofte del av innboforsikringen"
+    }
+  ]
 }

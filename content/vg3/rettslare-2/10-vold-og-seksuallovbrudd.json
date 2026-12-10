@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Kroppskrenkelse",
+      "kort": "slag, spark eller dytting uten varig mén; bot eller fengsel inntil 1 år"
+    },
+    {
+      "begrep": "Kroppsskade",
+      "kort": "vold som fører til brudd, kutt eller annen helseskade (§ 273)"
+    },
+    {
+      "begrep": "Grov kroppsskade",
+      "kort": "vold med betydelige følger – § 274"
+    },
+    {
+      "begrep": "Drap",
+      "kort": "§ 275 – fengsel fra 8 inntil 21 år"
+    },
+    {
+      "begrep": "Trusler",
+      "kort": "trussel egnet til å fremkalle alvorlig frykt – § 263"
+    },
+    {
+      "begrep": "Mishandling i nære relasjoner",
+      "kort": "alvorlig eller gjentatt vold, trusler eller kontroll mot familie eller partner (§ 282)"
+    },
+    {
+      "begrep": "Seksuell selvbestemmelsesrett",
+      "kort": "retten til selv å avgjøre hvem man har sex med"
+    },
+    {
+      "begrep": "Voldtekt",
+      "kort": "§ 291 – samtykkebasert: avgjørende om den andre har samtykket"
+    },
+    {
+      "begrep": "Gyldig samtykke",
+      "kort": "frivillig og kan trekkes tilbake – ikke mulig når man sover eller er bevisstløs"
+    },
+    {
+      "begrep": "Seksuell lavalder",
+      "kort": "16 år"
+    },
+    {
+      "begrep": "Barn under 14",
+      "kort": "seksuell omgang regnes alltid som voldtekt – § 299"
+    },
+    {
+      "begrep": "Jevnbyrdige i alder",
+      "kort": "straffen kan falle bort når partene er omtrent like gamle og modne"
+    },
+    {
+      "begrep": "Bistandsadvokat",
+      "kort": "jurist for fornærmede i alvorlige saker, betalt av staten"
+    },
+    {
+      "begrep": "Voldsoffererstatning",
+      "kort": "staten betaler kompensasjon når gjerningspersonen ikke kan"
+    },
+    {
+      "begrep": "Kontaktforbud",
+      "kort": "pålegg om ikke å oppsøke, følge etter eller ringe en bestemt person"
+    }
+  ]
 }

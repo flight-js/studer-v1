@@ -426,5 +426,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Personvern",
+      "kort": "retten til privatliv og kontroll over opplysninger om seg selv"
+    },
+    {
+      "begrep": "Grunnloven § 102",
+      "kort": "verner privatlivet"
+    },
+    {
+      "begrep": "GDPR",
+      "kort": "EUs personvernforordning – norsk lov fra 2018"
+    },
+    {
+      "begrep": "Personopplysning",
+      "kort": "informasjon som kan knyttes til et identifiserbart individ, som navn eller IP-adresse"
+    },
+    {
+      "begrep": "Særlige kategorier",
+      "kort": "helse, religion, etnisitet, politisk syn, seksuell orientering, biometri"
+    },
+    {
+      "begrep": "Dataminimering",
+      "kort": "bare samle inn det som er nødvendig"
+    },
+    {
+      "begrep": "Formålsbegrensning",
+      "kort": "data skal bare samles inn og brukes til bestemte, uttalte hensikter"
+    },
+    {
+      "begrep": "Behandlingsgrunnlag",
+      "kort": "lovlig hjemmel for å bruke data om noen, som samtykke eller avtale"
+    },
+    {
+      "begrep": "Gyldig samtykke",
+      "kort": "frivillig, spesifikt, informert og utvetydig, og kan trekkes tilbake"
+    },
+    {
+      "begrep": "Aldersgrense for samtykke",
+      "kort": "13 år for nettjenester i Norge"
+    },
+    {
+      "begrep": "Retten til å bli glemt",
+      "kort": "krav på at data om deg slettes når de ikke lenger trengs"
+    },
+    {
+      "begrep": "Datatilsynet",
+      "kort": "statlig etat som kontrollerer at personvernreglene følges"
+    },
+    {
+      "begrep": "Åndsverkloven § 104",
+      "kort": "bilder av personer krever som hovedregel samtykke før offentliggjøring"
+    },
+    {
+      "begrep": "Identitetskrenkelse",
+      "kort": "å utgi seg for å være en annen for å skade eller oppnå noe"
+    },
+    {
+      "begrep": "Datainnbrudd",
+      "kort": "uberettiget adgang til datasystem – straffeloven § 204"
+    }
+  ]
 }

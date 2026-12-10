@@ -427,5 +427,67 @@
     ],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Forvaltningen",
+      "kort": "offentlige organer som setter politikken ut i livet"
+    },
+    {
+      "begrep": "Legalitetsprinsippet",
+      "kort": "inngrep overfor den enkelte krever lovhjemmel – Grunnloven § 113"
+    },
+    {
+      "begrep": "Enkeltvedtak",
+      "kort": "avgjørelse om rettigheter eller plikter for bestemte personer"
+    },
+    {
+      "begrep": "Forskrift",
+      "kort": "generelle regler for et ubestemt antall personer"
+    },
+    {
+      "begrep": "Habilitet",
+      "kort": "saksbehandleren har ikke nær tilknytning til saken (§ 6)"
+    },
+    {
+      "begrep": "Veiledningsplikt",
+      "kort": "forvaltningen skal hjelpe folk å ivareta sine interesser – § 11"
+    },
+    {
+      "begrep": "Forhåndsvarsel",
+      "kort": "parten får uttale seg før vedtak (§ 16)"
+    },
+    {
+      "begrep": "Utredningsplikt",
+      "kort": "saken skal være så godt opplyst som mulig – § 17"
+    },
+    {
+      "begrep": "Partsinnsyn",
+      "kort": "rett til å se dokumentene i egen sak – § 18"
+    },
+    {
+      "begrep": "Begrunnelse",
+      "kort": "vedtaket skal vise regler og fakta det bygger på"
+    },
+    {
+      "begrep": "Klagefrist",
+      "kort": "tre uker fra vedtaket er mottatt"
+    },
+    {
+      "begrep": "Myndighetsmisbruk",
+      "kort": "usaklige hensyn, vilkårlighet, usaklig forskjellsbehandling eller sterk urimelighet"
+    },
+    {
+      "begrep": "Offentleglova",
+      "kort": "gir alle rett til innsyn i forvaltningens dokumenter"
+    },
+    {
+      "begrep": "Sivilombudet",
+      "kort": "Stortingets kontrollorgan som behandler klager på offentlig forvaltning"
+    },
+    {
+      "begrep": "Forvaltningsloven § 41",
+      "kort": "feil fører ikke til ugyldighet hvis de ikke kan ha virket inn"
+    }
+  ]
 }

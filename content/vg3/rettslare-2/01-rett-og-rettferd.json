@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Rett",
+      "kort": "reglene som faktisk gjelder"
+    },
+    {
+      "begrep": "Rettferd",
+      "kort": "moralsk vurdering av hva som er riktig og fortjent"
+    },
+    {
+      "begrep": "Naturrett",
+      "kort": "allmenngyldige moralske prinsipper står over menneskeskapte lover"
+    },
+    {
+      "begrep": "Rettspositivisme",
+      "kort": "gjeldende regler er det som er korrekt vedtatt; jus og moral holdes atskilt"
+    },
+    {
+      "begrep": "Nürnbergprosessen",
+      "kort": "rettssakene mot nazistiske ledere etter andre verdenskrig"
+    },
+    {
+      "begrep": "Formell rettferdighet",
+      "kort": "like tilfeller behandles likt og upartisk"
+    },
+    {
+      "begrep": "Materiell rettferdighet",
+      "kort": "at innholdet i reglene og utfallet av saken er rimelig"
+    },
+    {
+      "begrep": "Jødeparagrafen",
+      "kort": "nektet jøder adgang til Norge fram til 1851"
+    },
+    {
+      "begrep": "Fornorskingspolitikken",
+      "kort": "statens assimilering av samer, kvener og skogfinner gjennom lover og regler"
+    },
+    {
+      "begrep": "Sivil ulydighet",
+      "kort": "Åpent, ikkevoldelig lovbrudd i protest, der man aksepterer straffen"
+    },
+    {
+      "begrep": "Alta-aksjonen",
+      "kort": "sivil ulydighet rundt 1980 mot demning i et samisk kjerneområde"
+    },
+    {
+      "begrep": "Legalitetsprinsippet",
+      "kort": "inngrep i borgernes frihet krever hjemmel i lov"
+    },
+    {
+      "begrep": "Reelle hensyn",
+      "kort": "rimelighet og rettferdighet i tolkingen av uklare regler"
+    },
+    {
+      "begrep": "De lege lata",
+      "kort": "hva retten er"
+    },
+    {
+      "begrep": "De lege ferenda",
+      "kort": "hva retten bør være"
+    }
+  ]
 }

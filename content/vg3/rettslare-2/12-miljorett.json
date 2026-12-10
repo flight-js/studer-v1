@@ -437,5 +437,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Grunnloven § 112",
+      "kort": "rett til et sunt miljø og en natur der mangfoldet bevares, også for etterslekten"
+    },
+    {
+      "begrep": "Naturmangfoldloven",
+      "kort": "lov fra 2009 som skal ta vare på arter, økosystemer og landskap"
+    },
+    {
+      "begrep": "Miljørettslige prinsipper",
+      "kort": "naturmangfoldloven §§ 8–12"
+    },
+    {
+      "begrep": "Føre-var-prinsippet",
+      "kort": "mangel på kunnskap skal ikke utsette tiltak mot alvorlig skade"
+    },
+    {
+      "begrep": "Samlet belastning",
+      "kort": "summen av påvirkninger på naturen skal vurderes"
+    },
+    {
+      "begrep": "Miljøforringeren betaler",
+      "kort": "tiltakshaveren dekker utgiftene ved skade på naturen"
+    },
+    {
+      "begrep": "Forurensningsloven",
+      "kort": "forbyr utslipp av skadelige stoffer uten tillatelse"
+    },
+    {
+      "begrep": "Konsekvensutredning",
+      "kort": "vurdering av virkningene på natur og samfunn før store tiltak godkjennes"
+    },
+    {
+      "begrep": "Klimaloven",
+      "kort": "fastsetter Norges mål for kutt i utslipp av drivhusgasser"
+    },
+    {
+      "begrep": "Miljøinformasjonsloven",
+      "kort": "gir alle rett til opplysninger om tilstanden i naturen og utslipp"
+    },
+    {
+      "begrep": "Økokrim",
+      "kort": "etterforsker blant annet alvorlig miljøkriminalitet"
+    },
+    {
+      "begrep": "Klimasøksmålet",
+      "kort": "Høyesterett frifant staten i 2020 i saken om oljeleting i Barentshavet"
+    },
+    {
+      "begrep": "KlimaSeniorinnen-saken",
+      "kort": "EMD 2024: Sveits krenket EMK artikkel 8 med for svak politikk mot oppvarming"
+    },
+    {
+      "begrep": "Aarhus-konvensjonen",
+      "kort": "rett til miljøinformasjon og deltakelse"
+    },
+    {
+      "begrep": "Grønn konflikt",
+      "kort": "fornybar energi og mineraler mot natur og urfolksrettigheter"
+    }
+  ]
 }

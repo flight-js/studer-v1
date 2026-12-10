@@ -433,5 +433,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Ordlydstolking",
+      "kort": "hva ordene betyr i vanlig språkbruk"
+    },
+    {
+      "begrep": "Innskrenkende tolking",
+      "kort": "regelen gjelder færre tilfeller enn ordlyden tilsier"
+    },
+    {
+      "begrep": "Utvidende tolking",
+      "kort": "regelen gjelder flere tilfeller enn ordlyden tilsier"
+    },
+    {
+      "begrep": "Analogi",
+      "kort": "regelen brukes på et lignende tilfelle som ikke er nevnt"
+    },
+    {
+      "begrep": "Antitetisk tolking",
+      "kort": "det som ikke er nevnt, er ikke omfattet"
+    },
+    {
+      "begrep": "Lex superior",
+      "kort": "den høyere regelen går foran"
+    },
+    {
+      "begrep": "Lex specialis",
+      "kort": "den spesielle regelen går foran den generelle"
+    },
+    {
+      "begrep": "Lex posterior",
+      "kort": "den nyere regelen går foran den eldre"
+    },
+    {
+      "begrep": "Menneskerettsloven § 3",
+      "kort": "inkorporerte konvensjoner går foran annen lov ved motstrid"
+    },
+    {
+      "begrep": "Parter",
+      "kort": "de som er uenige i saken"
+    },
+    {
+      "begrep": "Rettslig grunnlag",
+      "kort": "regelen som kan gi kravet"
+    },
+    {
+      "begrep": "Juridisk problemstilling",
+      "kort": "presist formulert rettsspørsmål"
+    },
+    {
+      "begrep": "Subsumsjon",
+      "kort": "faktum sammenholdes med vilkårene i regelen"
+    },
+    {
+      "begrep": "Rettsvirkning",
+      "kort": "det som følger når vilkårene er oppfylt"
+    },
+    {
+      "begrep": "Subsidiær drøfting",
+      "kort": "vurdering «for det tilfellet at» et tidligere spørsmål besvares annerledes"
+    }
+  ]
 }

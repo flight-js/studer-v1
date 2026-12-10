@@ -425,5 +425,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Fire straffbarhetsvilkår",
+      "kort": "lovhjemmel, gjerningsbeskrivelsen oppfylt, ingen fritaksgrunn som nødverge, og skyld"
+    },
+    {
+      "begrep": "Grunnloven § 96",
+      "kort": "ingen kan straffes uten etter lov og dom"
+    },
+    {
+      "begrep": "Objektiv gjerningsbeskrivelse",
+      "kort": "den delen av lovbestemmelsen som angir hvilken handling som er forbudt"
+    },
+    {
+      "begrep": "Nødverge",
+      "kort": "å avverge et ulovlig angrep uten å gå klart ut over det forsvarlige"
+    },
+    {
+      "begrep": "Nødrett",
+      "kort": "å redde verdier fra fare når skaden er langt mindre enn den som avverges"
+    },
+    {
+      "begrep": "Forsett",
+      "kort": "hensikt, sikkerhet eller sannsynlighet, eller mulighet og handle uansett (§ 22)"
+    },
+    {
+      "begrep": "Uaktsomhet",
+      "kort": "handling i strid med kravet til forsvarlig opptreden – § 23"
+    },
+    {
+      "begrep": "Kriminell lavalder",
+      "kort": "15 år"
+    },
+    {
+      "begrep": "Medvirkning",
+      "kort": "å hjelpe eller oppfordre til et lovbrudd (§ 15)"
+    },
+    {
+      "begrep": "Forsøk",
+      "kort": "å begynne på et lovbrudd med forsett (§ 16)"
+    },
+    {
+      "begrep": "Allmennprevensjon",
+      "kort": "avskrekke folk flest"
+    },
+    {
+      "begrep": "Individualprevensjon",
+      "kort": "hindre at den domfelte gjør nye lovbrudd"
+    },
+    {
+      "begrep": "Ungdomsstraff",
+      "kort": "reaksjon for 15–17-åringer gjennomført i konfliktrådet med oppfølgingsplan"
+    },
+    {
+      "begrep": "Forvaring",
+      "kort": "tidsubestemt reaksjon for farlige lovbrytere"
+    },
+    {
+      "begrep": "Utover enhver rimelig tvil",
+      "kort": "beviskravet for skyld i straffesaker"
+    }
+  ]
 }

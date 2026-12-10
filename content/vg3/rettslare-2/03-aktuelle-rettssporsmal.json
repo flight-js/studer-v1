@@ -444,5 +444,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Dagsaktuelt rettsspørsmål",
+      "kort": "juridisk problemstilling som diskuteres nå"
+    },
+    {
+      "begrep": "De lege lata",
+      "kort": "gjeldende rett"
+    },
+    {
+      "begrep": "De lege ferenda",
+      "kort": "hva retten bør være"
+    },
+    {
+      "begrep": "Lovdata",
+      "kort": "nettsted med lover, forskrifter og dommer"
+    },
+    {
+      "begrep": "Interessekartlegging",
+      "kort": "å finne hvem som vinner og taper på ulike løsninger"
+    },
+    {
+      "begrep": "KI og opphavsrett",
+      "kort": "spørsmål om trening på beskyttet materiale og eierskap til KI-innhold"
+    },
+    {
+      "begrep": "Åndsverkloven",
+      "kort": "regulerer opphavsrett til tekst, musikk, bilder og annet skapende arbeid"
+    },
+    {
+      "begrep": "Grunnloven § 100",
+      "kort": "verner ytringsfriheten"
+    },
+    {
+      "begrep": "Hatefulle ytringer",
+      "kort": "straffbar hets mot noen på grunn av for eksempel hudfarge eller religion"
+    },
+    {
+      "begrep": "EMK artikkel 8",
+      "kort": "retten til privatliv og familieliv"
+    },
+    {
+      "begrep": "EMD",
+      "kort": "den europeiske menneskerettsdomstolen"
+    },
+    {
+      "begrep": "Samtykkebasert voldtektsbestemmelse",
+      "kort": "seksuell handling uten frivillig ja regnes som overgrep"
+    },
+    {
+      "begrep": "Forholdsmessighet",
+      "kort": "inngrepet må stå i rimelig proporsjon til målet"
+    },
+    {
+      "begrep": "Kildekritikk",
+      "kort": "vurdering av avsender, interesser, fakta og meninger"
+    },
+    {
+      "begrep": "Begrunnet standpunkt",
+      "kort": "konklusjon støttet av argumenter og kilder"
+    }
+  ]
 }

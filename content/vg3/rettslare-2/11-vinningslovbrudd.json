@@ -421,5 +421,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Vinningslovbrudd",
+      "kort": "forbrytelse for å oppnå uberettiget økonomisk fordel, som tyveri og bedrageri"
+    },
+    {
+      "begrep": "Vinningsforsett",
+      "kort": "hensikten om å skaffe seg selv eller andre en uberettiget berikelse"
+    },
+    {
+      "begrep": "Tyveri",
+      "kort": "å ta en gjenstand som tilhører en annen (§ 321)"
+    },
+    {
+      "begrep": "Grovt tyveri",
+      "kort": "for eksempel innbrudd i bolig – § 322"
+    },
+    {
+      "begrep": "Mindre tyveri (naskeri)",
+      "kort": "å stjele noe av liten verdi, som straffes med bot (§ 323)"
+    },
+    {
+      "begrep": "Underslag",
+      "kort": "å tilegne seg noe man allerede har i besittelse (§ 324)"
+    },
+    {
+      "begrep": "Ran",
+      "kort": "vinning ved vold eller trusler – § 327"
+    },
+    {
+      "begrep": "Utpressing",
+      "kort": "tvinge noen til å gi fra seg verdier ved trusler – § 330"
+    },
+    {
+      "begrep": "Sextortion",
+      "kort": "utpressing med trussel om å spre intime bilder"
+    },
+    {
+      "begrep": "Bedrageri",
+      "kort": "villede noen til å gjøre noe som gir tap – § 371"
+    },
+    {
+      "begrep": "Phishing",
+      "kort": "lure til seg kortinformasjon eller innloggingsdata"
+    },
+    {
+      "begrep": "Heleri",
+      "kort": "å motta utbytte av en straffbar handling (§ 332)"
+    },
+    {
+      "begrep": "Hvitvasking",
+      "kort": "å skjule eller sikre utbytte fra straffbare handlinger (§ 337)"
+    },
+    {
+      "begrep": "Pengemuldyr",
+      "kort": "person som låner ut bankkontoen sin til å flytte utbytte fra kriminalitet"
+    },
+    {
+      "begrep": "Inndragning",
+      "kort": "retten tar fra gjerningspersonen utbyttet"
+    }
+  ]
 }

@@ -436,5 +436,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Urfolk",
+      "kort": "folk med tilknytning til et område før dagens statsgrenser, med egen kultur og samfunnsliv"
+    },
+    {
+      "begrep": "Sápmi",
+      "kort": "samenes tradisjonelle områder i Norge, Sverige, Finland og Russland"
+    },
+    {
+      "begrep": "Nasjonale minoriteter",
+      "kort": "kvener/norskfinner, skogfinner, jøder, rom og romanifolk/tatere"
+    },
+    {
+      "begrep": "Fornorskingspolitikken",
+      "kort": "statens strategi for å assimilere samer og kvener i språk og kultur"
+    },
+    {
+      "begrep": "Sannhets- og forsoningskommisjonen",
+      "kort": "la fram rapport om fornorskingen i 2023"
+    },
+    {
+      "begrep": "Grunnloven § 108",
+      "kort": "staten skal legge til rette for samisk språk, kultur og samfunnsliv"
+    },
+    {
+      "begrep": "Sametinget",
+      "kort": "samenes folkevalgte organ – åpnet i 1989"
+    },
+    {
+      "begrep": "Samemanntallet",
+      "kort": "registeret man må stå i for å stemme ved sametingsvalg"
+    },
+    {
+      "begrep": "ILO-konvensjon 169",
+      "kort": "avtale om urfolks rettigheter; Norge var første land som ratifiserte, i 1990"
+    },
+    {
+      "begrep": "SP artikkel 27",
+      "kort": "minoriteters rett til å utøve sin kultur"
+    },
+    {
+      "begrep": "Finnmarksloven",
+      "kort": "lov fra 2005 om eierskap til land og ressurser i nordligste fylke"
+    },
+    {
+      "begrep": "Finnmarkseiendommen",
+      "kort": "eier det meste av grunnen i nordligste fylke"
+    },
+    {
+      "begrep": "Konsultasjonsplikt",
+      "kort": "statens ansvar for å drøfte med Sametinget før vedtak som berører samiske interesser"
+    },
+    {
+      "begrep": "Fosen-dommen",
+      "kort": "Høyesterett 2021: vindkraftkonsesjoner ugyldige på grunn av SP artikkel 27"
+    },
+    {
+      "begrep": "Alta-saken",
+      "kort": "vendepunkt for samiske rettigheter rundt 1980"
+    }
+  ]
 }

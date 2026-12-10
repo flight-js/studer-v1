@@ -431,5 +431,67 @@
     "merknader": [],
     "nivasjekk": "2026-09-29",
     "alternativer": "2026-10-01"
-  }
+  },
+  "begreper": [
+    {
+      "begrep": "Folkesuverenitet",
+      "kort": "den øverste myndigheten i staten ligger hos innbyggerne"
+    },
+    {
+      "begrep": "Maktfordeling",
+      "kort": "lovgivende, utøvende og dømmende myndighet er delt"
+    },
+    {
+      "begrep": "Parlamentarisme",
+      "kort": "regjeringen må ha Stortingets tillit – i Grunnloven fra 2007"
+    },
+    {
+      "begrep": "Grunnloven § 92",
+      "kort": "staten skal respektere og sikre menneskerettighetene"
+    },
+    {
+      "begrep": "Grunnloven § 100",
+      "kort": "den norske bestemmelsen om ytringsfrihet"
+    },
+    {
+      "begrep": "Grunnloven § 101",
+      "kort": "foreningsfrihet"
+    },
+    {
+      "begrep": "Grunnloven § 98",
+      "kort": "alle står likt for lovverket; ingen skal utsettes for usaklig forskjellsbehandling"
+    },
+    {
+      "begrep": "Menneskerettsloven",
+      "kort": "gjør blant annet EMK, SP, ØSK og barnekonvensjonen til norsk lov"
+    },
+    {
+      "begrep": "EMK artikkel 10",
+      "kort": "den europeiske bestemmelsen om ytringsfrihet, håndhevet av EMD"
+    },
+    {
+      "begrep": "EMK artikkel 11",
+      "kort": "forsamlings- og foreningsfrihet"
+    },
+    {
+      "begrep": "EMK artikkel 6",
+      "kort": "rettferdig rettergang"
+    },
+    {
+      "begrep": "Vilkår for inngrep",
+      "kort": "lovhjemmel, legitimt formål, nødvendig og forholdsmessig"
+    },
+    {
+      "begrep": "Absolutt rettighet",
+      "kort": "forbudet mot tortur – kan ikke begrenses"
+    },
+    {
+      "begrep": "Prøvingsretten",
+      "kort": "domstolene kan sette til side lover som strider mot Grunnloven – § 89"
+    },
+    {
+      "begrep": "Rettsliggjøring",
+      "kort": "makt flyttes fra folkevalgte til domstoler"
+    }
+  ]
 }
