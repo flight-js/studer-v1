@@ -24,7 +24,9 @@ export const flammefarge = (flamme: string | null, varm: boolean) =>
           ? "text-danger"
           : "text-pa-merke";
 
-export function Rekke({ antall, enhet = "på rad" }: { antall: number; enhet?: string }) {
+// flamme: vis en annen flamme enn den eleven har valgt (forhåndsvisningen på
+// belønningssiden).
+export function Rekke({ antall, enhet = "på rad", flamme: provd }: { antall: number; enhet?: string; flamme?: string }) {
   // Forrige verdi, for å se når rekka ryker (justeres under rendering, ikke i en effekt).
   const [forrige, setForrige] = useState(antall);
   const [brutt, setBrutt] = useState<number | null>(null);
@@ -35,7 +37,8 @@ export function Rekke({ antall, enhet = "på rad" }: { antall: number; enhet?: s
 
   const merke = useRef<HTMLSpanElement>(null);
   // Flammefargen eleven har kjøpt med poeng (standard: mørk, rød fra fem på rad).
-  const { flamme } = useUtseende();
+  const { flamme: valgt } = useUtseende();
+  const flamme = provd ?? valgt;
   useEffect(() => {
     if (antall >= 5 && antall % 5 === 0) gnister(merke.current, 14);
   }, [antall]);

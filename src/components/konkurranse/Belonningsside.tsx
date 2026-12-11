@@ -7,6 +7,7 @@ import { Bunnlenker } from "@/components/Bunnlenker";
 import { Demomerke } from "@/components/konkurranse/Demomerke";
 import { fornavnFra } from "@/components/konkurranse/Konkurranseprofil";
 import { Navnemerker } from "@/components/konkurranse/Navnemerke";
+import { Rekke } from "@/components/Rekke";
 import { Check, Flamme, Gave, Lock, Snofnugg, Stjerne } from "@/components/icons";
 import { Feil, Laster } from "@/components/Tilstand";
 import { useAuth } from "@/lib/auth";
@@ -460,67 +461,160 @@ function Ferdig({ tekst, children }: { tekst: string; children?: React.ReactNode
   );
 }
 
-// Slik ser tingen ut: flammen på rekka, merket ved navnet, en liten Studer-side
-// med temaet, eller konfetti man kan prøve.
+// Slik ser tingen ut, der den brukes i appen: temaet på en liten Studer-side,
+// flammen i en quiz, merket på rangeringen eller konfettien på et resultat.
 function Forhandsvisning({ ting }: { ting: string }) {
-  const knapp = useRef<HTMLButtonElement>(null);
-  const meg = useContext(MegKontekst);
   const type = tingtype(ting);
   if (type === "tema") return <Temaforhandsvisning ting={ting} />;
-  if (type === "flamme") {
-    const farge = ting === "flamme-bla" ? "text-primary" : ting === "flamme-gronn" ? "text-success" : "flamme-regnbue text-danger";
-    return (
-      <span aria-hidden="true" className="self-start inline-flex items-center gap-1 rounded-full bg-merke pl-1.5 pr-2.5 py-0.5 text-xs font-bold text-pa-merke tabular-nums">
-        <Flamme size={14} fylt className={farge} />7 på rad
-      </span>
-    );
-  }
-  if (type === "merke") {
-    return (
-      <span aria-hidden="true" className="self-start inline-flex items-center gap-2 rounded-xl bg-sunken px-3 py-2 text-sm">
-        <span className="inline-flex items-center font-semibold">
-          {meg.navn ?? "Navnet ditt"}
-          <Navnemerker merker={[ting]} />
-        </span>
-        {meg.skole && (
-          <>
-            <span className="text-muted">·</span>
-            <span className="text-muted">{meg.skole}</span>
-          </>
-        )}
-      </span>
-    );
-  }
+  if (type === "flamme") return <Flammescene ting={ting} />;
+  if (type === "merke") return <Merkescene ting={ting} />;
+  return <Konfettiscene ting={ting} />;
+}
+
+const PROVKNAPP =
+  "trykk self-start rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2 text-sm font-semibold hover:border-foreground";
+
+// Felles flate for forhåndsvisningene: omtrent like høy som temasiden, og den
+// vokser med kortet ved siden av, så ingen kort i en rad står halvtomme.
+function Scene({ children, knapp }: { children: React.ReactNode; knapp?: React.ReactNode }) {
   return (
-    <button
-      ref={knapp}
-      type="button"
-      onClick={() => konfetti(knapp.current, "liten", ting)}
-      className="trykk self-start rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2 text-sm font-semibold hover:border-foreground"
-    >
-      Prøv konfettien
-    </button>
+    <div className="flex-1 flex flex-col gap-2">
+      <div
+        aria-hidden="true"
+        className="flex-1 min-h-52 rounded-2xl border border-border bg-background text-foreground overflow-hidden flex flex-col"
+      >
+        {children}
+      </div>
+      {knapp}
+    </div>
   );
 }
 
-// Rekke-frys: fire dager på rad der den tredje er reddet av en frys.
-function Frysvisning() {
-  const dager = ["man", "tir", "ons", "tor"];
+// Flammen i en quiz. «Prøv flammen» svarer riktig én gang til, så rekka vokser
+// som i appen – med gnister ved hver femte og flakking fra ti.
+function Flammescene({ ting }: { ting: string }) {
+  const [antall, setAntall] = useState(8);
   return (
-    <span aria-hidden="true" className="self-start inline-flex items-end gap-2 rounded-xl bg-sunken px-3 py-2">
-      {dager.map((d, i) => (
-        <span key={d} className="flex flex-col items-center gap-1 text-xs font-medium text-muted">
-          <span
-            className={`size-8 rounded-full inline-flex items-center justify-center ${
-              i === 2 ? "bg-primary-tint text-primary ring-[1.5px] ring-primary/40" : "bg-merke text-pa-merke"
+    <Scene
+      knapp={
+        <button type="button" onClick={() => setAntall((n) => n + 1)} className={PROVKNAPP}>
+          Prøv flammen
+        </button>
+      }
+    >
+      <div className="px-4 pt-4 pb-3 flex items-center justify-between gap-3">
+        <span className="text-xs font-medium text-muted">Quiz · Kjemisk binding</span>
+        <Rekke antall={antall} flamme={ting} />
+      </div>
+      <span className="mx-4 h-1.5 rounded-full bg-sunken overflow-hidden">
+        <span
+          className="block h-full w-full origin-left rounded-full bg-primary transition-transform duration-300"
+          style={{ transform: `scaleX(${Math.min(1, 0.3 + antall * 0.05)})` }}
+        />
+      </span>
+      <div className="flex-1 p-4 flex flex-col justify-center gap-2">
+        <span className="text-sm font-semibold">Hva holder ionene sammen i et salt?</span>
+        <span className="flex items-center justify-between gap-2 rounded-xl border-[1.5px] border-success bg-success-tint px-3 py-2 text-sm font-medium">
+          Elektrostatisk tiltrekning
+          <Check size={16} className="shrink-0 text-success-ink" />
+        </span>
+        <span className="rounded-xl border-[1.5px] border-border px-3 py-2 text-sm text-muted">Delte elektronpar</span>
+      </div>
+    </Scene>
+  );
+}
+
+// Merket ved navnet ditt på rangeringen, mellom to andre.
+function Merkescene({ ting }: { ting: string }) {
+  const { navn, skole } = useContext(MegKontekst);
+  const rader = [
+    { plass: 1, navn: "Ingrid", poeng: 980, meg: false },
+    { plass: 2, navn: navn ?? "Deg", poeng: 640, meg: true },
+    { plass: 3, navn: "Jonas", poeng: 610, meg: false },
+  ];
+  return (
+    <Scene>
+      <div className="px-4 pt-4 pb-1 flex items-center justify-between gap-3 text-xs font-medium text-muted">
+        <span>Rangering denne uka</span>
+        <span>Poeng</span>
+      </div>
+      <ol className="flex-1 px-4 pb-3 flex flex-col justify-center">
+        {rader.map((r) => (
+          <li
+            key={r.plass}
+            className={`grid grid-cols-[1.5rem_minmax(0,1fr)_auto] items-center gap-2 py-2.5 ${
+              r.meg ? "bg-merke/25 -mx-2 px-2 rounded-lg" : "border-b border-border last:border-b-0"
             }`}
           >
-            {i === 2 ? <Snofnugg size={16} /> : <Flamme size={15} fylt />}
-          </span>
-          {d}
+            <span className="font-display text-lg font-semibold tabular-nums text-muted">{r.plass}</span>
+            <span className="flex flex-col min-w-0">
+              <span className="flex items-center min-w-0 text-sm">
+                <span className="font-semibold truncate">{r.navn}</span>
+                {r.meg && <Navnemerker merker={[ting]} />}
+              </span>
+              {r.meg && skole && <span className="text-xs text-muted truncate">{skole}</span>}
+            </span>
+            <span className="font-display font-semibold tabular-nums">{tall(r.poeng)}</span>
+          </li>
+        ))}
+      </ol>
+    </Scene>
+  );
+}
+
+// Et resultat der konfettien kommer, og en knapp som skyter den ut fra flaten.
+function Konfettiscene({ ting }: { ting: string }) {
+  const flate = useRef<HTMLDivElement>(null);
+  return (
+    <Scene
+      knapp={
+        <button type="button" onClick={() => konfetti(flate.current, "liten", ting)} className={PROVKNAPP}>
+          Prøv konfettien
+        </button>
+      }
+    >
+      <div ref={flate} className="flex-1 p-5 flex flex-col items-center justify-center gap-2 text-center">
+        <span className="flex items-end gap-1 text-merke">
+          <Stjerne size={22} fylt />
+          <Stjerne size={30} fylt />
+          <Stjerne size={22} fylt />
         </span>
-      ))}
-    </span>
+        <span className="font-display text-2xl font-semibold leading-tight">Alle riktige!</span>
+        <span className="text-xs text-muted">10 av 10 · Kjemisk binding</span>
+      </div>
+    </Scene>
+  );
+}
+
+// Rekke-frys: en uke der onsdag ble reddet av en frys.
+function Frysvisning() {
+  const dager = ["man", "tir", "ons", "tor", "fre"];
+  return (
+    <Scene>
+      <div className="px-4 pt-4 flex items-center justify-between gap-3">
+        <span className="text-xs font-medium text-muted">Dager på rad</span>
+        <span className="inline-flex items-center gap-1 rounded-full bg-merke pl-1.5 pr-2.5 py-0.5 text-xs font-bold text-pa-merke tabular-nums">
+          <Flamme size={14} fylt />5 på rad
+        </span>
+      </div>
+      <div className="flex-1 p-4 flex flex-col justify-center gap-4">
+        <span className="flex justify-between gap-1">
+          {dager.map((d, i) => (
+            <span key={d} className="flex flex-col items-center gap-1.5 text-xs font-medium text-muted">
+              <span
+                className={`size-10 rounded-full inline-flex items-center justify-center ${
+                  i === 2 ? "bg-primary-tint text-primary ring-[1.5px] ring-primary/40" : "bg-merke text-pa-merke"
+                }`}
+              >
+                {i === 2 ? <Snofnugg size={18} /> : <Flamme size={18} fylt />}
+              </span>
+              {d}
+            </span>
+          ))}
+        </span>
+        <span className="text-xs text-ink-soft text-center">Onsdag glemte du å øve. Frysen holdt rekka i live.</span>
+      </div>
+    </Scene>
   );
 }
 
@@ -584,7 +678,7 @@ function Temaforhandsvisning({ ting }: { ting: string }) {
         type="button"
         onClick={() => setProver((p) => !p)}
         aria-pressed={prover}
-        className="trykk self-start rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2 text-sm font-semibold hover:border-foreground"
+        className={PROVKNAPP}
       >
         {prover ? "Slutt å prøve" : "Prøv på hele siden"}
       </button>
