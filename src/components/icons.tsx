@@ -121,6 +121,14 @@ export const Book = (p: IconProps) => (
   </Svg>
 );
 
+// Åpen bok (et fag).
+export const ApenBok = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M12 7c-1.6-1.6-4.2-2.2-8-2.2v13.4c3.8 0 6.4.6 8 2.2 1.6-1.6 4.2-2.2 8-2.2V4.8c-3.8 0-6.4.6-8 2.2z" />
+    <path d="M12 7v13.4" />
+  </Svg>
+);
+
 export const Timer = (p: IconProps) => (
   <Svg {...p}>
     <circle cx="12" cy="13.5" r="7.5" />

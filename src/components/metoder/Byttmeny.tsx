@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Utvalg } from "@/components/icons";
+import { ApenBok, ArrowRight, Utvalg } from "@/components/icons";
+import { tilFagene, tilTemaene } from "@/components/metoder/Oppsett";
 
 // «Bytt» i topplinjen under en Feynman- eller Blurting-økt: tilbake til
 // temavalget (med temaene krysset av) eller til fagvalget, uten å gå ut av
@@ -68,6 +69,41 @@ export function Byttmeny({ fagNavn, onTema, onFag }: { fagNavn: string; onTema: 
           </button>
         </div>
       )}
+    </div>
+  );
+}
+
+// Vei videre fra en økt: samme to valg som i «Bytt»-menyen, som kort.
+export function Videre({ fagNavn, sporsmal, className = "" }: { fagNavn: string; sporsmal?: string; className?: string }) {
+  const valg = [
+    { tittel: "Andre temaer", tekst: `i ${fagNavn}`, ikon: <Utvalg size={18} />, gjor: tilTemaene },
+    { tittel: "Et annet fag", tekst: "Velg fag og temaer på nytt", ikon: <ApenBok size={18} />, gjor: tilFagene },
+  ];
+  return (
+    <div className={`flex flex-col gap-3 ${className}`}>
+      {sporsmal && <h2 className="font-display text-xl font-semibold tracking-[-0.01em]">{sporsmal}</h2>}
+      <div className="grid gap-2 sm:grid-cols-2">
+        {valg.map((v) => (
+          <button
+            key={v.tittel}
+            type="button"
+            onClick={v.gjor}
+            className="group flex items-center gap-3 rounded-2xl border-[1.5px] border-border bg-surface px-4 py-3.5 text-left transition-[border-color,scale] duration-200 hover:border-border-strong active:scale-[0.99]"
+          >
+            <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-sunken text-muted transition-colors group-hover:text-foreground">
+              {v.ikon}
+            </span>
+            <span className="flex min-w-0 flex-1 flex-col">
+              <span className="font-semibold leading-snug">{v.tittel}</span>
+              <span className="truncate text-sm text-muted">{v.tekst}</span>
+            </span>
+            <ArrowRight
+              size={16}
+              className="shrink-0 text-faint transition-[translate,color] group-hover:translate-x-0.5 group-hover:text-foreground"
+            />
+          </button>
+        ))}
+      </div>
     </div>
   );
 }

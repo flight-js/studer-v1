@@ -5,7 +5,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Check } from "@/components/icons";
 import { Ovingstopp } from "@/components/Ovingsramme";
 import { Laster } from "@/components/Tilstand";
-import { Byttmeny } from "@/components/metoder/Byttmeny";
+import { Byttmeny, Videre } from "@/components/metoder/Byttmeny";
 import { tilFagene, tilTemaene } from "@/components/metoder/Oppsett";
 import { Skrivefelt } from "@/components/metoder/Skrivefelt";
 import { gnister, konfetti, reduserBevegelse } from "@/lib/feiring";
@@ -97,6 +97,7 @@ export function Feynman({
     <Forklaring
       key={`${kortNokkel(valgt)}|${teller}`}
       kort={valgt}
+      fagNavn={fagNavn}
       meny={bytt}
       onNytt={() => {
         tilbakeTil(2, adresse({ begrep: null }));
@@ -175,7 +176,7 @@ function Begrepsvalg({
               Du har forklart alle begrepene i {flereTemaer ? "temaene" : "temaet"}.
             </p>
             <p className="text-ink-soft">Ta dem igjen om noen dager, eller gå videre til noe nytt.</p>
-            <Videre />
+            <Videre fagNavn={fagNavn} />
           </div>
         )}
         <div className="flex flex-col sm:flex-row gap-3">
@@ -231,12 +232,7 @@ function Begrepsvalg({
           </section>
         ))}
         {!filtrert.length && <p className="text-muted">Ingen begreper passer til søket.</p>}
-        {!alleForklart && filtrert.length > 0 && (
-          <div className="flex flex-col gap-3 border-t border-border pt-6">
-            <p className="text-sm font-medium text-muted">Ferdig her?</p>
-            <Videre />
-          </div>
-        )}
+        {!alleForklart && filtrert.length > 0 && <Videre fagNavn={fagNavn} sporsmal="Ferdig her?" />}
       </main>
     </>
   );
@@ -244,35 +240,15 @@ function Begrepsvalg({
 
 type Runde = { tekst: string; retting: Feynmanretting };
 
-// Videre til andre temaer eller et annet fag uten å gå ut av Feynman.
-function Videre() {
-  return (
-    <div className="flex flex-wrap gap-2">
-      <button
-        type="button"
-        onClick={tilTemaene}
-        className="inline-flex items-center rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2.5 text-sm font-semibold hover:border-foreground transition-colors"
-      >
-        Andre temaer
-      </button>
-      <button
-        type="button"
-        onClick={tilFagene}
-        className="inline-flex items-center rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2.5 text-sm font-semibold hover:border-foreground transition-colors"
-      >
-        Et annet fag
-      </button>
-    </div>
-  );
-}
-
 function Forklaring({
   kort,
+  fagNavn,
   meny,
   onNytt,
   onNeste,
 }: {
   kort: Kort;
+  fagNavn: string;
   meny: React.ReactNode;
   onNytt: () => void;
   onNeste: () => void;
@@ -344,7 +320,7 @@ function Forklaring({
         <div ref={bunn} className="scroll-mt-24" />
 
         {ferdig ? (
-          <Avslutning kort={kort} siste={siste!.retting} />
+          <Avslutning kort={kort} fagNavn={fagNavn} siste={siste!.retting} />
         ) : (
           <div className="flex flex-col gap-4 rise">
             {siste && (
@@ -519,7 +495,7 @@ function Samtale({ runde, nr }: { runde: Runde; nr: number }) {
   );
 }
 
-function Avslutning({ kort, siste }: { kort: Kort; siste: Feynmanretting }) {
+function Avslutning({ kort, fagNavn, siste }: { kort: Kort; fagNavn: string; siste: Feynmanretting }) {
   const ok = klarte(siste);
   return (
     <div className="flex flex-col gap-4 rise">
@@ -538,10 +514,7 @@ function Avslutning({ kort, siste }: { kort: Kort; siste: Feynmanretting }) {
         <span className="font-semibold">{kort.begrep}</span>
         <span className="text-ink-soft leading-relaxed">{siste.fasit}</span>
       </div>
-      <div className="flex flex-col gap-3 pt-2">
-        <p className="text-sm font-medium text-muted">Ferdig med temaet?</p>
-        <Videre />
-      </div>
+      <Videre fagNavn={fagNavn} sporsmal="Ferdig med temaet?" className="pt-3" />
     </div>
   );
 }
