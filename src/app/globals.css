@@ -1108,7 +1108,6 @@ html.fs-intro .ff-intro {
   .flamme-regnbue,
   .flamme-regnbue.flakk {
     animation: none;
-    color: var(--primary);
   }
 }
 

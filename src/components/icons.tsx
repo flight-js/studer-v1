@@ -1,5 +1,7 @@
 // Felles ikonsett – én strektykkelse (1.75) og runde ender overalt.
 
+import { useId } from "react";
+
 type IconProps = { size?: number; className?: string };
 
 function Svg({
@@ -258,14 +260,43 @@ export const Gave = (p: IconProps) => (
 );
 
 // Flamme: rekker (riktige svar på rad). fylt: massiv, til merket i øvingene.
-export const Flamme = ({ fylt, ...p }: IconProps & { fylt?: boolean }) => (
-  <Svg {...p}>
-    <path
-      d="M12 2.75c.9 3.1 5.25 5.4 5.25 10.15a5.25 5.25 0 0 1-10.5 0c0-2.3 1.2-3.85 2.45-4.95.15 1.65.85 2.8 2.1 3.2-.45-2.9-.55-5.65.7-8.4z"
-      fill={fylt ? "currentColor" : "none"}
-    />
-  </Svg>
-);
+// Bred og midt i ruta, med en tunge på venstre side og (fylt) en lysere kjerne,
+// så den leses som ild og ikke som en dråpe også i 12–14 px. Regnbueflammen
+// (klassen flamme-regnbue, se flammefarge i Rekke.tsx) fylles med en ekte
+// regnbue nedenfra og opp, som globals.css lar skifte farge.
+export const Flamme = ({ fylt, className, ...p }: IconProps & { fylt?: boolean }) => {
+  const id = useId();
+  const regnbue = !!fylt && !!className?.split(" ").includes("flamme-regnbue");
+  const farge = regnbue ? `url(#${id})` : "currentColor";
+  return (
+    <Svg {...p} className={className}>
+      {regnbue && (
+        <defs>
+          <linearGradient id={id} x1="0.2" y1="1" x2="0.5" y2="0">
+            <stop offset="0" stopColor="#e5383b" />
+            <stop offset="0.3" stopColor="#f3722c" />
+            <stop offset="0.52" stopColor="#2a9d5c" />
+            <stop offset="0.75" stopColor="#2f6fe0" />
+            <stop offset="1" stopColor="#8e44d8" />
+          </linearGradient>
+        </defs>
+      )}
+      <path
+        d="M12.5 1.75c1 3.45 4.4 5.35 5.9 8.35.55 1.1.85 2.5.85 4.15a7.25 7.25 0 0 1-14.5 0c0-3.05.55-5.55 1.5-7.75.75 2.1 1.85 3.4 3.25 4.1-.3-3.2.8-6.4 3-8.85z"
+        fill={fylt ? farge : "none"}
+        stroke={farge}
+      />
+      {fylt && (
+        <path
+          d="M12.3 11c.85 1.8 3.05 3.1 3.05 5.45a3.35 3.35 0 0 1-6.7 0c0-2.2 1.9-3.5 3.65-5.45z"
+          fill="#fff"
+          fillOpacity={0.4}
+          stroke="none"
+        />
+      )}
+    </Svg>
+  );
+};
 
 // Stjerne: godt resultat, stjerner på øvingene i temaet. fylt: oppnådd.
 export const Stjerne = ({ fylt, ...p }: IconProps & { fylt?: boolean }) => (
