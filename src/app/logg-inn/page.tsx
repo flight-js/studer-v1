@@ -3,10 +3,11 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
-import { AuthRamme, Felt, Knapp, Melding, pultLenke, useNeste } from "@/components/AuthRamme";
+import { AuthRamme, Felt, GoogleKnapp, Knapp, Melding, pultLenke, Skille, useNeste } from "@/components/AuthRamme";
 import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding, useAuth } from "@/lib/auth";
+import { ALDERSGRENSE } from "@/lib/juridisk";
 import { huskInnlogging, supabase } from "@/lib/supabase";
 
 export default function LoggInnPage() {
@@ -25,6 +26,7 @@ function LoggInn() {
   const [sender, setSender] = useState(false);
   const [epost, setEpost] = useState("");
   const [kodeTil, setKodeTil] = useState<string | null>(null);
+  const [husk, setHusk] = useState(true);
 
   // Allerede innlogget (eller nettopp logget inn): videre dit man skulle.
   useEffect(() => {
@@ -82,13 +84,31 @@ function LoggInn() {
         </>
       }
     >
+      <div className="flex flex-col gap-5">
+      <div className="flex flex-col gap-2.5">
+        <GoogleKnapp neste={neste} forSending={() => huskInnlogging(husk)} />
+        <p className="text-xs leading-relaxed text-background/50">
+          Ny her? Da får du en konto, og du bekrefter at du er minst {ALDERSGRENSE} år og godtar{" "}
+          <Link href="/vilkar" className="font-semibold text-background/80 underline underline-offset-2 hover:text-background">
+            bruksvilkårene
+          </Link>
+          .
+        </p>
+      </div>
+      <Skille tekst="eller med e-post" />
       <form onSubmit={loggInn} className="flex flex-col gap-5">
         {feil && <Melding type="feil">{feil}</Melding>}
         <Felt label="E-post" name="epost" type="email" autoComplete="email" defaultValue={epost} required autoFocus />
         <Felt label="Passord" name="passord" type="password" autoComplete="current-password" required />
         <div className="-mt-1 flex items-center justify-between gap-3">
           <label className="inline-flex cursor-pointer select-none items-center gap-2.5 py-1 text-sm font-medium text-background/75">
-            <input type="checkbox" name="husk" defaultChecked className="peer sr-only" />
+            <input
+              type="checkbox"
+              name="husk"
+              checked={husk}
+              onChange={(e) => setHusk(e.target.checked)}
+              className="peer sr-only"
+            />
             <span
               aria-hidden="true"
               className="grid size-5 place-items-center rounded-md border-[1.5px] border-background/30 text-pa-merke transition-colors duration-150 peer-checked:border-merke peer-checked:bg-merke peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-merke [&>svg]:opacity-0 peer-checked:[&>svg]:opacity-100"
@@ -106,6 +126,7 @@ function LoggInn() {
         </div>
         <Knapp laster={sender}>{sender ? "Logger inn …" : "Logg inn"}</Knapp>
       </form>
+      </div>
     </AuthRamme>
   );
 }

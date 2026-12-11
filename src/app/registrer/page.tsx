@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
-import { AuthRamme, Felt, Knapp, Melding, pultLenke, useNeste } from "@/components/AuthRamme";
+import { AuthRamme, Felt, GoogleKnapp, Knapp, Melding, pultLenke, Skille, useNeste } from "@/components/AuthRamme";
 import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding, useAuth } from "@/lib/auth";
@@ -98,6 +98,9 @@ function Registrer() {
         </>
       }
     >
+      <div className="flex flex-col gap-5">
+      <GoogleKnapp neste={neste} forSending={() => huskInnlogging(true)} />
+      <Skille tekst="eller med e-post" />
       <form onSubmit={registrer} className="flex flex-col gap-5">
         {feil && <Melding type="feil">{feil}</Melding>}
         <Felt label="Fornavn" name="navn" autoComplete="given-name" defaultValue={skjema.navn} required autoFocus />
@@ -119,7 +122,7 @@ function Registrer() {
         />
         <Knapp laster={sender}>{sender ? "Lager konto …" : "Lag konto"}</Knapp>
         <p className="text-xs text-background/55 leading-relaxed">
-          Ved å lage konto bekrefter du at du er minst {ALDERSGRENSE} år og godtar{" "}
+          Ved å lage konto, med Google eller e-post, bekrefter du at du er minst {ALDERSGRENSE} år og godtar{" "}
           <Link href="/vilkar" className="font-semibold text-background/85 underline underline-offset-2 hover:text-background">
             bruksvilkårene
           </Link>
@@ -130,6 +133,7 @@ function Registrer() {
           .
         </p>
       </form>
+      </div>
     </AuthRamme>
   );
 }

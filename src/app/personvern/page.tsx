@@ -42,7 +42,9 @@ export default function Personvern() {
       <Avsnitt nr={2} tittel="Hva vi behandler, og hvorfor">
         <p>
           <strong>Kontoen din.</strong> E-postadresse, fornavn, passord og når kontoen ble laget. Passordet lagres
-          kryptert, så vi kan ikke se det. Vi bruker dette for å logge deg inn og vise deg din egen fremdrift.
+          kryptert, så vi kan ikke se det. Logger du inn med Google, har du ikke passord hos oss. Da får vi navnet
+          ditt, e-postadressen og en lenke til profilbildet fra Google, og det lagres sammen med kontoen. Vi viser
+          bare fornavnet. Vi bruker dette for å logge deg inn og vise deg din egen fremdrift.
           Grunnlaget er avtalen med deg (personvernforordningen artikkel 6 nr. 1 bokstav b).
         </p>
         <p>
@@ -155,6 +157,14 @@ export default function Personvern() {
           <strong>Stripe</strong> håndterer betalingen og er selv ansvarlig for betalingsopplysningene. Les mer i{" "}
           <a href="https://stripe.com/no/privacy" rel="noopener noreferrer">
             Stripes personvernerklæring
+          </a>
+          .
+        </p>
+        <p>
+          <strong>Google</strong> er selv ansvarlig for innloggingen når du velger «Fortsett med Google», og får da
+          vite at du logger inn på Studer. Les mer i{" "}
+          <a href="https://policies.google.com/privacy?hl=no" rel="noopener noreferrer">
+            Googles personvernerklæring
           </a>
           .
         </p>

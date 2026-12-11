@@ -23,7 +23,9 @@ export default function KontoPage() {
 
   async function loggUt() {
     setLoggerUt(true);
-    await supabase.auth.signOut();
+    // Bare denne enheten. Supabase logger ellers ut overalt, også på mobilen
+    // eller PC-en eleven ikke står ved.
+    await supabase.auth.signOut({ scope: "local" });
     huskInnlogging(true);
     router.replace("/");
   }

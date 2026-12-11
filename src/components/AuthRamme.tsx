@@ -5,7 +5,9 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Oye, OyeAv } from "@/components/icons";
 import { Logo } from "@/components/Logo";
+import { feilmelding } from "@/lib/auth";
 import { BEGREPER, TELLING, type Begrep } from "@/lib/forsidedata";
+import { loggInnMed } from "@/lib/supabase";
 
 // Felles ramme og skjemafelt for innlogging, kontoregistrering, koden og
 // passord. Alt står på den mørke pulten under leselampa, som forsiden og
@@ -179,6 +181,66 @@ export function Melding({ type, children }: { type: "feil" | "ok"; children: Rea
 }
 
 // Hvor man sendes etter innlogging. Bare lokale stier godtas.
+// «Fortsett med Google» i Googles mørke variant (flate #131314, kant #8E918F,
+// tekst #E3E3E3) med den firefargede G-en, så den kjennes igjen. Knappen
+// sender eleven til Google; svaret kommer tilbake til /innlogget.
+export function GoogleKnapp({ neste, forSending }: { neste: string; forSending?: () => void }) {
+  const [sender, setSender] = useState(false);
+  const [feil, setFeil] = useState<string | null>(null);
+
+  async function start() {
+    setSender(true);
+    setFeil(null);
+    forSending?.();
+    const { error } = await loggInnMed("google", neste);
+    if (error) {
+      setSender(false);
+      setFeil(feilmelding(error));
+    }
+  }
+
+  return (
+    <div className="flex flex-col gap-3">
+      {feil && <Melding type="feil">{feil}</Melding>}
+      <button
+        type="button"
+        onClick={start}
+        disabled={sender}
+        className="inline-flex items-center justify-center gap-3 rounded-xl border border-[#8e918f] bg-[#131314] px-5 py-3.5 text-base font-semibold text-[#e3e3e3] transition-[background-color,border-color,scale] duration-200 hover:border-[#c4c7c5] hover:bg-[#1e1f20] active:scale-[0.98] disabled:cursor-wait disabled:opacity-70"
+      >
+        {sender ? (
+          <span aria-hidden="true" className="size-5 animate-spin rounded-full border-2 border-[#e3e3e3]/25 border-t-[#e3e3e3]" />
+        ) : (
+          <GoogleG />
+        )}
+        Fortsett med Google
+      </button>
+    </div>
+  );
+}
+
+function GoogleG() {
+  return (
+    <svg aria-hidden="true" viewBox="0 0 48 48" className="size-5 shrink-0">
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z" />
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+    </svg>
+  );
+}
+
+// Tynn strek med tekst i midten mellom Google-knappen og e-postskjemaet.
+export function Skille({ tekst }: { tekst: string }) {
+  return (
+    <div className="flex items-center gap-4 text-xs font-medium text-background/45">
+      <span aria-hidden="true" className="h-px flex-1 bg-background/12" />
+      {tekst}
+      <span aria-hidden="true" className="h-px flex-1 bg-background/12" />
+    </div>
+  );
+}
+
 export function useNeste(standard = "/") {
   const neste = useSearchParams().get("neste");
   return neste && neste.startsWith("/") && !neste.startsWith("//") ? neste : standard;

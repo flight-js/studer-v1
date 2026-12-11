@@ -41,4 +41,15 @@ export function huskInnlogging(husk: boolean) {
   }
 }
 
+// Innlogging hos Google. Supabase sender eleven tilbake til /innlogget med
+// økten etter # (implisitt flyt). Den siden lagrer økten selv, fordi
+// detectSessionInUrl er av for resten av appen.
+export type Leverandor = "google";
+
+export function loggInnMed(leverandor: Leverandor, neste: string) {
+  const til = new URL("/innlogget", location.origin);
+  if (neste !== "/") til.searchParams.set("neste", neste);
+  return supabase.auth.signInWithOAuth({ provider: leverandor, options: { redirectTo: til.toString() } });
+}
+
 export const huskskript = `try{if(localStorage.getItem("${MIDLERTIDIG}")==="1"&&document.cookie.split("; ").indexOf("${OKTKAKE}=1")<0){localStorage.removeItem(${JSON.stringify(oktNokkel)});localStorage.removeItem("${MIDLERTIDIG}")}}catch(e){}`;
