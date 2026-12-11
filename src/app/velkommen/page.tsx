@@ -34,7 +34,7 @@ type Steg = "trinn" | "skole" | "preferanser" | "klar";
 function Velkommen() {
   const router = useRouter();
   const neste = useNeste();
-  const { bruker, laster, profil } = useAuth();
+  const { bruker, laster, profil, oppfriskProfil } = useAuth();
   const id = bruker?.id ?? null;
   const katalog = useHent("katalog", hentKatalog);
   const konkurranse = useHent(id && `konkurranseprofil:${id}`, () => hentKonkurranseprofil(id!));
@@ -76,7 +76,12 @@ function Velkommen() {
     setLagrer(true);
     setFeil(null);
     try {
-      if (steg === "trinn" && valgtTrinn && valgtTrinn !== profil?.trinn) await lagreTrinn(bruker!.id, valgtTrinn);
+      if (steg === "trinn" && valgtTrinn && valgtTrinn !== profil?.trinn) {
+        await lagreTrinn(bruker!.id, valgtTrinn);
+        // Profilen i appen ble hentet før trinnet fantes – hent den på nytt,
+        // ellers spør startsiden om trinnet en gang til.
+        await oppfriskProfil();
+      }
       // Skolen lagres med en gang, så den ikke går tapt hvis eleven hopper over resten.
       if (steg === "skole" && valgtSkole && !k!.demo && valgtSkole.id !== k!.data.skole?.id) await lagreSkole(bruker!.id, valgtSkole.id);
       if (steg === "preferanser" && medKonkurranse && !k!.demo) {

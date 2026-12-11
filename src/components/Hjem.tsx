@@ -30,7 +30,7 @@ import { TIPS } from "@/lib/tips";
 // pulten med det man bør gjøre i dag (se hjem/IDag.tsx) og lampa på det man øvde
 // på sist (se hjem/Fortsett.tsx), under det fagene på trinnet man går på.
 export function Hjem() {
-  const { bruker, profil } = useAuth();
+  const { bruker, profil, oppfriskProfil } = useAuth();
   const brukerId = bruker?.id ?? "";
   const profilLaster = profil === undefined;
   const katalog = useHent("katalog", hentKatalog);
@@ -54,6 +54,8 @@ export function Hjem() {
     setBytterTrinn(false);
     try {
       await lagreTrinn(brukerId, id);
+      // Ellers spør startsiden igjen neste gang eleven kommer tilbake hit.
+      await oppfriskProfil();
     } catch (e) {
       console.error("Kunne ikke lagre trinnet:", (e as Error).message);
     }
