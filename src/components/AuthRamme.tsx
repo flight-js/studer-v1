@@ -5,9 +5,8 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Oye, OyeAv } from "@/components/icons";
 import { Logo } from "@/components/Logo";
-import { feilmelding } from "@/lib/auth";
 import { BEGREPER, TELLING, type Begrep } from "@/lib/forsidedata";
-import { loggInnMed } from "@/lib/supabase";
+import { loggInnMedGoogle } from "@/lib/supabase";
 
 // Felles ramme og skjemafelt for innlogging, kontoregistrering, koden og
 // passord. Alt står på den mørke pulten under leselampa, som forsiden og
@@ -183,7 +182,8 @@ export function Melding({ type, children }: { type: "feil" | "ok"; children: Rea
 // Hvor man sendes etter innlogging. Bare lokale stier godtas.
 // «Fortsett med Google» i Googles mørke variant (flate #131314, kant #8E918F,
 // tekst #E3E3E3) med den firefargede G-en, så den kjennes igjen. Knappen
-// sender eleven til Google; svaret kommer tilbake til /innlogget.
+// sender eleven til Google; svaret kommer tilbake til /innlogget
+// (se loggInnMedGoogle i lib/supabase.ts).
 export function GoogleKnapp({ neste, forSending }: { neste: string; forSending?: () => void }) {
   const [sender, setSender] = useState(false);
   const [feil, setFeil] = useState<string | null>(null);
@@ -192,10 +192,11 @@ export function GoogleKnapp({ neste, forSending }: { neste: string; forSending?:
     setSender(true);
     setFeil(null);
     forSending?.();
-    const { error } = await loggInnMed("google", neste);
-    if (error) {
+    try {
+      await loggInnMedGoogle(neste);
+    } catch {
       setSender(false);
-      setFeil(feilmelding(error));
+      setFeil("Fikk ikke startet innloggingen med Google. Prøv igjen.");
     }
   }
 

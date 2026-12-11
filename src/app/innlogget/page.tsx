@@ -4,11 +4,12 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
 import { AuthRamme, Melding, pultLenke, useNeste } from "@/components/AuthRamme";
-import { supabase } from "@/lib/supabase";
+import { hentGoogleForsok, supabase } from "@/lib/supabase";
 
-// Hit sender Supabase eleven etter «Fortsett med Google» (se loggInnMed i
-// lib/supabase.ts). Økten står etter # i adressen. Den lagres her, fjernes fra
-// adressen med en gang, og så går eleven videre: helt nye kontoer til
+// Hit sender Google eleven etter «Fortsett med Google» (se loggInnMedGoogle i
+// lib/supabase.ts). ID-tokenet står etter # i adressen. Det fjernes fra
+// adressen med en gang, sjekkes mot forsøket som ble lagret før eleven gikk til
+// Google, og gis til Supabase. Så går eleven videre: helt nye kontoer til
 // velkomststegene, alle andre dit de skulle.
 export default function InnloggetPage() {
   return (
@@ -19,36 +20,45 @@ export default function InnloggetPage() {
 }
 
 const GIKK_IKKE = "Innloggingen med Google gikk ikke. Prøv igjen, eller logg inn med e-post.";
+const tryggSti = (sti?: string) => (sti && sti.startsWith("/") && !sti.startsWith("//") ? sti : null);
 
 function Innlogget() {
   const router = useRouter();
-  const neste = useNeste();
+  const standard = useNeste();
   const [feil, setFeil] = useState<string | null>(null);
+  const [neste, setNeste] = useState(standard);
   const startet = useRef(false);
 
   useEffect(() => {
     if (startet.current) return;
     startet.current = true;
 
-    const hash = new URLSearchParams(location.hash.slice(1));
-    const sok = new URLSearchParams(location.search);
-    const tilgang = hash.get("access_token");
-    const fornying = hash.get("refresh_token");
-    const svarFeil = hash.get("error") ?? sok.get("error");
-    const q = neste !== "/" ? `?neste=${encodeURIComponent(neste)}` : "";
-    // Ikke la økten bli liggende i adressen (historikk, deling, skjermbilder).
-    history.replaceState(history.state, "", `${location.pathname}${q}`);
+    const svar = new URLSearchParams(location.hash.slice(1));
+    const idToken = svar.get("id_token");
+    const svarFeil = svar.get("error") ?? new URLSearchParams(location.search).get("error");
+    const forsok = hentGoogleForsok();
+    const mal = tryggSti(forsok?.neste) ?? standard;
+    setNeste(mal);
+    const q = mal !== "/" ? `?neste=${encodeURIComponent(mal)}` : "";
+    // Ikke la tokenet bli liggende i adressen (historikk, deling, skjermbilder).
+    history.replaceState(history.state, "", location.pathname);
 
     (async () => {
       if (svarFeil) return setFeil(svarFeil === "access_denied" ? "Du avbrøt innloggingen hos Google." : GIKK_IKKE);
 
       let bruker;
-      if (tilgang && fornying) {
-        const { data, error } = await supabase.auth.setSession({ access_token: tilgang, refresh_token: fornying });
+      if (idToken) {
+        // Tokenet må høre til forsøket som startet i denne fanen.
+        if (!forsok || svar.get("state") !== forsok.state) return setFeil(GIKK_IKKE);
+        const { data, error } = await supabase.auth.signInWithIdToken({
+          provider: "google",
+          token: idToken,
+          nonce: forsok.nonce,
+        });
         if (error || !data.user) return setFeil(GIKK_IKKE);
         bruker = data.user;
       } else {
-        // Ingen økt i adressen (siden lastet på nytt, eller åpnet direkte).
+        // Ingen token i adressen (siden lastet på nytt, eller åpnet direkte).
         const { data } = await supabase.auth.getSession();
         if (!data.session) return router.replace(`/logg-inn${q}`);
         bruker = data.session.user;
@@ -71,9 +81,9 @@ function Innlogget() {
       const laget = Date.parse(bruker.created_at);
       const sist = Date.parse(bruker.last_sign_in_at ?? bruker.created_at);
       const ny = Math.abs(sist - laget) < 60_000;
-      router.replace(ny ? `/velkommen${q}` : neste);
+      router.replace(ny ? `/velkommen${q}` : mal);
     })();
-  }, [neste, router]);
+  }, [standard, router]);
 
   if (feil) {
     return (

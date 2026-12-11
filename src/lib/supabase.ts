@@ -41,15 +41,44 @@ export function huskInnlogging(husk: boolean) {
   }
 }
 
-// Innlogging hos Google. Supabase sender eleven tilbake til /innlogget med
-// økten etter # (implisitt flyt). Den siden lagrer økten selv, fordi
-// detectSessionInUrl er av for resten av appen.
-export type Leverandor = "google";
+// Innlogging med Google går rett mellom Studer og Google, ikke via Supabase
+// sin adresse – da står det «studer.no» hos Google. Google sender eleven
+// tilbake til /innlogget med et ID-token etter #, og den siden gir tokenet til
+// Supabase (signInWithIdToken). Klient-ID-en er offentlig. state hindrer at
+// noen lurer inn et fremmed token; nonce binder tokenet til dette forsøket
+// (Google får SHA-256 av den, Supabase får selve verdien og sjekker).
+const GOOGLE_KLIENT = "775856144449-kj70slu3138fo0dnarcq4bi6cdsq8dog.apps.googleusercontent.com";
+const GOOGLE_FORSOK = "studer-google";
 
-export function loggInnMed(leverandor: Leverandor, neste: string) {
-  const til = new URL("/innlogget", location.origin);
-  if (neste !== "/") til.searchParams.set("neste", neste);
-  return supabase.auth.signInWithOAuth({ provider: leverandor, options: { redirectTo: til.toString() } });
+const hex = (bytes: Uint8Array) => Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+
+export async function loggInnMedGoogle(neste: string) {
+  const nonce = hex(crypto.getRandomValues(new Uint8Array(16)));
+  const state = hex(crypto.getRandomValues(new Uint8Array(16)));
+  const nonceHash = hex(new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(nonce))));
+  sessionStorage.setItem(GOOGLE_FORSOK, JSON.stringify({ nonce, state, neste }));
+  const url = new URL("https://accounts.google.com/o/oauth2/v2/auth");
+  url.search = new URLSearchParams({
+    client_id: GOOGLE_KLIENT,
+    redirect_uri: `${location.origin}/innlogget`,
+    response_type: "id_token",
+    scope: "openid email profile",
+    nonce: nonceHash,
+    state,
+    prompt: "select_account",
+  }).toString();
+  location.assign(url);
+}
+
+// Leses én gang på /innlogget og slettes med en gang.
+export function hentGoogleForsok(): { nonce: string; state: string; neste: string } | null {
+  try {
+    const verdi = sessionStorage.getItem(GOOGLE_FORSOK);
+    sessionStorage.removeItem(GOOGLE_FORSOK);
+    return verdi ? JSON.parse(verdi) : null;
+  } catch {
+    return null;
+  }
 }
 
 export const huskskript = `try{if(localStorage.getItem("${MIDLERTIDIG}")==="1"&&document.cookie.split("; ").indexOf("${OKTKAKE}=1")<0){localStorage.removeItem(${JSON.stringify(oktNokkel)});localStorage.removeItem("${MIDLERTIDIG}")}}catch(e){}`;
