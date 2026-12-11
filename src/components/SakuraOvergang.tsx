@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Bladsider, bildevariabler } from "@/components/Kirsebaerregn";
 import { nyVending, tilfeldig, vend, type Vending } from "@/lib/kirsebaer";
+import { lenkeStoppes } from "@/lib/oktsteg";
 
 // Vindkast med kirsebærblader (hanafubuki) mellom sidene i temaet Sakura
 // (data-premium="sakura" på <html>). Når eleven trykker Start eller velger et
@@ -125,6 +126,8 @@ export function SakuraOvergang() {
       const url = new URL(a.href);
       if (url.origin !== location.origin || !RUTER.test(url.pathname)) return;
       if (url.pathname + url.search === location.pathname + location.search) return;
+      // Under en studiemetode-økt spør Oktvaktlag først.
+      if (lenkeStoppes(url)) return;
       e.preventDefault();
       if (kjorer.current) return;
       kjorer.current = true;

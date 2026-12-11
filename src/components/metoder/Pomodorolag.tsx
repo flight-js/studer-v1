@@ -10,6 +10,8 @@ import * as lyd from "@/lib/lyd";
 import {
   OKTER_PER_RUNDE,
   avsluttPomodoro,
+  avsluttSporsmal,
+  erOvingsside,
   erPause,
   mmss,
   nesteOkt,
@@ -20,6 +22,7 @@ import {
   type Overgang,
   type Pomodoro,
 } from "@/lib/pomodoro";
+import { useOktvakt } from "@/lib/oktsteg";
 
 // Pomodoro-klokka sett fra resten av appen (ligger i rot-layouten):
 // - Fokus: en liten knapp nede i hjørnet («Fokus · økt 2»), uten nedtelling –
@@ -70,6 +73,14 @@ export function Pomodorolag() {
   const p = usePomodoro();
   const { laster, premium } = useTilgang();
   const aktiv = !!p && !laster && premium;
+
+  // Under økta spør vi før eleven går til sider som ikke er øving (profilen,
+  // konkurransen …), og før tilbakeknappen på økta-siden viser temavalget.
+  useOktvakt(
+    aktiv
+      ? { ...avsluttSporsmal, fri: erOvingsside, sti: "/metoder/pomodoro", grense: 2, avslutt: avsluttPomodoro }
+      : null
+  );
 
   // Flytt klokka fram når fasen er over – med et tidsur til slutten av fasen,
   // og når fanen blir synlig igjen (tidsur står stille i skjulte faner).

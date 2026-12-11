@@ -4,9 +4,10 @@ import { gsap } from "gsap";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useLayoutEffect, useRef, useState } from "react";
-import { Book, Cards, ChevronRight, Pen, Quiz } from "@/components/icons";
-import { Oppsett, type Valg } from "@/components/metoder/Oppsett";
+import { Book, Cards, ChevronLeft, ChevronRight, Pen, Quiz } from "@/components/icons";
+import { Oppsett, startOkt, type Valg } from "@/components/metoder/Oppsett";
 import { metode } from "@/lib/metoder";
+import { adresse, bekreft, gaaFram, slippVakter, tilbakeTil, useStegside } from "@/lib/oktsteg";
 import { reduserBevegelse } from "@/lib/feiring";
 import * as lyd from "@/lib/lyd";
 import { temaHref } from "@/lib/pensum";
@@ -14,6 +15,8 @@ import {
   OKTER_PER_RUNDE,
   RYTMER,
   avsluttPomodoro,
+  avsluttSporsmal,
+  endreOppsett,
   erPause,
   settLyd,
   startPomodoro,
@@ -27,10 +30,49 @@ import {
 // pågår, er dette «pulten» for økta: ingen klokke, bare temaene med snarveier
 // til øvingene og et forslag til hva økta kan brukes til. Pausen tar over hele
 // skjermen (Pomodorolag i rot-layouten), uansett hvilken side eleven er på.
+// Steg i historikken (lib/oktsteg): fagvalg 0, temavalg 1, økta 2 og bytte av
+// fag eller temaer 3 (?endre=1). Tilbake fra økta til temavalget stopper
+// klokka, så det spør Pomodorolag om først.
 export function PomodoroOkt() {
   const p = usePomodoro();
+  const params = useSearchParams();
+  const endrer = !!p && params.get("endre") === "1";
+  useStegside(p ? (endrer ? 3 : 2) : params.get("fag") ? 1 : 0);
+  if (p && endrer) return <Endre p={p} />;
   if (p) return <Fokus p={p} />;
   return <Start />;
+}
+
+// Bytt fag eller temaer midt i økta. Klokka går videre.
+function Endre({ p }: { p: Pomodoro }) {
+  const [fag, setFag] = useState<string | null>(p.oppsett.fagId);
+  const valgt = fag === p.oppsett.fagId ? p.oppsett.temaer.map((t) => t.id.split(":")[1]) : [];
+  const tilbake = () => {
+    tilbakeTil(2, adresse({ endre: null }));
+    window.scrollTo({ top: 0 });
+  };
+  return (
+    <div className="flex flex-col gap-6">
+      <button
+        type="button"
+        onClick={tilbake}
+        className="group -ml-1 w-fit inline-flex items-center gap-1 text-sm font-medium text-muted hover:text-foreground"
+      >
+        <ChevronLeft size={16} className="transition-transform group-hover:-translate-x-0.5" />
+        Tilbake til økta
+      </button>
+      <Oppsett
+        styrt={{ fag, onFag: setFag, valgt }}
+        passerFag={metode("pomodoro").passerFag}
+        tittel="Hvilket fag vil du bytte til?"
+        knapp={(n) => `Bytt til ${n} ${n === 1 ? "tema" : "temaer"}`}
+        onStart={(v) => {
+          endreOppsett({ fagId: v.fagId, fagNavn: v.fagNavn, temaer: v.temaer.map((t) => ({ id: `${v.fagId}:${t.slug}`, navn: t.navn })) });
+          tilbake();
+        }}
+      />
+    </div>
+  );
 }
 
 function Start() {
@@ -55,7 +97,7 @@ function Start() {
       test ? "test" : rytmeId,
       medLyd
     );
-    window.scrollTo({ top: 0 });
+    startOkt(v, {});
   }
 
   return (
@@ -122,7 +164,6 @@ function Bryter({ pa, onEndre, tittel, tekst }: { pa: boolean; onEndre: (v: bool
 function Fokus({ p }: { p: Pomodoro }) {
   const logg = useDagslogg();
   const rot = useRef<HTMLDivElement>(null);
-  const [bekreft, setBekreft] = useState(false);
   const iRunden = ((p.okt - 1) % OKTER_PER_RUNDE) + (erPause(p.fase) || p.fase === "klar" ? 1 : 0);
 
   useLayoutEffect(() => {
@@ -206,6 +247,17 @@ function Fokus({ p }: { p: Pomodoro }) {
             );
           })}
         </ul>
+        <button
+          type="button"
+          onClick={() => {
+            gaaFram(adresse({ endre: "1" }), 3);
+            window.scrollTo({ top: 0 });
+          }}
+          className="self-start inline-flex items-center gap-1.5 rounded-xl border-[1.5px] border-border-strong px-4 py-3 text-sm font-semibold hover:border-foreground transition-colors"
+        >
+          Bytt fag eller temaer
+          <ChevronRight size={14} className="text-faint" />
+        </button>
       </section>
 
       <div className="flex flex-wrap items-center gap-3">
@@ -220,25 +272,20 @@ function Fokus({ p }: { p: Pomodoro }) {
         >
           Lyd: {p.lyd ? "på" : "av"}
         </button>
-        {bekreft ? (
-          <span className="flex flex-wrap items-center gap-3">
-            <span className="text-sm text-ink-soft">Avslutte økta? Den telles ikke.</span>
-            <button type="button" onClick={avsluttPomodoro} className="rounded-xl bg-danger text-white px-4 py-3 text-sm font-semibold">
-              Ja, avslutt
-            </button>
-            <button type="button" onClick={() => setBekreft(false)} className="px-3 py-3 text-sm font-semibold text-muted hover:text-foreground">
-              Fortsett økta
-            </button>
-          </span>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setBekreft(true)}
-            className="inline-flex items-center rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:text-foreground hover:bg-sunken transition-colors"
-          >
-            Avslutt økta
-          </button>
-        )}
+        <button
+          type="button"
+          onClick={() =>
+            bekreft(avsluttSporsmal, () => {
+              slippVakter();
+              avsluttPomodoro();
+              tilbakeTil(1, adresse({ endre: null }));
+              window.scrollTo({ top: 0 });
+            })
+          }
+          className="inline-flex items-center rounded-xl px-4 py-3 text-sm font-semibold text-muted hover:text-foreground hover:bg-sunken transition-colors"
+        >
+          Avslutt økta
+        </button>
       </div>
     </div>
   );

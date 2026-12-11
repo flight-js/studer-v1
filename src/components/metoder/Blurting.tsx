@@ -8,6 +8,8 @@ import { Ovingstopp } from "@/components/Ovingsramme";
 import { Inline, Sammendragtekst } from "@/components/ovinger/Sammendragtekst";
 import { Tall } from "@/components/Tall";
 import { Laster } from "@/components/Tilstand";
+import { Byttmeny } from "@/components/metoder/Byttmeny";
+import { tilFagene, tilTemaene } from "@/components/metoder/Oppsett";
 import { Skrivefelt } from "@/components/metoder/Skrivefelt";
 import { gnister, konfetti, reduserBevegelse } from "@/lib/feiring";
 import {
@@ -19,6 +21,7 @@ import {
   type Blurtretting,
   type Del,
 } from "@/lib/metoder";
+import { adresse, gaaFram, tilbakeTil } from "@/lib/oktsteg";
 import { hentSammendrag, type TemaKort } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
 
@@ -33,7 +36,25 @@ const BRA_NOK = 85;
 
 type Fase = "les" | "skriv" | "retter" | "resultat";
 
-export function Blurting({ fagId, fagNavn, temaer }: { fagId: string; fagNavn: string; temaer: TemaKort[] }) {
+// Lesingen er ett steg i historikken og skrivearket (med rettingen og
+// resultatet) steget over (?skriv=1), så tilbake fra arket går til teksten.
+// Neste tema går tilbake til lese-steget med det nye temaet (lib/oktsteg).
+const tilLesing = () => tilbakeTil(2, adresse({ skriv: null }));
+
+export function Blurting({
+  fagId,
+  fagNavn,
+  temaer,
+  skriv,
+  onFerdig,
+}: {
+  fagId: string;
+  fagNavn: string;
+  temaer: TemaKort[];
+  skriv: boolean;
+  // Alle temaene er ferdige: økta er over, så vakta skal ikke spørre lenger.
+  onFerdig: () => void;
+}) {
   const [indeks, setIndeks] = useState(0);
   const [ferdig, setFerdig] = useState<{ navn: string; prosent: number }[]>([]);
   const tema = temaer[indeks];
@@ -44,11 +65,15 @@ export function Blurting({ fagId, fagNavn, temaer }: { fagId: string; fagNavn: s
       key={tema.slug}
       temaId={`${fagId}:${tema.slug}`}
       navn={tema.slug === "repetisjon" ? `Hele faget` : tema.navn}
+      fagNavn={fagNavn}
       nr={indeks + 1}
       av={temaer.length}
+      skriv={skriv}
       onNeste={(prosent) => {
         setFerdig((f) => [...f, { navn: tema.navn, prosent }]);
+        if (indeks + 1 >= temaer.length) onFerdig();
         setIndeks((i) => i + 1);
+        tilLesing();
       }}
     />
   );
@@ -57,18 +82,27 @@ export function Blurting({ fagId, fagNavn, temaer }: { fagId: string; fagNavn: s
 function Temablurt({
   temaId,
   navn,
+  fagNavn,
   nr,
   av,
+  skriv,
   onNeste,
 }: {
   temaId: string;
   navn: string;
+  fagNavn: string;
   nr: number;
   av: number;
+  skriv: boolean;
   onNeste: (prosent: number) => void;
 }) {
   const sammendrag = useHent(`sammendrag:${temaId}`, () => hentSammendrag(temaId));
-  const [fase, setFase] = useState<Fase>("les");
+  // fase gjelder skrivearket. Det vises når adressen sier skriv=1 og eleven
+  // har trykket «Jeg er klar» for dette temaet (et nytt tema starter alltid
+  // med lesingen, også før tilbake-steget er ferdig).
+  const [arkFase, setFase] = useState<Exclude<Fase, "les">>("skriv");
+  const [klar, setKlar] = useState(false);
+  const fase: Fase = skriv && klar ? arkFase : "les";
   const [tekst, setTekst] = useState("");
   const [retting, setRetting] = useState<Blurtretting | null>(null);
   const [historikk, setHistorikk] = useState<number[]>([]);
@@ -105,11 +139,27 @@ function Temablurt({
   function provIgjen() {
     setTekst("");
     setHint(false);
-    setFase("les");
+    tilLesing();
+  }
+
+  // «Jeg er klar»: til skrivearket. Etter et resultat er det en ny runde med
+  // blankt ark.
+  function tilArket() {
+    if (arkFase === "resultat") {
+      setTekst("");
+      setHint(false);
+    }
+    setFase("skriv");
+    setKlar(true);
+    if (!skriv) gaaFram(adresse({ skriv: "1" }), 3);
   }
 
   const topp = (
-    <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt blurting">
+    <Ovingstopp
+      tilbake="/metoder"
+      avsluttTekst="Avslutt blurting"
+      meny={<Byttmeny fagNavn={fagNavn} onTema={tilTemaene} onFag={tilFagene} />}
+    >
       <div className="flex flex-col">
         <span className="text-xs font-medium text-muted">
           Blurting{av > 1 ? ` · tema ${nr} av ${av}` : ""}
@@ -140,7 +190,7 @@ function Temablurt({
             forrige={retting}
             runde={runde}
             navn={navn}
-            onKlar={() => setFase("skriv")}
+            onKlar={tilArket}
           />
         )}
         {(fase === "skriv" || fase === "retter") && (
@@ -154,7 +204,7 @@ function Temablurt({
             titler={hint ? overskrifter(sammendrag.data) : null}
             onHint={() => setHint(true)}
             onRett={rett}
-            onLesIgjen={() => setFase("les")}
+            onLesIgjen={tilLesing}
           />
         )}
         {fase === "resultat" && retting && (
@@ -734,12 +784,20 @@ function Oppsummering({ resultater, fagNavn }: { resultater: { navn: string; pro
           ))}
         </ul>
         <div className="flex flex-wrap gap-3">
-          <Link
-            href="/metoder/blurting"
+          <button
+            type="button"
+            onClick={tilTemaene}
             className="trykk trykk-blaa inline-flex items-center gap-2 rounded-xl bg-primary text-white px-5 py-3.5 text-sm font-semibold hover:bg-primary-dark"
           >
-            Ny blurting
-          </Link>
+            Blurt andre temaer
+          </button>
+          <button
+            type="button"
+            onClick={tilFagene}
+            className="inline-flex items-center rounded-xl border-[1.5px] border-border-strong px-5 py-3.5 text-sm font-semibold hover:border-foreground transition-colors"
+          >
+            Et annet fag
+          </button>
           <Link
             href="/metoder"
             className="inline-flex items-center rounded-xl border-[1.5px] border-border-strong px-5 py-3.5 text-sm font-semibold hover:border-foreground transition-colors"

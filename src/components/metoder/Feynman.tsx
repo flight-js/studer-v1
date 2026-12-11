@@ -5,6 +5,8 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Check } from "@/components/icons";
 import { Ovingstopp } from "@/components/Ovingsramme";
 import { Laster } from "@/components/Tilstand";
+import { Byttmeny } from "@/components/metoder/Byttmeny";
+import { tilFagene, tilTemaene } from "@/components/metoder/Oppsett";
 import { Skrivefelt } from "@/components/metoder/Skrivefelt";
 import { gnister, konfetti, reduserBevegelse } from "@/lib/feiring";
 import {
@@ -16,6 +18,7 @@ import {
   rettFeynman,
   type Feynmanretting,
 } from "@/lib/metoder";
+import { adresse, byttTil, gaaFram, tilbakeTil } from "@/lib/oktsteg";
 import { hentFlashcards, type TemaKort } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
 
@@ -30,8 +33,21 @@ const RUNDER = 3;
 
 type Kort = { temaId: string; temaNavn: string; begrep: string; kjerne: boolean };
 const klarte = (r: Feynmanretting) => r.forstod >= 4 && r.riktig === "riktig";
+const kortNokkel = (k: Kort) => `${k.temaId}|${k.begrep}`;
 
-export function Feynman({ fagId, fagNavn, temaer }: { fagId: string; fagNavn: string; temaer: TemaKort[] }) {
+// begrep: begrepet i adressen (?begrep=temaId|begrep). Å velge et begrep er et
+// nytt steg i historikken, så tilbake går til begrepslisten (lib/oktsteg).
+export function Feynman({
+  fagId,
+  fagNavn,
+  temaer,
+  begrep,
+}: {
+  fagId: string;
+  fagNavn: string;
+  temaer: TemaKort[];
+  begrep: string | null;
+}) {
   const nokkel = `feynman:${fagId}:${temaer.map((t) => t.slug).join(",")}`;
   const kort = useHent(nokkel, async () => {
     const lister = await Promise.all(
@@ -43,13 +59,14 @@ export function Feynman({ fagId, fagNavn, temaer }: { fagId: string; fagNavn: st
     );
     return lister.flat();
   });
-  const [valgt, setValgt] = useState<Kort | null>(null);
   const [teller, setTeller] = useState(0);
+  const valgt = (begrep && kort.data?.find((k) => kortNokkel(k) === begrep)) || null;
+  const bytt = <Byttmeny fagNavn={fagNavn} onTema={tilTemaene} onFag={tilFagene} />;
 
   if (kort.laster) {
     return (
       <>
-        <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman" />
+        <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman" meny={bytt} />
         <Laster />
       </>
     );
@@ -57,23 +74,38 @@ export function Feynman({ fagId, fagNavn, temaer }: { fagId: string; fagNavn: st
   if (kort.feil || !kort.data) {
     return (
       <>
-        <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman" />
+        <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman" meny={bytt} />
         <p className="px-5 py-16 text-center text-danger-ink">Fikk ikke hentet begrepene. Sjekk nettet og prøv igjen.</p>
       </>
     );
   }
-  if (!valgt) return <Begrepsvalg fagNavn={fagNavn} kort={kort.data} onVelg={setValgt} />;
+  if (!valgt) {
+    return (
+      <Begrepsvalg
+        fagNavn={fagNavn}
+        kort={kort.data}
+        flereTemaer={temaer.length > 1}
+        meny={bytt}
+        onVelg={(k) => {
+          gaaFram(adresse({ begrep: kortNokkel(k) }), 3);
+          window.scrollTo({ top: 0 });
+        }}
+      />
+    );
+  }
   return (
     <Forklaring
-      key={`${valgt.temaId}|${valgt.begrep}|${teller}`}
+      key={`${kortNokkel(valgt)}|${teller}`}
       kort={valgt}
+      meny={bytt}
       onNytt={() => {
-        setValgt(null);
-        setTeller((t) => t + 1);
+        tilbakeTil(2, adresse({ begrep: null }));
+        window.scrollTo({ top: 0 });
       }}
       onNeste={() => {
-        setValgt(nesteKort(kort.data!, valgt));
         setTeller((t) => t + 1);
+        byttTil(adresse({ begrep: kortNokkel(nesteKort(kort.data!, valgt)) }), 3);
+        window.scrollTo({ top: 0 });
       }}
     />
   );
@@ -88,9 +120,26 @@ function nesteKort(alle: Kort[], forrige: Kort | null): Kort {
   return utvalg[Math.floor(Math.random() * utvalg.length)] ?? alle[0];
 }
 
-function Begrepsvalg({ fagNavn, kort, onVelg }: { fagNavn: string; kort: Kort[]; onVelg: (k: Kort) => void }) {
+function Begrepsvalg({
+  fagNavn,
+  kort,
+  flereTemaer,
+  meny,
+  onVelg,
+}: {
+  fagNavn: string;
+  kort: Kort[];
+  flereTemaer: boolean;
+  meny: React.ReactNode;
+  onVelg: (k: Kort) => void;
+}) {
   const [sok, setSok] = useState("");
   const resultater = useMemo(() => hentFeynmanresultater(), []);
+  const forklart = (k: Kort) => {
+    const r = resultater[feynmanNokkelFor(k.temaId, k.begrep)];
+    return !!r?.riktig && r.forstod >= 4;
+  };
+  const alleForklart = kort.length > 0 && kort.every(forklart);
   const rot = useRef<HTMLDivElement>(null);
   const filtrert = kort.filter((k) => k.begrep.toLowerCase().includes(sok.trim().toLowerCase()));
   const grupper = [...new Set(filtrert.map((k) => k.temaNavn))].map((navn) => ({
@@ -109,7 +158,7 @@ function Begrepsvalg({ fagNavn, kort, onVelg }: { fagNavn: string; kort: Kort[];
 
   return (
     <>
-      <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman">
+      <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman" meny={meny}>
         <span className="font-semibold">Feynman · {fagNavn}</span>
       </Ovingstopp>
       <main id="innhold" ref={rot} className="w-full max-w-3xl mx-auto px-5 sm:px-8 pt-10 pb-24 flex flex-col gap-7">
@@ -120,6 +169,15 @@ function Begrepsvalg({ fagNavn, kort, onVelg }: { fagNavn: string; kort: Kort[];
           </h1>
           <p className="text-ink-soft max-w-[52ch]">Ta et begrep du synes er vanskelig – det er der Feynman hjelper mest.</p>
         </div>
+        {alleForklart && (
+          <div className="rounded-2xl bg-success-tint px-5 py-5 flex flex-col gap-3 rise">
+            <p className="font-display text-xl font-semibold tracking-[-0.01em] text-success-ink">
+              Du har forklart alle begrepene i {flereTemaer ? "temaene" : "temaet"}.
+            </p>
+            <p className="text-ink-soft">Ta dem igjen om noen dager, eller gå videre til noe nytt.</p>
+            <Videre />
+          </div>
+        )}
         <div className="flex flex-col sm:flex-row gap-3">
           <label className="flex-1">
             <span className="sr-only">Søk etter begrep</span>
@@ -173,6 +231,12 @@ function Begrepsvalg({ fagNavn, kort, onVelg }: { fagNavn: string; kort: Kort[];
           </section>
         ))}
         {!filtrert.length && <p className="text-muted">Ingen begreper passer til søket.</p>}
+        {!alleForklart && filtrert.length > 0 && (
+          <div className="flex flex-col gap-3 border-t border-border pt-6">
+            <p className="text-sm font-medium text-muted">Ferdig her?</p>
+            <Videre />
+          </div>
+        )}
       </main>
     </>
   );
@@ -180,7 +244,39 @@ function Begrepsvalg({ fagNavn, kort, onVelg }: { fagNavn: string; kort: Kort[];
 
 type Runde = { tekst: string; retting: Feynmanretting };
 
-function Forklaring({ kort, onNytt, onNeste }: { kort: Kort; onNytt: () => void; onNeste: () => void }) {
+// Videre til andre temaer eller et annet fag uten å gå ut av Feynman.
+function Videre() {
+  return (
+    <div className="flex flex-wrap gap-2">
+      <button
+        type="button"
+        onClick={tilTemaene}
+        className="inline-flex items-center rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2.5 text-sm font-semibold hover:border-foreground transition-colors"
+      >
+        Andre temaer
+      </button>
+      <button
+        type="button"
+        onClick={tilFagene}
+        className="inline-flex items-center rounded-xl border-[1.5px] border-border-strong bg-surface px-4 py-2.5 text-sm font-semibold hover:border-foreground transition-colors"
+      >
+        Et annet fag
+      </button>
+    </div>
+  );
+}
+
+function Forklaring({
+  kort,
+  meny,
+  onNytt,
+  onNeste,
+}: {
+  kort: Kort;
+  meny: React.ReactNode;
+  onNytt: () => void;
+  onNeste: () => void;
+}) {
   const [runder, setRunder] = useState<Runde[]>([]);
   const [tekst, setTekst] = useState("");
   const [retter, setRetter] = useState(false);
@@ -217,7 +313,7 @@ function Forklaring({ kort, onNytt, onNeste }: { kort: Kort; onNytt: () => void;
 
   return (
     <>
-      <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman">
+      <Ovingstopp tilbake="/metoder" avsluttTekst="Avslutt Feynman" meny={meny}>
         <div className="flex flex-col">
           <span className="text-xs font-medium text-muted">
             Feynman · {kort.temaNavn}
@@ -441,6 +537,10 @@ function Avslutning({ kort, siste }: { kort: Kort; siste: Feynmanretting }) {
         <span className="text-xs font-semibold uppercase tracking-[0.08em] text-muted">Flashcardet</span>
         <span className="font-semibold">{kort.begrep}</span>
         <span className="text-ink-soft leading-relaxed">{siste.fasit}</span>
+      </div>
+      <div className="flex flex-col gap-3 pt-2">
+        <p className="text-sm font-medium text-muted">Ferdig med temaet?</p>
+        <Videre />
       </div>
     </div>
   );

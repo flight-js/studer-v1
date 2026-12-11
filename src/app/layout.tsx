@@ -6,6 +6,7 @@ import { Statistikk } from "@/components/Statistikk";
 import { PremiumTema } from "@/components/PremiumTema";
 import { Nyheter } from "@/components/Nyheter";
 import { Poengvarsel } from "@/components/Poengvarsel";
+import { Oktvaktlag } from "@/components/metoder/Oktvaktlag";
 import { Pomodorolag } from "@/components/metoder/Pomodorolag";
 import { AuthProvider } from "@/lib/auth";
 import { oktNokkel } from "@/lib/supabase";
@@ -53,7 +54,7 @@ const tegnSans = localFont({
   adjustFontFallback: false,
   declarations: [{ prop: "unicode-range", value: "U+391-3A1,U+3A3-3A9,U+3B1-3C9,U+3D1,U+3D5-3D6,U+3F0-3F1,U+3F4-3F5,U+2070-2071,U+2074-209F,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+27C0-27FF,U+2900-2AFF" }],
 });
-const tegnSerifExt = localFont({
+const tegnSerifExt = localFont({
   src: "./fonts/tegn-serif-ext.woff2",
   weight: "100 900",
   variable: "--font-tegn-serif-ext",
@@ -120,6 +121,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Poengvarsel />
           <Nyheter />
           <Pomodorolag />
+          <Oktvaktlag />
           <PremiumTema />
         </AuthProvider>
         <Statistikk />

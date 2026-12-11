@@ -157,6 +157,18 @@ export function endreOppsett(oppsett: Oppsett) {
   if (p) lagre({ ...p, oppsett });
 }
 
+// Spørsmålet før økta avsluttes (knappen «Avslutt økta», tilbakeknappen og
+// lenker ut av øvingene – se Pomodorolag og lib/oktsteg).
+export const avsluttSporsmal = {
+  tittel: "Avslutte Pomodoro-økta?",
+  tekst: "Klokka stopper, og fokusøkta du er i nå, telles ikke.",
+};
+
+// Sider eleven kan bruke under en økt uten å bli spurt: øvingene, temaene og
+// de andre studiemetodene.
+const OVING = /^\/(tema|sammendrag|flashcards|quiz|formler|begreper|miniprove|repeter|fag|pensum|notater|metoder\/)/;
+export const erOvingsside = (url: URL) => url.origin === window.location.origin && OVING.test(url.pathname);
+
 export const erPause = (f: Fase | undefined) => f === "pause" || f === "langpause";
 
 // Flytter klokka fram til riktig fase for nå. Returnerer hva som skjedde, så

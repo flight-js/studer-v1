@@ -1,21 +1,60 @@
 "use client";
 
 import { gsap } from "gsap";
-import { useRouter, useSearchParams } from "next/navigation";
-import { useLayoutEffect, useRef, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Avkrysning } from "@/components/Avkrysning";
 import { ArrowRight, ChevronLeft } from "@/components/icons";
 import { Laster } from "@/components/Tilstand";
 import { useAuth } from "@/lib/auth";
+import { adresse, byttTil, gaaFram, tilbakeTil } from "@/lib/oktsteg";
 import { reduserBevegelse } from "@/lib/feiring";
 import { REPETISJON, hentKatalog, hentSisteTemaer, hentTemaer, type TemaKort } from "@/lib/pensum";
 import { useHent } from "@/lib/useHent";
 
 export type Valg = { fagId: string; fagNavn: string; temaer: TemaKort[] };
 
+// Skjermbildene i hver studiemetode (rang i lib/oktsteg): fagvalg 0,
+// temavalg 1, økta 2 og (Feynman: begrepet, Blurting: skrivearket) 3.
+
+// Start økta fra temavalget: temaene lagres i temavalget sin oppføring (så
+// tilbake og «Bytt» viser dem krysset av), og økta legges oppå.
+export function startOkt(v: Valg, okt: Record<string, string | null> = { okt: "1" }) {
+  byttTil(adresse({ temaer: v.temaer.map((t) => t.slug).join(",") }), 1);
+  gaaFram(adresse(okt), 2);
+  window.scrollTo({ top: 0 });
+}
+
+// Fra økta tilbake til temavalget eller fagvalget (knappene «Bytt»).
+export function tilTemaene() {
+  tilbakeTil(1, adresse({ okt: null, begrep: null, skriv: null }));
+  window.scrollTo({ top: 0 });
+}
+export function tilFagene() {
+  tilbakeTil(0, adresse({ fag: null, temaer: null, okt: null, begrep: null, skriv: null }));
+  window.scrollTo({ top: 0 });
+}
+
+// Økta etter en ny innlasting: valget hentes fra adressen.
+export function useValg(fagId: string | null, slugs: string[]) {
+  const katalog = useHent("katalog", hentKatalog);
+  const temaer = useHent(fagId ? `temaer:${fagId}` : null, () => hentTemaer(fagId!));
+  const fag = katalog.data?.flatMap((t) => t.fag).find((f) => f.id === fagId);
+  const nokkel = slugs.join(",");
+  const valg = useMemo<Valg | null>(() => {
+    const valgte = nokkel.split(",");
+    const liste = temaer.data?.filter((t) => valgte.includes(t.slug)) ?? [];
+    return fagId && fag && liste.length ? { fagId, fagNavn: fag.navn, temaer: liste } : null;
+  }, [fagId, fag, temaer.data, nokkel]);
+  return { valg, laster: !!fagId && (katalog.laster || temaer.laster) };
+}
+
 // Første del av hver studiemetode: velg fag og så temaer. Valget står i
 // adressen (?fag=…&temaer=a,b), så en lenke fra et tema kan hoppe rett til
-// temavalget med temaet krysset av, og en ny innlasting beholder valget.
+// temavalget med temaet krysset av, og en ny innlasting beholder valget. Hvert
+// steg er en egen oppføring i historikken, så tilbakeknappen går ett steg
+// tilbake. styrt: valget holdes av den som bruker Oppsett og står ikke i
+// adressen (bytt temaer midt i en Pomodoro-økt).
 export function Oppsett({
   tittel,
   knapp,
@@ -24,6 +63,7 @@ export function Oppsett({
   ekstra,
   maksTemaer,
   passerFag,
+  styrt,
 }: {
   tittel: string;
   // Teksten på knappen som starter (eller går videre til begrepene).
@@ -36,18 +76,17 @@ export function Oppsett({
   maksTemaer?: number;
   // Fagnavn der metoden passer ekstra godt (METODER[].passerFag).
   passerFag?: RegExp;
+  styrt?: { fag: string | null; onFag: (id: string | null) => void; valgt: string[] };
 }) {
   const params = useSearchParams();
-  const router = useRouter();
-  const fagId = params.get("fag");
-  const forhandsvalgt = params.get("temaer")?.split(",").filter(Boolean) ?? [];
+  const fagId = styrt ? styrt.fag : params.get("fag");
+  const forhandsvalgt = styrt ? styrt.valgt : (params.get("temaer")?.split(",").filter(Boolean) ?? []);
 
   const velgFag = (id: string | null) => {
-    const ny = new URLSearchParams(params.toString());
-    ny.delete("temaer");
-    if (id) ny.set("fag", id);
-    else ny.delete("fag");
-    router.replace(`?${ny.toString()}`, { scroll: false });
+    if (styrt) styrt.onFag(id);
+    else if (id) gaaFram(adresse({ fag: id, temaer: null }), 1);
+    else tilbakeTil(0, adresse({ fag: null, temaer: null }));
+    window.scrollTo({ top: 0 });
   };
 
   return fagId ? (
