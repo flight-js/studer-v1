@@ -35,6 +35,13 @@ export const FORDELER = [
   "50 % ekstra poeng til belønninger",
 ];
 
+// Siste gratisdag hvis eleven starter prøveperioden i dag, f.eks. «26. desember».
+export const gratisTil = () =>
+  new Date(Date.now() + PROVEDAGER * 86_400_000).toLocaleDateString("nb-NO", { day: "numeric", month: "long" });
+
+// Årsplanen delt på dagene i året, f.eks. «1,37».
+export const prisPerDag = (PRIS.ar / 365).toFixed(2).replace(".", ",");
+
 // Teksten på knappene som fører til Premium.
 export const premiumKnapp = (kanProve: boolean) =>
   kanProve ? `Prøv Premium gratis i ${PROVEDAGER} dager` : "Få Premium";

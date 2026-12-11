@@ -188,7 +188,7 @@ export function Hjem() {
           >
             {/* Kortet vises bare uten Premium; ellers er boksen tom og skjult. */}
             <div className="mb-12 lg:mb-16 empty:hidden">
-              <Premiumkort />
+              <Premiumkort svakest={svakest.data} />
             </div>
 
             {bruker && <VelgSkoleKort brukerId={bruker.id} />}

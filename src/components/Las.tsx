@@ -3,11 +3,11 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
-import { ArrowRight, Check } from "@/components/icons";
+import { ArrowRight, Check, Lock } from "@/components/icons";
 import { Laster } from "@/components/Tilstand";
 import { useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
-import { FORDELER, PRIS, PROVEDAGER, premiumKnapp } from "@/lib/priser";
+import { FORDELER, PRIS, PROVEDAGER, gratisTil, premiumKnapp, prisPerDag } from "@/lib/priser";
 
 // Det eleven ser når noe er med i Premium. Gratisplanen har flashcards, quiz,
 // sammendrag, formelmatch, begrepmatch og konkurransen. Premium låser opp
@@ -25,15 +25,24 @@ export function useTilPremium() {
   return (til?: string) => router.push(abonnementHref(til ?? neste()));
 }
 
-export function PremiumMerke({ className = "" }: { className?: string }) {
+// font-body: merket står ofte inne i en overskrift, og h2/h3 har Fraunces –
+// uten den ble «PREMIUM» seriffer i versaler noen steder. På gull (pa="gull")
+// er merket mørkt med gull skrift.
+export function PremiumMerke({ className = "", pa }: { className?: string; pa?: "gull" }) {
   return (
     <span
-      className={`inline-flex items-center rounded-full bg-merke text-pa-merke px-2 py-1 text-[11px] font-bold uppercase tracking-[0.06em] leading-none ${className}`}
+      className={`inline-flex items-center rounded-full px-2 py-1 font-body text-[11px] font-bold uppercase tracking-[0.06em] leading-none ${
+        pa === "gull" ? "bg-gull-blekk text-[#f6dc8a]" : "bg-merke text-pa-merke"
+      } ${className}`}
     >
       Premium
     </span>
   );
 }
+
+// Knappen på gull: mørkt blekk med gull skrift og en glans over når pekeren er der.
+export const gullKnapp =
+  "glans group inline-flex items-center justify-center gap-2 bg-gull-blekk font-semibold text-[#fbe7a6] shadow-[0_14px_30px_-14px_rgb(43_31_6/0.7)] transition-[translate,scale,box-shadow] duration-200 hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98]";
 
 export function PremiumFordeler({ className = "" }: { className?: string }) {
   return (
@@ -148,24 +157,74 @@ export function PremiumTilbud({
   );
 }
 
-// Kortet på startsiden, i fagoversikten og i temaet. Vises bare for innloggede
-// uten Premium.
-export function Premiumkort({ neste: til }: { neste?: string }) {
+const LAAST = ["Miniprøver", "Spør AI", "Egne notater", "Studiemetoder", "Repetisjon av hele faget", "Tankekart"];
+
+// Kortet på startsiden, i fagoversikten og i temaet, i gull. Vises bare for
+// innloggede uten Premium. På startsiden står elevens svakeste tema (quiz og
+// miniprøver de siste 90 dagene) i kortet – ekte tall, ingen påfunn.
+export function Premiumkort({
+  neste: til,
+  svakest,
+}: {
+  neste?: string;
+  svakest?: { navn: string; prosent: number } | null;
+}) {
   const { laster, innlogget, premium, kanProve } = useTilgang();
   if (laster || !innlogget || premium) return null;
+  return <PremiumkortInnhold til={til} svakest={svakest} kanProve={kanProve} />;
+}
+
+export function PremiumkortInnhold({
+  til,
+  svakest,
+  kanProve,
+}: {
+  til?: string;
+  svakest?: { navn: string; prosent: number } | null;
+  kanProve: boolean;
+}) {
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5 rounded-2xl bg-foreground text-background px-5 sm:px-6 py-5 rise">
-      <span className="flex flex-col gap-2 items-start">
-        <PremiumMerke />
-        <span className="font-semibold">Få KI-retting, AI-hjelp og repetisjon av hele faget</span>
-        <span className="text-sm text-background/70 max-w-[56ch]">
-          Premium retter skriveoppgavene dine, forklarer det du står fast på og lager øvinger av notatene dine.{" "}
-          {kanProve ? provetekst : `Fra ${PRIS.maned} kr i måneden.`}
-        </span>
-      </span>
-      <span className="shrink-0">
-        <PremiumLenke til={til} kanProve={kanProve} lys />
-      </span>
+    <div className="gull rounded-3xl px-6 py-7 sm:px-9 sm:py-9 rise">
+      <div className="grid gap-7 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end lg:gap-12">
+        <div className="flex flex-col items-start gap-4">
+          <span className="flex flex-wrap items-center gap-2.5">
+            <PremiumMerke pa="gull" />
+            {kanProve && <span className="text-xs font-semibold text-gull-blekk/70">{PROVEDAGER} dager gratis</span>}
+          </span>
+          <p className="font-display text-[2rem] font-semibold leading-[1.02] tracking-[-0.025em] sm:text-[2.6rem]">
+            Ta prøven før prøven.
+          </p>
+          <p className="max-w-[54ch] text-[15px] leading-relaxed text-gull-blekk/80">
+            Miniprøver på tid med skriveoppgaver rettet av KI, og AI som forklarer det du står fast på. I alle fag.
+          </p>
+          {svakest && (
+            <p className="max-w-[54ch] rounded-2xl bg-white/40 px-4 py-3 text-sm leading-snug ring-1 ring-white/60">
+              Du har <strong className="font-semibold">{svakest.prosent} % riktig</strong> i {svakest.navn}. En miniprøve
+              viser deg hva som mangler.
+            </p>
+          )}
+          <ul aria-label="Med i Premium" className="flex flex-wrap gap-2">
+            {LAAST.map((f) => (
+              <li
+                key={f}
+                className="inline-flex items-center gap-1.5 rounded-full bg-gull-blekk/[0.07] px-3 py-1.5 text-[13px] font-semibold ring-1 ring-gull-blekk/15"
+              >
+                <Lock size={12} />
+                {f}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="flex flex-col gap-2.5 lg:items-end">
+          <Link href={abonnementHref(til ?? neste())} className={`${gullKnapp} rounded-2xl px-6 py-4 text-base`}>
+            {kanProve ? "Start gratis i dag" : "Få Premium"}
+            <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
+          </Link>
+          <span className="text-sm font-medium text-gull-blekk/70">
+            {kanProve ? `Gratis til ${gratisTil()}. Avslutt når du vil.` : `Fra ${prisPerDag} kr om dagen med årsplan.`}
+          </span>
+        </div>
+      </div>
     </div>
   );
 }

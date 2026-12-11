@@ -2,12 +2,12 @@
 
 import Link from "next/link";
 import { useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from "react";
-import { ArrowUp, Chat, Close, Lock } from "@/components/icons";
+import { ArrowRight, ArrowUp, Chat, Close, Lock } from "@/components/icons";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { abonnementHref } from "@/lib/betaling";
-import { PremiumMerke, useTilPremium } from "@/components/Las";
+import { gullKnapp, PremiumMerke, useTilPremium } from "@/components/Las";
 import { temaHref } from "@/lib/pensum";
-import { premiumKnapp } from "@/lib/priser";
+import { gratisTil, PRIS, premiumKnapp } from "@/lib/priser";
 import { supabase, supabaseKey, supabaseUrl } from "@/lib/supabase";
 import { voksMedInnhold } from "@/lib/voksefelt";
 
@@ -83,7 +83,9 @@ export function SporAi({
           onClick={() => (laast ? tilPremium() : setApen((v) => !v))}
           aria-expanded={apen}
           aria-controls="ai-panel"
-          className="flex items-center gap-2.5 h-13 pl-4 pr-5 rounded-2xl bg-foreground text-background font-semibold text-sm shadow-lift transition-transform duration-200 hover:-translate-y-0.5 active:scale-[0.97]"
+          className={`flex items-center gap-2.5 h-13 pl-4 pr-5 rounded-2xl font-semibold text-sm shadow-lift transition-transform duration-200 hover:-translate-y-0.5 active:scale-[0.97] ${
+            laast && !apen ? "gull" : "bg-foreground text-background"
+          }`}
         >
           {apen ? <Close size={20} /> : laast ? <Lock size={18} /> : <Chat size={20} />}
           {apen ? "Lukk" : "Spør AI"}
@@ -116,6 +118,8 @@ function AiHjelp({
   const [feil, setFeil] = useState<string | null>(null);
   const liste = useRef<HTMLDivElement>(null);
   const felt = useRef<HTMLTextAreaElement>(null);
+  // Innlogget uten Premium: hele panelet i gull, med et tilbud i stedet for samtalen.
+  const iGull = !!bruker && !tilgangLaster && !premium;
   const avbryt = useRef<AbortController | null>(null);
 
   useEffect(() => () => avbryt.current?.abort(), []);
@@ -210,14 +214,21 @@ function AiHjelp({
       role="dialog"
       aria-label="AI-hjelp"
       hidden={!apen}
-      className="w-[min(24rem,calc(100vw-2.5rem))] bg-surface border border-border rounded-3xl shadow-lift flex flex-col ai-panel"
+      className={`w-[min(24rem,calc(100vw-2.5rem))] border rounded-3xl shadow-lift flex flex-col ai-panel ${
+        iGull ? "gull border-transparent" : "bg-surface border-border"
+      }`}
     >
       <div className="flex items-center justify-between px-5 pt-5 pb-3">
-        <span className="text-sm font-semibold">AI-hjelp</span>
+        <span className="flex items-center gap-2 text-sm font-semibold">
+          AI-hjelp
+          {iGull && <PremiumMerke pa="gull" />}
+        </span>
         <button
           onClick={onLukk}
           aria-label="Lukk AI-hjelp"
-          className="p-1.5 -m-1.5 rounded-lg text-muted hover:text-foreground hover:bg-sunken transition-colors"
+          className={`p-1.5 -m-1.5 rounded-lg transition-colors ${
+            iGull ? "text-gull-blekk/60 hover:text-gull-blekk hover:bg-white/35" : "text-muted hover:text-foreground hover:bg-sunken"
+          }`}
         >
           <Close size={18} />
         </button>
@@ -238,21 +249,12 @@ function AiHjelp({
           )}
         </div>
       ) : !tilgangLaster && !premium ? (
-        <div className="px-5 pb-5 flex flex-col gap-4">
-          <div className="bg-sunken rounded-2xl rounded-bl-md px-4 py-3 text-sm leading-relaxed text-ink-soft flex flex-col items-start gap-2">
-            <PremiumMerke />
-            <p>
-              AI-hjelpen er med i Premium. Da kan du spørre om alt i {fagNavn}, få forklart det du svarte feil på, og
-              få nye øvingsoppgaver.
-            </p>
-          </div>
-          <Link
-            href={abonnementHref(temaHref("/tema", temaId))}
-            className="text-center px-4 py-3 rounded-xl bg-foreground text-background text-sm font-semibold active:scale-[0.98] transition-transform"
-          >
-            {premiumKnapp(kanProve)}
-          </Link>
-        </div>
+        <AiGulltilbud
+          temaNavn={temaNavn}
+          fagNavn={fagNavn}
+          href={abonnementHref(temaHref("/tema", temaId))}
+          kanProve={kanProve}
+        />
       ) : (
         <>
           <div
@@ -347,6 +349,57 @@ function AiHjelp({
           </div>
         </>
       )}
+    </div>
+  );
+}
+
+// Det eleven uten Premium ser i AI-hjelpen: en boble fra AI-en, spørsmålene
+// den kunne svart på (låst), og knappen til prøveperioden – alt på gull.
+export function AiGulltilbud({
+  temaNavn,
+  fagNavn,
+  href,
+  kanProve,
+}: {
+  temaNavn: string;
+  fagNavn: string;
+  href: string;
+  kanProve: boolean;
+}) {
+  return (
+    <div className="px-5 pb-5 flex flex-col gap-4">
+      <div className="flex items-end gap-2.5">
+        <span aria-hidden="true" className="grid size-8 shrink-0 place-items-center rounded-full bg-gull-blekk text-[#f6dc8a]">
+          <Chat size={16} />
+        </span>
+        <div className="rounded-2xl rounded-bl-md bg-white/55 px-4 py-3 text-sm leading-relaxed ring-1 ring-white/60 shadow-[0_10px_24px_-16px_rgb(90_60_5/0.7)]">
+          <p className="font-semibold">Står du fast i {temaNavn}?</p>
+          <p className="mt-1 text-gull-blekk/80">
+            Med Premium kan du spørre meg om alt i {fagNavn}, få forklart det du svarte feil på, og få nye
+            øvingsoppgaver.
+          </p>
+        </div>
+      </div>
+      <ul aria-label="Dette kan du spørre om" className="flex flex-wrap gap-2 pl-[2.625rem]">
+        {FORSLAG.map((f) => (
+          <li
+            key={f}
+            className="inline-flex items-center gap-1.5 rounded-full bg-gull-blekk/[0.07] px-3 py-1.5 text-xs font-medium ring-1 ring-gull-blekk/15"
+          >
+            <Lock size={11} />
+            {f}
+          </li>
+        ))}
+      </ul>
+      <div className="flex flex-col gap-2">
+        <Link href={href} className={`${gullKnapp} rounded-xl px-4 py-3.5 text-sm`}>
+          {premiumKnapp(kanProve)}
+          <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
+        </Link>
+        <p className="text-center text-xs font-medium text-gull-blekk/65">
+          {kanProve ? `Gratis til ${gratisTil()}. Avslutt når du vil.` : `Fra ${PRIS.maned} kr i måneden.`}
+        </p>
+      </div>
     </div>
   );
 }
