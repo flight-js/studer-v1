@@ -9,7 +9,7 @@ import { Poengvarsel } from "@/components/Poengvarsel";
 import { Oktvaktlag } from "@/components/metoder/Oktvaktlag";
 import { Pomodorolag } from "@/components/metoder/Pomodorolag";
 import { AuthProvider } from "@/lib/auth";
-import { oktNokkel } from "@/lib/supabase";
+import { huskskript, oktNokkel } from "@/lib/supabase";
 import { premiumskript, temaskript } from "@/lib/temaskript";
 import { BESKRIVELSE, DELING, NAVN, NETTSTED, TITTEL, TITTELMAL } from "@/lib/seo";
 
@@ -109,7 +109,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
-        <script dangerouslySetInnerHTML={{ __html: temaskript + forhandsskript + premiumskript(oktNokkel) }} />
+        <script dangerouslySetInnerHTML={{ __html: huskskript + temaskript + forhandsskript + premiumskript(oktNokkel) }} />
         <a
           href="#innhold"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-70 focus:bg-foreground focus:text-background focus:px-4 focus:py-2.5 focus:rounded-lg focus:text-sm focus:font-semibold"

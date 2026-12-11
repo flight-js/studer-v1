@@ -18,3 +18,27 @@ export const oktNokkel = `sb-${new URL(supabaseUrl).hostname.split(".")[0]}-auth
 export const supabase = createClient<Database>(supabaseUrl, supabaseKey, {
   auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false },
 });
+
+// «Husk meg» av: innloggingen skal forsvinne når nettleseren lukkes. Økten
+// ligger fortsatt i localStorage (delt mellom fanene), men får et merke, og en
+// informasjonskapsel uten utløpsdato viser at nettleseren ikke er startet på
+// nytt siden. Når kaka er borte, sletter huskskript (først i <body>, før noe
+// annet leser økten) innloggingen.
+const MIDLERTIDIG = "studer-midlertidig";
+const OKTKAKE = "studer-okt";
+
+export function huskInnlogging(husk: boolean) {
+  try {
+    if (husk) {
+      localStorage.removeItem(MIDLERTIDIG);
+      document.cookie = `${OKTKAKE}=; Max-Age=0; Path=/; SameSite=Lax`;
+    } else {
+      localStorage.setItem(MIDLERTIDIG, "1");
+      document.cookie = `${OKTKAKE}=1; Path=/; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`;
+    }
+  } catch {
+    // Blokkert lagring: da blir det som før (husket).
+  }
+}
+
+export const huskskript = `try{if(localStorage.getItem("${MIDLERTIDIG}")==="1"&&document.cookie.split("; ").indexOf("${OKTKAKE}=1")<0){localStorage.removeItem(${JSON.stringify(oktNokkel)});localStorage.removeItem("${MIDLERTIDIG}")}}catch(e){}`;

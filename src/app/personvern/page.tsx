@@ -217,8 +217,9 @@ export default function Personvern() {
       <Avsnitt nr={7} tittel="Informasjonskapsler og lagring i nettleseren">
         <p>
           Vi bruker ingen informasjonskapsler for sporing, reklame eller analyse. Innloggingen din lagres i nettleseren
-          (lokal lagring), så du slipper å logge inn hver gang. På betalingssiden bruker Stripe nødvendige
-          informasjonskapsler for å hindre svindel.
+          (lokal lagring), så du slipper å logge inn hver gang. Tar du bort haken ved «Husk meg» når du logger inn,
+          lagrer vi også en informasjonskapsel som slettes når du lukker nettleseren, og da logges du ut. På
+          betalingssiden bruker Stripe nødvendige informasjonskapsler for å hindre svindel.
         </p>
       </Avsnitt>
 

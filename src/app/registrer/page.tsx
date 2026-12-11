@@ -8,7 +8,7 @@ import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding, useAuth } from "@/lib/auth";
 import { ALDERSGRENSE } from "@/lib/juridisk";
-import { supabase } from "@/lib/supabase";
+import { huskInnlogging, supabase } from "@/lib/supabase";
 
 export default function RegistrerPage() {
   return (
@@ -50,6 +50,7 @@ function Registrer() {
     setSender(true);
     setFeil(null);
     nyKonto.current = true;
+    huskInnlogging(true);
     const { data, error } = await supabase.auth.signUp({
       email: epost,
       password: passord,

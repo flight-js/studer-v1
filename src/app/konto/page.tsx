@@ -13,7 +13,7 @@ import { useAuth } from "@/lib/auth";
 import { PLANNAVN, PROVEDAGER } from "@/lib/priser";
 import { KONTAKT_EPOST } from "@/lib/juridisk";
 import { datoTekst, harAbonnement, harGave, kanProve, type Profil } from "@/lib/profil";
-import { supabase } from "@/lib/supabase";
+import { huskInnlogging, supabase } from "@/lib/supabase";
 
 export default function KontoPage() {
   const router = useRouter();
@@ -24,6 +24,7 @@ export default function KontoPage() {
   async function loggUt() {
     setLoggerUt(true);
     await supabase.auth.signOut();
+    huskInnlogging(true);
     router.replace("/");
   }
 
@@ -170,6 +171,7 @@ function SlettKonto({ medAbonnement, onSlettet }: { medAbonnement: boolean; onSl
     }
     // Kontoen finnes ikke lenger på serveren – fjern bare innloggingen i nettleseren.
     await supabase.auth.signOut({ scope: "local" });
+    huskInnlogging(true);
     onSlettet();
   }
 

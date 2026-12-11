@@ -4,9 +4,10 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import { AuthRamme, Felt, Knapp, Melding, pultLenke, useNeste } from "@/components/AuthRamme";
+import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding, useAuth } from "@/lib/auth";
-import { supabase } from "@/lib/supabase";
+import { huskInnlogging, supabase } from "@/lib/supabase";
 
 export default function LoggInnPage() {
   return (
@@ -37,6 +38,8 @@ function LoggInn() {
     setEpost(adresse);
     setSender(true);
     setFeil(null);
+    // Før innloggingen, så merket står klart når økten lagres.
+    huskInnlogging(form.get("husk") === "on");
     const { error } = await supabase.auth.signInWithPassword({
       email: adresse,
       password: String(form.get("passord")),
@@ -82,11 +85,21 @@ function LoggInn() {
       <form onSubmit={loggInn} className="flex flex-col gap-5">
         {feil && <Melding type="feil">{feil}</Melding>}
         <Felt label="E-post" name="epost" type="email" autoComplete="email" defaultValue={epost} required autoFocus />
-        <div className="flex flex-col gap-2">
-          <Felt label="Passord" name="passord" type="password" autoComplete="current-password" required />
+        <Felt label="Passord" name="passord" type="password" autoComplete="current-password" required />
+        <div className="-mt-1 flex items-center justify-between gap-3">
+          <label className="inline-flex cursor-pointer select-none items-center gap-2.5 py-1 text-sm font-medium text-background/75">
+            <input type="checkbox" name="husk" defaultChecked className="peer sr-only" />
+            <span
+              aria-hidden="true"
+              className="grid size-5 place-items-center rounded-md border-[1.5px] border-background/30 text-pa-merke transition-colors duration-150 peer-checked:border-merke peer-checked:bg-merke peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-merke [&>svg]:opacity-0 peer-checked:[&>svg]:opacity-100"
+            >
+              <Check size={13} />
+            </span>
+            Husk meg
+          </label>
           <Link
             href="/glemt-passord"
-            className="self-end rounded-md text-sm font-medium text-background/60 transition-colors duration-200 hover:text-background"
+            className="rounded-md text-sm font-medium text-background/60 transition-colors duration-200 hover:text-background"
           >
             Glemt passordet?
           </Link>
