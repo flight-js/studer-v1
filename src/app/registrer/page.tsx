@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useRef, useState } from "react";
-import { AuthRamme, Felt, Knapp, Melding, useNeste } from "@/components/AuthRamme";
+import { AuthRamme, Felt, Knapp, Melding, pultLenke, useNeste } from "@/components/AuthRamme";
+import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding, useAuth } from "@/lib/auth";
 import { ALDERSGRENSE } from "@/lib/juridisk";
@@ -26,6 +27,7 @@ function Registrer() {
   const [sender, setSender] = useState(false);
   const [skjema, setSkjema] = useState({ navn: "", epost: "" });
   const [kodeTil, setKodeTil] = useState<string | null>(null);
+  const [lengde, setLengde] = useState(0);
   // Settes før signUp, så en helt ny konto går til velkomststegene (trinn, skole
   // og preferanser) – også når innloggingen skjer før signUp har svart.
   const nyKonto = useRef(false);
@@ -89,7 +91,7 @@ function Registrer() {
       bunn={
         <>
           Har du allerede konto?{" "}
-          <Link href={`/logg-inn${q}`} className="font-semibold text-primary hover:text-primary-dark">
+          <Link href={`/logg-inn${q}`} className={pultLenke}>
             Logg inn
           </Link>
         </>
@@ -105,17 +107,23 @@ function Registrer() {
           type="password"
           autoComplete="new-password"
           minLength={8}
-          hjelp="Minst 8 tegn."
+          onChange={(e) => setLengde(e.target.value.length)}
+          hjelp={
+            <span className={`inline-flex items-center gap-1.5 transition-colors duration-200 ${lengde >= 8 ? "text-[#a6e3c0]" : ""}`}>
+              {lengde >= 8 && <Check size={13} />}
+              Minst 8 tegn
+            </span>
+          }
           required
         />
         <Knapp laster={sender}>{sender ? "Lager konto …" : "Lag konto"}</Knapp>
-        <p className="text-xs text-muted leading-relaxed">
+        <p className="text-xs text-background/55 leading-relaxed">
           Ved å lage konto bekrefter du at du er minst {ALDERSGRENSE} år og godtar{" "}
-          <Link href="/vilkar" className="font-semibold text-foreground underline underline-offset-2">
+          <Link href="/vilkar" className="font-semibold text-background/85 underline underline-offset-2 hover:text-background">
             bruksvilkårene
           </Link>
           . Les hvordan vi behandler opplysningene dine i{" "}
-          <Link href="/personvern" className="font-semibold text-foreground underline underline-offset-2">
+          <Link href="/personvern" className="font-semibold text-background/85 underline underline-offset-2 hover:text-background">
             personvernerklæringen
           </Link>
           .

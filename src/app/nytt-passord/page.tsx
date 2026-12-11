@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { AuthRamme, Felt, Knapp, Melding } from "@/components/AuthRamme";
+import { AuthRamme, Felt, Knapp, Melding, pultLenke } from "@/components/AuthRamme";
 import { Laster } from "@/components/Tilstand";
 import { feilmelding, useAuth } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
@@ -38,7 +38,7 @@ export default function NyttPassordPage() {
         tittel="Du er ikke logget inn"
         undertittel="Har du glemt passordet, kan du få en kode på e-post og lage et nytt."
         bunn={
-          <Link href="/glemt-passord" className="font-semibold text-primary hover:text-primary-dark">
+          <Link href="/glemt-passord" className={pultLenke}>
             Få en kode på e-post
           </Link>
         }

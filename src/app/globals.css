@@ -2133,3 +2133,81 @@ html:root[data-premium="sakura"] body::after,
     display: none;
   }
 }
+
+/* Pulten om kvelden: innlogging, kontoregistrering, koden og velkomst-
+   stegene (AuthRamme.tsx, velkommen/page.tsx). Bare CSS-animasjoner: de
+   spilles fra første tegning uten å vente på JavaScript, og alt står
+   ferdig også uten. Overskriften kommer ord for ord i .ord-maske. */
+@keyframes pult-ord {
+  from {
+    transform: translateY(108%);
+  }
+}
+.pult-ord {
+  display: inline-block;
+  animation: pult-ord 760ms var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 45ms);
+}
+.pult-inn {
+  animation: rise 520ms var(--ease-out-soft) both;
+  animation-delay: calc(140ms + var(--i, 0) * 60ms);
+}
+@keyframes pult-glod {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+.pult-glod {
+  animation: pult-glod 1200ms var(--ease-out-soft) both;
+}
+/* Velkomststegene: fram glir inn fra høyre, tilbake fra venstre. */
+@keyframes steg-fram {
+  from {
+    opacity: 0;
+    transform: translateX(28px);
+  }
+}
+@keyframes steg-bak {
+  from {
+    opacity: 0;
+    transform: translateX(-28px);
+  }
+}
+.steg-fram {
+  animation: steg-fram 340ms var(--ease-out-soft) both;
+}
+.steg-bak {
+  animation: steg-bak 340ms var(--ease-out-soft) both;
+}
+/* Markøren i boksen der neste siffer i koden kommer. */
+@keyframes kode-blink {
+  50% {
+    opacity: 0;
+  }
+}
+.kode-mark {
+  animation: kode-blink 1s steps(1) infinite;
+}
+/* Nettleserens autoutfylling farger feltet lyst; på pulten skal det
+   forbli mørkt med krem tekst. */
+.fs-natt input:-webkit-autofill,
+.fs-natt input:-webkit-autofill:hover,
+.fs-natt input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--background);
+  caret-color: var(--background);
+  box-shadow: 0 0 0 1000px var(--natt-hevet) inset;
+  transition: background-color 9999s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .pult-ord,
+  .kode-mark {
+    animation: none;
+  }
+  .pult-inn,
+  .pult-glod,
+  .steg-fram,
+  .steg-bak {
+    animation: ton-inn 200ms ease both;
+  }
+}

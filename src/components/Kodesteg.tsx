@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { AuthRamme, Knapp, Melding } from "@/components/AuthRamme";
+import { AuthRamme, Knapp, Melding, pultLenke } from "@/components/AuthRamme";
 import { feilmelding } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
 
@@ -76,14 +76,14 @@ export function Kodesteg({
       undertittel={
         <>
           Vi har sendt en kode på {KODELENGDE} sifre til{" "}
-          <strong className="font-semibold text-foreground break-all">{epost}</strong>. Den er gyldig i
+          <strong className="font-semibold text-background break-all">{epost}</strong>. Den er gyldig i
           10 minutter.
         </>
       }
       bunn={
         <>
           Feil adresse?{" "}
-          <button onClick={onTilbake} className="font-semibold text-primary hover:text-primary-dark">
+          <button type="button" onClick={onTilbake} className={pultLenke}>
             Gå tilbake
           </button>
         </>
@@ -99,9 +99,34 @@ export function Kodesteg({
         {feil && <Melding type="feil">{feil}</Melding>}
         {melding && <Melding type="ok">{melding}</Melding>}
         <div className="flex flex-col gap-2">
-          <label htmlFor="kode" className="text-sm font-semibold">
+          <label htmlFor="kode" className="text-sm font-semibold text-background/85">
             Kode
           </label>
+          {/* Ett ekte felt (autoutfylling fra SMS/e-post og liming virker som
+              vanlig) ligger usynlig over boksene, som bare viser sifrene.
+              Markeringen følger fokus med focus-within, også når nettleseren
+              har satt fokus (autofocus) før React har startet. */}
+          <div className="group relative">
+            <div aria-hidden="true" className="grid grid-cols-6 gap-2 sm:gap-2.5">
+              {Array.from({ length: KODELENGDE }, (_, i) => {
+                const aktiv = i === Math.min(kode.length, KODELENGDE - 1);
+                return (
+                  <span
+                    key={i}
+                    className={`grid aspect-[4/5] place-items-center rounded-xl border-[1.5px] bg-natt-hevet font-display text-3xl font-semibold tabular-nums transition-[border-color,box-shadow] duration-150 ${
+                      kode[i] ? "border-background/30" : "border-natt-linje"
+                    } ${
+                      aktiv ? "group-focus-within:border-merke group-focus-within:shadow-[0_0_0_4px_rgb(246_224_94/0.1)]" : ""
+                    }`}
+                  >
+                    {kode[i] ??
+                      (aktiv && !sjekker ? (
+                        <span className="kode-mark hidden h-8 w-0.5 rounded-full bg-merke group-focus-within:block" />
+                      ) : null)}
+                  </span>
+                );
+              })}
+            </div>
           <input
             id="kode"
             name="kode"
@@ -118,17 +143,17 @@ export function Kodesteg({
               // Send automatisk når alle sifrene er tastet inn eller limt inn.
               if (verdi.length === KODELENGDE) bekreft(verdi);
             }}
-            placeholder={"·".repeat(KODELENGDE)}
-            className="bg-surface border-[1.5px] border-border rounded-xl px-4 py-3.5 text-center font-display text-3xl font-semibold tracking-[0.45em] tabular-nums placeholder:text-border-strong hover:border-border-strong focus:border-primary focus:outline-none transition-colors duration-200"
+            className="absolute inset-0 h-full w-full cursor-text text-base text-transparent caret-transparent opacity-0 outline-none selection:bg-transparent"
           />
+          </div>
         </div>
         <Knapp laster={sjekker} deaktivert={kode.length < KODELENGDE}>{sjekker ? "Sjekker koden …" : "Bekreft"}</Knapp>
-        <p className="text-sm text-muted text-center">
+        <p className="text-sm text-background/60 text-center">
           Fikk du ingen kode? Sjekk søppelposten, eller{" "}
           {vent > 0 ? (
             <span className="tabular-nums">send en ny om {vent} s.</span>
           ) : (
-            <button type="button" onClick={sendPaNytt} className="font-semibold text-primary hover:text-primary-dark">
+            <button type="button" onClick={sendPaNytt} className={pultLenke}>
               send en ny kode
             </button>
           )}

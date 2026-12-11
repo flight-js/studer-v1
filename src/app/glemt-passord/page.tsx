@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { AuthRamme, Felt, Knapp, Melding } from "@/components/AuthRamme";
+import { AuthRamme, Felt, Knapp, Melding, pultLenke } from "@/components/AuthRamme";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
@@ -44,7 +44,7 @@ export default function GlemtPassordPage() {
       tittel="Glemt passordet?"
       undertittel="Skriv inn e-posten du registrerte deg med, så sender vi en kode du kan bruke til å lage et nytt."
       bunn={
-        <Link href="/logg-inn" className="font-semibold text-primary hover:text-primary-dark">
+        <Link href="/logg-inn" className={pultLenke}>
           Tilbake til innlogging
         </Link>
       }

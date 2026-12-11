@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
-import { AuthRamme, Felt, Knapp, Melding, useNeste } from "@/components/AuthRamme";
+import { AuthRamme, Felt, Knapp, Melding, pultLenke, useNeste } from "@/components/AuthRamme";
 import { Kodesteg } from "@/components/Kodesteg";
 import { feilmelding, useAuth } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
@@ -73,7 +73,7 @@ function LoggInn() {
       bunn={
         <>
           Har du ikke konto?{" "}
-          <Link href={`/registrer${q}`} className="font-semibold text-primary hover:text-primary-dark">
+          <Link href={`/registrer${q}`} className={pultLenke}>
             Lag en her
           </Link>
         </>
@@ -86,7 +86,7 @@ function LoggInn() {
           <Felt label="Passord" name="passord" type="password" autoComplete="current-password" required />
           <Link
             href="/glemt-passord"
-            className="self-end text-sm font-medium text-muted hover:text-foreground transition-colors"
+            className="self-end rounded-md text-sm font-medium text-background/60 transition-colors duration-200 hover:text-background"
           >
             Glemt passordet?
           </Link>
