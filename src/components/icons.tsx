@@ -217,6 +217,23 @@ export const Mindmap = (p: IconProps) => (
   </Svg>
 );
 
+// Forstørrelsesglass (finn i tankekartet).
+export const Sok = (p: IconProps) => (
+  <Svg {...p}>
+    <circle cx="11" cy="11" r="6.5" />
+    <path d="M16 16l4.5 4.5" />
+  </Svg>
+);
+
+// Skriver med ark (skriv ut).
+export const Skriver = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M7 8.5V3.5h10v5" />
+    <rect x="3" y="8.5" width="18" height="8" rx="2" />
+    <path d="M7 14h10v6.5H7z" />
+  </Svg>
+);
+
 export const LogOut = (p: IconProps) => (
   <Svg {...p}>
     <path d="M9 20H5.5A1.5 1.5 0 0 1 4 18.5v-13A1.5 1.5 0 0 1 5.5 4H9M15 16l4-4-4-4M19 12H9" />

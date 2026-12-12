@@ -12,7 +12,8 @@ import { Tankekart } from "@/components/Tankekart";
 import { Feil, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import { useAuth, useTilgang } from "@/lib/auth";
-import { hentSammendrag, hentTankekart, hentTema, temaHref } from "@/lib/pensum";
+import { hentBegreper, hentFlashcards, hentSammendrag, hentTankekart, hentTema, temaHref } from "@/lib/pensum";
+import { byggKart } from "@/lib/tankekart";
 import { useHent } from "@/lib/useHent";
 import { TIPS } from "@/lib/tips";
 
@@ -37,10 +38,21 @@ function Sammendrag() {
   const { bruker } = useAuth();
   const { laster: tilgangLaster, premium } = useTilgang();
   const tilPremium = useTilPremium();
-  // Tankekartet er Premium og hentes først når eleven åpner det.
+  // Tankekartet er Premium og hentes først når eleven åpner det. Forklaringene
+  // til punktene finnes fra begrepene og flashcardene i samme tema.
   const kart = useHent(
     visning === "kart" && data && bruker && premium ? `tankekart:${id}:${bruker.id}` : null,
-    () => hentTankekart(id)
+    async () => {
+      const [rot, kort, begreper] = await Promise.all([
+        hentTankekart(id),
+        hentFlashcards(id).catch(() => []),
+        hentBegreper(id).catch(() => []),
+      ]);
+      return byggKart(rot, {
+        flashcards: kort.map((k) => ({ begrep: k.begrep, tekst: k.forklaring })),
+        begreper: begreper.map((b) => ({ begrep: b.venstre, tekst: b.hoyre })),
+      });
+    }
   );
 
   return (
@@ -59,7 +71,7 @@ function Sammendrag() {
               <div
                 role="tablist"
                 aria-label="Visning"
-                className="flex gap-1 p-1 bg-sunken rounded-2xl w-fit shrink-0"
+                className="flex gap-1 p-1 bg-sunken rounded-2xl w-fit shrink-0 print:hidden"
               >
                 {(
                   [
@@ -103,19 +115,19 @@ function Sammendrag() {
                 ) : !premium ? (
                   <PremiumTilbud
                     tittel="Tankekartet er med i Premium"
-                    tekst={`Se hele «${data.tema.navn}» på ett blikk: de viktigste begrepene og hvordan de henger sammen. Sammendraget, flashcardsene og quizen er gratis.`}
+                    tekst={`Se hele «${data.tema.navn}» på ett blikk, trykk på et begrep for forklaringen og test deg selv gren for gren. Sammendraget, flashcardsene og quizen er gratis.`}
                   />
                 ) : kart.feil ? (
                   <Feil tekst="Fikk ikke hentet tankekartet. Sjekk nettet og prøv igjen." />
                 ) : !kart.data ? (
                   <Laster />
                 ) : (
-                  <Tankekart rot={kart.data} />
+                  <Tankekart key={id} kart={kart.data} temaId={id} temaNavn={data.tema.navn} intro={data.tema.intro} />
                 )}
               </section>
             )}
 
-            <div className="flex flex-wrap gap-3 pt-6 border-t border-border">
+            <div className="flex flex-wrap gap-3 pt-6 border-t border-border print:hidden">
               <Link
                 href={temaHref("/flashcards", id)}
                 className="group inline-flex items-center gap-2 bg-primary text-white px-5 py-3.5 rounded-xl text-sm font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98]"

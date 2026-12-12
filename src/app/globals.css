@@ -410,49 +410,193 @@ body::before {
   }
 }
 
-/* Tankekart – linjer mellom nodene (se components/Tankekart.tsx).
-   .tk-barn er kolonnen med barn; streken inn fra forelderen ligger på den.
-   Hver .tk-gren har en vannrett strek inn og sin del av den loddrette ryggen. */
-.tk-barn {
-  position: relative;
-  padding-left: 28px;
+/* Tankekart (components/Tankekart.tsx og components/tankekart/) ------------
+   Hver gren har sin pennefarge: --g settes per gren fra --tk-0 … --tk-7.
+   Lyse farger i mørk modus og de mørke premiumtemaene, mørke ellers (også i
+   de lyse premiumtemaene oppå mørk modus). Ikke light-dark(): byggesteget
+   gjør den om til noe som bare virker der color-scheme er satt. */
+:root,
+:root[data-premium="solnedgang"],
+:root[data-premium="sakura"],
+[data-premium="solnedgang"],
+[data-premium="sakura"] {
+  --tk-0: #2c4bd4;
+  --tk-1: #0b7f70;
+  --tk-2: #c2410c;
+  --tk-3: #8b3fc4;
+  --tk-4: #3a7f2b;
+  --tk-5: #be3157;
+  --tk-6: #94600a;
+  --tk-7: #2d6a99;
+  --tk-pa: #fff;
 }
-.tk-barn::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 50%;
-  width: 14px;
-  border-top: 1.5px solid var(--border-strong);
+:root[data-tema="mork"],
+:root[data-premium="nordlys"],
+:root[data-premium="havdyp"],
+:root[data-premium="skog"],
+:root[data-premium="galakse"],
+[data-premium="nordlys"],
+[data-premium="havdyp"],
+[data-premium="skog"],
+[data-premium="galakse"] {
+  --tk-0: #8ea3ff;
+  --tk-1: #4fd1bd;
+  --tk-2: #ff9a62;
+  --tk-3: #c9a0ff;
+  --tk-4: #93d97a;
+  --tk-5: #ff8fac;
+  --tk-6: #f2c14e;
+  --tk-7: #80c4f2;
+  --tk-pa: #121318;
+}
+:root[data-tema="mork"][data-premium="solnedgang"],
+:root[data-tema="mork"][data-premium="sakura"] {
+  --tk-0: #2c4bd4;
+  --tk-1: #0b7f70;
+  --tk-2: #c2410c;
+  --tk-3: #8b3fc4;
+  --tk-4: #3a7f2b;
+  --tk-5: #be3157;
+  --tk-6: #94600a;
+  --tk-7: #2d6a99;
+  --tk-pa: #fff;
+}
+.tk-node {
+  cursor: pointer;
+  scroll-margin: 6rem 1rem 16rem;
+  transition:
+    background-color 160ms ease,
+    box-shadow 160ms ease,
+    opacity 200ms ease;
+}
+.tk-node:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 3px;
+}
+.tk-node[aria-selected="true"] {
+  box-shadow:
+    0 0 0 2px var(--background),
+    0 0 0 4px var(--g, var(--foreground));
+}
+.tk-treff {
+  box-shadow: 0 0 0 3px var(--merke);
 }
 .tk-gren {
-  position: relative;
-  padding-left: 14px;
+  background: color-mix(in oklab, var(--g) 12%, var(--surface));
+  border: 1.5px solid color-mix(in oklab, var(--g) 42%, transparent);
 }
-.tk-gren::before {
-  content: "";
-  position: absolute;
-  left: -14px;
-  top: 50%;
-  width: 28px;
-  border-top: 1.5px solid var(--border-strong);
+.tk-nummer {
+  background: var(--g);
+  color: var(--tk-pa);
 }
-.tk-gren::after {
-  content: "";
-  position: absolute;
-  left: -14px;
-  top: 0;
-  bottom: 0;
-  border-left: 1.5px solid var(--border-strong);
+.tk-blad {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: inset 3px 0 0 var(--g);
 }
-.tk-gren:first-child::after {
-  top: 50%;
+.tk-blad-v {
+  box-shadow: inset -3px 0 0 var(--g);
 }
-.tk-gren:last-child::after {
-  bottom: 50%;
+.tk-skjult {
+  background: color-mix(in oklab, var(--g) 7%, var(--surface));
+  border: 1.5px dashed color-mix(in oklab, var(--g) 55%, transparent);
+  box-shadow: none;
 }
-.tk-gren:only-child::after {
-  display: none;
+.tk-kan {
+  background: var(--success-tint);
+  border-color: color-mix(in oklab, var(--success) 45%, transparent);
+}
+.tk-ikke {
+  background: color-mix(in oklab, var(--merke) 22%, var(--surface));
+  border-color: color-mix(in oklab, var(--merke-dark) 70%, transparent);
+}
+@media (hover: hover) and (pointer: fine) {
+  .tk-blad:hover {
+    background: color-mix(in oklab, var(--g) 7%, var(--surface));
+  }
+  .tk-gren:hover {
+    background: color-mix(in oklab, var(--g) 18%, var(--surface));
+  }
+}
+.tk-dempet {
+  opacity: 0.32;
+}
+/* Radene i listevisningen ligger i et kort med overflow: hidden, så
+   markeringen tegnes innenfor raden. */
+.tk-rad[aria-selected="true"] {
+  box-shadow: inset 0 0 0 2px var(--g);
+}
+.tk-rad.tk-treff {
+  background: color-mix(in oklab, var(--merke) 20%, var(--surface));
+  box-shadow: inset 0 0 0 2px var(--merke-dark);
+}
+/* Kartet får bryte ut av tekstspalten på store skjermer (sentrert). */
+@media (min-width: 1024px) {
+  .tk-bred {
+    width: min(100vw - 3rem, 84rem);
+    margin-inline: calc((100% - min(100vw - 3rem, 84rem)) / 2);
+  }
+}
+.tk-linjer g {
+  transition: opacity 200ms ease;
+}
+
+/* Kartet kommer fram gren for gren: grenene glir inn (--i er rekkefølgen),
+   stammene tones inn og kvistene tegnes ut fra grenen. */
+@keyframes tk-inn {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+}
+@keyframes tk-ton {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes tk-tegn {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes tk-kort-inn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+.tk-inn {
+  animation: tk-inn 260ms var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 35ms);
+}
+.tk-stamme {
+  animation: tk-ton 320ms var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 35ms);
+}
+.tk-kvist {
+  stroke-dasharray: 1;
+  animation: tk-tegn 420ms var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 35ms + 90ms);
+}
+.tk-kort {
+  animation: tk-kort-inn 220ms var(--ease-out-soft) both;
+}
+.tk-bytt {
+  animation: tk-ton 140ms ease both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .tk-inn,
+  .tk-stamme,
+  .tk-kvist,
+  .tk-kort {
+    animation: tk-ton 160ms ease both;
+  }
+  .tk-kvist {
+    stroke-dasharray: none;
+  }
 }
 
 
@@ -2230,4 +2374,39 @@ html:root[data-premium="sakura"] body::after,
     inset 0 1px 0 rgb(255 255 255 / 0.55),
     inset 0 -1px 0 rgb(120 80 10 / 0.35),
     0 18px 40px -22px rgb(140 95 15 / 0.55);
+}
+
+/* Utskrift: lyst papir uansett tema, og uten meny, flytende knapper og
+   tips (alt som står fast på skjermen). Tankekartet skrives ut som en
+   oversikt med forklaringer (Utskrift i components/tankekart/). */
+@media print {
+  :root {
+    --background: #fff !important;
+    --surface: #fff !important;
+    --sunken: #f2f2f2 !important;
+    --foreground: #1b1a2e !important;
+    --ink-soft: #333 !important;
+    --muted: #555 !important;
+    --border: #d4d4d4 !important;
+    --tk-0: #2c4bd4 !important;
+    --tk-1: #0b7f70 !important;
+    --tk-2: #c2410c !important;
+    --tk-3: #8b3fc4 !important;
+    --tk-4: #3a7f2b !important;
+    --tk-5: #be3157 !important;
+    --tk-6: #94600a !important;
+    --tk-7: #2d6a99 !important;
+    color-scheme: light !important;
+  }
+  body {
+    background: #fff !important;
+  }
+  .dekk-topp,
+  body .fixed {
+    display: none !important;
+  }
+  .tk-utskrift {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
 }
