@@ -236,7 +236,7 @@ function Markedsside() {
                 Gratis å øve.
               </Ordtittel>
               <p className="text-lg leading-relaxed text-ink-soft max-w-[44ch]">
-                Flashcards, quiz, sammendrag og formelmatch er gratis i alle fag og alle trinn. Med Premium får du
+                Flashcards, quiz og sammendrag er gratis i alle fag og alle trinn, og formelmatch der det er formler. Med Premium får du
                 miniprøver der KI retter skriveoppgavene dine, og hjelp når du står fast. De første {PROVEDAGER} dagene
                 med Premium er gratis.
               </p>

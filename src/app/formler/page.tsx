@@ -35,8 +35,8 @@ function FormlerInnhold() {
   return <Formelmatch key={id} temaId={id} formler={data} tilbake={tilbake} />;
 }
 
-// Formelmatch-knappen står på alle temaer. Har temaet for få formler til en
-// runde alene, kan det spilles sammen med resten av faget i repetisjonstemaet
+// Formelmatch-knappen står bare på temaer med formler, men siden kan åpnes
+// direkte (gamle lenker). Har temaet for få formler til en runde alene, kan det spilles sammen med resten av faget i repetisjonstemaet
 // (som har formlene fra alle temaene) – hvis faget har nok formler til sammen.
 function ForFaFormler({ temaId, formler, tilbake }: { temaId: string; formler: Formel[]; tilbake: string }) {
   const [fag, slug] = temaId.split(":");

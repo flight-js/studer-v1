@@ -84,7 +84,7 @@ function Tema() {
         <AppBar back="/" backLabel="Forsiden" />
         <KreverInnlogging
           tittel="Logg inn for å se temaet"
-          tekst="Med en gratis konto kan du øve med flashcards, quiz, sammendrag og formelmatch i alle fag."
+          tekst="Med en gratis konto kan du øve med flashcards, quiz og sammendrag i alle fag, og med formelmatch der det er formler."
         />
       </div>
     );
@@ -123,8 +123,12 @@ function Tema() {
   const laast = !tilgangLaster && premiumTema && !premium;
   // Gratisplanen: alt er åpent, men miniprøven og tankekartet er Premium.
   const gratis = !tilgangLaster && !premium;
-  // Begrepmatch vises bare når temaet har begreper nok (de lages fag for fag).
+  // Begrepmatch vises bare når temaet har begreper nok (de lages fag for fag),
+  // formelmatch bare når temaet har formler nok – ikke i språk, samfunnsfag og
+  // andre fag uten formler. Repetisjonstemaet har formlene fra hele faget.
   const medBegreper = !eget && t ? t.antallBegreper >= MINST : false;
+  const medFormler = t ? t.antallFormler >= MINST : false;
+  const gratisOvinger = [medFormler && "Formelmatch", medBegreper && "begrepmatch"].filter(Boolean).join(" og ");
 
   return (
     <div className="flex flex-col flex-1">
@@ -169,9 +173,9 @@ function Tema() {
               {laast
                 ? eget
                   ? "Egne notater er med i Premium"
-                  : medBegreper
-                    ? "Repetisjonen av hele faget er med i Premium. Formelmatch og begrepmatch er gratis."
-                    : "Repetisjonen av hele faget er med i Premium. Formelmatch er gratis."
+                  : `Repetisjonen av hele faget er med i Premium.${
+                      gratisOvinger ? ` ${gratisOvinger.charAt(0).toUpperCase()}${gratisOvinger.slice(1)} er gratis.` : ""
+                    }`
                 : "Velg hvordan du vil øve"}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -236,29 +240,20 @@ function Tema() {
                 resultat={f?.miniprove}
                 icon={<Timer size={22} />}
               />
-              {/* Står på alle vanlige temaer. Har temaet for få formler, forklarer
-                  formelmatch-siden det og tilbyr formlene fra hele faget. Egne
-                  temaer får den bare når notatene har nok formler. Begrepmatch
-                  står ved siden av når temaet har begreper; i temaer med få
-                  formler kommer begrepmatch først. */}
+              {/* Formelmatch og begrepmatch bare når temaet har formler og
+                  begreper. Står bare én av dem, tar den hele raden. */}
               {(() => {
-                const formel = (!eget || t.antallFormler >= MINST) && (
+                const formel = medFormler && (
                   <ModeCard
                     key="formel"
-                    nr={medBegreper && t.antallFormler < MINST ? 5 : 4}
+                    nr={4}
                     href={temaHref("/formler", id)}
                     laast={laast && eget}
                     title="Formelmatch"
                     text={
-                      t.antallFormler >= MINST ? (
-                        <>
-                          {t.antallFormler} formler<Dot />koble sidene på tid
-                        </>
-                      ) : (
-                        <>
-                          Koble sidene på tid<Dot />få formler i dette temaet
-                        </>
-                      )
+                      <>
+                        {t.antallFormler} formler<Dot />koble sidene på tid
+                      </>
                     }
                     icon={<Formel size={22} />}
                     bred={!medBegreper}
@@ -267,7 +262,7 @@ function Tema() {
                 const begrep = medBegreper && (
                   <ModeCard
                     key="begrep"
-                    nr={t.antallFormler < MINST ? 4 : 5}
+                    nr={medFormler ? 5 : 4}
                     href={temaHref("/begreper", id)}
                     laast={false}
                     title="Begrepmatch"
@@ -277,9 +272,10 @@ function Tema() {
                       </>
                     }
                     icon={<Koble size={22} />}
+                    bred={!medFormler}
                   />
                 );
-                return t.antallFormler < MINST ? [begrep, formel] : [formel, begrep];
+                return [formel, begrep];
               })()}
 
             </div>
