@@ -64,10 +64,16 @@ function Innlogget() {
         bruker = data.session.user;
       }
 
-      // Studer bruker bare fornavnet. Google gir hele navnet; ta første ord
-      // inn i kontoen og profilen når de ikke har et navn fra før.
+      // Helt ny konto: laget i samme øyeblikk som denne innloggingen.
+      const laget = Date.parse(bruker.created_at);
+      const sist = Date.parse(bruker.last_sign_in_at ?? bruker.created_at);
+      const ny = Math.abs(sist - laget) < 60_000;
+
+      // Nye kontoer velger fornavnet selv i velkomststegene (fylt ut fra
+      // Google). Hoppet eleven over dem, får kontoen fornavnet fra Google nå:
+      // første ord av hele navnet, siden Studer bare bruker fornavnet.
       const meta = bruker.user_metadata ?? {};
-      if (!meta.navn) {
+      if (!ny && !meta.navn) {
         const fornavn = String(meta.full_name ?? meta.name ?? "").trim().split(/\s+/)[0];
         if (fornavn) {
           await Promise.all([
@@ -76,11 +82,6 @@ function Innlogget() {
           ]);
         }
       }
-
-      // Helt ny konto: laget i samme øyeblikk som denne innloggingen.
-      const laget = Date.parse(bruker.created_at);
-      const sist = Date.parse(bruker.last_sign_in_at ?? bruker.created_at);
-      const ny = Math.abs(sist - laget) < 60_000;
       router.replace(ny ? `/velkommen${q}` : mal);
     })();
   }, [standard, router]);

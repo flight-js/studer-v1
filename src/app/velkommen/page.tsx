@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Suspense, useId, useState } from "react";
-import { Pulttittel, useNeste } from "@/components/AuthRamme";
+import { Felt, Pulttittel, useNeste } from "@/components/AuthRamme";
 import { ArrowRight, ChevronLeft } from "@/components/icons";
 import { fornavnFra, Rangeringsvalg } from "@/components/konkurranse/Konkurranseprofil";
 import { Skolevelger } from "@/components/konkurranse/Skolevelger";
@@ -14,10 +14,11 @@ import { useAuth } from "@/lib/auth";
 import { kallenavnFeil } from "@/lib/kallenavn";
 import { hentKonkurranseprofil, lagreKonkurranseprofil, lagreSkole, type Skole } from "@/lib/konkurranse";
 import { hentKatalog } from "@/lib/pensum";
-import { lagreTrinn } from "@/lib/profil";
+import { lagreNavn, lagreTrinn } from "@/lib/profil";
 import { useHent } from "@/lib/useHent";
 
-// Rett etter registreringen: trinn, skole og hvordan eleven vil ha det.
+// Rett etter registreringen: fornavn (bare for kontoer laget med Google, der
+// navnet er fylt ut fra Google-kontoen), trinn, skole og hvordan eleven vil ha det.
 // Alt kan hoppes over og endres senere (trinn på startsiden, resten under Konto).
 // Til slutt (når eleven ikke var på vei et bestemt sted) viser «klar» fagene
 // på trinnet, så første øving er ett trykk unna.
@@ -29,7 +30,7 @@ export default function VelkommenPage() {
   );
 }
 
-type Steg = "trinn" | "skole" | "preferanser" | "klar";
+type Steg = "navn" | "trinn" | "skole" | "preferanser" | "klar";
 
 function Velkommen() {
   const router = useRouter();
@@ -50,18 +51,30 @@ function Velkommen() {
   const [skole, setSkole] = useState<Skole | null | undefined>(undefined);
   const [skjul, setSkjul] = useState<boolean | undefined>(undefined);
   const [kallenavn, setKallenavn] = useState<string | undefined>(undefined);
+  const [navn, setNavn] = useState<string | undefined>(undefined);
   const [lagrer, setLagrer] = useState(false);
   const [feil, setFeil] = useState<string | null>(null);
   const visId = useId();
+  // Om eleven skal velge fornavn, bestemt én gang når profilen er hentet – ikke
+  // på nytt etter at navnet er lagret, så stegene ikke forskyver seg.
+  const [medNavn, setMedNavn] = useState<boolean | null>(null);
+  if (medNavn === null && !laster && bruker && profil !== undefined) {
+    const harNavn = !!(profil?.navn || bruker.user_metadata?.navn);
+    setMedNavn(!harNavn);
+    if (!harNavn) setSteg("navn");
+  }
 
-  if (laster) return <Ramme neste={neste}><Laster /></Ramme>;
+  if (laster || (bruker && medNavn === null)) return <Ramme neste={neste}><Laster /></Ramme>;
   if (!bruker) return <Ramme neste={neste}><KreverInnlogging /></Ramme>;
 
   // Skole og rangering bare når konkurransen er satt opp (eller under utvikling).
   const k = konkurranse.data;
   const medKonkurranse = !!k && !(k.demo && process.env.NODE_ENV === "production");
-  const stegene: Steg[] = medKonkurranse ? ["trinn", "skole", "preferanser"] : ["trinn", "preferanser"];
-  const stegnavn: Record<Steg, string> = { trinn: "Trinn", skole: "Skole", preferanser: medKonkurranse ? "Profil" : "Utseende", klar: "Klar" };
+  const stegene: Steg[] = [
+    ...(medNavn ? (["navn"] as const) : []),
+    ...(medKonkurranse ? (["trinn", "skole", "preferanser"] as const) : (["trinn", "preferanser"] as const)),
+  ];
+  const stegnavn: Record<Steg, string> = { navn: "Navn", trinn: "Trinn", skole: "Skole", preferanser: medKonkurranse ? "Profil" : "Utseende", klar: "Klar" };
   // «klar» er ikke et eget steg i fremdriften: da er alle strekene fylt.
   const nr = steg === "klar" ? stegene.length : stegene.indexOf(steg);
   const valgtTrinn = trinn ?? profil?.trinn ?? null;
@@ -70,12 +83,23 @@ function Velkommen() {
   const valgtKallenavn = kallenavn ?? k?.data.kallenavn ?? "";
   const ugyldigKallenavn = valgtSkjul && !!valgtKallenavn.trim() && !!kallenavnFeil(valgtKallenavn);
   const fornavn = fornavnFra(profil?.navn || (bruker.user_metadata?.navn as string | undefined));
+  // Fornavnet fra Google står ferdig i feltet; eleven kan bytte det ut.
+  const meta = bruker.user_metadata ?? {};
+  const fraGoogle = String(meta.full_name ?? meta.name ?? "").trim().split(/\s+/)[0] ?? "";
+  const valgtNavn = navn ?? fraGoogle;
   const trinnet = katalog.data?.find((t) => t.id === valgtTrinn) ?? null;
 
   async function videre() {
     setLagrer(true);
     setFeil(null);
     try {
+      if (steg === "navn") {
+        const nyttNavn = valgtNavn.trim().replace(/\s+/g, " ");
+        if (nyttNavn !== profil?.navn) {
+          await lagreNavn(bruker!.id, nyttNavn);
+          await oppfriskProfil();
+        }
+      }
       if (steg === "trinn" && valgtTrinn && valgtTrinn !== profil?.trinn) {
         await lagreTrinn(bruker!.id, valgtTrinn);
         // Profilen i appen ble hentet før trinnet fantes – hent den på nytt,
@@ -132,10 +156,40 @@ function Velkommen() {
           </ol>
 
           <div key={steg} className={`${retning === "fram" ? "steg-fram" : "steg-bak"} flex flex-col gap-8`}>
+            {steg === "navn" && (
+              <form
+                className="flex flex-col gap-8"
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  if (valgtNavn.trim() && !lagrer) videre();
+                }}
+              >
+                <Sporsmal
+                  over="Velkommen til Studer!"
+                  tittel="Hva heter du?"
+                  tekst={
+                    fraGoogle
+                      ? "Vi har hentet fornavnet fra Google-kontoen din. Stemmer det ikke, sletter du det og skriver ditt eget."
+                      : "Skriv fornavnet ditt. Studer bruker bare fornavnet."
+                  }
+                />
+                <Felt
+                  label="Fornavn"
+                  name="navn"
+                  autoComplete="given-name"
+                  maxLength={30}
+                  value={valgtNavn}
+                  onChange={(e) => setNavn(e.target.value)}
+                  autoFocus
+                  required
+                />
+              </form>
+            )}
+
             {steg === "trinn" && (
               <>
                 <Sporsmal
-                  over={fornavn ? `Velkommen, ${fornavn}!` : "Velkommen til Studer!"}
+                  over={fornavn ? (medNavn ? `Hei, ${fornavn}!` : `Velkommen, ${fornavn}!`) : "Velkommen til Studer!"}
                   tittel="Hvilket trinn går du på?"
                   tekst="Da viser vi fagene dine først. Du kan bytte når du vil."
                 />
@@ -273,6 +327,7 @@ function Velkommen() {
                 onClick={steg === "klar" ? () => router.replace("/") : videre}
                 disabled={
                   lagrer ||
+                  (steg === "navn" && !valgtNavn.trim()) ||
                   (steg === "trinn" && !valgtTrinn && !katalog.feil) ||
                   (steg === "preferanser" && medKonkurranse && ugyldigKallenavn)
                 }
