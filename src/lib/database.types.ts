@@ -303,6 +303,28 @@ export type Database = {
         Update: { navn?: string }
         Relationships: []
       }
+      palass: {
+        Row: {
+          id: string
+          bruker_id: string
+          tema_id: string
+          kart: string
+          plassering: Json
+          laget: string
+          fullfort: string | null
+          steg: number
+          forfaller: string | null
+        }
+        Insert: never
+        Update: never
+        Relationships: []
+      }
+      palass_scener: {
+        Row: { palass_id: string; rom: number; plass: number; tekst: string; kilde: string; endret: string }
+        Insert: never
+        Update: never
+        Relationships: []
+      }
       eiendeler: {
         Row: { belonning_id: string | null; bruker_id: string; kjopt: string; ting: string }
         Insert: { belonning_id?: string | null; bruker_id: string; kjopt?: string; ting: string }
@@ -787,6 +809,46 @@ export type Database = {
         }[]
       }
       start_formelmatch: { Args: { p_modus?: string; p_standard?: boolean; p_tema_id: string }; Returns: string }
+      start_escape: { Args: { p_tema_id: string; p_kart: string; p_med_tid?: boolean }; Returns: Json }
+      velg_scene: {
+        Args: { p_palass: string; p_rom: number; p_plass: number; p_tekst: string; p_kilde: string }
+        Returns: undefined
+      }
+      svar_dor: { Args: { p_runde: string; p_rom: number; p_feil: number[] }; Returns: undefined }
+      avslutt_escape: {
+        Args: { p_runde: string; p_skriv?: number | null }
+        Returns: {
+          av: number
+          bonus: number
+          feilfri: boolean
+          forrige_beste: number | null
+          poeng: number
+          riktige: number
+          teller: boolean
+          tid_ms: number
+        }[]
+      }
+      escape_toppliste: {
+        Args: { p_antall?: number; p_kart: string; p_tema_id: string }
+        Returns: { antall: number; er_meg: boolean; merker: string[]; navn: string; plass: number; skole: string | null; tid_ms: number }[]
+      }
+      palass_i_dag: {
+        Args: never
+        Returns: {
+          antall: number
+          fag: string
+          forfaller: string
+          kart: string
+          palass_id: string
+          steg: number
+          tema: string
+          tema_id: string
+        }[]
+      }
+      gatt_ruten: {
+        Args: { p_palass: string; p_husket: number; p_av: number }
+        Returns: { neste: string | null; nytt_steg: number }[]
+      }
       ai_angre_melding: { Args: { p_bruker_id: string }; Returns: undefined }
       ai_angre_vurdering: { Args: { p_bruker_id: string }; Returns: undefined }
       ai_registrer_melding: {
