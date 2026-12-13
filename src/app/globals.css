@@ -1579,6 +1579,16 @@ html.fs-intro .ff-intro {
 :root[data-premium="sakura"] .fs-meny[data-flate="dag"] :focus-visible {
   outline-color: #c2185b;
 }
+/* «Prøv gratis» på den hvite menyen: kirsebærrosa med hvit tekst (5,9:1). Ellers
+   får den fargene fra mørk modus eller den inverterte menyen – lys rosa eller
+   hvit med nesten hvit tekst. */
+:root[data-premium="sakura"] .fs-meny[data-flate="dag"] .fs-menyknapp {
+  background: #c2185b;
+  color: #fff;
+}
+:root[data-premium="sakura"] .fs-meny[data-flate="dag"] .fs-menyknapp:hover {
+  background: #9d1149;
+}
 /* Fagnavnene og overskriftene på den lyse delen av startsiden («Fagene dine på
    Vg2») i mørk kirsebærrosa (7,3:1 mot bakgrunnen), og merkepenn-streken i
    rosa i stedet for gul. */
@@ -1594,6 +1604,7 @@ html:root[data-premium="sakura"] [data-flate="dag"] h2 {
    (body::after, se under). «html:root» gjør at reglene vinner over den felles
    glød-regelen lenger ned. */
 html:root[data-premium="sakura"] body::after,
+html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
 [data-premium="sakura"].premium-flate,
 [data-premium="sakura"] .premium-flate {
   background-image:
@@ -1615,8 +1626,7 @@ html:root[data-premium="sakura"] body::after,
    bak innholdet (body::after) som skjermkortet holder i ro mens man ruller.
    Før var det background-attachment: fixed på body og dag-flaten, og da må
    nettleseren tegne bakgrunnen på nytt for hver rulleramme – det ga hakking.
-   Den lyse delen av startsiden (data-flate="dag") er nå gjennomsiktig, så
-   laget synes gjennom den. Samme utseende, også på iPhone. */
+   Samme utseende, også på iPhone. */
 :root[data-premium] body::after {
   content: "";
   position: fixed;
@@ -1628,8 +1638,16 @@ html:root[data-premium="sakura"] body::after,
   background-repeat: var(--premium-gjentak, no-repeat);
   transform: translateZ(0);
 }
+/* Den lyse delen av startsidene (data-flate="dag") ligger inni natt-flaten
+   (bg-natt på [data-forside]). Var den gjennomsiktig, synes natt-fargen
+   gjennom – mørk tekst på mørkt i de lyse temaene (Sakura, Solnedgang). Den
+   har derfor temaets bakgrunn og glød selv. Gløden ruller med flaten (ikke
+   fixed, som må tegnes på nytt hver rulleramme). */
 :root[data-premium] [data-flate="dag"]:not(.fs-meny) {
-  background-color: transparent;
+  background-color: var(--background);
+  background-image: var(--premium-bilde, none);
+  background-size: var(--premium-storrelse, auto);
+  background-repeat: var(--premium-gjentak, no-repeat);
 }
 .premium-flate {
   background-image: var(--premium-bilde, none);
