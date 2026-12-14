@@ -408,7 +408,7 @@ function Skanner() {
   return (
     <div className="absolute inset-0 rounded-2xl overflow-hidden" aria-hidden="true">
       <div className="absolute inset-0 bg-surface/50" />
-      <div className="skanner absolute inset-x-0 h-24" />
+      <div className="skanner absolute inset-0" />
       <div className="absolute inset-0 grid place-items-center">
         <span className="rounded-full bg-foreground text-background px-4 py-2 text-sm font-semibold shadow-lift">
           KI sammenligner med sammendraget …

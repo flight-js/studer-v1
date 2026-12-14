@@ -125,12 +125,32 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
-/* Redusert bevegelse: ingenting flytter seg, men toning og fargeskifter
-   beholdes, så endringene fortsatt er lette å følge. Hver animasjon under
-   har sin egen roligere variant. */
+/* Redusert bevegelse: vis sluttstillingen med en gang. Behold animationend
+   for komponenter som rydder opp etter animasjonen (blant annet Tips). */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-delay: 0s !important;
+    transition-duration: 0s !important;
+  }
+  .sporsmal::details-content {
+    transition: none;
+  }
+  .animate-spin,
+  .animate-pulse,
+  .tk-bytt {
+    animation: none;
+  }
+  html.fs-intro .ff-intro {
+    animation: none;
+    opacity: 1;
   }
 }
 
@@ -2132,14 +2152,14 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
   border-color: color-mix(in oklab, var(--primary) 45%, var(--border));
 }
 
-/* Lysstripen over arket mens KI retter. */
+/* Hele laget har arkets høyde. Bare de øverste 6 rem tegnes som en lysstripe. */
 .skanner {
-  background: linear-gradient(to bottom, transparent, color-mix(in oklab, var(--primary) 16%, transparent), transparent);
+  background: linear-gradient(to bottom, transparent, color-mix(in oklab, var(--primary) 16%, transparent), transparent) top / 100% 6rem no-repeat;
   animation: skanner 1.6s ease-in-out infinite alternate;
 }
 @keyframes skanner {
-  from { top: -6rem; }
-  to { top: 100%; }
+  from { transform: translateY(-6rem); }
+  to { transform: translateY(100%); }
 }
 
 /* /metoder: de tre kortene. Kortet vipper litt etter musepekeren (--rx/--ry)
@@ -2285,7 +2305,7 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
     animation: none;
   }
   .skanner {
-    top: 40%;
+    transform: translateY(40%);
   }
   .metodekort {
     transform: none;
