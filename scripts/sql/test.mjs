@@ -4,7 +4,6 @@ import { after, before, beforeEach, afterEach, test } from "node:test";
 import { PGlite } from "@electric-sql/pglite";
 import { pg_trgm } from "@electric-sql/pglite/contrib/pg_trgm";
 
-const rettelser = process.argv.includes("--rettelser");
 const db = new PGlite("memory://", { extensions: { pg_trgm } });
 const mappe = new URL("../../supabase/migrations/", import.meta.url);
 const les = (fil) => readFile(new URL(fil, import.meta.url), "utf8");
@@ -25,10 +24,6 @@ before(async () => {
     }
   }
   console.log(`${filer.length} migrasjoner kjørt i rekkefølge, til og med ${filer.at(-1)}`);
-  if (rettelser) {
-    await db.exec(await les("./rettelser.sql"));
-    console.log("Eierens SQL-forslag er brukt i minnet");
-  }
   await db.query("insert into auth.users (id) values ($1), ($2)", [a, b]);
   await db.exec(`
     update public.profiles set abonnement = 'maned';
@@ -133,9 +128,9 @@ test("funksjonene avviser en annen elevs runde og palass, og anonym start", asyn
   await elev(a);
   const { runde, palass } = await start();
   await elev(b);
-  await avvis("select public.svar_dor($1, 1, $2)", [runde, [0, 0, 0]], /Fant ikke runden/);
+  await avvis(svar, [runde, 1, 1, 1, "Kort 1"], /Fant ikke runden/);
   await avvis("select * from public.avslutt_escape($1)", [runde], /Fant ikke runden/);
-  await avvis("select * from public.gatt_ruten($1, 1, 1)", [palass], /Fant ikke palasset/);
+  await avvis("select * from public.lagre_palassrute($1, array[true], null)", [palass], /Fant ikke palasset/);
   await avvis("select public.velg_scene($1, 1, 1, 'Test', 'egen')", [palass], /Fant ikke stedet/);
   await db.exec("reset role; set local role anon");
   await avvis("select public.start_escape('f:1', 'grav')", [], nektet);
@@ -171,6 +166,8 @@ test("svar_dor kontrollerer rekkefølge, antall og intervallet 0–50", async ()
   await elev(a);
   const { runde } = await start();
   const sql = "select public.svar_dor($1, 1, $2)";
+  await avvis(sql, [runde, [0, 0, 0]], nektet);
+  await db.exec("reset role"); // Intern hjelper med elevens auth.uid().
   await avvis("select public.svar_dor($1, 2, $2)", [runde, [0, 0, 0]], /Feil dør/);
   for (const feil of [null, [], [0, 0], [0, 0, 0, 0], [null, 0, 0], [0, -1, 0], [0, 0, 51]]) {
     await avvis(sql, [runde, feil], /Ugyldig svar/);
@@ -178,8 +175,8 @@ test("svar_dor kontrollerer rekkefølge, antall og intervallet 0–50", async ()
   await avvis(sql, [runde, [0, 50, 0]], /For raskt/);
   // now() er konstant innenfor transaksjonen. Flytt testdataene, ikke serverklokka.
   await db.exec("reset role; update escape_runder set startet = now() - interval '1 minute'");
-  await elev(a);
   await db.query(sql, [runde, [0, 50, 0]]);
+  await elev(a);
   const { dorer } = await en("select dorer from escape_runder where id = $1", [runde]);
   assert.deepEqual(dorer[1].feil, [0, 50, 0]);
   const resultat = await en("select * from avslutt_escape($1)", [runde]);
@@ -187,20 +184,55 @@ test("svar_dor kontrollerer rekkefølge, antall og intervallet 0–50", async ()
   assert.equal(resultat.feilfri, false);
 });
 
-// Ferdigspilte dører som lokale testdata for avslutt_escape. Bare eieren
-// av testdatabasen kan skrive dem direkte, selve avslutningen gjøres som elev.
+const svar = "select * from public.svar_escape($1, $2, $3, $4, $5)";
+
+test("serveren krever svar i rekkefølge og lar ikke et nytt forsøk endre et lagret svar", async () => {
+  await elev(a);
+  const { runde, plassering } = await start();
+  const riktig = plassering[0].begrep;
+  const feil = plassering[1].begrep;
+  await avvis(svar, [runde, 1, 2, 1, feil], /Feil rekkefølge/);
+  await avvis(svar, [runde, 1, 1, 1, "ukjent"], /Ugyldig svar/);
+  const forsok = [runde, 1, 1, 1, feil];
+  assert.equal((await en(svar, forsok)).riktig, false);
+  assert.equal((await en(svar, forsok)).riktig, false);
+  await avvis(svar, [runde, 1, 1, 1, riktig], /allerede lagret/);
+  assert.equal((await en(svar, [runde, 1, 1, 2, riktig])).riktig, true);
+  await avvis("select * from avslutt_escape($1, 1)", [runde], /Ugyldig resultat/);
+  const avbrutt = await en("select * from avslutt_escape($1)", [runde]);
+  assert.equal(avbrutt.poeng + avbrutt.bonus, 0);
+});
+
+// I en transaksjon er now() konstant. Flytt kun tidspunktene i testdataene
+// mellom dørene. Alle valg og hele poengberegningen går via elevens RPC-er.
 async function fullfor(medFeil = false, tid = false, id = a) {
   const { runde, plassering } = await start("f:1", tid);
-  const dorer = {};
   for (let rom = 1; rom <= 5; rom++) {
-    const steder = plassering.filter((x) => rom === 5 || x.rom === rom);
-    dorer[rom] = { feil: steder.map(() => medFeil && rom === 5 ? 1 : 0) };
+    await db.exec("reset role");
+    if (rom === 1) {
+      await db.query("update escape_runder set startet = now() - interval '2 minutes' where id = $1", [runde]);
+    } else {
+      await db.query(`update escape_runder set dorer = jsonb_set(dorer, array[$2::text,'tid'],
+        to_jsonb(now() - interval '15 seconds')) where id = $1`, [runde, String(rom - 1)]);
+    }
+    await elev(id);
+    const fasit = rom === 5 ? plassering.map((x) => x.betydning).reverse()
+      : plassering.filter((x) => x.rom === rom).map((x) => x.begrep);
+    for (const [i, rett] of fasit.entries()) {
+      const bom = medFeil && rom === 5;
+      if (bom) {
+        const galt = fasit[(i + 1) % fasit.length];
+        assert.equal((await en(svar, [runde, rom, i + 1, 1, galt])).riktig, false);
+      }
+      const valg = [runde, rom, i + 1, bom ? 2 : 1, rett];
+      assert.equal((await en(svar, valg)).riktig, true);
+      if (i === fasit.length - 1) assert.equal((await en(svar, valg)).riktig, true);
+    }
   }
-  await db.exec("reset role");
-  await db.query(`update escape_runder set dorer = $1, startet = now() - interval '2 minutes'
-    where id = $2`, [JSON.stringify(dorer), runde]);
-  await elev(id);
-  return en("select * from avslutt_escape($1)", [runde]);
+  const avslutt = "select * from avslutt_escape($1)";
+  const resultat = await en(avslutt, [runde]);
+  assert.deepEqual(await en(avslutt, [runde]), resultat);
+  return resultat;
 }
 
 test("feilfri flukt gir 25 + dagsbonus og 15 i rekordbonus bare én gang", async () => {
@@ -223,7 +255,7 @@ test("halvparten på første forsøk gir 20 + dagsbonus, ingen rekordbonus og 50
   });
 });
 
-test("direkte endringer av minne og fremdrift er sperret", async (t) => {
+test("direkte endringer av minne og fremdrift er sperret", async () => {
   await elev(a);
   const { rows } = await db.query(`
     select tabell, handling from (values ('minne'), ('fremdrift')) t(tabell)
@@ -232,14 +264,6 @@ test("direkte endringer av minne og fremdrift er sperret", async (t) => {
     and exists (select 1 from pg_policies where schemaname = 'public' and tablename = tabell
                 and cmd in (handling, 'ALL') and 'authenticated' = any(roles))
     order by 1, 2`);
-  if (!rettelser && rows.length) {
-    // Varsle om kjente avvik uten å godta nye skrivetilganger.
-    const unntak = rows.map((r) => r.tabell + " " + r.handling);
-    const kjente = ["minne INSERT", "minne UPDATE", "minne DELETE", "fremdrift DELETE"];
-    assert.deepEqual(unntak.filter((navn) => !kjente.includes(navn)), []);
-    t.todo("Før rettelser.sql er følgende tillatt: " + unntak.join(", "));
-    return;
-  }
   assert.deepEqual(rows, []);
   await avvis("delete from fremdrift", [], nektet);
   await avvis("update minne set steg = 0", [], nektet);
@@ -247,22 +271,18 @@ test("direkte endringer av minne og fremdrift er sperret", async (t) => {
   await avvis("insert into minne (type, nokkel, steg, forfaller) values ('kort', 'f:x', 1, current_date)", [], nektet);
 });
 
-test("tilgangen til palasset opphører når Premium utløper", async (t) => {
+test("tilgangen til palasset opphører når Premium utløper", async () => {
   await elev(a);
   const { runde, palass } = await start();
   await db.exec("reset role; update profiles set abonnement = 'gratis'");
   await elev(a);
   await avvis("select public.start_escape('f:1', 'grav')", [], /Krever Premium/);
   const { rows } = await db.query("select id from palass");
-  if (!rettelser && rows.length) {
-    t.todo("Før rettelser.sql er eksisterende palasser fortsatt lesbare");
-    return;
-  }
   assert.deepEqual(rows, []);
   assert.deepEqual((await db.query("select id from escape_runder")).rows, []);
-  await avvis("select * from gatt_ruten($1, 1, 1)", [palass], /Krever Premium/);
+  await avvis("select * from lagre_palassrute($1, array[true], null)", [palass], /Krever Premium/);
   await avvis("select * from avslutt_escape($1)", [runde], /Krever Premium/);
-  await avvis("select svar_dor($1, 1, $2)", [runde, [0, 0, 0]], /Krever Premium/);
+  await avvis(svar, [runde, 1, 1, 1, "Kort 1"], /Krever Premium/);
 });
 
 test("første feilfrie flukt etter en runde med feil gir bare rekordbonus", async () => {
@@ -286,13 +306,17 @@ test("feilfri-bonusen ligger utenfor dagstaket og deler grense med formelmatch",
   assert.equal((await fullfor(false, false, b)).bonus, 0);
 });
 
-test("valgfri øvingsmodus beholder fullføring uten poeng eller topplistetid", async () => {
-  await db.exec(await les("./kun-oving.sql"));
+test("repetisjon lagrer kort og palass samlet og tåler gjentatt innsending", async () => {
   await elev(a);
-  const forste = await fullfor();
-  assert.equal(forste.riktige, 20);
-  assert.equal(forste.poeng + forste.bonus, 0);
-  const neste = await fullfor(false, true);
-  assert.equal(neste.teller, false);
-  assert.deepEqual((await db.query("select * from poeng_logg")).rows, []);
+  await fullfor();
+  await db.exec("reset role; update palass set forfaller = public.minne_i_dag()");
+  await elev(a);
+  const { id } = await en("select id from palass");
+  const sql = "select * from lagre_palassrute($1, $2, public.minne_i_dag())";
+  await avvis(sql, [id, [true]], /Ugyldig resultat/);
+  assert.equal((await db.query("select * from minne")).rows.length, 0);
+  const lagret = await en(sql, [id, Array(10).fill(true)]);
+  assert.equal(lagret.nytt_steg, 1);
+  assert.deepEqual(await en(sql, [id, Array(10).fill(false)]), lagret);
+  assert.deepEqual(await en("select count(*)::int as antall, min(steg) as steg from minne"), { antall: 10, steg: 2 });
 });

@@ -1,6 +1,5 @@
--- Forslag til eieren, basert på 20261214120000_escape_room.sql.
--- Kjør hele filen i én transaksjon etter gjennomgang. Sammenlign funksjonene
--- på nytt hvis de er endret etter den migrasjonen. Ingen endring av historiske data.
+-- Escape room v2. Rull ut med klienten som sender hvert valg til svar_escape.
+-- Uferdige runder fra tidligere versjoner må startes på nytt.
 begin;
 
 -- husk_svar bruker alltid auth.uid() og har tom search_path. La bare denne
@@ -108,6 +107,78 @@ begin
 end;
 $$;
 
+-- Bare serveren kan lagre en ferdig dør. Eksisterende runder uten
+-- forsøk kan ikke blandes med den nye protokollen. Behold gamle resultater.
+alter table public.escape_runder add column forsok jsonb, add column kvittering jsonb;
+alter table public.escape_runder alter column forsok set default '{}'::jsonb;
+revoke execute on function public.svar_dor(uuid, int, int[]) from public, anon, authenticated;
+
+-- Hvert valg har én adresse i runden. Låsen gjør både dobbelttrykk og
+-- nytt forsøk etter et tapt svar trygge. Bare fullførte spørsmål kan passeres.
+create function public.svar_escape(p_runde uuid, p_rom int, p_nr int, p_forsok int, p_valg text)
+returns table (riktig boolean, tid_ms int)
+language plpgsql security definer set search_path = ''
+as $$
+declare
+  v_r public.escape_runder;
+  v_liste text[];
+  v_nokkel text := p_rom || ':' || p_nr;
+  v_svar jsonb;
+  v_antall int;
+  v_rett boolean;
+  v_stopp timestamptz;
+begin
+  if not public.har_tilgang() then raise exception 'Krever Premium'; end if;
+  select * into v_r from public.escape_runder r
+  where r.id = p_runde and r.bruker_id = auth.uid() for update;
+  if not found then raise exception 'Fant ikke runden'; end if;
+  if v_r.forsok is null or v_r.startet < now() - interval '3 hours' then
+    raise exception 'Start en ny runde';
+  end if;
+  if p_rom is null or p_rom not between 1 and 5 or p_nr is null or p_nr not between 1 and 20
+    or p_forsok is null or p_forsok not between 1 and 51 or p_valg is null then
+    raise exception 'Ugyldig svar';
+  end if;
+
+  -- Samme rekkefølge som i palasset. I mørket går vi motsatt vei.
+  select array_agg(case when p_rom = 5 then x ->> 'betydning' else x ->> 'begrep' end
+                   order by case when p_rom = 5 then -i else i end)
+  into v_liste
+  from public.palass p cross join lateral jsonb_array_elements(p.plassering) with ordinality as t(x,i)
+  where p.id = v_r.palass_id and (p_rom = 5 or (x ->> 'rom')::int = p_rom);
+  if v_liste[p_nr] is null or not (p_valg = any(v_liste)) then raise exception 'Ugyldig svar'; end if;
+  v_rett := p_valg = v_liste[p_nr];
+  v_svar := coalesce(v_r.forsok -> v_nokkel, '[]'::jsonb);
+  v_antall := jsonb_array_length(v_svar);
+
+  if p_forsok <= v_antall then
+    if (v_svar ->> (p_forsok - 1)) is distinct from p_valg then
+      raise exception 'Forsøket er allerede lagret';
+    end if;
+  else
+    if v_r.ferdig is not null or p_rom <> (select count(*) + 1 from jsonb_object_keys(v_r.dorer))
+      or p_forsok <> v_antall + 1 or v_svar ? p_valg or v_svar ? v_liste[p_nr]
+      or (p_nr > 1 and (v_r.forsok -> (p_rom || ':' || (p_nr - 1)) ->> -1)
+          is distinct from v_liste[p_nr - 1]) then
+      raise exception 'Feil rekkefølge';
+    end if;
+    v_r.forsok := jsonb_set(v_r.forsok, array[v_nokkel], v_svar || to_jsonb(p_valg));
+    update public.escape_runder set forsok = v_r.forsok where id = p_runde;
+    if v_rett and p_nr = cardinality(v_liste) then
+      perform public.svar_dor(p_runde, p_rom, array(
+        select jsonb_array_length(v_r.forsok -> (p_rom || ':' || n)) - 1
+        from generate_series(1, p_nr) n order by n
+      ));
+    end if;
+  end if;
+  select coalesce((r.dorer -> '5' ->> 'tid')::timestamptz, now()) into v_stopp
+    from public.escape_runder r where r.id = p_runde;
+  return query select v_rett, (extract(epoch from v_stopp - v_r.startet) * 1000)::int;
+end;
+$$;
+revoke execute on function public.svar_escape(uuid, int, int, int, text) from public, anon;
+grant execute on function public.svar_escape(uuid, int, int, int, text) to authenticated;
+
 create or replace function public.avslutt_escape(p_runde uuid, p_skriv numeric default null)
 returns table (poeng int, bonus int, feilfri boolean, riktige int, av int, tid_ms int, teller boolean, forrige_beste int)
 language plpgsql
@@ -122,7 +193,6 @@ declare
   v_feil int;
   v_riktige int;
   v_av int;
-  v_skriv numeric := case when p_skriv is null then null else least(greatest(p_skriv, 0), 1) end;
   v_ute boolean;
   v_feilfri boolean;
   v_tid int;
@@ -136,11 +206,15 @@ begin
     raise exception 'Krever Premium';
   end if;
   select * into v_runde from public.escape_runder r
-  where r.id = p_runde and r.bruker_id = v_bruker and r.ferdig is null
-  for update;
-  if not found then
-    raise exception 'Fant ikke runden';
+  where r.id = p_runde and r.bruker_id = v_bruker for update;
+  if not found then raise exception 'Fant ikke runden'; end if;
+  if v_runde.kvittering is not null then
+    return query select * from jsonb_to_record(v_runde.kvittering) as k(
+      poeng int, bonus int, feilfri boolean, riktige int, av int, tid_ms int, teller boolean, forrige_beste int);
+    return;
   end if;
+  if v_runde.ferdig is not null or v_runde.forsok is null then raise exception 'Start en ny runde'; end if;
+  if p_skriv is not null then raise exception 'Ugyldig resultat'; end if;
   select * into v_palass from public.palass p where p.id = v_runde.palass_id for update;
 
   select count(distinct d.key)::int,
@@ -153,7 +227,9 @@ begin
 
   v_ute := v_dorer = 5;
   v_feilfri := v_ute and v_feil = 0;
-  v_tid := (extract(epoch from now() - v_runde.startet) * 1000)::int + 5000 * v_feil;
+  -- Sluttiden er tidspunktet siste svar ble lagret, også ved nettfeil.
+  v_tid := (extract(epoch from coalesce((v_runde.dorer -> '5' ->> 'tid')::timestamptz, now())
+            - v_runde.startet) * 1000)::int + 5000 * v_feil;
   v_teller := v_runde.med_tid and v_ute;
 
   select min(r.tid_ms) into v_forrige from public.escape_runder r
@@ -162,8 +238,7 @@ begin
   if v_ute then
     v_poeng := public.gi_poeng(
       v_bruker, v_runde.tema_id, 'escape',
-      v_riktige + coalesce(v_skriv, 0),
-      v_av + case when v_skriv is null then 0 else 1 end
+      v_riktige, v_av
     );
 
     if v_feilfri then
@@ -190,7 +265,9 @@ begin
   end if;
 
   update public.escape_runder r
-  set ferdig = now(), kom_ut = v_ute, feil = v_feil, tid_ms = v_tid, teller = v_teller, poeng = v_poeng + v_bonus
+  set ferdig = now(), kom_ut = v_ute, feil = v_feil, tid_ms = v_tid, teller = v_teller, poeng = v_poeng + v_bonus,
+      kvittering = jsonb_build_object('poeng', v_poeng, 'bonus', v_bonus, 'feilfri', v_feilfri,
+        'riktige', v_riktige, 'av', v_av, 'tid_ms', v_tid, 'teller', v_teller, 'forrige_beste', v_forrige)
   where r.id = p_runde;
 
   return query select v_poeng, v_bonus, v_feilfri, v_riktige, v_av, v_tid, v_teller, v_forrige;
@@ -237,6 +314,39 @@ begin
   return query select v_steg, v_neste;
 end;
 $$;
+
+-- Én transaksjon for kort og palass. Bruk den lagrede plasseringen,
+-- og ikke flytt planen på nytt hvis den allerede er oppdatert i en annen fane.
+revoke execute on function public.gatt_ruten(uuid, int, int) from public, anon, authenticated;
+create function public.lagre_palassrute(p_palass uuid, p_svar boolean[], p_forfaller date)
+returns table (nytt_steg int, neste date)
+language plpgsql security definer set search_path = ''
+as $$
+declare
+  v_p public.palass;
+  v_kort jsonb;
+begin
+  if not public.har_tilgang() then raise exception 'Krever Premium'; end if;
+  select * into v_p from public.palass p
+  where p.id = p_palass and p.bruker_id = auth.uid() and p.fullfort is not null for update;
+  if not found then raise exception 'Fant ikke palasset'; end if;
+  if array_ndims(p_svar) is distinct from 1 or array_lower(p_svar, 1) <> 1
+     or cardinality(p_svar) <> jsonb_array_length(v_p.plassering)
+     or array_position(p_svar, null) is not null then raise exception 'Ugyldig resultat'; end if;
+  if v_p.forfaller is distinct from p_forfaller or v_p.forfaller is null or v_p.forfaller > public.minne_i_dag() then
+    return query select v_p.steg::int, v_p.forfaller;
+    return;
+  end if;
+  select jsonb_agg(jsonb_build_object('type','kort','nokkel',x->>'nokkel','kan',p_svar[i]))
+    into v_kort from jsonb_array_elements(v_p.plassering) with ordinality as t(x,i)
+    where x->>'type' = 'kort';
+  if v_kort is not null then perform public.husk_svar(v_kort); end if;
+  return query select * from public.gatt_ruten(p_palass,
+    (select count(*)::int from unnest(p_svar) s where s), cardinality(p_svar));
+end;
+$$;
+revoke execute on function public.lagre_palassrute(uuid, boolean[], date) from public, anon;
+grant execute on function public.lagre_palassrute(uuid, boolean[], date) to authenticated;
 
 create or replace function public.escape_toppliste(p_tema_id text, p_kart text, p_antall int default 10)
 returns table (plass int, navn text, skole text, tid_ms int, er_meg boolean, antall int, merker text[])

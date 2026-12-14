@@ -1,15 +1,15 @@
 # Lokale databasetester
 
-Kjør `npm ci` og deretter `npm run test:sql`. PGlite starter i minnet uten tilkoblingsstreng, miljøfil eller Supabase-klient. Hver test rulles tilbake. Alle SQL-filene i `supabase/migrations` kjøres i alfabetisk rekkefølge. Testene bruker ekte `pg_trgm`. Bare installasjonen av `pg_cron` erstattes. Stubben for `cron.schedule` kjører ingen jobber.
+Kjør `npm ci` og `npm run test:sql`. Testene oppretter en ny PGlite-database i minnet, bruker alle migrasjonene i filnavnrekkefølge og ruller tilbake hver test. Ingen miljøfil, eksterne tilkoblinger eller Supabase-nøkler brukes.
 
-`supabase.sql` setter opp rollene og en minimal `auth.users`. Testene bruker databaseeieren til testdata og den interne funksjonen `gi_poeng`. Tilgang, eierskap og appens funksjoner testes med `SET LOCAL ROLE` og syntetiske bruker-ID-er. For avslutning legges ferdigspilte dører inn som testdata. Valideringen av selve døra har en separat test. PGlite har én forbindelse og kan ikke bekrefte riktig låsing på tvers av samtidige transaksjoner.
+`supabase.sql` gir minimale roller, `auth.uid()` og `auth.users`. Testene bruker ekte pg_trgm. PGlite har ingen bakgrunnsprosesser, så installasjonen av pg_cron erstattes av en stub for cron.schedule. PGlite har én forbindelse. Samtidige transaksjoner må bekreftes separat i Postgres.
 
-## Kjente avvik og SQL til gjennomgang
+Databaseeieren legger inn syntetiske testdata og tester de interne hjelperne. Elevens kall bruker rollen authenticated. I en hel flukt gjennomføres alle spørsmål med svar_escape, inkludert nye forsøk etter tapt kvittering. Eieren flytter klokkeslettene på testdataene fordi now() er konstant i testens transaksjon.
 
-Med migrasjonene til og med `20261214120000_escape_room.sql` rapporterer testene to kjente avvik som TODO. Testene for innsyn mellom elever og skrivetilgang til poeng og palasser skal alltid bestå. Egne profilfelt, egne notater, rapporter og forslag har egne, tilsiktede skrivetilganger i appen.
+## Utrulling av Escape
 
-Kjør `npm run test:sql:rettelser` for å prøve `rettelser.sql` etter alle migrasjonene i en ny database. Da skal også de to kjente avvikene bestå. Forslaget fjerner direkte skriving til minne og fremdrift, lar husk_svar skrive for den innloggede eleven, kontrollerer fortsatt Premium-tilgang, krever endimensjonale svar og låser poengberegningen per elev før dagens sum leses.
+Eieren må rulle ut `supabase/migrations/20261214180000_escape_svar.sql` og klienten samlet. Den erstatter SQL-utkastene fra codex/sql-tester. Ikke kjør de gamle utkastene i tillegg. Ta en kort pause i nye runder ved utrulling. Gamle åpne runder må startes på nytt. Fullførte runder og eksisterende palasser beholdes.
 
-`kun-oving.sql` er et eget, valgfritt tiltak. Det stanser nye escape-poeng, bonuser og rangeringstider for alle elever. Fullføring, merker og repetisjon fortsetter. Klienten viser fortsatt vanlige tekster om poeng og tider. Samordne derfor et eventuelt tiltak med grensesnittet. En permanent løsning krever at serveren mottar og vurderer svarene, fremfor å stole på antallet feil klienten oppgir.
+Et valg identifiseres med runde, dør, spørsmål og forsøksnummer. Serveren knytter det til palassets fasit. Et identisk nytt forsøk returnerer samme vurdering. Avslutningen lagrer kvitteringen og poengendringen i samme transaksjon. Ved nettfeil kan eleven prøve igjen i den åpne fanen.
 
-Ingen av forslagene kjøres mot en ekstern database. Eieren må gjennomgå dem og sammenligne funksjonsdefinisjonene med målversjonen før eventuell bruk. De ligger utenfor migrasjonsmappen.
+Rettighetene til de gamle skrivefunksjonene for dører og repetisjon trekkes tilbake fra klientrollene. Ved tilbakeføring må klient og SQL derfor vurderes sammen. Klienten kan fremdeles lese sitt eget palass for å øve. Serverkontroll av innsendte svar kan ikke bevise at en elev har svart uten hjelp.

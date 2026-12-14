@@ -8,7 +8,6 @@
     "start": "next start",
     "lint": "eslint",
     "test:sql": "node --test scripts/sql/test.mjs",
-    "test:sql:rettelser": "node scripts/sql/test.mjs --rettelser",
     "content:check": "node scripts/check-content.mjs",
     "content:seed": "node scripts/check-content.mjs && node scripts/build-seed.mjs",
     "content:import": "node scripts/check-content.mjs && node scripts/import-supabase.mjs",
