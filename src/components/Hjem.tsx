@@ -19,7 +19,8 @@ import { Logo } from "@/components/Logo";
 import { ArrowRight } from "@/components/icons";
 import { Tips } from "@/components/Tips";
 import { Premiumkort } from "@/components/Las";
-import { useAuth } from "@/lib/auth";
+import { useAuth, useTilgang } from "@/lib/auth";
+import { hentPalassIDag } from "@/lib/escape/palass";
 import { hentRepetisjonsstatus } from "@/lib/minne";
 import { hentKatalog, hentSisteTemaer, hentSvakestTema } from "@/lib/pensum";
 import { lagreTrinn } from "@/lib/profil";
@@ -38,6 +39,9 @@ export function Hjem() {
   // Repetisjonen og «svakeste tema» er med i gratisplanen.
   const repetisjon = useHent(brukerId ? `repetisjon:${brukerId}` : null, hentRepetisjonsstatus);
   const svakest = useHent(brukerId ? `svakest:${brukerId}` : null, hentSvakestTema);
+  // Huskepalassene som skal repeteres i dag (escape room er med i Premium).
+  const { premium } = useTilgang();
+  const palasser = useHent(brukerId && premium ? `palass:${brukerId}` : null, hentPalassIDag);
   const [valgtTrinn, setValgtTrinn] = useState<string | null>(null);
   const [bytterTrinn, setBytterTrinn] = useState(false);
 
@@ -68,7 +72,7 @@ export function Hjem() {
   // Innholdet kommer etter hvert; mål rulleposisjonene på nytt når det er på plass.
   useEffect(() => {
     ScrollTrigger.refresh();
-  }, [siste.data, katalog.data, trinnId, visTrinnvalg, repetisjon.data, svakest.data]);
+  }, [siste.data, katalog.data, trinnId, visTrinnvalg, repetisjon.data, svakest.data, palasser.data]);
 
   // Fagdelen: overskriften kommer inn ord for ord og radene én etter én når
   // delen kommer til syne – og på nytt når man bytter trinn.
@@ -139,7 +143,7 @@ export function Hjem() {
               </p>
             </div>
 
-            <IDag repetisjon={repetisjon.data} svakest={svakest.data} />
+            <IDag repetisjon={repetisjon.data} svakest={svakest.data} palasser={palasser.data} />
 
             <div className="mt-14 lg:mt-20 flex flex-col gap-5">
               <h2 className="text-sm font-medium text-background/65">Fortsett der du slapp</h2>

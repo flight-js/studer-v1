@@ -2428,3 +2428,78 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
     -webkit-print-color-adjust: exact;
   }
 }
+
+/* ------------------------------------------------------------------
+   Escape room (components/escape). Fakkelen flakker svakt, stedet eleven
+   står ved pulserer, og navnet på stedet toner inn når fakkelen er framme.
+   ------------------------------------------------------------------ */
+@keyframes esc-puls {
+  from {
+    scale: 1;
+    opacity: 0.7;
+  }
+  to {
+    scale: 1.9;
+    opacity: 0;
+  }
+}
+.esc-puls {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: esc-puls 1.6s var(--ease-out-soft) infinite;
+}
+@keyframes esc-flakk {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  30% {
+    opacity: 0.8;
+  }
+  55% {
+    opacity: 0.95;
+  }
+  75% {
+    opacity: 0.85;
+  }
+}
+.esc-flakk {
+  animation: esc-flakk 2.4s ease-in-out infinite;
+}
+@keyframes esc-etikett {
+  from {
+    opacity: 0;
+  }
+}
+.esc-etikett {
+  animation: esc-etikett 250ms ease-out 420ms both;
+}
+/* Mens KI-forslagene lages: en rolig glans over plassholderne. */
+@keyframes esc-skimmer {
+  50% {
+    opacity: 0.55;
+  }
+}
+.esc-skimmer {
+  animation: esc-skimmer 1.4s ease-in-out infinite;
+}
+/* Døra er åpen: haken spretter inn én gang. */
+.esc-dor {
+  animation: pop 420ms var(--ease-pop) both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .esc-puls,
+  .esc-flakk,
+  .esc-skimmer {
+    animation: none;
+  }
+  .esc-puls {
+    opacity: 0;
+  }
+  .esc-etikett {
+    animation-delay: 0ms;
+  }
+  .esc-dor {
+    animation: ton-inn 200ms ease both;
+  }
+}

@@ -140,7 +140,8 @@ export default function Vilkar() {
           <p>
             Du får poeng når du øver i Studer, etter reglene som står på siden Konkurranse. Hver øving gir poeng høyst
             én gang per døgn, og det er et tak på hvor mange poeng du kan få per dag. Ny personlig rekord i formelmatch
-            gir bonuspoeng som ikke teller mot taket, høyst tre ganger per dag. På topplistene i formelmatch og for
+            og en feilfri flukt i escape room gir bonuspoeng som ikke teller mot taket, høyst tre ganger per dag til
+            sammen. På topplistene i formelmatch og for
             rekorder teller bare runder med alle formlene i temaet eller faget. Med Premium får du 50 % ekstra poeng
             for øvingene. Ekstrapoengene kan bare brukes på belønninger og teller ikke på rangeringene, i taket eller i
             rekka.

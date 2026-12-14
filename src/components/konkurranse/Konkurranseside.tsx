@@ -80,7 +80,7 @@ export function Konkurranseside({ brukerId }: { brukerId: string }) {
                   {s.iDag >= s.tak && (
                     <span className="text-xs text-background/65">
                       {s.rekorderIDag < s.rekordtak
-                        ? `Taket er nådd. Ny rekord i formelmatch gir fortsatt +15 (${s.rekordtak - s.rekorderIDag} igjen i dag).`
+                        ? `Taket er nådd. Ny rekord i formelmatch eller feilfri flukt i escape room gir fortsatt +15 (${s.rekordtak - s.rekorderIDag} igjen i dag).`
                         : "Taket er nådd, og du har tatt alle rekordpoengene i dag."}
                     </span>
                   )}
@@ -231,6 +231,11 @@ export function Konkurranseside({ brukerId }: { brukerId: string }) {
               <Regel navn="Quizrunde" poeng="10–15" forklaring="Flere poeng jo flere du har riktig." />
               <Regel navn="Miniprøve" poeng="15–25" forklaring="Flere poeng jo bedre resultat. Miniprøvene er med i Premium." />
               <Regel
+                navn="Escape room"
+                poeng="15–25"
+                forklaring="Når du kommer deg ut. Flere poeng jo mer du husker på første forsøk. Med i Premium."
+              />
+              <Regel
                 navn="Formelmatch"
                 poeng="10"
                 forklaring="Raskeste tider med alle formlene havner på topplista for temaet og for hele faget."
@@ -243,9 +248,9 @@ export function Konkurranseside({ brukerId }: { brukerId: string }) {
               <Regel navn="Flashcards" poeng="0" forklaring="Gir ikke poeng, fordi du selv svarer om du kan kortet." />
               <Regel navn="Tak per dag" poeng="150" forklaring="Hver øving gir poeng én gang per døgn." />
               <Regel
-                navn="Ny rekord i formelmatch"
+                navn="Ny rekord eller feilfri flukt"
                 poeng="+15"
-                forklaring="Slå din egen beste tid i et tema. Teller ikke mot taket – høyst tre om dagen, én per tema."
+                forklaring="Slå din egen beste tid i formelmatch, eller kom deg ut av et escape room uten én feil. Teller ikke mot taket – høyst tre om dagen, én per tema."
               />
               <Regel
                 navn="Med Premium"

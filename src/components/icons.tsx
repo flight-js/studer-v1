@@ -268,6 +268,22 @@ export const Pokal = (p: IconProps) => (
   </Svg>
 );
 
+// Pyramide: merket for å komme seg ut av Faraoens grav (escape room).
+export const Pyramide = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M12 4L2.5 19.5h19z" />
+    <path d="M12 4l3.5 15.5" />
+  </Svg>
+);
+
+// Søyler under et tak: merket for å bygge mange huskepalasser.
+export const Soyler = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M3.5 9h17L12 4z" />
+    <path d="M6.5 9v9M10.5 9v9M13.5 9v9M17.5 9v9M3 20.5h18" />
+  </Svg>
+);
+
 // Gave: belønninger som kan løses inn.
 export const Gave = (p: IconProps) => (
   <Svg {...p}>

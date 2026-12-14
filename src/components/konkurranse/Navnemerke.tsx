@@ -1,4 +1,4 @@
-import { Book, Cards, Check, Fjaer, Flamme, Gave, Kalender, Lyn, Lyspare, Pen, Stjerne, Timer } from "@/components/icons";
+import { Book, Cards, Check, Fjaer, Flamme, Gave, Kalender, LogOut, Lyn, Lyspare, Pen, Pyramide, Soyler, Stjerne, Timer } from "@/components/icons";
 import { KatanaMerke } from "@/components/konkurranse/KatanaMerke";
 import { merkenavn } from "@/lib/merker";
 
@@ -40,6 +40,10 @@ const TJENTE_IKONER: Record<string, Ikon> = {
   "merke-temaer": (s) => <Book size={s} />,
   "merke-prove": (s) => <Pen size={s} />,
   "merke-gave": (s) => <Gave size={s} />,
+  "merke-flukt": (s) => <LogOut size={s} />,
+  "merke-husker-alt": (s) => <Lyspare size={s} />,
+  "merke-palassbygger": (s) => <Soyler size={s} />,
+  "merke-grav": (s) => <Pyramide size={s} />,
 };
 
 // Ikonet for et merke (kjøpt eller tjent), uten ramme. Uten size bestemmer

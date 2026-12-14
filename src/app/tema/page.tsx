@@ -13,6 +13,7 @@ import {
   ChevronRight,
   Koble,
   Pen,
+  Pyramide,
   Quiz,
   Soppel,
   Stjerne,
@@ -129,6 +130,9 @@ function Tema() {
   const medBegreper = !eget && t ? t.antallBegreper >= MINST : false;
   const medFormler = t ? t.antallFormler >= MINST : false;
   const gratisOvinger = [medFormler && "Formelmatch", medBegreper && "begrepmatch"].filter(Boolean).join(" og ");
+  // Escape room bygger et huskepalass av minst åtte begreper (start_escape).
+  // Ikke i egne notater og ikke i repetisjonen av hele faget.
+  const medEscape = !eget && !!t && t.slug !== REPETISJON && (o?.flashcards ?? 0) >= 8;
 
   return (
     <div className="flex flex-col flex-1">
@@ -277,6 +281,21 @@ function Tema() {
                 );
                 return [formel, begrep];
               })()}
+              {medEscape && (
+                <ModeCard
+                  nr={6}
+                  href={temaHref("/escape", id)}
+                  laast={gratis}
+                  title="Escape room"
+                  text={
+                    <>
+                      Huskepalass i Faraoens grav<Dot />husk hva som lå hvor for å komme deg ut
+                    </>
+                  }
+                  icon={<Pyramide size={22} />}
+                  bred
+                />
+              )}
 
             </div>
             <Premiumkort neste={temaHref("/tema", id)} />

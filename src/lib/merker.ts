@@ -20,6 +20,10 @@ export const MERKER: Tjentmerke[] = [
   { id: "merke-feilfri", navn: "Alt riktig", krav: "Få alt riktig på en quiz.", enhet: "quizer" },
   { id: "merke-temaer", navn: "Ti temaer", krav: "Øv i ti ulike temaer.", enhet: "temaer" },
   { id: "merke-prove", navn: "Første miniprøve", krav: "Fullfør en miniprøve.", enhet: "miniprøver" },
+  { id: "merke-flukt", navn: "Første flukt", krav: "Kom deg ut av et escape room.", enhet: "flukter" },
+  { id: "merke-husker-alt", navn: "Husker alt", krav: "Kom deg ut av et escape room uten én eneste feil.", enhet: "feilfrie flukter" },
+  { id: "merke-palassbygger", navn: "Palassbygger", krav: "Kom deg ut av huskepalasser i ti ulike temaer.", enhet: "palasser" },
+  { id: "merke-grav", navn: "Ut av graven", krav: "Kom deg ut av Faraoens grav.", enhet: "flukter" },
   { id: "merke-gave", navn: "Gavmild", krav: "Gi en venn en gratis uke, og vennen løser den inn.", enhet: "gaver" },
 ];
 
