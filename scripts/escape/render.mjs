@@ -17,54 +17,67 @@ const ra = resolve(rot, "escape-render", prove ? "prove" : kart);
 const ut = prove ? join(ra, "pakket") : join(rot, "public", "escape", kart);
 const lokal = join(process.env.USERPROFILE ?? "", "tools", "blender", "blender.exe");
 const blender = process.env.BLENDER_BIN || (existsSync(lokal) ? lokal : "blender");
-const visninger = ["oversikt", "rom", "mork", "apen", "sted-1", "sted-2", "sted-3", "sted-4", "sted-5"];
-if (!valg.includes("--pakk")) {
-  const args = ["-b", "--factory-startup", "--python-exit-code", "1",
-    "-P", join(rot, "scripts", "escape", kart + ".py"), "--", "--ut", ra];
-  if (prove) args.push("--prove");
-  const resultat = spawnSync(blender, args, { stdio: "inherit", cwd: rot });
-  if (resultat.error) throw resultat.error;
-  if (resultat.status !== 0) throw new Error("Blender ble ikke ferdig");
-}
-
-await mkdir(ut, { recursive: true });
-const manifest = { kart, rom: 1, bilder: {} };
+const visninger = ["rom", "mork", "apen", "sted-1", "sted-2", "sted-3", "sted-4", "sted-5"];
 const sum = { avif: 0, webp: 0 };
 const storrelser = [];
-for (const navn of visninger) {
-  const fil = join(ra, navn);
-  const { bredde, hoyde, ...data } = JSON.parse(await readFile(fil + ".json", "utf8"));
-  const original = sharp(fil + ".png");
-  const { width, height } = await original.metadata();
-  if (width !== bredde || height !== hoyde) throw new Error("Feil dimensjon i " + navn);
-  const sted = navn.startsWith("sted-");
-  const plasser = sted ? [navn.slice(5)] : ["1", "2", "3", "4", "5"];
-  for (const p of plasser) {
-    const pos = data.steder[p];
-    if (!pos || ![pos.x, pos.y].every((v) => v > 0 && v < 1)) throw new Error("Mangler markør " + p + " i " + navn);
-  }
-  if (!sted && (!data.dorer.inngang || !data.dorer.gravkammer)) throw new Error("Mangler dør i " + navn);
-  const varianter = [];
-  for (const tetthet of [1, 2]) {
-    const bredde = (prove ? width / 2 : sted ? 612 : 756) * tetthet;
-    const hoyde = Math.round(bredde * 23 / 36);
-    const kilde = original.clone().resize(bredde, hoyde, { fit: "fill" });
-    const variant = { bredde, hoyde };
-    for (const format of ["avif", "webp"]) {
-      const sti = navn + "@" + tetthet + "x." + format;
-      const kodet = format === "avif"
-        ? kilde.clone().avif({ quality: 55, effort: 5 })
-        : kilde.clone().webp({ quality: 80, effort: 5, smartSubsample: true });
-      const { size } = await kodet.toFile(join(ut, sti));
-      variant[format] = { sti, byte: size };
-      sum[format] += size;
-    }
-    varianter.push(variant);
-    storrelser.push({ navn, bredde, hoyde, avif: variant.avif.byte, webp: variant.webp.byte });
-  }
-  manifest.bilder[navn] = { ...data, varianter };
-}
+const utsnitt = {};
+await mkdir(ut, { recursive: true });
 
-await writeFile(join(ut, "forkammeret.json"), JSON.stringify(manifest, null, 2) + "\n");
+// Ett Blender-kall per rom holder minnet nede på mindre skjermkort.
+for (const rom of [1, 2, 3, 4, 0]) {
+  const mappe = rom === 1 ? ra : join(ra, String(rom));
+  const prefiks = rom > 1 ? "r" + rom + "-" : "";
+  if (!valg.includes("--pakk")) {
+    const args = ["-b", "--factory-startup", "--python-exit-code", "1",
+      "-P", join(rot, "scripts", "escape", kart + ".py"), "--", "--ut", mappe, "--rom", String(rom)];
+    if (prove) args.push("--prove");
+    const resultat = spawnSync(blender, args, { stdio: "inherit", cwd: rot });
+    if (resultat.error) throw resultat.error;
+    if (resultat.status !== 0) throw new Error("Blender ble ikke ferdig");
+  }
+
+  const manifest = { kart, rom, bilder: {} };
+  const liste = rom === 0 ? ["kart"] : rom === 1 ? ["oversikt", ...visninger] : visninger;
+  for (const navn of liste) {
+    const fil = join(mappe, navn);
+    const { bredde, hoyde, ...data } = JSON.parse(await readFile(fil + ".json", "utf8"));
+    const original = sharp(fil + ".png");
+    const { width, height } = await original.metadata();
+    if (width !== bredde || height !== hoyde) throw new Error("Feil dimensjon i " + navn);
+    const sted = navn.startsWith("sted-");
+    const plasser = !rom
+      ? Array.from({ length: 20 }, (_, i) => Math.floor(i / 5 + 1) + "-" + (i % 5 + 1))
+      : sted ? [navn.slice(5)] : ["1", "2", "3", "4", "5"];
+    for (const p of plasser) {
+      const pos = data.steder[p];
+      if (!pos || ![pos.x, pos.y].every((v) => v > 0 && v < 1)) throw new Error("Mangler markør " + p + " i " + navn);
+    }
+    if (!sted && Object.keys(data.dorer).length < (rom ? 2 : 4)) throw new Error("Mangler dør i " + navn);
+    const varianter = [];
+    for (const tetthet of [1, 2]) {
+      const bredde = (prove ? width / 2 : sted ? 612 : 756) * tetthet;
+      const hoyde = Math.round(bredde * 23 / 36);
+      const kilde = original.clone().resize(bredde, hoyde, { fit: "fill" });
+      const variant = { bredde, hoyde };
+      for (const format of ["avif", "webp"]) {
+        const sti = prefiks + navn + "@" + tetthet + "x." + format;
+        const kodet = format === "avif"
+          ? kilde.clone().avif({ quality: 55, effort: 5 })
+          : kilde.clone().webp({ quality: 80, effort: 5, smartSubsample: true });
+        const { size } = await kodet.toFile(join(ut, sti));
+        variant[format] = { sti, byte: size };
+        sum[format] += size;
+      }
+      varianter.push(variant);
+      storrelser.push({ navn: prefiks + navn, bredde, hoyde, avif: variant.avif.byte, webp: variant.webp.byte });
+    }
+    utsnitt[prefiks + navn] = data;
+    manifest.bilder[navn] = { ...data, varianter };
+  }
+
+  const filnavn = ["oversikt","forkammeret","sidekammeret","gravkammeret","skattkammeret"][rom];
+  await writeFile(join(ut, filnavn + ".json"), JSON.stringify(manifest, null, 2) + "\n");
+}
+await writeFile(join(ut, "kart.json"), JSON.stringify(utsnitt) + "\n");
 console.table(storrelser);
 console.log("Byte for alle varianter", sum);

@@ -1,4 +1,4 @@
-"""KV62, første etappe. Navn og rekkefølge følger kart.ts og escape_plasser."""
+"""KV62. Navn og rekkefølge følger kart.ts og escape_plasser."""
 import argparse
 import random
 import sys
@@ -14,6 +14,7 @@ arg = argparse.ArgumentParser()
 arg.add_argument("--ut", required=True)
 arg.add_argument("--prove", action="store_true")
 arg.add_argument("--bare", nargs="*")
+arg.add_argument("--rom", type=int, default=1, choices=range(5))
 valg = arg.parse_args(sys.argv[sys.argv.index("--")+1:])
 s.sett_opp()
 fr = random.Random(1922)
@@ -480,9 +481,9 @@ def vogn():
             stav(a,(x,0,0),(x+.041,0,0),.037,G)
 
 
-def ansikt(g,nemes):
+def ansikt(g,nemes,gull=False):
     h = gruppe("Portrett",(0,-.016,1.735),0,g)
-    matt = stoff("Svartlakk",(.046,.029,.018),(.006,.005,.005),.17,.285,28,.0002)
+    matt = H if gull else stoff("Svartlakk",(.046,.029,.018),(.006,.005,.005),.17,.285,28,.0002)
     profil(h,s.null,[(-.152,.036,.036,0,-.052),(-.129,.069,.073,0,-.033),
         (-.068,.096,.095,0,-.015),(-.024,.111,.109),(.041,.105,.109),
         (.112,.101,.115,0,.012),(.154,.066,.079)],matt,32,2,form=.84)
@@ -501,6 +502,8 @@ def ansikt(g,nemes):
     oval(h,(0,-.113,-.088),(.027,.01,.006),matt)
     profil(h,(0,-.107,0),[(-.06,.007,.007,0,-.011),(-.049,.018,.019,0,-.017),
            (-.035,.012,.018,0,-.013),(.024,.008,.009)],matt,14,2)
+    if gull:
+        return h
     if nemes:
         profil(h,s.null,[(.036,.132,.128),(.129,.18,.165),
                (.194,.129,.146),(.227,.052,.071)],G,28,2,form=.77)
@@ -681,4 +684,9 @@ def bygg():
               valg.prove,1920 if nr else 2400,fokus)
 
 
-bygg()
+if valg.rom == 1:
+    bygg()
+else:
+    sys.modules["grav"] = sys.modules[__name__]
+    import kamre
+    kamre.bygg(valg.rom)
