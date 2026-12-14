@@ -1,9 +1,11 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useEffect } from "react";
-import { Hjem } from "@/components/Hjem";
 import { useAuth } from "@/lib/auth";
+
+const Hjem = dynamic(() => import("@/components/Hjem").then((m) => m.Hjem));
 
 // Klientdelene av forsiden: startsiden for innloggede og menyknappene, som
 // avhenger av innlogging.

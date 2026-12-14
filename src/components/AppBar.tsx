@@ -21,6 +21,7 @@ export function AppBar({
       <div className="max-w-5xl mx-auto flex items-center justify-between gap-4 px-5 sm:px-8 h-16">
         <Link
           href={back}
+          prefetch={back === "/" ? false : undefined}
           className="group flex items-center gap-1.5 -ml-2 pl-1 pr-3 py-2 rounded-lg text-sm text-muted hover:text-foreground hover:bg-sunken transition-colors duration-200 min-w-0"
         >
           <ChevronLeft
