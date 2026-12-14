@@ -53,6 +53,9 @@ for (const rom of [1, 2, 3, 4, 0]) {
       if (!pos || ![pos.x, pos.y].every((v) => v > 0 && v < 1)) throw new Error("Mangler markør " + p + " i " + navn);
     }
     if (!sted && Object.keys(data.dorer).length < (rom ? 2 : 4)) throw new Error("Mangler dør i " + navn);
+    if (!rom && Object.values(data.rom).some((ramme) =>
+      ramme.some(({ x, y }) => x <= 0 || y <= 0 || x >= 1 || y >= 1)
+    )) throw new Error("En romramme går utenfor oversikten");
     const varianter = [];
     for (const tetthet of [1, 2]) {
       const bredde = (prove ? width / 2 : sted ? 612 : 756) * tetthet;

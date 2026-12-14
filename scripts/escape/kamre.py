@@ -1,7 +1,7 @@
 """Sidekammer, gravkammer og skattkammer. Lokale utstillingssnitt i samme mål som Forkammeret."""
-from grav import (s, valg, fr, tilfeldig, F, pi, tau, sin, cos, front, gruppe, nett,
-                  boks, linje, oval, ring, profil, stav, innlegg, lys, bilde, stoff,
-                  kammer, skjul, steg, stengt, vokterdor, oppsett, ferdigstill, ansikt,
+from grav import (s, valg, fr, tilfeldig, F, pi, tau, sin, cos, front, gruppe,
+                  boks, linje, oval, ring, profil, stav, lys, bilde, stoff,
+                  kammer, skjul, steg, vokterdor, oppsett, ansikt,
                   kiste, krukke, blomst, G,H,B,K,N,A,T,R,I,L,W,C,J,P,D,kalk,sand,stein)
 Z = s.null
 kvarts = stoff("Kvartsitt",(.82,.525,.22),(.32,.146,.076),.05,.52,11,.0023)
@@ -364,8 +364,8 @@ def oversikt():
         boks(None,punkt(65+q*11.1,34,.39),(.199,2.556,1.031),stein,.016)
     lys(punkt(65,26,2.781),79,(1,.64,.272),1.071)
     s.scene.camera.data.type = "ORTHO"
-    s.scene.camera.data.ortho_scale = 16.89
-    bilde(valg.ut,"kart",(-3.1,-12,25),(0,0,.61),50,steder,dorer,rammer,valg.prove,2176)
+    s.scene.camera.data.ortho_scale = 18.49
+    bilde(valg.ut,"kart",(-2.4,-12.67,25),(0,-.67,.61),50,steder,dorer,rammer,valg.prove,2176)
 
 def bygg(nr):
     if not nr:
