@@ -55,7 +55,9 @@ Gratisplanen gir øving. Premium (Stripe) gir miniprøve, KI-hjelp og mer.
   - hovedknapper har `trykk trykk-gul bg-merke text-pa-merke hover:bg-merke-dark`
 - `globals.css` har CRLF-linjeskift. Behold dem.
 - Lys og mørk modus styres av `data-tema` på `<html>`. Ikke bruk `light-dark()` i CSS.
-- Animer bare `transform` og `opacity`. Med `prefers-reduced-motion` vises sluttstillingen med en gang.
+- Bevegelse (flytting, skalering, rotasjon) skjer med `transform`, aldri med `width`, `height`, `top`, `left` eller `margin`. Unntak: trekkspill (`::details-content`) kan animere høyden.
+- Dette er også lov, og er en del av Studers uttrykk. Ikke bytt dem ut med toninger: fargeoverganger på hover og fokus, skyggen i trykkeffekten (`.trykk`), `stroke-dashoffset`/`stroke-dasharray` som tegner opp små SVG-er (ringer, kvister, escape-ruta, katana-glansen), `clip-path`, `background-size` i merkepennen og `filter` på små elementer (regnbueflammen).
+- Med `prefers-reduced-motion` vises sluttstillingen med en gang.
 - Tilgjengelighet: ekte knapper, synlig fokus og `aria-live` der svar gir tilbakemelding.
 
 ## Harde regler (ingen unntak)

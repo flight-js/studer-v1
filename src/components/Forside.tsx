@@ -5,7 +5,8 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { useAuth } from "@/lib/auth";
 
-const Hjem = dynamic(() => import("@/components/Hjem").then((m) => m.Hjem));
+const lastHjem = () => import("@/components/Hjem");
+const Hjem = dynamic(() => lastHjem().then((m) => m.Hjem));
 
 // Klientdelene av forsiden: startsiden for innloggede og menyknappene, som
 // avhenger av innlogging.
@@ -15,6 +16,10 @@ const Hjem = dynamic(() => import("@/components/Hjem").then((m) => m.Hjem));
 // så den ikke blinker forbi; klassen fjernes igjen hvis økten ikke var gyldig.
 export function Startside({ children }: { children: React.ReactNode }) {
   const { bruker, laster } = useAuth();
+  // Med en lagret økt hentes startsiden mens innloggingen sjekkes, ikke etterpå.
+  useEffect(() => {
+    if (document.documentElement.classList.contains("har-okt")) void lastHjem().catch(() => {});
+  }, []);
   useEffect(() => {
     if (!laster && !bruker) document.documentElement.classList.remove("har-okt");
   }, [bruker, laster]);

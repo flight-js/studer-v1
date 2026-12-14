@@ -8,7 +8,7 @@ Databaseeieren legger inn syntetiske testdata og tester de interne hjelperne. El
 
 ## Utrulling av Escape
 
-Eieren må rulle ut `supabase/migrations/20261214180000_escape_svar.sql` og klienten samlet. Den erstatter SQL-utkastene fra codex/sql-tester. Ikke kjør de gamle utkastene i tillegg. Ta en kort pause i nye runder ved utrulling. Gamle åpne runder må startes på nytt. Fullførte runder og eksisterende palasser beholdes.
+Se `docs/utrulling-escape-svar.md`. Kjør `supabase/migrations/20261214180000_escape_svar.sql` og så `reparer-tegnkoding.sql` i prod før klienten pushes. Kopier filene med `Get-Content -Raw -Encoding UTF8`, ellers blir æ, ø og å ødelagt. Ikke kjør de gamle SQL-utkastene fra codex/sql-tester.
 
 Et valg identifiseres med runde, dør, spørsmål og forsøksnummer. Serveren knytter det til palassets fasit. Et identisk nytt forsøk returnerer samme vurdering. Avslutningen lagrer kvitteringen og poengendringen i samme transaksjon. Ved nettfeil kan eleven prøve igjen i den åpne fanen.
 
