@@ -24,14 +24,9 @@
 //   STRIPE_PRIS_AR           pris-ID for årlig abonnement (price_…)
 //   SITE_URL                 valgfri, f.eks. https://studer.no – ellers brukes adressen eleven kom fra
 
+import { cors, grense, lesForesporsel, svar } from "../_shared/http.ts";
 import Stripe from "npm:stripe@22";
 import { createClient } from "npm:@supabase/supabase-js@2";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const env = (navn: string) => Deno.env.get(navn)?.trim() ?? "";
 const HEMMELIG = env("STRIPE_SECRET_KEY");
@@ -52,13 +47,6 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   const nye = Deno.env.get(`SUPABASE_${type}_KEYS`);
   if (nye) return JSON.parse(nye).default;
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
-}
-
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
 }
 
 function nettstedet(req: Request): string {
@@ -115,12 +103,9 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!stripe || !PUBLISERBAR || !PRISER.maned || !PRISER.ar) return svar(503, { feil: "ikke-satt-opp" });
 
-  let handling: unknown, plan: unknown, skjema: unknown, belonning: unknown;
-  try {
-    ({ handling, plan, skjema, belonning } = await req.json());
-  } catch {
-    return svar(400, { feil: "ugyldig" });
-  }
+  const body = await lesForesporsel(req, grense.liten);
+  if (body instanceof Response) return body;
+  const { handling, plan, skjema, belonning } = body;
 
   const admin = createClient(SUPABASE_URL, supabaseNokkel("SECRET"), {
     auth: { persistSession: false, autoRefreshToken: false },

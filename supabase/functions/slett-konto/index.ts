@@ -13,14 +13,9 @@
 // Feiler Stripe, slettes ikke kontoen – ellers kunne et abonnement fortsette å
 // trekke penger for en konto som ikke finnes.
 
+import { cors, svar } from "../_shared/http.ts";
 import Stripe from "npm:stripe@22";
 import { createClient } from "npm:@supabase/supabase-js@2";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const HEMMELIG = Deno.env.get("STRIPE_SECRET_KEY")?.trim() ?? "";
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
@@ -33,13 +28,6 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   const nye = Deno.env.get(`SUPABASE_${type}_KEYS`);
   if (nye) return JSON.parse(nye).default;
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
-}
-
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
 }
 
 // Alle Stripe-kunder som hører til brukeren: den lagrede, og eventuelle andre
