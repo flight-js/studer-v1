@@ -51,5 +51,5 @@ SQL først, så klienten. Dagens klient i prod tåler den nye SQL-en. Den nye kl
 
 ## Ikke med i denne runden
 
-- `velg_scene`, `palass_scener` og serverfunksjonen `scener` brukes ikke lenger. `scener` er fortsatt aktiv i prod og kan kalle KI-tjenesten innenfor `ai_bruk`-taket. Den publiseres ikke på nytt, men slettes når eieren sier ja.
+- `velg_scene` og `palass_scener` brukes ikke lenger. Serverfunksjonen `scener` er fjernet fra repoet etter eierens ja 14.12, og slettes også i Supabase-dashbordet.
 - Commit `c765feb` på `codex/ytelse` er ikke merget. Se `docs/ytelse-2026-12-14.md`.

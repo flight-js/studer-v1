@@ -9,7 +9,7 @@
 
 | Funksjon | Maksimal størrelse på forespørselen |
 |---|---:|
-| betaling, kallenavn, ny-miniprove, scener, vennegave | 16 KiB |
+| betaling, kallenavn, ny-miniprove, vennegave | 16 KiB |
 | chat, studiemetode | 128 KiB |
 | vurder | 10 MiB |
 | notater | 60 MiB |

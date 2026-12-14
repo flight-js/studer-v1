@@ -1,7 +1,7 @@
 // Escape room mot serveren: funksjonene i
-// supabase/migrations/20261214180000_escape_svar.sql. (Scenene – velg_scene,
-// palass_scener og serverfunksjonen «scener» – brukes ikke lenger: eleven
-// husker stedet, ikke en setning.) Spillet (components/escape/Escape.tsx) får dem som et objekt, så
+// supabase/migrations/20261214180000_escape_svar.sql. (Scenene – velg_scene og
+// palass_scener – brukes ikke lenger, og serverfunksjonen «scener» er slettet:
+// eleven husker stedet, ikke en setning.) Spillet (components/escape/Escape.tsx) får dem som et objekt, så
 // det kan prøves med eksempeldata uten innlogging.
 
 import { sjekkNyeMerker, varsleOmPoeng, type Toppplass } from "../konkurranse";
