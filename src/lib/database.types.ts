@@ -814,7 +814,10 @@ export type Database = {
         Args: { p_palass: string; p_rom: number; p_plass: number; p_tekst: string; p_kilde: string }
         Returns: undefined
       }
-      svar_dor: { Args: { p_runde: string; p_rom: number; p_feil: number[] }; Returns: undefined }
+      svar_escape: {
+        Args: { p_runde: string; p_rom: number; p_nr: number; p_forsok: number; p_valg: string }
+        Returns: { riktig: boolean; tid_ms: number }[]
+      }
       avslutt_escape: {
         Args: { p_runde: string; p_skriv?: number | null }
         Returns: {
@@ -845,8 +848,8 @@ export type Database = {
           tema_id: string
         }[]
       }
-      gatt_ruten: {
-        Args: { p_palass: string; p_husket: number; p_av: number }
+      lagre_palassrute: {
+        Args: { p_palass: string; p_svar: boolean[]; p_forfaller: string | null }
         Returns: { neste: string | null; nytt_steg: number }[]
       }
       ai_angre_melding: { Args: { p_bruker_id: string }; Returns: undefined }

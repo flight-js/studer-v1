@@ -108,6 +108,10 @@ export function Escape({
   const [dorfeil, setDorfeil] = useState<Record<number, number[]>>({});
   const [straffer, setStraffer] = useState(0);
   const [startet, setStartet] = useState(0);
+  const [sluttid, setSluttid] = useState<number | null>(null);
+  const starter = useRef(false);
+  const avslutter = useRef(false);
+  const legger = useRef(false);
   // Stedet fakkelen står ved under dørene og finalen.
   const [fokus, setFokus] = useState<{ rom: number; plass: number } | null>(null);
   const [svarstatus, setSvarstatus] = useState<Record<string, Stedstatus>>({});
@@ -140,7 +144,20 @@ export function Escape({
   const settStatus = useCallback((k: string, st: Stedstatus) => setSvarstatus((m) => ({ ...m, [k]: st })), []);
   const straff = useCallback(() => setStraffer((n) => n + 1), []);
 
+  function avbrutt(e: unknown) {
+    if (!(e instanceof Error)) return false;
+    const tilgang = e.message === "Krever Premium";
+    if (!tilgang && !["Start en ny runde", "Runden er for gammel", "Fant ikke runden"].includes(e.message)) return false;
+    setSpill(null);
+    setFase({ t: "intro" });
+    setFeil({ tekst: tilgang ? "Du trenger Premium for å spille." : "Runden er utløpt. Start en ny runde." });
+    return true;
+  }
+
   async function start(tid: boolean) {
+    if (starter.current) return;
+    starter.current = true;
+    const sendt = performance.now();
     setFeil(null);
     setFase({ t: "starter" });
     try {
@@ -153,10 +170,13 @@ export function Escape({
       setLandet(null);
       setFlyr(false);
       setMedTid(tid);
-      setStartet(performance.now());
+      // Anslå nettveien ved start. Hvert svar synkroniserer med serverklokka.
+      setStartet((sendt + performance.now()) / 2);
+      setSluttid(null);
       setFase(tid ? { t: "dor", rom: 1 } : { t: "lar", rom: 1, i: 0 });
     } catch (e) {
       setFase({ t: "intro" });
+      if (avbrutt(e)) return;
       const melding = e instanceof Error ? e.message : "";
       setFeil({
         tekst: melding.includes("for lite innhold")
@@ -165,48 +185,69 @@ export function Escape({
             ? "Du har startet mange runder den siste timen. Vent litt og prøv igjen."
             : "Fikk ikke åpnet graven. Sjekk nettet og prøv igjen.",
       });
+    } finally {
+      starter.current = false;
     }
   }
 
   async function legg() {
-    if (fase.t !== "lar" || flyr) return;
+    if (fase.t !== "lar" || legger.current) return;
     const iRom = rom[fase.rom - 1];
     const t = iRom[fase.i];
     if (!t) return;
     const k = nokkel(t.rom, t.plass);
+    legger.current = true;
     setFlyr(true);
     await flyTil(kortRef.current, planRef.current?.querySelector(`[data-sted="${k}"]`) ?? null, t.begrep, flyRef.current);
+    legger.current = false;
     setFlyr(false);
     setLandet(k);
     setFase(fase.i + 1 < iRom.length ? { t: "lar", rom: fase.rom, i: fase.i + 1 } : { t: "sett", rom: fase.rom });
   }
 
-  async function lagreDor(r: number, f: number[]) {
-    if (!spill) return;
-    setDorfeil((d) => ({ ...d, [r]: f }));
+  async function lagreSvar(nr: number, forsok: number, valg: string) {
+    if (!spill || (fase.t !== "dor" && fase.t !== "finale")) throw new Error("Ingen aktiv dør");
+    const dor = fase.t === "finale" ? 5 : fase.rom;
+    let kvittering;
     try {
-      await api.svarDor(spill.runde, r, f);
-    } catch {
-      setFeil({ tekst: "Fikk ikke lagret døra. Sjekk nettet.", igjen: () => (setFeil(null), void lagreDor(r, f)) });
-      return;
+      kvittering = await api.svarDor(spill.runde, dor, nr, forsok, valg);
+    } catch (e) {
+      avbrutt(e);
+      throw e;
     }
-    setFeil(null);
-    if (r === 5) return avslutt();
-    if (medTid) setFase(r < 4 ? { t: "dor", rom: r + 1 } : { t: "finale" });
-    else setFase({ t: "apen", rom: r });
+    if (medTid && kvittering) {
+      if (dor === 5 && nr === utTing.length && kvittering.riktig) setSluttid(kvittering.tidMs);
+      else setStartet(performance.now() - kvittering.tidMs);
+    }
+    return kvittering?.riktig;
+  }
+
+  function ferdigDor(r: number, f: number[]) {
+    setDorfeil((d) => ({ ...d, [r]: f }));
+    setFokus(null);
+    if (r === 5) return void avslutt();
+    if (medTid) {
+      if (r === 4) setSvarstatus({});
+      setFase(r < 4 ? { t: "dor", rom: r + 1 } : { t: "finale" });
+    } else setFase({ t: "apen", rom: r });
   }
 
   async function avslutt() {
-    if (!spill) return;
+    if (!spill || avslutter.current) return;
+    avslutter.current = true;
+    setFeil(null);
     setFase({ t: "avslutter" });
     try {
       const r = await api.avslutt(spill.runde);
       const forsteGang = !spill.fullfort;
       setInfo((i) => (i ? { ...i, fullfort: true } : { id: spill.palass, fullfort: true, antall: spill.plassering.length }));
       setFase({ t: "ferdig", r, forsteGang });
-    } catch {
-      setFase({ t: "finale" });
-      setFeil({ tekst: "Fikk ikke lagret runden. Sjekk nettet.", igjen: () => (setFeil(null), void avslutt()) });
+    } catch (e) {
+      if (avbrutt(e)) return;
+      // Siste dør er allerede lagret. Prøv bare å hente sluttkvitteringen igjen.
+      setFeil({ tekst: "Fikk ikke bekreftet resultatet. Sjekk nettet.", igjen: () => void avslutt() });
+    } finally {
+      avslutter.current = false;
     }
   }
 
@@ -288,7 +329,7 @@ export function Escape({
           </div>
           {iSpillet && (
             <div className="flex items-center gap-4">
-              {medTid && <Klokke startet={startet} straffer={straffer} />}
+              {medTid && <Klokke startet={startet} straffer={straffer} sluttid={sluttid} />}
               <Dorer apne={apne} />
             </div>
           )}
@@ -380,7 +421,8 @@ export function Escape({
                 onFokus={setFokus}
                 onStatus={settStatus}
                 onFeil={straff}
-                onFerdig={(f) => lagreDor(fase.rom, f)}
+                onSvar={lagreSvar}
+                onFerdig={(f) => ferdigDor(fase.rom, f)}
               />
             )}
 
@@ -415,11 +457,12 @@ export function Escape({
                 onFokus={setFokus}
                 onStatus={settStatus}
                 onFeil={straff}
-                onFerdig={(f) => lagreDor(5, f)}
+                onSvar={lagreSvar}
+                onFerdig={(f) => ferdigDor(5, f)}
               />
             )}
 
-            {fase.t === "avslutter" && <p className="text-background/60 py-10">Lagrer …</p>}
+            {fase.t === "avslutter" && !feil && <p className="text-background/60 py-10">Lagrer …</p>}
 
             {fase.t === "ferdig" && (
               <Ferdig
@@ -542,16 +585,17 @@ function Dorer({ apne }: { apne: number }) {
   );
 }
 
-function Klokke({ startet, straffer }: { startet: number; straffer: number }) {
+function Klokke({ startet, straffer, sluttid }: { startet: number; straffer: number; sluttid: number | null }) {
   const [na, setNa] = useState(() => performance.now());
   useEffect(() => {
+    if (sluttid !== null) return;
     const id = setInterval(() => setNa(performance.now()), 100);
     return () => clearInterval(id);
-  }, []);
+  }, [sluttid]);
   return (
     <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-lampe tabular-nums whitespace-nowrap">
       <Timer size={16} />
-      {formaterTid(na - startet + straffer * STRAFF_MS)}
+      {formaterTid((sluttid ?? Math.max(0, na - startet)) + straffer * STRAFF_MS)}
     </span>
   );
 }
@@ -785,6 +829,7 @@ function Sporsmalsrekke({
   onFokus,
   onStatus,
   onFeil,
+  onSvar,
   onFerdig,
 }: {
   tittel: string;
@@ -793,6 +838,7 @@ function Sporsmalsrekke({
   onFokus: (f: { rom: number; plass: number }) => void;
   onStatus: (nokkel: string, s: Stedstatus) => void;
   onFeil: () => void;
+  onSvar: (nr: number, forsok: number, valg: string) => Promise<boolean | undefined>;
   onFerdig: (feil: number[]) => void;
 }) {
   // Spørsmålene (med stokkede alternativer) lages én gang per dør.
@@ -803,16 +849,26 @@ function Sporsmalsrekke({
   const [riktig, setRiktig] = useState(false);
   const [melding, setMelding] = useState("");
   const ferdig = useRef(false);
+  const opptatt = useRef(false);
+  const aktiv = useRef(true);
+  const [venter, setVenter] = useState(false);
+  const [ulagret, setUlagret] = useState<string | null>(null);
   const vent = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
   const s = liste[i];
-  useEffect(() => () => clearTimeout(vent.current), []);
+  useEffect(() => {
+    aktiv.current = true;
+    return () => {
+      aktiv.current = false;
+      clearTimeout(vent.current);
+    };
+  }, []);
 
   // Tastene 1–4 velger svar (tallene står på knappene på PC).
   const velg = useRef<(n: number) => void>(() => {});
   useEffect(() => {
     velg.current = (n) => {
       const alt = s?.alternativer[n];
-      if (alt) svar(alt);
+      if (alt) void svar(alt);
     };
   });
   useEffect(() => {
@@ -831,9 +887,28 @@ function Sporsmalsrekke({
     onStatus(nokkel(s.rom, s.plass), "aktiv");
   }, [s, onFokus, onStatus]);
 
-  function svar(alt: string) {
-    if (riktig || bom.has(alt) || ferdig.current) return;
-    if (alt !== s.riktig) {
+  async function svar(alt: string, igjen = false) {
+    if (opptatt.current || riktig || bom.has(alt) || ferdig.current || (ulagret !== null && !igjen)) return;
+    opptatt.current = true;
+    setVenter(true);
+    setMelding("");
+    let rett: boolean;
+    try {
+      const bekreftet = await onSvar(i + 1, feil[i] + 1, alt);
+      if (!aktiv.current) return;
+      rett = bekreftet ?? (alt === s.riktig);
+      setUlagret(null);
+    } catch {
+      if (!aktiv.current) return;
+      opptatt.current = false;
+      setVenter(false);
+      setUlagret(alt);
+      setMelding("Fikk ikke bekreftet svaret. Sjekk nettet.");
+      return;
+    }
+    setVenter(false);
+    if (!rett) {
+      opptatt.current = false;
       const ny = feil.map((n, j) => (j === i ? Math.min(n + 1, 50) : n));
       setFeil(ny);
       setBom(new Set(bom).add(alt));
@@ -847,6 +922,7 @@ function Sporsmalsrekke({
     vent.current = setTimeout(
       () => {
         if (i + 1 < liste.length) {
+          opptatt.current = false;
           setI(i + 1);
           setBom(new Set());
           setRiktig(false);
@@ -874,8 +950,8 @@ function Sporsmalsrekke({
               <button
                 key={alt}
                 type="button"
-                onClick={() => svar(alt)}
-                disabled={erBom || (riktig && !erRiktig)}
+                onClick={() => void svar(alt)}
+                disabled={venter || ulagret !== null || erBom || (riktig && !erRiktig)}
                 className={`trykk flex w-full items-center gap-3 text-left rounded-xl border px-4 py-3.5 text-[15px] font-semibold leading-snug transition-[border-color,background-color,color,opacity] duration-150 ${
                   erRiktig
                     ? "kant-riktig riktig-sprett border-[#2e9e67] bg-[#14271d] text-[#8bd9b1]"
@@ -902,6 +978,11 @@ function Sporsmalsrekke({
             melding
           )}
         </p>
+        {ulagret !== null && (
+          <button type="button" className={PRIMAR} disabled={venter} onClick={() => void svar(ulagret, true)}>
+            {venter ? "Lagrer …" : "Prøv igjen"}
+          </button>
+        )}
       </div>
     </section>
   );

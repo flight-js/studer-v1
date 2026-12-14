@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Close } from "@/components/icons";
 import { GRAV, storForbokstav, type Kart } from "@/lib/escape/kart";
 import { nokkel, type EscapeApi, type Rute as Rutedata, type Ruteresultat, type Ting } from "@/lib/escape/palass";
@@ -10,7 +10,7 @@ import { Plan, SCENE, type Stedstatus } from "./Plan";
 // «Gå ruten»: repetisjonen av et huskepalass. Eleven går stedene i rekkefølge,
 // prøver å huske hva som lå der, og sier selv om det satt (som flashcards).
 // Kortene lagres i repetisjonen (husk_svar), og palasset får sin egen plan:
-// 1 dag, 1 uke og 1 måned (gatt_ruten).
+// 1 dag, 1 uke og 1 måned (lagre_palassrute).
 
 type Fase = { t: "laster" } | { t: "ingen" } | { t: "feil" } | { t: "gar" } | { t: "lagrer" } | { t: "ferdig"; r: Ruteresultat };
 
@@ -39,6 +39,7 @@ export function Rute({
   const [fase, setFase] = useState<Fase>({ t: "laster" });
   const [rute, setRute] = useState<Rutedata | null>(null);
   const [i, setI] = useState(0);
+  const lagrer = useRef(false);
   const [vist, setVist] = useState(false);
   const [svar, setSvar] = useState<{ ting: Ting; husket: boolean }[]>([]);
 
@@ -64,16 +65,19 @@ export function Rute({
   const t = ting[i];
 
   async function lagre(alle: { ting: Ting; husket: boolean }[]) {
-    if (!rute) return;
+    if (!rute || lagrer.current) return;
+    lagrer.current = true;
     setFase({ t: "lagrer" });
     try {
-      setFase({ t: "ferdig", r: await api.gattRuten(rute.palass, alle) });
+      setFase({ t: "ferdig", r: await api.gattRuten(rute.palass, alle, rute.forfaller) });
     } catch {
+      lagrer.current = false;
       setFase({ t: "feil" });
     }
   }
 
   function svarte(husket: boolean) {
+    if (!vist || lagrer.current) return;
     const alle = [...svar, { ting: t, husket }];
     setSvar(alle);
     setVist(false);
@@ -136,7 +140,12 @@ export function Rute({
           {fase.t === "feil" && (
             <div role="alert" className="flex flex-col gap-4 py-4">
               <h1 className="font-display text-3xl font-semibold">Noe gikk galt</h1>
-              <p className="text-background/70">Fikk ikke hentet eller lagret ruten. Sjekk nettet og prøv igjen.</p>
+              <p className="text-background/70">{rute ? "Fikk ikke lagret ruten. Svarene dine ligger klare her." : "Fikk ikke hentet ruten."}</p>
+              {rute && (
+                <button type="button" onClick={() => void lagre(svar)} className="trykk trykk-gul self-start rounded-xl bg-merke text-pa-merke hover:bg-merke-dark px-5 py-3 font-semibold">
+                  Prøv igjen
+                </button>
+              )}
               <Link href={tilbake} className="self-start text-sm font-semibold text-lampe underline underline-offset-4">
                 Tilbake
               </Link>

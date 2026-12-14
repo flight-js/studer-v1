@@ -1,11 +1,10 @@
 // Escape room mot serveren: funksjonene i
-// supabase/migrations/20261214120000_escape_room.sql. (Scenene – velg_scene,
+// supabase/migrations/20261214180000_escape_svar.sql. (Scenene – velg_scene,
 // palass_scener og serverfunksjonen «scener» – brukes ikke lenger: eleven
 // husker stedet, ikke en setning.) Spillet (components/escape/Escape.tsx) får dem som et objekt, så
 // det kan prøves med eksempeldata uten innlogging.
 
 import { sjekkNyeMerker, varsleOmPoeng, type Toppplass } from "../konkurranse";
-import { huskSvar } from "../minne";
 import { supabase } from "../supabase";
 import type { KartId } from "./kart";
 
@@ -38,18 +37,19 @@ export type Resultat = {
   teller: boolean;
   forrigeBeste: number | null;
 };
-export type Rute = { palass: string; kart: KartId; plassering: Ting[]; steg: number };
+export type Rute = { palass: string; kart: KartId; plassering: Ting[]; steg: number; forfaller?: string | null };
 export type Ruteresultat = { nyttSteg: number; neste: string | null };
 export type PalassIDag = { palass: string; temaId: string; tema: string; fag: string; kart: string; antall: number };
 
 export type EscapeApi = {
   hentPalass(temaId: string, kart: KartId): Promise<Palassinfo | null>;
   start(temaId: string, kart: KartId, medTid: boolean): Promise<Start>;
-  svarDor(runde: string, rom: number, feil: number[]): Promise<void>;
+  // Bare en lokal demo kan mangle kvittering.
+  svarDor(runde: string, rom: number, nr: number, forsok: number, valg: string): Promise<{ riktig: boolean; tidMs: number } | void>;
   avslutt(runde: string): Promise<Resultat>;
   toppliste(temaId: string, kart: KartId): Promise<Toppplass[]>;
   hentRute(temaId: string, kart: KartId): Promise<Rute | null>;
-  gattRuten(palass: string, svar: { ting: Ting; husket: boolean }[]): Promise<Ruteresultat>;
+  gattRuten(palass: string, svar: { ting: Ting; husket: boolean }[], forfaller?: string | null): Promise<Ruteresultat>;
 };
 
 export const nokkel = (rom: number, plass: number) => `${rom}-${plass}`;
@@ -92,11 +92,17 @@ export const supabaseApi: EscapeApi = {
 
   // Serveren godtar ikke en dør raskere enn et halvt sekund per sted. Er eleven
   // så rask, venter vi litt og prøver igjen.
-  async svarDor(runde, rom, feil) {
-    for (let forsok = 0; ; forsok++) {
-      const { error } = await supabase.rpc("svar_dor", { p_runde: runde, p_rom: rom, p_feil: feil });
-      if (!error) return;
-      if (error.message.includes("For raskt") && forsok < 4) {
+  async svarDor(runde, rom, nr, forsok, valg) {
+    for (let i = 0; ; i++) {
+      const { data, error } = await supabase.rpc("svar_escape", {
+        p_runde: runde, p_rom: rom, p_nr: nr, p_forsok: forsok, p_valg: valg,
+      });
+      if (!error) {
+        const svar = data?.[0];
+        if (!svar) throw new Error("Mangler svar fra serveren.");
+        return { riktig: svar.riktig, tidMs: svar.tid_ms };
+      }
+      if (error.message.includes("For raskt") && i < 4) {
         await vent(800);
         continue;
       }
@@ -143,7 +149,7 @@ export const supabaseApi: EscapeApi = {
   async hentRute(temaId, kart) {
     const { data, error } = await supabase
       .from("palass")
-      .select("id, kart, plassering, steg, fullfort")
+      .select("id, kart, plassering, steg, fullfort, forfaller")
       .eq("tema_id", temaId)
       .eq("kart", kart)
       .maybeSingle();
@@ -154,21 +160,18 @@ export const supabaseApi: EscapeApi = {
       kart: data.kart as KartId,
       plassering: data.plassering as unknown as Ting[],
       steg: data.steg,
+      forfaller: data.forfaller,
     };
   },
 
-  // Kortene lagres i repetisjonen som i flashcardene (husk_svar). Formlene har
-  // ikke noe kort, så de teller bare for palasset.
-  async gattRuten(palass, svar) {
-    huskSvar(svar.filter((s) => s.ting.type === "kort").map((s) => ({ type: "kort", nokkel: s.ting.nokkel, kan: s.husket })));
-    const { data, error } = await supabase.rpc("gatt_ruten", {
-      p_palass: palass,
-      p_husket: svar.filter((s) => s.husket).length,
-      p_av: svar.length,
+  async gattRuten(palass, svar, forfaller) {
+    const { data, error } = await supabase.rpc("lagre_palassrute", {
+      p_palass: palass, p_svar: svar.map((s) => s.husket), p_forfaller: forfaller ?? null,
     });
     if (error) throw new Error(error.message);
     const r = data?.[0];
-    return { nyttSteg: r?.nytt_steg ?? 0, neste: r?.neste ?? null };
+    if (!r) throw new Error("Fikk ikke lagret ruten.");
+    return { nyttSteg: r.nytt_steg, neste: r.neste };
   },
 };
 

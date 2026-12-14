@@ -54,8 +54,8 @@ function EscapeInnhold() {
     );
   }
   return rute ? (
-    <Rute api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />
+    <Rute key={id} api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />
   ) : (
-    <Escape api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />
+    <Escape key={id} api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />
   );
 }
