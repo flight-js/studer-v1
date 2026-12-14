@@ -2574,6 +2574,10 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
   stroke-dasharray: 1 1;
   animation: esc-rute 1.6s cubic-bezier(0.77, 0, 0.175, 1) 450ms both;
 }
+/* Målerutenettet tones fram under planen i introen. */
+.esc-rutenett {
+  animation: ton-inn 900ms var(--ease-out-soft) both;
+}
 /* Døra er åpen: haken spretter inn én gang. */
 .esc-dor {
   animation: pop 420ms var(--ease-pop) both;
@@ -2587,7 +2591,8 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
   .esc-pop,
   .esc-rom-inn,
   .esc-prikk,
-  .esc-rute {
+  .esc-rute,
+  .esc-rutenett {
     animation: none;
   }
   .esc-puls,

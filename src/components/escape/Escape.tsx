@@ -9,7 +9,7 @@ import { formaterTid, type Toppplass } from "@/lib/konkurranse";
 import { GRAV, finnSted, storForbokstav, type Kart } from "@/lib/escape/kart";
 import { nokkel, type EscapeApi, type Palassinfo, type Resultat, type Start, type Ting } from "@/lib/escape/palass";
 import { stokk } from "@/lib/stokk";
-import { Plan, type Stedstatus } from "./Plan";
+import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // Escape room: et huskepalass for temaet.
 //
@@ -272,7 +272,7 @@ export function Escape({
   return (
     <div className="fs-natt flex-1 flex flex-col bg-natt text-background">
       <header className="sticky top-0 z-40 bg-natt/90 backdrop-blur-md border-b border-natt-linje">
-        <div className="max-w-6xl mx-auto flex items-center gap-4 px-5 sm:px-8 h-16">
+        <div className={`${SCENE.bredde} mx-auto flex items-center gap-4 px-5 sm:px-8 h-16`}>
           <Link
             href={tilbake}
             aria-label="Avslutt escape room"
@@ -299,7 +299,7 @@ export function Escape({
       <div
         ref={flyRef}
         aria-hidden="true"
-        className="fixed left-0 top-0 z-50 hidden items-center justify-center rounded-2xl border border-lampe/60 bg-[#1f1b12] px-5 text-center text-2xl font-semibold text-lampe shadow-[0_0_40px_rgba(255,217,140,0.3)] pointer-events-none will-change-transform"
+        className="fixed left-0 top-0 z-50 hidden items-center justify-center rounded-2xl border border-lampe/60 bg-[#1f1b12] px-5 text-center font-display text-[28px] font-semibold text-lampe shadow-[0_0_40px_rgba(255,217,140,0.3)] pointer-events-none will-change-transform"
       />
 
       {fase.t === "intro" || fase.t === "starter" ? (
@@ -307,12 +307,12 @@ export function Escape({
       ) : (
         <main
           id="innhold"
-          className="flex-1 w-full max-w-6xl mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-10 lg:items-start"
+          className={SCENE.main}
         >
           {/* På mobil står planen fast øverst, så eleven ser den mens panelet skifter. */}
           <div
             ref={planRef}
-            className={`${fase.t === "ferdig" ? "relative" : "sticky top-16 z-30"} lg:sticky lg:top-24 sm:rounded-2xl overflow-hidden border-b sm:border border-natt-linje bg-natt`}
+            className={`${SCENE.plan} ${fase.t === "ferdig" ? "" : SCENE.fast}`}
           >
             <Plan
               kart={kart}
@@ -333,7 +333,7 @@ export function Escape({
             />
           </div>
 
-          <div className="px-5 sm:px-0 pt-6 lg:pt-0 max-w-xl w-full mx-auto lg:mx-0">
+          <div className={SCENE.panel}>
             {feil && (
               <div
                 role="alert"
@@ -499,15 +499,42 @@ function Telling({ til, foran = "" }: { til: number; foran?: string }) {
   );
 }
 
-// Dørene i headeren: fylt når den er låst opp.
+// Overlinja over panelet: rommet eller døra, og én strek per sted (fylt for
+// det som er gjort, halvfylt for det eleven står ved).
+function Overlinje({ tekst, n, av, las = false, id }: { tekst: string; n: number; av: number; las?: boolean; id?: string }) {
+  return (
+    <div className="flex items-center justify-between gap-4">
+      <h2 id={id} className="inline-flex min-w-0 items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.08em] text-lampe/85">
+        {las && <Lock size={14} className="shrink-0" />}
+        <span className="truncate">{tekst}</span>
+      </h2>
+      <span className="flex shrink-0 items-center gap-1">
+        <span className="sr-only">
+          {Math.min(n + 1, av)} av {av}
+        </span>
+        {Array.from({ length: av }, (_, j) => (
+          <span
+            key={j}
+            aria-hidden="true"
+            className={`h-1 rounded-full transition-colors duration-300 ${av > 6 ? "w-2" : "w-5"} ${
+              j < n ? "bg-lampe" : j === n ? "bg-lampe/45" : "bg-background/12"
+            }`}
+          />
+        ))}
+      </span>
+    </div>
+  );
+}
+
+// Dørene i headeren: små døråpninger, fylt når døra er låst opp.
 function Dorer({ apne }: { apne: number }) {
   return (
     <span role="img" aria-label={`${apne} av 4 dører åpne`} className="flex items-center gap-1.5">
       {[1, 2, 3, 4].map((n) => (
         <span
           key={n}
-          className={`size-2 rounded-full transition-[background-color,box-shadow] duration-500 ${
-            n <= apne ? "bg-lampe shadow-[0_0_8px_rgba(255,217,140,0.7)]" : "border border-lampe/45"
+          className={`h-3 w-2.5 rounded-t-full border transition-[background-color,border-color,box-shadow] duration-500 ${
+            n <= apne ? "bg-lampe border-lampe shadow-[0_0_8px_rgba(255,217,140,0.7)]" : "border-lampe/45"
           }`}
         />
       ))}
@@ -552,7 +579,7 @@ function Intro({
   return (
     <main
       id="innhold"
-      className="flex-1 w-full max-w-6xl mx-auto px-5 sm:px-8 pt-6 sm:pt-12 pb-24 grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] gap-8 lg:gap-14 items-center"
+      className={`flex-1 w-full ${SCENE.bredde} mx-auto px-5 sm:px-8 pt-6 sm:pt-10 pb-24 lg:pb-12 grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] gap-8 lg:gap-16 items-center lg:min-h-[calc(100dvh-4rem)]`}
     >
       <div className="order-2 lg:order-1 flex flex-col gap-6">
         <div className="flex flex-col gap-3">
@@ -573,7 +600,15 @@ function Intro({
           </p>
         )}
 
-        <div className="pult-inn flex flex-wrap items-center gap-3" style={nr(3)}>
+        <p className="pult-inn flex items-center gap-2.5 text-sm text-background/55 tabular-nums" style={nr(3)}>
+          <span>4 rom</span>
+          <span aria-hidden="true" className="size-1 rounded-full bg-lampe/50" />
+          <span>{info ? `${info.antall} begreper` : "Opptil 20 begreper"}</span>
+          <span aria-hidden="true" className="size-1 rounded-full bg-lampe/50" />
+          <span>Én vei ut</span>
+        </p>
+
+        <div className="pult-inn flex flex-wrap items-center gap-3" style={nr(4)}>
           <button
             type="button"
             disabled={laster || starter}
@@ -598,7 +633,7 @@ function Intro({
         {info?.fullfort && <Toppliste api={api} temaId={temaId} kart={kart} />}
       </div>
 
-      <div className="order-1 lg:order-2 rounded-2xl overflow-hidden border border-natt-linje">
+      <div className="order-1 lg:order-2 rounded-2xl overflow-hidden border border-natt-linje shadow-[0_30px_80px_-40px_rgba(0,0,0,0.8)]">
         <Plan
           kart={kart}
           rom={null}
@@ -636,19 +671,25 @@ function Lar({
   const sted = finnSted(kart, ting.rom, ting.plass)!;
   return (
     <section aria-labelledby="lar-begrep" className="flex flex-col gap-5">
-      <p className="text-sm text-background/55 tabular-nums">
-        {kart.rom[ting.rom - 1].navn} · {plassNr}/{av}
-      </p>
+      <Overlinje tekst={kart.rom[ting.rom - 1].navn} n={plassNr - 1} av={av} />
       <div
         ref={kortRef}
-        className={`rise-rask rounded-2xl border border-lampe/35 bg-[#1f1b12] px-5 py-5 flex flex-col gap-1.5 shadow-[0_0_40px_rgba(255,217,140,0.08)] transition-opacity duration-100 ${
+        className={`rise-rask flex items-start gap-4 rounded-2xl border border-lampe/35 bg-[#1f1b12] p-5 shadow-[0_0_40px_rgba(255,217,140,0.08)] transition-opacity duration-100 ${
           flyr ? "opacity-0" : ""
         }`}
       >
-        <h2 id="lar-begrep" lang="nb" className="text-[28px] font-semibold leading-tight text-lampe hyphens-auto">
-          {ting.begrep}
-        </h2>
-        <p className="text-[15px] text-background/80">{ting.betydning}</p>
+        <span
+          aria-hidden="true"
+          className="mt-1 flex size-8 shrink-0 items-center justify-center rounded-full border-[1.5px] border-lampe bg-lampe/15 text-sm font-bold text-lampe tabular-nums"
+        >
+          {ting.plass}
+        </span>
+        <div className="min-w-0 flex flex-col gap-1.5">
+          <h2 id="lar-begrep" lang="nb" className="font-display text-[32px] font-semibold leading-[1.05] tracking-[-0.02em] text-lampe hyphens-auto">
+            {ting.begrep}
+          </h2>
+          <p className="text-[15px] leading-relaxed text-background/80">{ting.betydning}</p>
+        </div>
       </div>
       <div className="flex flex-col items-start gap-2.5">
         <button type="button" onClick={onLegg} disabled={flyr} autoFocus={!forste} className={PRIMAR}>
@@ -766,6 +807,24 @@ function Sporsmalsrekke({
   const s = liste[i];
   useEffect(() => () => clearTimeout(vent.current), []);
 
+  // Tastene 1–4 velger svar (tallene står på knappene på PC).
+  const velg = useRef<(n: number) => void>(() => {});
+  useEffect(() => {
+    velg.current = (n) => {
+      const alt = s?.alternativer[n];
+      if (alt) svar(alt);
+    };
+  });
+  useEffect(() => {
+    const tast = (e: KeyboardEvent) => {
+      if (e.altKey || e.ctrlKey || e.metaKey || e.repeat) return;
+      const n = Number(e.key);
+      if (Number.isInteger(n) && n >= 1 && n <= 9) velg.current(n - 1);
+    };
+    window.addEventListener("keydown", tast);
+    return () => window.removeEventListener("keydown", tast);
+  }, []);
+
   useEffect(() => {
     if (!s) return;
     onFokus({ rom: s.rom, plass: s.plass });
@@ -804,19 +863,11 @@ function Sporsmalsrekke({
   if (!s) return null;
   return (
     <section aria-labelledby="dor-tittel" className="flex flex-col gap-4">
-      <div className="flex items-center justify-between gap-3">
-        <h2 id="dor-tittel" className="text-sm font-semibold text-lampe inline-flex items-center gap-2">
-          <Lock size={15} />
-          {tittel}
-        </h2>
-        <span className="text-sm tabular-nums text-background/50">
-          {i + 1}/{liste.length}
-        </span>
-      </div>
+      <Overlinje id="dor-tittel" tekst={tittel} n={i} av={liste.length} las />
       <div key={i} className="flex flex-col gap-4 rise-rask">
         <p className="font-display text-3xl font-semibold tracking-[-0.02em] leading-tight">{s.tekst}</p>
         <div className="grid gap-2.5">
-          {s.alternativer.map((alt) => {
+          {s.alternativer.map((alt, n) => {
             const erBom = bom.has(alt);
             const erRiktig = riktig && alt === s.riktig;
             return (
@@ -825,7 +876,7 @@ function Sporsmalsrekke({
                 type="button"
                 onClick={() => svar(alt)}
                 disabled={erBom || (riktig && !erRiktig)}
-                className={`trykk text-left rounded-xl border px-4 py-3.5 text-[15px] font-semibold leading-snug transition-[border-color,background-color,color,opacity] duration-150 ${
+                className={`trykk flex w-full items-center gap-3 text-left rounded-xl border px-4 py-3.5 text-[15px] font-semibold leading-snug transition-[border-color,background-color,color,opacity] duration-150 ${
                   erRiktig
                     ? "kant-riktig riktig-sprett border-[#2e9e67] bg-[#14271d] text-[#8bd9b1]"
                     : erBom
@@ -833,7 +884,13 @@ function Sporsmalsrekke({
                       : "esc-alt border-natt-linje bg-natt-hevet text-background hover:border-lampe/50 disabled:opacity-40"
                 }`}
               >
-                {alt}
+                <span className="flex-1 min-w-0">{alt}</span>
+                <kbd
+                  aria-hidden="true"
+                  className="hidden pointer-fine:inline-flex size-6 shrink-0 items-center justify-center rounded-md border border-current/25 font-sans text-[11px] font-semibold opacity-60"
+                >
+                  {n + 1}
+                </kbd>
               </button>
             );
           })}

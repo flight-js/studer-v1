@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowRight, Close } from "@/components/icons";
 import { GRAV, storForbokstav, type Kart } from "@/lib/escape/kart";
 import { nokkel, type EscapeApi, type Rute as Rutedata, type Ruteresultat, type Ting } from "@/lib/escape/palass";
-import { Plan, type Stedstatus } from "./Plan";
+import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // «Gå ruten»: repetisjonen av et huskepalass. Eleven går stedene i rekkefølge,
 // prøver å huske hva som lå der, og sier selv om det satt (som flashcards).
@@ -91,7 +91,7 @@ export function Rute({
   return (
     <div className="fs-natt flex-1 flex flex-col bg-natt text-background">
       <header className="sticky top-0 z-40 bg-natt/90 backdrop-blur-md border-b border-natt-linje">
-        <div className="max-w-6xl mx-auto flex items-center gap-4 px-5 sm:px-8 h-16">
+        <div className={`${SCENE.bredde} mx-auto flex items-center gap-4 px-5 sm:px-8 h-16`}>
           <Link
             href={tilbake}
             aria-label="Avslutt ruten"
@@ -111,8 +111,8 @@ export function Rute({
         </div>
       </header>
 
-      <main id="innhold" className="flex-1 w-full max-w-6xl mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-10 lg:items-start">
-        <div className="lg:sticky lg:top-24 sm:rounded-2xl overflow-hidden sm:border border-natt-linje bg-natt">
+      <main id="innhold" className={SCENE.main}>
+        <div className={`${SCENE.plan} ${fase.t === "gar" ? SCENE.fast : ""}`}>
           <Plan
             kart={kart}
             rom={fase.t === "gar" && t ? t.rom : null}
@@ -130,7 +130,7 @@ export function Rute({
           />
         </div>
 
-        <div className="px-5 sm:px-0 pt-6 lg:pt-0 max-w-xl w-full mx-auto lg:mx-0">
+        <div className={SCENE.panel}>
           {fase.t === "laster" && <p className="text-background/60 py-8">Henter palasset ditt …</p>}
 
           {fase.t === "feil" && (
@@ -156,11 +156,11 @@ export function Rute({
           {fase.t === "gar" && t && sted && (
             <section key={i} aria-labelledby="rute-sporsmal" className="flex flex-col gap-5 rise-rask">
               <div className="flex flex-col gap-1.5">
-                <p className="text-sm text-background/60">{kart.rom[t.rom - 1].navn}</p>
+                <p className="text-[13px] font-semibold uppercase tracking-[0.08em] text-lampe/85">{kart.rom[t.rom - 1].navn}</p>
                 <h1 id="rute-sporsmal" className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.02em] leading-tight">
                   Hva lå {sted.hvor}?
                 </h1>
-                {!vist && <p className="text-background/65">Gå dit i tankene og se scenen for deg før du ser svaret.</p>}
+                {!vist && <p className="text-background/65">Se for deg stedet før du ser svaret.</p>}
               </div>
 
               {vist ? (

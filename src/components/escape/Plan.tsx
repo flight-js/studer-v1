@@ -100,6 +100,50 @@ const GANGER = [
 ];
 const TRAPP = Array.from({ length: 8 }, (_, i) => `M57 ${4 + i * 4}L73 ${4 + i * 4}`).join("");
 
+// Målerutenettet under planen, som på en oppmålingsplan: tynne linjer hver
+// 10. enhet og tydeligere hver 50. Det ligger i den zoomede gruppen, så det
+// glir med kameraet, og dekker alt kameraet kan vise.
+function rutenett(steg: number, hopp?: number) {
+  const d: string[] = [];
+  for (let x = 0; x <= 440; x += steg) if (!hopp || x % hopp) d.push(`M${x} 0V270`);
+  for (let y = 0; y <= 270; y += steg) if (!hopp || y % hopp) d.push(`M0 ${y}H440`);
+  return d.join("");
+}
+const RUTENETT_FIN = rutenett(10, 50);
+const RUTENETT_GROV = rutenett(50);
+
+// Hjørnemerkene på arket.
+const INN = 6;
+const HJ = 9;
+const HJORNER = [
+  `M${X0 + INN} ${INN + HJ}V${INN}H${X0 + INN + HJ}`,
+  `M${X0 + BREDDE - INN - HJ} ${INN}H${X0 + BREDDE - INN}V${INN + HJ}`,
+  `M${X0 + BREDDE - INN} ${HOYDE - INN - HJ}V${HOYDE - INN}H${X0 + BREDDE - INN - HJ}`,
+  `M${X0 + INN + HJ} ${HOYDE - INN}H${X0 + INN}V${HOYDE - INN - HJ}`,
+].join("");
+
+// Minikartet nede til høyre: hele graven i liten skala, med rommet eleven er i
+// og fakkelen. Vises når kameraet står i et rom.
+const MINI = 0.14;
+const MINI_PAD = 4;
+const MINI_B = (352 - 30) * MINI + 2 * MINI_PAD;
+const MINI_H = 220 * MINI + 2 * MINI_PAD;
+const MINI_X = X0 + BREDDE - 12 - MINI_B;
+const MINI_Y = HOYDE - 12 - MINI_H;
+
+// Oppsettet rundt planen, felles for spillet og «Gå ruten». På mobil står
+// planen fast under headeren; på PC er den scenen, og panelet står ved siden av.
+export const SCENE = {
+  bredde: "max-w-[1360px]",
+  main:
+    "flex-1 w-full max-w-[1360px] mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:pt-8 lg:pb-12 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] xl:grid-cols-[minmax(0,1fr)_420px] lg:gap-12 lg:items-start lg:content-center lg:min-h-[calc(100dvh-4rem)]",
+  // Står fast under headeren på mobil (ikke på sluttskjermen, der eleven leser).
+  fast: "sticky top-16 z-30",
+  plan:
+    "relative w-full lg:z-auto lg:sticky lg:top-24 lg:max-w-[calc((100dvh-10rem)*1.565)] lg:justify-self-center sm:rounded-2xl overflow-hidden border-b sm:border border-natt-linje bg-natt shadow-[0_30px_80px_-40px_rgba(0,0,0,0.8)]",
+  panel: "px-5 sm:px-0 pt-6 lg:pt-1 max-w-xl w-full mx-auto lg:mx-0",
+};
+
 // Plasseringen av romnavnene i oversikten.
 const NAVN_I_OVERSIKT: Record<number, Punkt & { anker: "start" | "middle" }> = {
   1: { x: 140, y: 55, anker: "middle" },
@@ -284,6 +328,10 @@ export function Plan({
         className={glid}
         style={{ transform: `translate(${z.tx}px, ${z.ty}px) scale(${z.s})`, transformOrigin: "0 0" }}
       >
+        <g fill="none" className={`stroke-lampe ${oversikt ? "esc-rutenett" : ""}`} aria-hidden="true">
+          <path d={RUTENETT_FIN} strokeWidth={1} vectorEffect="non-scaling-stroke" strokeOpacity={0.035} />
+          <path d={RUTENETT_GROV} strokeWidth={1} vectorEffect="non-scaling-stroke" strokeOpacity={0.075} />
+        </g>
         {/* Utgangen: dagslys øverst i trappa */}
         {(oversikt || fri) && (
           <circle cx={kart.utgang.x} cy={kart.utgang.y} r={fri ? 34 : 20} fill="url(#esc-dag)" className="esc-flakk" />
@@ -469,6 +517,49 @@ export function Plan({
           {etikett}
         </text>
       )}
+
+      {/* Arket: hjørnemerker, og minikartet når kameraet står i et rom */}
+      <path d={HJORNER} fill="none" strokeWidth={1} vectorEffect="non-scaling-stroke" className="stroke-lampe/40" aria-hidden="true" />
+      <g
+        aria-hidden="true"
+        className={`pointer-events-none transition-opacity duration-500 ${vistRom !== null && !fri ? "opacity-100" : "opacity-0"}`}
+      >
+        <rect
+          x={MINI_X}
+          y={MINI_Y}
+          width={MINI_B}
+          height={MINI_H}
+          rx={2.5}
+          strokeWidth={1}
+          vectorEffect="non-scaling-stroke"
+          className="fill-natt/90 stroke-lampe/20"
+        />
+        <g transform={`translate(${MINI_X + MINI_PAD - 30 * MINI} ${MINI_Y + MINI_PAD}) scale(${MINI})`}>
+          <path d={GANGER.join("")} fill="none" strokeWidth={1} vectorEffect="non-scaling-stroke" className="stroke-lampe/35" />
+          {kart.rom.map((r) => (
+            <rect
+              key={r.nr}
+              x={r.omrade.x}
+              y={r.omrade.y}
+              width={r.omrade.b}
+              height={r.omrade.h}
+              strokeWidth={1}
+              vectorEffect="non-scaling-stroke"
+              className={`stroke-lampe transition-[fill-opacity,stroke-opacity] duration-500 fill-lampe ${
+                vistRom === r.nr ? "[fill-opacity:0.4] [stroke-opacity:0.9]" : last(r.nr) ? "[fill-opacity:0] [stroke-opacity:0.2]" : "[fill-opacity:0] [stroke-opacity:0.55]"
+              }`}
+            />
+          ))}
+          {lys && (
+            <g
+              className="transition-transform duration-500 ease-[cubic-bezier(0.77,0,0.175,1)] motion-reduce:transition-none"
+              style={{ transform: `translate(${lys.x}px, ${lys.y}px)` }}
+            >
+              <circle r={2.4 / MINI} className={morke ? "fill-lampe/60" : "fill-lampe"} />
+            </g>
+          )}
+        </g>
+      </g>
     </svg>
   );
 }
