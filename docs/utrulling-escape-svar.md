@@ -29,19 +29,27 @@ SQL først, så klienten. Dagens klient i prod tåler den nye SQL-en. Den nye kl
    - `authenticated` kan bare lese `minne` og `fremdrift`.
    - Det er ingen «Ã» igjen i funksjonene eller i `escape_plasser`. Unntaket er `kallenavn_feil`, der aksenttegnene skal være der.
 4. **Push** `utkast-november` til `main`, og Vercel bygger. Claude sjekker at bygget er grønt.
-5. **Test på studer.no med Premium-kontoen din:**
+   - Claude sjekker at studer.no sender de nye sikkerhetsfeltene (`Content-Security-Policy`, `X-Frame-Options`, `Permissions-Policy` osv.), og at forhåndsvisninger fortsatt får `X-Robots-Tag: noindex`.
+5. **Claude publiserer Edge-funksjonene på nytt** (fra `codex/sikkerhet`), først når klienten er ute. Da har åpne faner fått det kortere samtaleutdraget til KI-hjelpen.
+   - Gjelder de ti aktive funksjonene `chat`, `vurder`, `notater`, `studiemetode`, `ny-miniprove`, `betaling`, `stripe-webhook`, `kallenavn`, `vennegave` og `slett-konto`, med fellesfilene `_shared/http.ts` og `_shared/samtale.ts`.
+   - `stripe-webhook` beholder `verify_jwt = false`. Alle de andre beholder `true`.
+   - Prod var lik repoet før publisering. Det er sjekket mot tidspunktene for publisering og commit, og `slett-konto` er sammenlignet linje for linje.
+   - Etter hver funksjon sjekker Claude loggene for oppstartsfeil.
+6. **Test på studer.no med Premium-kontoen din:**
    - én hel runde, med ett bevisst feilsvar
    - én flukt på tid
    - «Gå ruten» dagen etter, fra startsiden
    - en vanlig quiz, for å se at poengene kommer som før
+   - ett spørsmål til KI-hjelpen, én Feynman-runde og én skriveoppgave i miniprøven, for å se at Edge-funksjonene svarer
 
 ## Hvis noe går galt
 
 - **Klienten:** rull tilbake i Vercel til forrige deploy. Den gamle klienten har ikke escape room, og den virker med den nye SQL-en.
+- **Edge-funksjonene:** publiser forrige versjon fra commit `a603094` på nytt. Klienten virker med begge versjonene.
 - **SQL:** ikke rull tilbake hele migrasjonen. Kommer det en feil i en annen øving, gjenoppretter Claude den enkelte rettigheten. Ett eksempel er `grant insert, update on public.minne to authenticated`. Kjør den først når årsaken er funnet.
 - Gamle uferdige runder kan ikke fullføres med den nye protokollen. Eleven starter en ny runde. Fullførte runder, rekorder og palasser beholdes.
 
 ## Ikke med i denne runden
 
-- `velg_scene`, `palass_scener` og serverfunksjonen `scener` brukes ikke lenger. De slettes først når eieren sier ja.
+- `velg_scene`, `palass_scener` og serverfunksjonen `scener` brukes ikke lenger. `scener` er fortsatt aktiv i prod og kan kalle KI-tjenesten innenfor `ai_bruk`-taket. Den publiseres ikke på nytt, men slettes når eieren sier ja.
 - Commit `c765feb` på `codex/ytelse` er ikke merget. Se `docs/ytelse-2026-12-14.md`.
