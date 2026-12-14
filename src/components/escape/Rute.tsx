@@ -120,6 +120,8 @@ export function Rute({
             status={status}
             lampe={fase.t === "gar" && t ? { rom: t.rom, plass: t.plass } : fase.t === "ferdig" ? "ut" : null}
             etikett={fase.t === "gar" && sted ? sted.navn : null}
+            modus={fase.t === "ferdig" ? "fri" : "spill"}
+            inngang
             beskrivelse={
               t && fase.t === "gar"
                 ? `Plan over ${kart.rom[t.rom - 1].navn.toLowerCase()}. Fakkelen står ved ${sted?.navn}.`
@@ -168,11 +170,6 @@ export function Rute({
                       {t.begrep}
                     </span>
                     <span className="text-[15px] text-background/80">{t.betydning}</span>
-                    {rute?.scener[nokkel(t.rom, t.plass)] && (
-                      <span className="mt-2 font-display italic text-[16px] leading-snug text-background/70">
-                        {rute.scener[nokkel(t.rom, t.plass)].tekst}
-                      </span>
-                    )}
                   </div>
                   <div className="grid grid-cols-2 gap-3">
                     <button

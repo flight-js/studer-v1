@@ -1,18 +1,24 @@
 "use client";
 
-import { useState } from "react";
+import { gsap } from "gsap";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { BREDDE, HOYDE, type Kart, type Rom } from "@/lib/escape/kart";
 
 // Planen over kartet, tegnet som en arkeologs plan: tynne gule vegger på natt.
-// Kameraet glir fra rom til rom (zoom på hele planen), og fakkelen eleven bærer
-// lyser opp stedet eleven står ved – resten av rommet ligger i halvmørke. I
-// finalen (morke) er fakkelen nesten slukket.
+//
+// - Kameraet glir fra rom til rom (zoom på hele planen, CSS-overgang), og
+//   fakkelen eleven bærer lyser opp stedet eleven står ved.
+// - Rommene bak låste dører ligger i mørke. Når en dør låses opp, svinger den
+//   opp (GSAP), lyset slår inn, og rommet bak tennes.
+// - «oversikt» (introen): rommene og stedene kommer fram ett for ett.
+// - «fri» (ute): fakkelen er borte, dagslyset slår inn fra trappa, og ruten
+//   tegnes i gull.
 //
 // Markørene og fakkelen tegnes utenfor den zoomede gruppen, så de har samme
-// størrelse uansett zoom. Alt flytter seg med CSS-overganger på transform, som
-// slås av ved redusert bevegelse.
+// størrelse uansett zoom. Med redusert bevegelse står alt rett i sluttstillingen.
 
 export type Stedstatus = "venter" | "klar" | "aktiv" | "riktig" | "feil";
+export type Planmodus = "oversikt" | "spill" | "fri";
 type Punkt = { x: number; y: number };
 type Zoom = { s: number; tx: number; ty: number };
 
@@ -32,6 +38,8 @@ function zoomTil(rom: Rom | null): Zoom {
 }
 
 const pa = (z: Zoom, p: Punkt): Punkt => ({ x: p.x * z.s + z.tx, y: p.y * z.s + z.ty });
+
+const roligBevegelse = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 // Veggene i et rom som én sti, med åpninger der dørene og gangene går inn.
 type Apning = { side: "topp" | "bunn" | "venstre" | "hoyre"; fra: number; til: number };
@@ -73,6 +81,16 @@ const GRAV_APNINGER: Record<number, Apning[]> = {
   4: [{ side: "venstre", fra: 94, til: 114 }],
 };
 
+// Dørene som låses opp: inn til rom 2, 3 og 4, og (5) steinen øverst i trappa.
+// Dør nr åpnes når rom nr − 1 er klart. a–b er døra, hengsel er hvor den
+// dreier (i prosent av linja), og vinkel hvor langt den svinger opp.
+const GRAV_DORER = [
+  { nr: 2, a: { x: 52, y: 158 }, b: { x: 64, y: 158 }, hengsel: "0% 50%", vinkel: 82 },
+  { nr: 3, a: { x: 222, y: 86 }, b: { x: 222, y: 106 }, hengsel: "50% 0%", vinkel: -82 },
+  { nr: 4, a: { x: 306, y: 94 }, b: { x: 306, y: 114 }, hengsel: "50% 0%", vinkel: -82 },
+  { nr: 5, a: { x: 57, y: 1.5 }, b: { x: 73, y: 1.5 }, hengsel: "0% 50%", vinkel: -82 },
+];
+
 // Gangene mellom rommene, og trappa ned fra dalen.
 const GANGER = [
   "M57 0L57 62M73 0L73 62",
@@ -90,6 +108,14 @@ const NAVN_I_OVERSIKT: Record<number, Punkt & { anker: "start" | "middle" }> = {
   4: { x: 329, y: 50, anker: "middle" },
 };
 
+const MARKOR: Record<Stedstatus, { sirkel: string; tall: string }> = {
+  aktiv: { sirkel: "fill-lampe/15 stroke-lampe", tall: "fill-lampe" },
+  klar: { sirkel: "fill-lampe stroke-lampe", tall: "fill-natt" },
+  riktig: { sirkel: "fill-[#1f8a58] stroke-[#8bd9b1]", tall: "fill-white" },
+  feil: { sirkel: "fill-natt stroke-[#f2a7a3]", tall: "fill-[#f2a7a3]" },
+  venter: { sirkel: "fill-natt stroke-lampe/35", tall: "fill-lampe/45" },
+};
+
 export function Plan({
   kart,
   rom,
@@ -97,8 +123,15 @@ export function Plan({
   status = {},
   lampe = null,
   morke = false,
+  lyst = false,
   etikett,
   beskrivelse,
+  modus = "spill",
+  apne = 4,
+  inngang = false,
+  klikkbar = null,
+  onSted,
+  landet = null,
 }: {
   kart: Kart;
   // Rommet kameraet viser, eller null for hele planen.
@@ -106,13 +139,40 @@ export function Plan({
   // Stedene i palasset, i rekkefølgen ruten går.
   steder: { rom: number; plass: number }[];
   status?: Record<string, Stedstatus>;
-  // Der fakkelen er: et sted, døra inn til et rom, eller ingen fakkel.
+  // Der fakkelen er: et sted, døra inn til et rom, utgangen, eller ingen fakkel.
   lampe?: { rom: number; plass: number } | { dor: number } | "ut" | null;
   morke?: boolean;
+  // Rommet er opplyst (eleven ser over stedene): mørket rundt fakkelen dempes.
+  lyst?: boolean;
   etikett?: string | null;
   beskrivelse: string;
+  modus?: Planmodus;
+  // Antall dører som er låst opp (0–4); den fjerde er steinen i trappa.
+  apne?: number;
+  // Kameraet glir inn fra oversikten første gang planen vises.
+  inngang?: boolean;
+  // Stedet («rom-plass») eleven kan trykke på, og hva som skjer da.
+  klikkbar?: string | null;
+  onSted?: (rom: number, plass: number) => void;
+  // Stedet et kort nettopp landet på (ringen slår ut én gang).
+  landet?: string | null;
 }) {
-  const aktivtRom = rom ? kart.rom[rom - 1] : null;
+  // Kameraet starter i oversikten og glir inn etter første tegning.
+  const [framme, setFramme] = useState(!inngang);
+  useEffect(() => {
+    if (framme) return;
+    let indre = 0;
+    const ytre = requestAnimationFrame(() => {
+      indre = requestAnimationFrame(() => setFramme(true));
+    });
+    return () => {
+      cancelAnimationFrame(ytre);
+      cancelAnimationFrame(indre);
+    };
+  }, [framme]);
+  const vistRom = framme ? rom : null;
+
+  const aktivtRom = vistRom ? kart.rom[vistRom - 1] : null;
   const z = zoomTil(aktivtRom);
   const sted = (r: number, p: number) => kart.rom[r - 1]?.steder.find((s) => s.plass === p);
 
@@ -126,11 +186,47 @@ export function Plan({
   // mellom stedene i samme rom. (Forrige rom og fakkelplass huskes som
   // avledet tilstand, slik React anbefaler.)
   const lampeNokkel = JSON.stringify(lampe);
-  const [sist, setSist] = useState({ rom, lampe: lampeNokkel, tid: 450 });
-  if (sist.rom !== rom || sist.lampe !== lampeNokkel) {
-    setSist({ rom, lampe: lampeNokkel, tid: sist.rom !== rom ? 850 : 450 });
+  const [sist, setSist] = useState({ rom: vistRom, lampe: lampeNokkel, tid: 450 });
+  if (sist.rom !== vistRom || sist.lampe !== lampeNokkel) {
+    setSist({ rom: vistRom, lampe: lampeNokkel, tid: sist.rom !== vistRom ? 850 : 450 });
   }
-  const lampeTid = sist.rom !== rom ? 850 : sist.tid;
+  const lampeTid = sist.rom !== vistRom ? 850 : sist.tid;
+
+  // Dørene: står i riktig stilling fra start, og svinger opp når de låses opp.
+  const dorer = useRef<Record<number, SVGLineElement | null>>({});
+  const glod = useRef<Record<number, SVGCircleElement | null>>({});
+  const forrigeApne = useRef<number | null>(null);
+  useLayoutEffect(() => {
+    const for0 = forrigeApne.current;
+    forrigeApne.current = apne;
+    const rolig = roligBevegelse();
+    const tidslinjer: gsap.core.Timeline[] = [];
+    for (const d of GRAV_DORER) {
+      const dor = dorer.current[d.nr];
+      const lyset = glod.current[d.nr];
+      if (!dor || !lyset) continue;
+      const apen = apne >= d.nr - 1;
+      const nettopp = apen && for0 !== null && for0 < d.nr - 1;
+      // Utgangen lyser videre når steinen er borte – det er dit eleven skal.
+      const etterpa = apen && d.nr === 5 ? 0.75 : 0;
+      if (nettopp && !rolig) {
+        const tl = gsap.timeline({ delay: 0.45 });
+        tl.to(dor, { rotation: d.vinkel, transformOrigin: d.hengsel, duration: 0.95, ease: "power3.inOut" })
+          .fromTo(
+            lyset,
+            { opacity: 0, scale: 0.3, transformOrigin: "50% 50%" },
+            { opacity: 1, scale: 1.5, duration: 0.55, ease: "power2.out" },
+            0.3
+          )
+          .to(lyset, { opacity: etterpa, scale: 1, duration: 1.1, ease: "power2.inOut" });
+        tidslinjer.push(tl);
+      } else {
+        gsap.set(dor, { rotation: apen ? d.vinkel : 0, transformOrigin: d.hengsel });
+        gsap.set(lyset, { opacity: etterpa, scale: 1, transformOrigin: "50% 50%" });
+      }
+    }
+    return () => tidslinjer.forEach((tl) => tl.progress(1).kill());
+  }, [apne]);
 
   const rute: Punkt[] = [kart.utgang];
   let iRom = 0;
@@ -142,9 +238,13 @@ export function Plan({
     const p = sted(s.rom, s.plass);
     if (p) rute.push(p);
   }
+  const ruteSti = rute.map((p, i) => `${i ? "L" : "M"}${p.x} ${p.y}`).join("");
 
   const glid = "transition-transform duration-[850ms] ease-[cubic-bezier(0.77,0,0.175,1)] motion-reduce:transition-none";
   const glidMarkor = "transition-[transform,opacity] duration-[850ms] ease-[cubic-bezier(0.77,0,0.175,1)] motion-reduce:transition-none";
+  const oversikt = modus === "oversikt";
+  const fri = modus === "fri";
+  const last = (nr: number) => modus === "spill" && nr > apne + 1;
 
   return (
     <svg
@@ -170,6 +270,11 @@ export function Plan({
           <stop offset="0" stopColor="#ffd98c" stopOpacity="0.55" />
           <stop offset="1" stopColor="#ffd98c" stopOpacity="0" />
         </radialGradient>
+        <radialGradient id="esc-dag">
+          <stop offset="0" stopColor="#fff6dd" stopOpacity="0.95" />
+          <stop offset="0.35" stopColor="#ffd98c" stopOpacity="0.45" />
+          <stop offset="1" stopColor="#ffd98c" stopOpacity="0" />
+        </radialGradient>
       </defs>
 
       <rect x={X0} width={BREDDE} height={HOYDE} className="fill-natt" />
@@ -179,50 +284,110 @@ export function Plan({
         className={glid}
         style={{ transform: `translate(${z.tx}px, ${z.ty}px) scale(${z.s})`, transformOrigin: "0 0" }}
       >
-        {kart.rom.map((r) => (
-          <rect
-            key={`gulv-${r.nr}`}
-            x={r.omrade.x}
-            y={r.omrade.y}
-            width={r.omrade.b}
-            height={r.omrade.h}
-            className={`transition-[fill-opacity] duration-500 fill-lampe ${rom === r.nr ? "[fill-opacity:0.075]" : "[fill-opacity:0.03]"}`}
-          />
-        ))}
-        <g fill="none" strokeLinecap="round" className="stroke-lampe">
+        {/* Utgangen: dagslys øverst i trappa */}
+        {(oversikt || fri) && (
+          <circle cx={kart.utgang.x} cy={kart.utgang.y} r={fri ? 34 : 20} fill="url(#esc-dag)" className="esc-flakk" />
+        )}
+        {fri && <circle cx={kart.utgang.x} cy={kart.utgang.y} r={24} fill="url(#esc-dag)" className="esc-dagslys" />}
+
+        {kart.rom.map((r, i) => {
+          const her = vistRom === r.nr;
+          const morkt = last(r.nr);
+          return (
+            <g key={r.nr} className={oversikt ? "esc-rom-inn" : undefined} style={{ "--i": i } as React.CSSProperties}>
+              <rect
+                x={r.omrade.x}
+                y={r.omrade.y}
+                width={r.omrade.b}
+                height={r.omrade.h}
+                className={`transition-[fill-opacity] duration-700 delay-300 fill-lampe ${
+                  her ? "[fill-opacity:0.075]" : morkt ? "[fill-opacity:0.01]" : fri ? "[fill-opacity:0.06]" : "[fill-opacity:0.03]"
+                }`}
+              />
+              <path
+                d={vegger(r.omrade, GRAV_APNINGER[r.nr] ?? [])}
+                fill="none"
+                strokeLinecap="round"
+                strokeWidth={1.6}
+                vectorEffect="non-scaling-stroke"
+                strokeOpacity={morkt ? 0.22 : her || fri || vistRom === null ? 0.85 : 0.4}
+                className="stroke-lampe transition-[stroke-opacity] duration-700 delay-300"
+              />
+            </g>
+          );
+        })}
+        <g
+          fill="none"
+          strokeLinecap="round"
+          className={`stroke-lampe ${oversikt ? "esc-rom-inn" : ""}`}
+          style={{ "--i": 4 } as React.CSSProperties}
+        >
           <path d={TRAPP} strokeWidth={1} vectorEffect="non-scaling-stroke" strokeOpacity={0.35} />
           {GANGER.map((d) => (
             <path key={d} d={d} strokeWidth={1.25} vectorEffect="non-scaling-stroke" strokeOpacity={0.5} />
           ))}
-          {kart.rom.map((r) => (
-            <path
-              key={`vegg-${r.nr}`}
-              d={vegger(r.omrade, GRAV_APNINGER[r.nr] ?? [])}
-              strokeWidth={1.6}
-              vectorEffect="non-scaling-stroke"
-              strokeOpacity={rom === null || rom === r.nr ? 0.8 : 0.4}
-              className="transition-[stroke-opacity] duration-500"
-            />
-          ))}
-          <polyline
-            points={rute.map((p) => `${p.x},${p.y}`).join(" ")}
+          <path
+            d={ruteSti}
             strokeWidth={1}
             strokeDasharray="1.5 3.5"
             vectorEffect="non-scaling-stroke"
-            strokeOpacity={rom === null ? 0.55 : 0.3}
+            strokeOpacity={vistRom === null ? 0.55 : 0.3}
             strokeLinejoin="round"
           />
         </g>
+        {/* Ute: ruten tegnes i gull, innenfra og ut mot dagslyset */}
+        {fri && (
+          <path
+            d={ruteSti}
+            pathLength={1}
+            fill="none"
+            strokeWidth={1.4}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="stroke-lampe esc-rute"
+          />
+        )}
+
+        {/* Dørene som låses opp, og lyset som slår inn når de åpnes */}
+        {!fri &&
+          GRAV_DORER.map((d) => (
+            <g key={d.nr}>
+              <circle
+                ref={(el) => {
+                  glod.current[d.nr] = el;
+                }}
+                cx={(d.a.x + d.b.x) / 2}
+                cy={(d.a.y + d.b.y) / 2}
+                r={d.nr === 5 ? 22 : 16}
+                fill="url(#esc-dag)"
+                opacity={0}
+              />
+              <line
+                ref={(el) => {
+                  dorer.current[d.nr] = el;
+                }}
+                x1={d.a.x}
+                y1={d.a.y}
+                x2={d.b.x}
+                y2={d.b.y}
+                strokeWidth={3}
+                strokeLinecap="round"
+                vectorEffect="non-scaling-stroke"
+                className="stroke-lampe"
+              />
+            </g>
+          ))}
+
         {/* Romnavnene, bare i oversikten */}
         <g
-          className={`font-display italic fill-lampe transition-opacity duration-300 ${rom === null ? "opacity-80" : "opacity-0"}`}
+          className={`font-display italic fill-lampe transition-opacity duration-300 ${vistRom === null ? "opacity-80" : "opacity-0"}`}
           fontSize={9.5}
           aria-hidden="true"
         >
           {kart.rom.map((r) => {
             const n = NAVN_I_OVERSIKT[r.nr];
             return (
-              <text key={r.nr} x={n.x} y={n.y} textAnchor={n.anker}>
+              <text key={r.nr} x={n.x} y={n.y} textAnchor={n.anker} className={last(r.nr) ? "opacity-40" : undefined}>
                 {r.navn}
               </text>
             );
@@ -232,59 +397,45 @@ export function Plan({
 
       {/* Markørene for stedene i palasset */}
       <g aria-hidden="true">
-        {steder.map((s) => {
+        {steder.map((s, i) => {
           const p = sted(s.rom, s.plass);
           if (!p) return null;
           const q = pa(z, p);
-          const st = status[`${s.rom}-${s.plass}`] ?? "venter";
-          const synlig = rom === null || rom === s.rom;
-          const stor = rom !== null;
+          const k = `${s.rom}-${s.plass}`;
+          const st = status[k] ?? "venter";
+          const synlig = vistRom === null || vistRom === s.rom;
+          const kan = klikkbar === k && !!onSted;
           return (
             <g
-              key={`${s.rom}-${s.plass}`}
-              className={glidMarkor}
+              key={k}
+              data-sted={k}
+              onClick={kan ? () => onSted?.(s.rom, s.plass) : undefined}
+              className={`${glidMarkor} ${kan ? "cursor-pointer group" : ""}`}
               style={{ transform: `translate(${q.x}px, ${q.y}px)`, opacity: synlig ? 1 : 0 }}
             >
-              {stor ? (
+              {vistRom !== null ? (
                 <>
-                  {st === "aktiv" && <circle r={8} className="esc-puls fill-none stroke-lampe" strokeWidth={1.2} />}
+                  {kan && <circle r={18} fill="transparent" />}
+                  {st === "aktiv" && <circle r={9} className="esc-puls fill-none stroke-lampe" strokeWidth={1.4} />}
+                  {landet === k && <circle r={9} className="esc-land fill-none stroke-lampe" strokeWidth={2} />}
                   <circle
+                    key={st}
                     r={8}
-                    strokeWidth={1.4}
-                    className={
-                      st === "aktiv"
-                        ? "fill-lampe stroke-lampe"
-                        : st === "riktig"
-                          ? "fill-[#1f8a58] stroke-[#8bd9b1]"
-                          : st === "feil"
-                            ? "fill-natt stroke-[#f2a7a3]"
-                            : st === "klar"
-                              ? "fill-natt stroke-lampe"
-                              : "fill-natt stroke-lampe/35"
-                    }
+                    strokeWidth={1.5}
+                    className={`${MARKOR[st].sirkel} ${st === "venter" || st === "aktiv" ? "" : "esc-pop"} ${
+                      kan ? "transition-[fill-opacity] group-hover:[fill-opacity:0.35]" : ""
+                    }`}
                   />
-                  <text
-                    y={3.3}
-                    textAnchor="middle"
-                    fontSize={9}
-                    fontWeight={700}
-                    className={
-                      st === "aktiv"
-                        ? "fill-natt"
-                        : st === "riktig"
-                          ? "fill-white"
-                          : st === "feil"
-                            ? "fill-[#f2a7a3]"
-                            : st === "klar"
-                              ? "fill-lampe"
-                              : "fill-lampe/45"
-                    }
-                  >
+                  <text y={3.3} textAnchor="middle" fontSize={9} fontWeight={700} className={MARKOR[st].tall}>
                     {s.plass}
                   </text>
                 </>
               ) : (
-                <circle r={2.4} className="fill-lampe/70" />
+                <circle
+                  r={2.6}
+                  className={`${last(s.rom) ? "fill-lampe/25" : "fill-lampe/75"} ${oversikt || fri ? "esc-prikk" : ""}`}
+                  style={{ "--i": i, "--fra": fri ? "1500ms" : "500ms" } as React.CSSProperties}
+                />
               )}
             </g>
           );
@@ -292,25 +443,25 @@ export function Plan({
       </g>
 
       {/* Fakkelen: mørket rundt, gløden og navnet på stedet */}
-      {lysPa && (
+      {lysPa && !fri && (
         <g
           className="transition-transform ease-[cubic-bezier(0.77,0,0.175,1)] motion-reduce:transition-none pointer-events-none"
           style={{ transform: `translate(${lysPa.x}px, ${lysPa.y}px)`, transitionDuration: `${lampeTid}ms` }}
           aria-hidden="true"
         >
-          <circle r={700} fill="url(#esc-fakkel)" className={`transition-opacity duration-700 ${morke ? "opacity-0" : "opacity-100"}`} />
-          <circle r={700} fill="url(#esc-morke)" className={`transition-opacity duration-700 ${morke ? "opacity-100" : "opacity-0"}`} />
-          <circle r={morke ? 16 : 26} fill="url(#esc-glod)" className="esc-flakk" />
+          <circle r={700} fill="url(#esc-fakkel)" className={`transition-opacity duration-[1200ms] ${morke ? "opacity-0" : lyst ? "opacity-35" : "opacity-100"}`} />
+          <circle r={700} fill="url(#esc-morke)" className={`transition-opacity duration-[1200ms] ${morke ? "opacity-100" : "opacity-0"}`} />
+          <circle key={morke ? "morke" : "lys"} r={morke ? 15 : 26} fill="url(#esc-glod)" className={morke ? "esc-sluknar" : "esc-flakk"} />
         </g>
       )}
-      {lysPa && etikett && (
+      {lysPa && etikett && !fri && (
         <text
           key={etikett}
           x={lysPa.x + (lysPa.x - X0 > BREDDE * 0.62 ? -14 : 14)}
           y={lysPa.y + 4}
           textAnchor={lysPa.x - X0 > BREDDE * 0.62 ? "end" : "start"}
           fontSize={11}
-          className="font-display italic fill-lampe esc-etikett [paint-order:stroke] stroke-natt"
+          className="font-display italic fill-lampe esc-etikett [paint-order:stroke] stroke-natt pointer-events-none"
           strokeWidth={4}
           strokeLinejoin="round"
           aria-hidden="true"

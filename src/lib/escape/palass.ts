@@ -1,6 +1,7 @@
 // Escape room mot serveren: funksjonene i
-// supabase/migrations/20261214120000_escape_room.sql og serverfunksjonen
-// «scener». Spillet (components/escape/Escape.tsx) får dem som et objekt, så
+// supabase/migrations/20261214120000_escape_room.sql. (Scenene – velg_scene,
+// palass_scener og serverfunksjonen «scener» – brukes ikke lenger: eleven
+// husker stedet, ikke en setning.) Spillet (components/escape/Escape.tsx) får dem som et objekt, så
 // det kan prøves med eksempeldata uten innlogging.
 
 import { sjekkNyeMerker, varsleOmPoeng, type Toppplass } from "../konkurranse";
@@ -17,9 +18,6 @@ export type Ting = {
   begrep: string;
   betydning: string;
 };
-export type Scene = { tekst: string; kilde: "ki" | "egen" };
-// «rom-plass» → scenen eleven har valgt.
-export type Scener = Record<string, Scene>;
 
 export type Palassinfo = { id: string; fullfort: boolean; antall: number };
 export type Start = {
@@ -28,10 +26,8 @@ export type Start = {
   ny: boolean;
   fullfort: boolean;
   plassering: Ting[];
-  scener: Scener;
   besteTid: number | null;
 };
-export type Forslag = { forslag: Record<string, string[]>; grense?: string; feil?: string };
 export type Resultat = {
   poeng: number;
   bonus: number;
@@ -42,15 +38,13 @@ export type Resultat = {
   teller: boolean;
   forrigeBeste: number | null;
 };
-export type Rute = { palass: string; kart: KartId; plassering: Ting[]; scener: Scener; steg: number };
+export type Rute = { palass: string; kart: KartId; plassering: Ting[]; steg: number };
 export type Ruteresultat = { nyttSteg: number; neste: string | null };
 export type PalassIDag = { palass: string; temaId: string; tema: string; fag: string; kart: string; antall: number };
 
 export type EscapeApi = {
   hentPalass(temaId: string, kart: KartId): Promise<Palassinfo | null>;
   start(temaId: string, kart: KartId, medTid: boolean): Promise<Start>;
-  forslag(palass: string, rom: number): Promise<Forslag>;
-  velgScene(palass: string, rom: number, plass: number, scene: Scene): Promise<void>;
   svarDor(runde: string, rom: number, feil: number[]): Promise<void>;
   avslutt(runde: string): Promise<Resultat>;
   toppliste(temaId: string, kart: KartId): Promise<Toppplass[]>;
@@ -59,12 +53,6 @@ export type EscapeApi = {
 };
 
 export const nokkel = (rom: number, plass: number) => `${rom}-${plass}`;
-
-function lesScener(rader: { rom: number; plass: number; tekst: string; kilde: string }[]): Scener {
-  return Object.fromEntries(
-    rader.map((r) => [nokkel(r.rom, r.plass), { tekst: r.tekst, kilde: r.kilde === "egen" ? "egen" : "ki" } as Scene])
-  );
-}
 
 const vent = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
@@ -90,7 +78,6 @@ export const supabaseApi: EscapeApi = {
       ny: boolean;
       fullfort: boolean;
       plassering: Ting[];
-      scener: Scener;
       beste_tid: number | null;
     };
     return {
@@ -99,28 +86,8 @@ export const supabaseApi: EscapeApi = {
       ny: d.ny,
       fullfort: d.fullfort,
       plassering: d.plassering,
-      scener: d.scener ?? {},
       besteTid: d.beste_tid,
     };
-  },
-
-  // Forslagene er en hjelp, ikke nødvendige: feil gir tomme forslag, og
-  // spillet bruker en mal (se malScene).
-  async forslag(palass, rom) {
-    const { data, error } = await supabase.functions.invoke("scener", { body: { palass, rom } });
-    if (error || !data) return { forslag: {}, feil: "nett" };
-    return data as Forslag;
-  },
-
-  async velgScene(palass, rom, plass, scene) {
-    const { error } = await supabase.rpc("velg_scene", {
-      p_palass: palass,
-      p_rom: rom,
-      p_plass: plass,
-      p_tekst: scene.tekst,
-      p_kilde: scene.kilde,
-    });
-    if (error) throw new Error(error.message);
   },
 
   // Serveren godtar ikke en dør raskere enn et halvt sekund per sted. Er eleven
@@ -182,13 +149,10 @@ export const supabaseApi: EscapeApi = {
       .maybeSingle();
     if (error) throw new Error(error.message);
     if (!data || !data.fullfort) return null;
-    const scener = await supabase.from("palass_scener").select("rom, plass, tekst, kilde").eq("palass_id", data.id);
-    if (scener.error) throw new Error(scener.error.message);
     return {
       palass: data.id,
       kart: data.kart as KartId,
       plassering: data.plassering as unknown as Ting[],
-      scener: lesScener(scener.data ?? []),
       steg: data.steg,
     };
   },
@@ -221,14 +185,4 @@ export async function hentPalassIDag(): Promise<PalassIDag[]> {
     kart: r.kart,
     antall: r.antall,
   }));
-}
-
-// Når KI-forslagene ikke kommer (nett, grense eller feil): en enkel scene som
-// fortsatt knytter begrepet til stedet. Høyst 160 tegn, som velg_scene krever.
-export function malScene(t: Ting, hvor: string): string {
-  const stor = hvor.charAt(0).toUpperCase() + hvor.slice(1);
-  const lang = `${stor} står det «${t.begrep}» med store, glødende bokstaver – ${t.betydning}`;
-  if (lang.length <= 160) return lang;
-  const kort = `${stor} står det «${t.begrep}» med store, glødende bokstaver.`;
-  return kort.length <= 160 ? kort : `«${t.begrep}» ${hvor}.`.slice(0, 160);
 }

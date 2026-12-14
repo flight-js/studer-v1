@@ -11,7 +11,6 @@ export type Sted = { plass: number; navn: string; hvor: string; x: number; y: nu
 export type Rom = {
   nr: number;
   navn: string;
-  fakta: string;
   omrade: { x: number; y: number; b: number; h: number };
   dor: { x: number; y: number };
   steder: Sted[];
@@ -31,19 +30,17 @@ export const HOYDE = 230;
 
 // Faraoens grav, tegnet etter planen av graven til Tutankhamon (KV62): trapp og
 // gang ned til forkammeret, sidekammeret innenfor til venstre, gravkammeret
-// bak vokterstatuene og skattkammeret innerst. Faktaene er korte og
-// etterprøvbare (Howard Carter fant graven i november 1922).
+// bak vokterstatuene og skattkammeret innerst.
 export const GRAV: Kart = {
   id: "grav",
   navn: "Faraoens grav",
   bestemt: "graven",
-  ingress: "Fire kamre under Kongenes dal, fulle av gull og ting kongen skulle ha med seg etter døden.",
+  ingress: "Legg begrepene på steder i graven. Husk hvor de ligger, ellers kommer du deg ikke ut.",
   utgang: { x: 65, y: 10 },
   rom: [
     {
       nr: 1,
       navn: "Forkammeret",
-      fakta: "Da Howard Carter åpnet graven i november 1922, var forkammeret fullt av forgylte senger, kister og stridsvogner som var tatt fra hverandre.",
       omrade: { x: 30, y: 62, b: 180, h: 68 },
       dor: { x: 65, y: 62 },
       steder: [
@@ -57,7 +54,6 @@ export const GRAV: Kart = {
     {
       nr: 2,
       navn: "Sidekammeret",
-      fakta: "Sidekammeret var stappfullt av vin, mat, møbler og spill – alt kongen skulle trenge etter døden. Det ble tømt sist av alle rommene.",
       omrade: { x: 36, y: 158, b: 104, h: 62 },
       dor: { x: 58, y: 158 },
       steder: [
@@ -71,7 +67,6 @@ export const GRAV: Kart = {
     {
       nr: 3,
       navn: "Gravkammeret",
-      fakta: "Gravkammeret er det eneste rommet med malte vegger. Inne i de forgylte helligdommene lå sarkofagen, og innerst lå kongen med gullmasken.",
       omrade: { x: 222, y: 26, b: 72, h: 140 },
       dor: { x: 222, y: 96 },
       steder: [
@@ -85,7 +80,6 @@ export const GRAV: Kart = {
     {
       nr: 4,
       navn: "Skattkammeret",
-      fakta: "Ved inngangen til skattkammeret lå Anubis på vakt. Bak ham sto skrinet med krukkene til kongens indre organer, og kister fulle av små tjenerfigurer.",
       omrade: { x: 306, y: 58, b: 46, h: 92 },
       dor: { x: 306, y: 104 },
       steder: [

@@ -2430,23 +2430,24 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
 }
 
 /* ------------------------------------------------------------------
-   Escape room (components/escape). Fakkelen flakker svakt, stedet eleven
-   står ved pulserer, og navnet på stedet toner inn når fakkelen er framme.
+   Escape room (components/escape). Bare engangs- og løkkeanimasjoner her;
+   kortet som flyr og dørene som svinger opp, styres av GSAP i komponentene.
    ------------------------------------------------------------------ */
+/* Stedet eleven skal legge kortet på (eller svare på) puster. */
 @keyframes esc-puls {
   from {
     scale: 1;
-    opacity: 0.7;
+    opacity: 0.75;
   }
   to {
-    scale: 1.9;
+    scale: 2.1;
     opacity: 0;
   }
 }
 .esc-puls {
   transform-box: fill-box;
   transform-origin: center;
-  animation: esc-puls 1.6s var(--ease-out-soft) infinite;
+  animation: esc-puls 1.4s var(--ease-out-soft) infinite;
 }
 @keyframes esc-flakk {
   0%,
@@ -2466,6 +2467,29 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
 .esc-flakk {
   animation: esc-flakk 2.4s ease-in-out infinite;
 }
+/* Fakkelen holder på å slukne når eleven går inn i mørket. */
+@keyframes esc-sluknar {
+  0% {
+    opacity: 1;
+  }
+  12% {
+    opacity: 0.2;
+  }
+  22% {
+    opacity: 0.9;
+  }
+  38% {
+    opacity: 0.1;
+  }
+  60% {
+    opacity: 0.7;
+  }
+}
+.esc-sluknar {
+  animation:
+    esc-sluknar 1.4s linear both,
+    esc-flakk 2.4s ease-in-out 1.4s infinite;
+}
 @keyframes esc-etikett {
   from {
     opacity: 0;
@@ -2474,14 +2498,81 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
 .esc-etikett {
   animation: esc-etikett 250ms ease-out 420ms both;
 }
-/* Mens KI-forslagene lages: en rolig glans over plassholderne. */
-@keyframes esc-skimmer {
-  50% {
-    opacity: 0.55;
+/* Kortet har landet: en ring slår ut fra stedet, og stedet fylles. */
+@keyframes esc-land {
+  from {
+    scale: 0.7;
+    opacity: 0.95;
+  }
+  to {
+    scale: 2.8;
+    opacity: 0;
   }
 }
-.esc-skimmer {
-  animation: esc-skimmer 1.4s ease-in-out infinite;
+.esc-land {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: esc-land 650ms var(--ease-out-soft) both;
+}
+@keyframes esc-pop {
+  from {
+    scale: 0.7;
+  }
+}
+.esc-pop {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: esc-pop 380ms var(--ease-pop) both;
+}
+/* Introen: rommene kommer fram ett for ett, så stedene langs ruten. */
+@keyframes esc-rom-inn {
+  from {
+    opacity: 0;
+    scale: 0.96;
+  }
+}
+.esc-rom-inn {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: esc-rom-inn 700ms var(--ease-out-soft) both;
+  animation-delay: calc(var(--i, 0) * 110ms);
+}
+@keyframes esc-prikk {
+  from {
+    opacity: 0;
+    scale: 0.3;
+  }
+}
+.esc-prikk {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: esc-prikk 360ms var(--ease-pop) both;
+  animation-delay: calc(var(--fra, 500ms) + var(--i, 0) * 28ms);
+}
+/* Ute: dagslyset slår inn fra trappa, og ruten tegnes i gull innenfra og ut. */
+@keyframes esc-dagslys {
+  from {
+    scale: 0.2;
+    opacity: 1;
+  }
+  to {
+    scale: 5;
+    opacity: 0;
+  }
+}
+.esc-dagslys {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: esc-dagslys 1.6s var(--ease-out-soft) 250ms both;
+}
+@keyframes esc-rute {
+  from {
+    stroke-dashoffset: -1;
+  }
+}
+.esc-rute {
+  stroke-dasharray: 1 1;
+  animation: esc-rute 1.6s cubic-bezier(0.77, 0, 0.175, 1) 450ms both;
 }
 /* Døra er åpen: haken spretter inn én gang. */
 .esc-dor {
@@ -2490,10 +2581,18 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
 @media (prefers-reduced-motion: reduce) {
   .esc-puls,
   .esc-flakk,
-  .esc-skimmer {
+  .esc-sluknar,
+  .esc-land,
+  .esc-dagslys,
+  .esc-pop,
+  .esc-rom-inn,
+  .esc-prikk,
+  .esc-rute {
     animation: none;
   }
-  .esc-puls {
+  .esc-puls,
+  .esc-land,
+  .esc-dagslys {
     opacity: 0;
   }
   .esc-etikett {

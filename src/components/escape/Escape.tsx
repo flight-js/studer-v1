@@ -1,41 +1,36 @@
 "use client";
 
+import { gsap } from "gsap";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowRight, Check, Close, Lock, Pen, Pokal, Timer } from "@/components/icons";
+import { ArrowRight, Check, Close, Lock, Pokal, Timer } from "@/components/icons";
 import { Navnemerker } from "@/components/konkurranse/Navnemerke";
 import { formaterTid, type Toppplass } from "@/lib/konkurranse";
-import { GRAV, storForbokstav, type Kart } from "@/lib/escape/kart";
-import {
-  malScene,
-  nokkel,
-  type EscapeApi,
-  type Forslag,
-  type Palassinfo,
-  type Resultat,
-  type Scene,
-  type Scener,
-  type Start,
-  type Ting,
-} from "@/lib/escape/palass";
+import { GRAV, finnSted, storForbokstav, type Kart } from "@/lib/escape/kart";
+import { nokkel, type EscapeApi, type Palassinfo, type Resultat, type Start, type Ting } from "@/lib/escape/palass";
 import { stokk } from "@/lib/stokk";
 import { Plan, type Stedstatus } from "./Plan";
 
-// Escape room: et huskepalass for temaet. Første gang får eleven en kort
-// omvisning. Så, rom for rom: eleven legger et begrep på hvert sted og velger
-// en scene å se for seg (KI-forslag eller egen tekst), går gjennom rommet én
-// gang til, og må huske hva som lå hvor for å åpne døra. Til slutt går eleven
-// hele ruten ut i mørket og svarer på hva begrepene betyr.
+// Escape room: et huskepalass for temaet.
+//
+// Rom for rom legger eleven hvert begrep på et sted i graven: trykk på stedet
+// som lyser (eller på knappen), så flyr kortet dit. Eleven ser over rommet og
+// må huske hva som lå hvor for å låse opp døra videre. Etter fjerde rom
+// slukner fakkelen, og eleven går ruten baklengs ut og svarer på hva tingene
+// betyr.
 //
 // «Flukt på tid» (etter første flukt): bare dørene og finalen, på tid. Hver
 // feil gir 5 sekunder ekstra. Tiden måles av serveren.
+//
+// Bevegelsene: kameraet, fakkelen og dørene ligger i Plan.tsx; kortet som flyr
+// til stedet styres med GSAP her. Med redusert bevegelse hopper kortet rett
+// på plass.
 
 type Fase =
   | { t: "intro" }
   | { t: "starter" }
-  | { t: "omvisning"; rom: number }
   | { t: "lar"; rom: number; i: number }
-  | { t: "gjennomgang"; rom: number }
+  | { t: "sett"; rom: number }
   | { t: "dor"; rom: number }
   | { t: "apen"; rom: number }
   | { t: "morket" }
@@ -46,6 +41,50 @@ type Fase =
 type Feilmelding = { tekst: string; igjen?: () => void };
 
 const STRAFF_MS = 5000;
+const PRIMAR =
+  "group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark disabled:opacity-60";
+const roligBevegelse = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const nr = (i: number) => ({ "--i": i }) as React.CSSProperties;
+
+// Kortet løfter seg fra panelet og flyr i en bue ned på stedet i planen, der
+// det krymper til størrelsen på markøren. Løses når kortet har landet.
+function flyTil(fra: HTMLElement | null, til: Element | null, tekst: string, fly: HTMLElement | null): Promise<void> {
+  if (!fra || !til || !fly || roligBevegelse()) return Promise.resolve();
+  const a = fra.getBoundingClientRect();
+  const b = til.getBoundingClientRect();
+  const sx = a.left + a.width / 2;
+  const sy = a.top + a.height / 2;
+  const ex = b.left + b.width / 2;
+  const ey = b.top + b.height / 2;
+  // Kontrollpunktet ligger over begge, så kortet løftes før det faller på plass.
+  const kx = (sx + ex) / 2;
+  const ky = Math.min(sy, ey) - Math.max(70, Math.abs(sx - ex) * 0.3);
+  const slutt = Math.max(0.08, 40 / a.width);
+  fly.textContent = tekst;
+  gsap.set(fly, { display: "flex", width: a.width, height: a.height, x: sx, y: sy, xPercent: -50, yPercent: -50, scale: 1, rotation: 0, opacity: 1 });
+  const p = { t: 0 };
+  return new Promise((ferdig) => {
+    gsap.to(p, {
+      t: 1,
+      duration: 0.62,
+      ease: "power2.inOut",
+      onUpdate() {
+        const t = p.t;
+        const u = 1 - t;
+        gsap.set(fly, {
+          x: u * u * sx + 2 * u * t * kx + t * t * ex,
+          y: u * u * sy + 2 * u * t * ky + t * t * ey,
+          scale: 1 - (1 - slutt) * t,
+          rotation: -7 * Math.sin(Math.PI * t),
+        });
+      },
+      onComplete() {
+        gsap.to(fly, { opacity: 0, duration: 0.14, ease: "power1.out", onComplete: () => void gsap.set(fly, { display: "none" }) });
+        ferdig();
+      },
+    });
+  });
+}
 
 export function Escape({
   api,
@@ -63,19 +102,21 @@ export function Escape({
   const [fase, setFase] = useState<Fase>({ t: "intro" });
   const [info, setInfo] = useState<Palassinfo | null | undefined>(undefined);
   const [spill, setSpill] = useState<Start | null>(null);
-  const [scener, setScener] = useState<Scener>({});
-  const [forslag, setForslag] = useState<Record<number, Forslag | "laster">>({});
   const [medTid, setMedTid] = useState(false);
   const [feil, setFeil] = useState<Feilmelding | null>(null);
   // Feil per sted i hver dør (1–4) og i finalen (5), til oppsummeringen.
   const [dorfeil, setDorfeil] = useState<Record<number, number[]>>({});
   const [straffer, setStraffer] = useState(0);
   const [startet, setStartet] = useState(0);
-  // Rommene det er hentet forslag til i denne runden.
-  const hentet = useRef(new Set<number>());
   // Stedet fakkelen står ved under dørene og finalen.
   const [fokus, setFokus] = useState<{ rom: number; plass: number } | null>(null);
   const [svarstatus, setSvarstatus] = useState<Record<string, Stedstatus>>({});
+  // Kortet er i lufta, og stedet det sist landet på.
+  const [flyr, setFlyr] = useState(false);
+  const [landet, setLandet] = useState<string | null>(null);
+  const kortRef = useRef<HTMLDivElement>(null);
+  const planRef = useRef<HTMLDivElement>(null);
+  const flyRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let aktiv = true;
@@ -93,29 +134,8 @@ export function Escape({
     return [1, 2, 3, 4].map((r) => alle.filter((t) => t.rom === r).sort((a, b) => a.plass - b.plass));
   }, [spill]);
   const steder = useMemo(() => rom.flat().map((t) => ({ rom: t.rom, plass: t.plass })), [rom]);
-
-  // Forslag til scenene i et rom: én gang per rom og runde. Serveren lagrer dem,
-  // så et rom eleven har vært i før, koster ingen ny KI.
-  const hentForslag = useCallback(
-    (r: number) => {
-      if (!spill || r < 1 || r > 4 || hentet.current.has(r)) return;
-      hentet.current.add(r);
-      setForslag((f) => ({ ...f, [r]: "laster" }));
-      api
-        .forslag(spill.palass, r)
-        .then((svar) => setForslag((f) => ({ ...f, [r]: svar })))
-        .catch(() => setForslag((f) => ({ ...f, [r]: { forslag: {}, feil: "nett" } })));
-    },
-    [api, spill]
-  );
-
-  // Forslagene til rommet eleven er i, og til det neste, så de er klare.
-  const larerRom = fase.t === "lar" || fase.t === "omvisning" ? fase.rom : null;
-  useEffect(() => {
-    if (larerRom === null || medTid) return;
-    hentForslag(larerRom);
-    hentForslag(larerRom + 1);
-  }, [larerRom, medTid, hentForslag]);
+  // Finalen går ruten baklengs: fra skattkammeret og ut.
+  const utTing = useMemo(() => [...rom.flat()].reverse(), [rom]);
 
   const settStatus = useCallback((k: string, st: Stedstatus) => setSvarstatus((m) => ({ ...m, [k]: st })), []);
   const straff = useCallback(() => setStraffer((n) => n + 1), []);
@@ -125,17 +145,16 @@ export function Escape({
     setFase({ t: "starter" });
     try {
       const s = await api.start(temaId, kart.id, tid);
-      hentet.current = new Set();
       setSpill(s);
-      setScener(s.scener);
-      setForslag({});
       setFokus(null);
       setDorfeil({});
       setStraffer(0);
       setSvarstatus({});
+      setLandet(null);
+      setFlyr(false);
       setMedTid(tid);
       setStartet(performance.now());
-      setFase(tid ? { t: "dor", rom: 1 } : s.ny ? { t: "omvisning", rom: 1 } : { t: "lar", rom: 1, i: 0 });
+      setFase(tid ? { t: "dor", rom: 1 } : { t: "lar", rom: 1, i: 0 });
     } catch (e) {
       setFase({ t: "intro" });
       const melding = e instanceof Error ? e.message : "";
@@ -147,6 +166,19 @@ export function Escape({
             : "Fikk ikke åpnet graven. Sjekk nettet og prøv igjen.",
       });
     }
+  }
+
+  async function legg() {
+    if (fase.t !== "lar" || flyr) return;
+    const iRom = rom[fase.rom - 1];
+    const t = iRom[fase.i];
+    if (!t) return;
+    const k = nokkel(t.rom, t.plass);
+    setFlyr(true);
+    await flyTil(kortRef.current, planRef.current?.querySelector(`[data-sted="${k}"]`) ?? null, t.begrep, flyRef.current);
+    setFlyr(false);
+    setLandet(k);
+    setFase(fase.i + 1 < iRom.length ? { t: "lar", rom: fase.rom, i: fase.i + 1 } : { t: "sett", rom: fase.rom });
   }
 
   async function lagreDor(r: number, f: number[]) {
@@ -178,13 +210,6 @@ export function Escape({
     }
   }
 
-  function velgScene(t: Ting, scene: Scene) {
-    const k = nokkel(t.rom, t.plass);
-    if (scener[k]?.tekst === scene.tekst) return;
-    setScener((s) => ({ ...s, [k]: scene }));
-    if (spill) api.velgScene(spill.palass, t.rom, t.plass, scene).catch(() => setFeil({ tekst: "Fikk ikke lagret scenen. Den gjelder bare denne gangen." }));
-  }
-
   // ---------------------------------------------------------------- Visningen
 
   let planRom: number | null = null;
@@ -192,45 +217,57 @@ export function Escape({
   let etikett: string | null = null;
   let status: Record<string, Stedstatus> = {};
   let morke = false;
-  const stedNavn = (r: number, p: number) => kart.rom[r - 1]?.steder.find((s) => s.plass === p)?.navn ?? "";
+  let lyst = false;
+  let klikkbar: string | null = null;
+  const stedNavn = (r: number, p: number) => finnSted(kart, r, p)?.navn ?? "";
 
-  if (fase.t === "omvisning") {
-    planRom = fase.rom;
-    lampe = { dor: fase.rom };
-  } else if (fase.t === "lar") {
-    const t = rom[fase.rom - 1][fase.i];
+  if (fase.t === "lar") {
+    const iRom = rom[fase.rom - 1];
+    const t = iRom[fase.i];
     planRom = fase.rom;
     lampe = t ? { rom: t.rom, plass: t.plass } : null;
     etikett = t ? stedNavn(t.rom, t.plass) : null;
+    klikkbar = t && !flyr ? nokkel(t.rom, t.plass) : null;
     status = Object.fromEntries(
-      rom[fase.rom - 1].map((u, j) => [nokkel(u.rom, u.plass), j === fase.i ? "aktiv" : j < fase.i ? "klar" : "venter"])
+      iRom.map((u, j) => [nokkel(u.rom, u.plass), j < fase.i ? "klar" : j === fase.i ? "aktiv" : "venter"])
     );
-  } else if (fase.t === "gjennomgang") {
+  } else if (fase.t === "sett") {
+    // Fakkelen går bort til døra videre (i skattkammeret: siste sted).
+    const siste = rom[fase.rom - 1].at(-1);
     planRom = fase.rom;
-    lampe = { dor: fase.rom };
+    lampe = fase.rom < 4 ? { dor: fase.rom + 1 } : siste ? { rom: siste.rom, plass: siste.plass } : null;
+    lyst = true;
     status = Object.fromEntries(rom[fase.rom - 1].map((u) => [nokkel(u.rom, u.plass), "klar"]));
   } else if (fase.t === "dor" || fase.t === "finale") {
-    planRom = fokus?.rom ?? (fase.t === "dor" ? fase.rom : 1);
+    planRom = fokus?.rom ?? (fase.t === "dor" ? fase.rom : 4);
     lampe = fokus;
     etikett = fokus ? stedNavn(fokus.rom, fokus.plass) : null;
     status = svarstatus;
     morke = fase.t === "finale";
   } else if (fase.t === "apen") {
-    planRom = fase.rom < 4 ? fase.rom + 1 : 4;
-    lampe = fase.rom < 4 ? { dor: fase.rom + 1 } : { dor: 4 };
-  } else if (fase.t === "morket") {
-    planRom = null;
-    lampe = { dor: 4 };
+    lampe = fase.rom < 4 ? { dor: fase.rom + 1 } : "ut";
+  } else if (fase.t === "morket" || fase.t === "avslutter") {
+    lampe = fase.t === "morket" ? { dor: 4 } : "ut";
     morke = true;
   } else if (fase.t === "ferdig") {
     lampe = "ut";
   }
 
+  // Dørene som er låst opp: én per rom eleven er ferdig med.
+  const apne =
+    fase.t === "lar" || fase.t === "sett" || fase.t === "dor"
+      ? fase.rom - 1
+      : fase.t === "apen"
+        ? fase.rom
+        : fase.t === "intro" || fase.t === "starter"
+          ? 0
+          : 4;
+
   const iSpillet = fase.t !== "intro" && fase.t !== "starter" && fase.t !== "ferdig";
   const romNavn = planRom ? kart.rom[planRom - 1].navn : kart.navn;
   const beskrivelse = planRom
     ? `Plan over ${romNavn.toLowerCase()} i ${kart.navn.toLowerCase()}${etikett ? `. Fakkelen står ved ${etikett}.` : "."}`
-    : `Plan over ${kart.navn.toLowerCase()} med fire rom: ${kart.rom.map((r) => r.navn.toLowerCase()).join(", ")}.`;
+    : `Plan over ${kart.navn.toLowerCase()} med fire rom. ${apne} av 4 dører er åpne.`;
 
   return (
     <div className="fs-natt flex-1 flex flex-col bg-natt text-background">
@@ -249,27 +286,34 @@ export function Escape({
               {iSpillet && planRom ? `${kart.navn} · ${romNavn}` : kart.navn}
             </span>
           </div>
-          {iSpillet && medTid ? (
-            <Klokke startet={startet} straffer={straffer} />
-          ) : iSpillet ? (
-            <Romteller fase={fase} />
-          ) : null}
+          {iSpillet && (
+            <div className="flex items-center gap-4">
+              {medTid && <Klokke startet={startet} straffer={straffer} />}
+              <Dorer apne={apne} />
+            </div>
+          )}
         </div>
       </header>
 
+      {/* Kortet som flyr fra panelet til stedet i planen (styres av flyTil) */}
+      <div
+        ref={flyRef}
+        aria-hidden="true"
+        className="fixed left-0 top-0 z-50 hidden items-center justify-center rounded-2xl border border-lampe/60 bg-[#1f1b12] px-5 text-center text-2xl font-semibold text-lampe shadow-[0_0_40px_rgba(255,217,140,0.3)] pointer-events-none will-change-transform"
+      />
+
       {fase.t === "intro" || fase.t === "starter" ? (
-        <Intro
-          kart={kart}
-          info={info}
-          starter={fase.t === "starter"}
-          feil={feil}
-          onStart={start}
-          api={api}
-          temaId={temaId}
-        />
+        <Intro kart={kart} info={info} starter={fase.t === "starter"} feil={feil} onStart={start} api={api} temaId={temaId} />
       ) : (
-        <main id="innhold" className="flex-1 w-full max-w-6xl mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-10 lg:items-start">
-          <div className="lg:sticky lg:top-24 sm:rounded-2xl overflow-hidden sm:border border-natt-linje bg-natt">
+        <main
+          id="innhold"
+          className="flex-1 w-full max-w-6xl mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:grid lg:grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] lg:gap-10 lg:items-start"
+        >
+          {/* På mobil står planen fast øverst, så eleven ser den mens panelet skifter. */}
+          <div
+            ref={planRef}
+            className={`${fase.t === "ferdig" ? "relative" : "sticky top-16 z-30"} lg:sticky lg:top-24 sm:rounded-2xl overflow-hidden border-b sm:border border-natt-linje bg-natt`}
+          >
             <Plan
               kart={kart}
               rom={planRom}
@@ -278,13 +322,23 @@ export function Escape({
               lampe={lampe}
               etikett={etikett}
               morke={morke}
+              lyst={lyst}
               beskrivelse={beskrivelse}
+              modus={fase.t === "ferdig" ? "fri" : "spill"}
+              apne={apne}
+              inngang
+              klikkbar={klikkbar}
+              onSted={() => void legg()}
+              landet={landet}
             />
           </div>
 
           <div className="px-5 sm:px-0 pt-6 lg:pt-0 max-w-xl w-full mx-auto lg:mx-0">
             {feil && (
-              <div role="alert" className="mb-5 rounded-xl border border-[#d65252]/50 bg-[#2d1818] px-4 py-3 text-sm text-[#f2a7a3] flex items-center justify-between gap-3">
+              <div
+                role="alert"
+                className="mb-5 rounded-xl border border-[#d65252]/50 bg-[#2d1818] px-4 py-3 text-sm text-[#f2a7a3] flex items-center justify-between gap-3"
+              >
                 <span>{feil.tekst}</span>
                 {feil.igjen && (
                   <button type="button" onClick={feil.igjen} className="shrink-0 font-semibold underline underline-offset-4">
@@ -294,16 +348,6 @@ export function Escape({
               </div>
             )}
 
-            {fase.t === "omvisning" && (
-              <Omvisning
-                kart={kart}
-                rom={fase.rom}
-                antall={rom[fase.rom - 1].length}
-                onNeste={() => setFase(fase.rom < 4 ? { t: "omvisning", rom: fase.rom + 1 } : { t: "lar", rom: 1, i: 0 })}
-                onHopp={() => setFase({ t: "lar", rom: 1, i: 0 })}
-              />
-            )}
-
             {fase.t === "lar" && rom[fase.rom - 1][fase.i] && (
               <Lar
                 key={`${fase.rom}-${fase.i}`}
@@ -311,33 +355,26 @@ export function Escape({
                 ting={rom[fase.rom - 1][fase.i]}
                 nr={fase.i + 1}
                 av={rom[fase.rom - 1].length}
-                valgt={scener[nokkel(fase.rom, rom[fase.rom - 1][fase.i].plass)] ?? null}
-                forslag={forslag[fase.rom]}
-                onVelg={(scene) => velgScene(rom[fase.rom - 1][fase.i], scene)}
-                onNeste={() =>
-                  setFase(fase.i + 1 < rom[fase.rom - 1].length ? { t: "lar", rom: fase.rom, i: fase.i + 1 } : { t: "gjennomgang", rom: fase.rom })
-                }
+                forste={fase.rom === 1 && fase.i === 0}
+                flyr={flyr}
+                kortRef={kortRef}
+                onLegg={() => void legg()}
               />
             )}
 
-            {fase.t === "gjennomgang" && (
-              <Gjennomgang
+            {fase.t === "sett" && (
+              <Sett
                 kart={kart}
-                rom={fase.rom}
                 ting={rom[fase.rom - 1]}
-                scener={scener}
-                onTilbake={() => setFase({ t: "lar", rom: fase.rom, i: 0 })}
                 onDor={() => setFase({ t: "dor", rom: fase.rom })}
+                onPaNytt={() => setFase({ t: "lar", rom: fase.rom, i: 0 })}
               />
             )}
 
             {fase.t === "dor" && (
               <Sporsmalsrekke
                 key={`dor-${fase.rom}`}
-                tittel={
-                  fase.rom < 4 ? `Døra til ${kart.rom[fase.rom].navn.toLowerCase()} er låst` : "Døra ut av skattkammeret er låst"
-                }
-                ingress="Hva lå på hvert sted? Se scenen for deg før du velger."
+                tittel={fase.rom < 4 ? `Døra til ${kart.rom[fase.rom].navn.toLowerCase()}` : "Utgangen"}
                 sporsmal={dorsporsmal(kart, rom[fase.rom - 1])}
                 rask={medTid}
                 onFokus={setFokus}
@@ -361,7 +398,6 @@ export function Escape({
 
             {fase.t === "morket" && (
               <Morket
-                antall={steder.length}
                 onGa={() => {
                   setSvarstatus({});
                   setFokus(null);
@@ -373,9 +409,8 @@ export function Escape({
             {fase.t === "finale" && (
               <Sporsmalsrekke
                 key="finale"
-                tittel="Finn veien ut i mørket"
-                ingress="Hva betyr det som lå på hvert sted?"
-                sporsmal={finalesporsmal(kart, rom.flat())}
+                tittel="Ut i mørket"
+                sporsmal={finalesporsmal(kart, utTing)}
                 rask={medTid}
                 onFokus={setFokus}
                 onStatus={settStatus}
@@ -384,16 +419,17 @@ export function Escape({
               />
             )}
 
-            {fase.t === "avslutter" && <p className="text-background/70 py-10">Låser opp utgangen …</p>}
+            {fase.t === "avslutter" && <p className="text-background/60 py-10">Lagrer …</p>}
 
-            {fase.t === "ferdig" && spill && (
+            {fase.t === "ferdig" && (
               <Ferdig
                 kart={kart}
                 r={fase.r}
                 forsteGang={fase.forsteGang}
-                ting={rom.flat()}
-                scener={scener}
-                dorfeil={dorfeil}
+                bommet={rom.flat().filter((t) => {
+                  const iRom = rom[t.rom - 1].indexOf(t);
+                  return (dorfeil[t.rom]?.[iRom] ?? 0) > 0 || (dorfeil[5]?.[utTing.indexOf(t)] ?? 0) > 0;
+                })}
                 tilbake={tilbake}
                 onTid={() => start(true)}
                 api={api}
@@ -407,13 +443,76 @@ export function Escape({
   );
 }
 
-// ---------------------------------------------------------------- Toppen
+// ---------------------------------------------------------------- Småbiter
 
-function Romteller({ fase }: { fase: Fase }) {
-  // Når døra er åpen, viser planen allerede neste rom – telleren følger planen.
-  const r = "rom" in fase ? (fase.t === "apen" ? Math.min(fase.rom + 1, 4) : fase.rom) : null;
-  const tekst = fase.t === "finale" || fase.t === "morket" ? "Utgangen" : r ? `Rom ${r} av 4` : "";
-  return <span className="text-sm font-semibold text-background/60 tabular-nums whitespace-nowrap">{tekst}</span>;
+// Overskrift som kommer ord for ord (samme bevegelse som pulten ved
+// innloggingen). Skjermlesere får hele teksten fra sr-only-kopien.
+function Ord({ tekst }: { tekst: string }) {
+  const ord = tekst.split(" ");
+  return (
+    <>
+      <span className="sr-only">{tekst}</span>
+      <span aria-hidden="true">
+        {ord.map((o, i) => (
+          <span key={i}>
+            <span className="ord-maske">
+              <span className="pult-ord" style={nr(i)}>
+                {o}
+              </span>
+            </span>
+            {i < ord.length - 1 && " "}
+          </span>
+        ))}
+      </span>
+    </>
+  );
+}
+
+// Tallet teller opp fra null når det vises. Uten JavaScript og med redusert
+// bevegelse står sluttallet der fra start.
+function Telling({ til, foran = "" }: { til: number; foran?: string }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || roligBevegelse()) return;
+    const p = { n: 0 };
+    el.textContent = `${foran}0`;
+    const tw = gsap.to(p, {
+      n: til,
+      duration: 1.1,
+      delay: 0.45,
+      ease: "power2.out",
+      onUpdate: () => {
+        el.textContent = `${foran}${Math.round(p.n)}`;
+      },
+    });
+    return () => {
+      tw.kill();
+      el.textContent = `${foran}${til}`;
+    };
+  }, [til, foran]);
+  return (
+    <span ref={ref}>
+      {foran}
+      {til}
+    </span>
+  );
+}
+
+// Dørene i headeren: fylt når den er låst opp.
+function Dorer({ apne }: { apne: number }) {
+  return (
+    <span role="img" aria-label={`${apne} av 4 dører åpne`} className="flex items-center gap-1.5">
+      {[1, 2, 3, 4].map((n) => (
+        <span
+          key={n}
+          className={`size-2 rounded-full transition-[background-color,box-shadow] duration-500 ${
+            n <= apne ? "bg-lampe shadow-[0_0_8px_rgba(255,217,140,0.7)]" : "border border-lampe/45"
+          }`}
+        />
+      ))}
+    </span>
+  );
 }
 
 function Klokke({ startet, straffer }: { startet: number; straffer: number }) {
@@ -451,34 +550,22 @@ function Intro({
 }) {
   const laster = info === undefined;
   return (
-    <main id="innhold" className="flex-1 w-full max-w-6xl mx-auto px-5 sm:px-8 pt-8 sm:pt-14 pb-24 grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] gap-10 lg:gap-14 items-start">
-      <div className="flex flex-col gap-6 rise order-2 lg:order-1">
+    <main
+      id="innhold"
+      className="flex-1 w-full max-w-6xl mx-auto px-5 sm:px-8 pt-6 sm:pt-12 pb-24 grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] gap-8 lg:gap-14 items-center"
+    >
+      <div className="order-2 lg:order-1 flex flex-col gap-6">
         <div className="flex flex-col gap-3">
-          <p className="text-sm font-medium text-background/60">Escape room</p>
-          <h1 className="font-display text-5xl sm:text-6xl font-semibold tracking-[-0.025em] leading-[1.02]">{kart.navn}</h1>
-          <p className="text-lg text-background/75 leading-relaxed max-w-[46ch]">{kart.ingress}</p>
+          <p className="pult-inn text-sm font-medium text-lampe" style={nr(0)}>
+            Escape room
+          </p>
+          <h1 className="font-display text-5xl sm:text-7xl font-semibold tracking-[-0.03em] leading-[0.98]">
+            <Ord tekst={kart.navn} />
+          </h1>
+          <p className="pult-inn text-lg text-background/75 leading-relaxed max-w-[40ch]" style={nr(2)}>
+            {kart.ingress}
+          </p>
         </div>
-
-        <ol className="flex flex-col gap-4 border-t border-natt-linje pt-6">
-          {[
-            ["Legg begrepene", "Hvert begrep i temaet får et fast sted i ett av de fire rommene."],
-            ["Se det for deg", "Velg en rar, levende scene på hvert sted – eller skriv din egen."],
-            ["Kom deg ut", "Dørene åpnes bare når du husker hva som lå hvor. Til slutt går du ruten ut i mørket."],
-          ].map(([tittel, tekst], i) => (
-            <li key={tittel} className="flex gap-4">
-              <span className="font-display italic text-lampe text-xl leading-none w-5 shrink-0 pt-0.5">{i + 1}</span>
-              <span className="flex flex-col gap-0.5">
-                <span className="font-semibold">{tittel}</span>
-                <span className="text-sm text-background/65">{tekst}</span>
-              </span>
-            </li>
-          ))}
-        </ol>
-
-        <p className="text-sm text-background/55">
-          Huskepalass, eller loci-metoden, er en husketeknikk fra antikken: du knytter det du skal huske til steder du går
-          gjennom i tankene.
-        </p>
 
         {feil && (
           <p role="alert" className="rounded-xl border border-[#d65252]/50 bg-[#2d1818] px-4 py-3 text-sm text-[#f2a7a3]">
@@ -486,12 +573,12 @@ function Intro({
           </p>
         )}
 
-        <div className="flex flex-wrap items-center gap-3">
+        <div className="pult-inn flex flex-wrap items-center gap-3" style={nr(3)}>
           <button
             type="button"
             disabled={laster || starter}
             onClick={() => onStart(false)}
-            className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-6 py-3.5 text-[15px] font-semibold hover:bg-merke-dark disabled:opacity-60"
+            className={`${PRIMAR} px-6 py-3.5 text-[15px]`}
           >
             {starter ? "Åpner graven …" : info ? `Gå inn i ${kart.bestemt} igjen` : `Gå inn i ${kart.bestemt}`}
             <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -508,274 +595,100 @@ function Intro({
             </button>
           )}
         </div>
-        {info && !info.fullfort && (
-          <p className="text-sm text-background/55">
-            Palasset ditt har {info.antall} steder. Når du har kommet deg ut én gang, kan du løpe på tid.
-          </p>
-        )}
         {info?.fullfort && <Toppliste api={api} temaId={temaId} kart={kart} />}
       </div>
 
-      <div className="order-1 lg:order-2 rise rounded-2xl overflow-hidden border border-natt-linje" style={{ animationDelay: "80ms" }}>
-        <Plan kart={kart} rom={null} steder={kart.rom.flatMap((r) => r.steder.map((s) => ({ rom: r.nr, plass: s.plass })))} beskrivelse={`Plan over ${kart.navn.toLowerCase()} med fire rom.`} />
+      <div className="order-1 lg:order-2 rounded-2xl overflow-hidden border border-natt-linje">
+        <Plan
+          kart={kart}
+          rom={null}
+          modus="oversikt"
+          apne={0}
+          steder={kart.rom.flatMap((r) => r.steder.map((s) => ({ rom: r.nr, plass: s.plass })))}
+          beskrivelse={`Plan over ${kart.navn.toLowerCase()} med fire rom.`}
+        />
       </div>
     </main>
   );
 }
 
-// ---------------------------------------------------------------- Omvisningen
-
-function Omvisning({
-  kart,
-  rom,
-  antall,
-  onNeste,
-  onHopp,
-}: {
-  kart: Kart;
-  rom: number;
-  antall: number;
-  onNeste: () => void;
-  onHopp: () => void;
-}) {
-  const r = kart.rom[rom - 1];
-  return (
-    <section key={rom} aria-labelledby="omvisning" className="flex flex-col gap-4 rise-rask">
-      <p className="text-sm text-background/60">Omvisning · rom {rom} av 4</p>
-      <h2 id="omvisning" className="font-display text-4xl font-semibold tracking-[-0.02em]">
-        {r.navn}
-      </h2>
-      <p className="text-[17px] leading-relaxed text-background/80">{r.fakta}</p>
-      <p className="text-sm text-background/55">Her legger du {antall} begreper.</p>
-      <div className="flex flex-wrap items-center gap-4 pt-2">
-        <button
-          type="button"
-          onClick={onNeste}
-          className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark"
-        >
-          {rom < 4 ? `Videre til ${kart.rom[rom].navn.toLowerCase()}` : "Start i forkammeret"}
-          <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
-        </button>
-        {rom < 4 && (
-          <button type="button" onClick={onHopp} className="text-sm font-semibold text-background/60 hover:text-background">
-            Hopp over omvisningen
-          </button>
-        )}
-      </div>
-    </section>
-  );
-}
-
-// ---------------------------------------------------------------- Legg et begrep og velg scene
+// ---------------------------------------------------------------- Legg kortet på plass
 
 function Lar({
   kart,
   ting,
-  nr,
+  nr: plassNr,
   av,
-  valgt,
-  forslag,
-  onVelg,
-  onNeste,
+  forste,
+  flyr,
+  kortRef,
+  onLegg,
 }: {
   kart: Kart;
   ting: Ting;
   nr: number;
   av: number;
-  valgt: Scene | null;
-  forslag: Forslag | "laster" | undefined;
-  onVelg: (s: Scene) => void;
-  onNeste: () => void;
+  forste: boolean;
+  flyr: boolean;
+  kortRef: React.RefObject<HTMLDivElement | null>;
+  onLegg: () => void;
 }) {
-  const rom = kart.rom[ting.rom - 1];
-  const sted = rom.steder.find((s) => s.plass === ting.plass)!;
-  const laster = forslag === "laster" || (forslag === undefined && !valgt);
-  const svar = forslag && forslag !== "laster" ? forslag : null;
-  const kiForslag = svar?.forslag[String(ting.plass)] ?? [];
-  // Uten KI-forslag (grense, nett eller feil) får eleven en enkel scene å starte med.
-  const alternativer = laster ? [] : kiForslag.length ? kiForslag : svar ? [malScene(ting, sted.hvor)] : [];
-  const [skriver, setSkriver] = useState(valgt?.kilde === "egen");
-  const [egen, setEgen] = useState(valgt?.kilde === "egen" ? valgt.tekst : "");
-  const egenRen = egen.replace(/\s+/g, " ").trim();
-
-  // En lagret scene som ikke er blant forslagene, vises øverst.
-  const visteValg = valgt && valgt.kilde !== "egen" && !alternativer.includes(valgt.tekst) ? [valgt.tekst, ...alternativer] : alternativer;
-  const kanGaVidere = !!valgt || (skriver && egenRen.length >= 3);
-
-  function videre() {
-    if (skriver && egenRen.length >= 3) onVelg({ tekst: egenRen, kilde: "egen" });
-    onNeste();
-  }
-
+  const sted = finnSted(kart, ting.rom, ting.plass)!;
   return (
-    <section aria-labelledby="sted-navn" className="flex flex-col gap-5 rise-rask">
-      <div className="flex flex-col gap-1.5">
-        <p className="text-sm text-background/60">
-          {rom.navn} · sted {nr} av {av}
-        </p>
-        <h2 id="sted-navn" className="font-display text-4xl font-semibold tracking-[-0.02em] first-letter:uppercase">
-          {sted.navn}
-        </h2>
-      </div>
-
-      <div className="rounded-2xl border border-lampe/25 bg-lampe/[0.06] px-5 py-4 flex flex-col gap-1">
-        <span className="text-xs font-medium text-lampe/80">{ting.type === "formel" ? "Formelen du legger her" : "Begrepet du legger her"}</span>
-        <span className="text-2xl font-semibold text-lampe hyphens-auto" lang="nb">
+    <section aria-labelledby="lar-begrep" className="flex flex-col gap-5">
+      <p className="text-sm text-background/55 tabular-nums">
+        {kart.rom[ting.rom - 1].navn} · {plassNr}/{av}
+      </p>
+      <div
+        ref={kortRef}
+        className={`rise-rask rounded-2xl border border-lampe/35 bg-[#1f1b12] px-5 py-5 flex flex-col gap-1.5 shadow-[0_0_40px_rgba(255,217,140,0.08)] transition-opacity duration-100 ${
+          flyr ? "opacity-0" : ""
+        }`}
+      >
+        <h2 id="lar-begrep" lang="nb" className="text-[28px] font-semibold leading-tight text-lampe hyphens-auto">
           {ting.begrep}
-        </span>
-        <span className="text-[15px] text-background/80">{ting.betydning}</span>
+        </h2>
+        <p className="text-[15px] text-background/80">{ting.betydning}</p>
       </div>
-
-      <div className="flex flex-col gap-3">
-        <h3 className="text-sm font-semibold">Velg en scene og se den for deg {sted.hvor}</h3>
-        {laster ? (
-          <div className="flex flex-col gap-2.5" aria-busy="true">
-            <p className="text-sm text-background/55">Lager forslag til scener …</p>
-            {[0, 1, 2].map((i) => (
-              <div key={i} className="h-[68px] rounded-xl bg-natt-hevet border border-natt-linje esc-skimmer" />
-            ))}
-          </div>
-        ) : (
-          <div role="radiogroup" aria-label="Scener" className="flex flex-col gap-2.5">
-            {svar && !kiForslag.length && (
-              <p className="text-sm text-background/55">
-                {svar.grense
-                  ? "Du har brukt opp KI-forslagene for i dag. Her er en enkel scene – eller skriv din egen."
-                  : "Fikk ikke laget forslag nå. Her er en enkel scene – eller skriv din egen."}
-              </p>
-            )}
-            {visteValg.map((tekst) => {
-              const er = !skriver && valgt?.tekst === tekst;
-              return (
-                <button
-                  key={tekst}
-                  type="button"
-                  role="radio"
-                  aria-checked={er}
-                  onClick={() => {
-                    setSkriver(false);
-                    onVelg({ tekst, kilde: "ki" });
-                  }}
-                  className={`group flex items-start gap-3 text-left rounded-xl border px-4 py-3.5 transition-[border-color,background-color] duration-150 ${
-                    er ? "border-lampe bg-lampe/[0.09]" : "border-natt-linje bg-natt-hevet hover:border-lampe/45"
-                  }`}
-                >
-                  <span
-                    aria-hidden="true"
-                    className={`mt-1 size-4 shrink-0 rounded-full border-[1.5px] flex items-center justify-center ${er ? "border-lampe bg-lampe" : "border-background/35"}`}
-                  >
-                    {er && <Check size={10} className="text-natt" />}
-                  </span>
-                  <span className="font-display italic text-[17px] leading-snug text-background/90">{tekst}</span>
-                </button>
-              );
-            })}
-            {skriver ? (
-              <div className="flex flex-col gap-2 rounded-xl border border-lampe bg-lampe/[0.06] p-3">
-                <label htmlFor="egen-scene" className="text-sm font-semibold">
-                  Din egen scene
-                </label>
-                <textarea
-                  id="egen-scene"
-                  value={egen}
-                  onChange={(e) => setEgen(e.target.value.slice(0, 160))}
-                  maxLength={160}
-                  rows={3}
-                  autoFocus
-                  placeholder={`Hva skjer ${sted.hvor}? Jo rarere, jo bedre.`}
-                  className="w-full resize-none rounded-lg bg-natt border border-natt-linje px-3 py-2 font-display italic text-[17px] leading-snug text-background placeholder:text-background/35 placeholder:not-italic placeholder:font-body placeholder:text-sm"
-                />
-                <span className="self-end text-xs tabular-nums text-background/45">{egen.length} / 160</span>
-              </div>
-            ) : (
-              <button
-                type="button"
-                onClick={() => setSkriver(true)}
-                className="inline-flex items-center gap-2 self-start rounded-lg px-1 py-1 text-sm font-semibold text-lampe hover:text-merke"
-              >
-                <Pen size={15} />
-                Skriv din egen
-              </button>
-            )}
-          </div>
-        )}
-      </div>
-
-      <div className="pt-1">
-        <button
-          type="button"
-          disabled={!kanGaVidere}
-          onClick={videre}
-          className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark disabled:opacity-45 disabled:cursor-not-allowed"
-        >
-          {nr < av ? "Neste sted" : "Gå gjennom rommet"}
+      <div className="flex flex-col items-start gap-2.5">
+        <button type="button" onClick={onLegg} disabled={flyr} autoFocus={!forste} className={PRIMAR}>
+          Legg {sted.hvor}
           <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
         </button>
+        {forste && <p className="text-sm text-background/55">… eller trykk på stedet som lyser.</p>}
       </div>
     </section>
   );
 }
 
-// ---------------------------------------------------------------- Gå gjennom rommet
+// ---------------------------------------------------------------- Se over rommet
 
-function Gjennomgang({
-  kart,
-  rom,
-  ting,
-  scener,
-  onTilbake,
-  onDor,
-}: {
-  kart: Kart;
-  rom: number;
-  ting: Ting[];
-  scener: Scener;
-  onTilbake: () => void;
-  onDor: () => void;
-}) {
+function Sett({ kart, ting, onDor, onPaNytt }: { kart: Kart; ting: Ting[]; onDor: () => void; onPaNytt: () => void }) {
   return (
-    <section aria-labelledby="gjennomgang" className="flex flex-col gap-5 rise-rask">
-      <div className="flex flex-col gap-1.5">
-        <p className="text-sm text-background/60">{kart.rom[rom - 1].navn}</p>
-        <h2 id="gjennomgang" className="font-display text-4xl font-semibold tracking-[-0.02em]">
-          Gå gjennom rommet én gang til
-        </h2>
-        <p className="text-background/70">Neste dør er låst. Følg ruten og se hver scene for deg.</p>
-      </div>
-      <ol className="flex flex-col border-t border-natt-linje">
-        {ting.map((t) => {
-          const sted = kart.rom[rom - 1].steder.find((s) => s.plass === t.plass)!;
-          return (
-            <li key={t.plass} className="flex gap-3.5 border-b border-natt-linje py-3.5">
-              <span className="mt-0.5 size-6 shrink-0 rounded-full border border-lampe text-lampe text-xs font-bold flex items-center justify-center">
-                {t.plass}
-              </span>
-              <span className="flex flex-col gap-1 min-w-0">
-                <span className="text-sm">
-                  <span className="text-background/60">{storForbokstav(sted.hvor)}:</span>{" "}
-                  <span className="font-semibold text-lampe">{t.begrep}</span>
-                </span>
-                {scener[nokkel(t.rom, t.plass)] && (
-                  <span className="font-display italic text-[15px] leading-snug text-background/75">
-                    {scener[nokkel(t.rom, t.plass)].tekst}
-                  </span>
-                )}
-              </span>
-            </li>
-          );
-        })}
+    <section aria-labelledby="sett" className="flex flex-col gap-5">
+      <h2 id="sett" className="font-display text-4xl font-semibold tracking-[-0.02em]">
+        <Ord tekst="Husk hvor de ligger" />
+      </h2>
+      <ol className="flex flex-col gap-2">
+        {ting.map((t, i) => (
+          <li key={t.plass} className="pult-inn flex items-center gap-3" style={nr(i + 1)}>
+            <span className="size-7 shrink-0 rounded-full bg-lampe text-natt text-xs font-bold flex items-center justify-center">
+              {t.plass}
+            </span>
+            <span className="min-w-0">
+              <span className="font-semibold text-lampe">{t.begrep}</span>
+              <span className="text-sm text-background/50"> · {finnSted(kart, t.rom, t.plass)?.navn}</span>
+            </span>
+          </li>
+        ))}
       </ol>
-      <div className="flex flex-wrap items-center gap-4">
-        <button
-          type="button"
-          onClick={onDor}
-          className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark"
-        >
+      <div className="pult-inn flex flex-wrap items-center gap-4 pt-1" style={nr(ting.length + 1)}>
+        <button type="button" onClick={onDor} autoFocus className={PRIMAR}>
           <Lock size={16} />
-          Til døra
+          Lås opp døra
         </button>
-        <button type="button" onClick={onTilbake} className="text-sm font-semibold text-background/60 hover:text-background">
-          Bytt scener
+        <button type="button" onClick={onPaNytt} className="text-sm font-semibold text-background/60 hover:text-background">
+          Legg dem på nytt
         </button>
       </div>
     </section>
@@ -787,7 +700,6 @@ function Gjennomgang({
 type Sporsmal = {
   rom: number;
   plass: number;
-  overskrift: string;
   tekst: string;
   alternativer: string[];
   riktig: string;
@@ -797,33 +709,27 @@ type Sporsmal = {
 function dorsporsmal(kart: Kart, ting: Ting[]): Sporsmal[] {
   // Samme rekkefølge på alternativene gjennom hele døra, så eleven finner dem igjen.
   const alternativer = stokk([...new Set(ting.map((t) => t.begrep))]);
-  return ting.map((t, i) => {
-    const sted = kart.rom[t.rom - 1].steder.find((s) => s.plass === t.plass)!;
-    return {
-      rom: t.rom,
-      plass: t.plass,
-      overskrift: `Sted ${i + 1} av ${ting.length}`,
-      tekst: `Hva lå ${sted.hvor}?`,
-      alternativer,
-      riktig: t.begrep,
-      etterpa: t.betydning,
-    };
-  });
+  return ting.map((t) => ({
+    rom: t.rom,
+    plass: t.plass,
+    tekst: `Hva lå ${finnSted(kart, t.rom, t.plass)?.hvor}?`,
+    alternativer,
+    riktig: t.begrep,
+    etterpa: t.betydning,
+  }));
 }
 
 // Fire betydninger å velge mellom: den riktige og tre andre fra palasset,
 // helst av samme slag (formler med formler).
 function finalesporsmal(kart: Kart, ting: Ting[]): Sporsmal[] {
-  return ting.map((t, i) => {
-    const sted = kart.rom[t.rom - 1].steder.find((s) => s.plass === t.plass)!;
+  return ting.map((t) => {
     const andre = (lik: boolean) =>
       stokk(ting.filter((u) => u !== t && (u.type === t.type) === lik && u.betydning !== t.betydning).map((u) => u.betydning));
     const lure = [...new Set([...andre(true), ...andre(false)])].slice(0, 3);
     return {
       rom: t.rom,
       plass: t.plass,
-      overskrift: `${kart.rom[t.rom - 1].navn} · ${i + 1} av ${ting.length}`,
-      tekst: `Hva betyr det som lå ${sted.hvor}?`,
+      tekst: `Hva betyr det som lå ${finnSted(kart, t.rom, t.plass)?.hvor}?`,
       alternativer: stokk([t.betydning, ...lure]),
       riktig: t.betydning,
       etterpa: t.begrep,
@@ -833,7 +739,6 @@ function finalesporsmal(kart: Kart, ting: Ting[]): Sporsmal[] {
 
 function Sporsmalsrekke({
   tittel,
-  ingress,
   sporsmal,
   rask,
   onFokus,
@@ -842,7 +747,6 @@ function Sporsmalsrekke({
   onFerdig,
 }: {
   tittel: string;
-  ingress: string;
   sporsmal: Sporsmal[];
   rask: boolean;
   onFokus: (f: { rom: number; plass: number }) => void;
@@ -899,19 +803,18 @@ function Sporsmalsrekke({
 
   if (!s) return null;
   return (
-    <section aria-labelledby="dor-tittel" className="flex flex-col gap-5">
-      <div className="flex flex-col gap-1.5">
+    <section aria-labelledby="dor-tittel" className="flex flex-col gap-4">
+      <div className="flex items-center justify-between gap-3">
         <h2 id="dor-tittel" className="text-sm font-semibold text-lampe inline-flex items-center gap-2">
           <Lock size={15} />
           {tittel}
         </h2>
-        <p className="text-sm text-background/60">{ingress}</p>
+        <span className="text-sm tabular-nums text-background/50">
+          {i + 1}/{liste.length}
+        </span>
       </div>
       <div key={i} className="flex flex-col gap-4 rise-rask">
-        <div className="flex flex-col gap-1">
-          <p className="text-sm text-background/55">{s.overskrift}</p>
-          <p className="font-display text-3xl font-semibold tracking-[-0.02em] leading-tight">{s.tekst}</p>
-        </div>
+        <p className="font-display text-3xl font-semibold tracking-[-0.02em] leading-tight">{s.tekst}</p>
         <div className="grid gap-2.5">
           {s.alternativer.map((alt) => {
             const erBom = bom.has(alt);
@@ -937,9 +840,7 @@ function Sporsmalsrekke({
         </div>
         <p aria-live="polite" className={`min-h-6 text-sm ${riktig ? "text-[#8bd9b1]" : "text-[#f2a7a3]"}`}>
           {riktig ? (
-            <>
-              <span className="font-semibold">{s.riktig === s.etterpa ? "Riktig." : `Riktig: ${s.etterpa}`}</span>
-            </>
+            <span className="font-semibold">{s.riktig === s.etterpa ? "Riktig." : `Riktig: ${s.etterpa}`}</span>
           ) : (
             melding
           )}
@@ -950,25 +851,23 @@ function Sporsmalsrekke({
 }
 
 function Apen({ kart, rom, feil, onVidere }: { kart: Kart; rom: number; feil: number; onVidere: () => void }) {
+  const neste = rom < 4 ? kart.rom[rom] : null;
   return (
-    <section aria-labelledby="apen" className="flex flex-col gap-4 rise-rask">
+    <section aria-labelledby="apen" className="flex flex-col gap-4">
       <span className="esc-dor inline-flex size-12 items-center justify-center rounded-2xl bg-lampe/15 text-lampe" aria-hidden="true">
         <Check size={24} />
       </span>
       <h2 id="apen" className="font-display text-4xl font-semibold tracking-[-0.02em]">
-        Døra er åpen
+        <Ord tekst={neste ? "Døra er åpen" : "Utgangen er åpen"} />
       </h2>
-      <p className="text-background/75">
-        {feil === 0 ? "Alt riktig på første forsøk." : `${feil === 1 ? "Én feil" : `${feil} feil`} underveis – men du husket det til slutt.`}{" "}
-        {rom < 4 ? `Neste rom er ${kart.rom[rom].navn.toLowerCase()}.` : "Men fakkelen holder på å brenne ut."}
-      </p>
-      <div className="pt-1">
-        <button
-          type="button"
-          onClick={onVidere}
-          className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark"
-        >
-          {rom < 4 ? `Gå inn i ${kart.rom[rom].navn.toLowerCase()}` : "Finn veien ut"}
+      {feil === 0 && (
+        <p className="pult-inn text-sm font-semibold text-lampe" style={nr(2)}>
+          Alt riktig på første forsøk.
+        </p>
+      )}
+      <div className="pult-inn pt-1" style={nr(3)}>
+        <button type="button" onClick={onVidere} autoFocus className={PRIMAR}>
+          {neste ? `Inn i ${neste.navn.toLowerCase()}` : "Videre"}
           <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
         </button>
       </div>
@@ -976,22 +875,17 @@ function Apen({ kart, rom, feil, onVidere }: { kart: Kart; rom: number; feil: nu
   );
 }
 
-function Morket({ antall, onGa }: { antall: number; onGa: () => void }) {
+function Morket({ onGa }: { onGa: () => void }) {
   return (
-    <section aria-labelledby="morket" className="flex flex-col gap-4 rise-rask">
+    <section aria-labelledby="morket" className="flex flex-col gap-4">
       <h2 id="morket" className="font-display text-4xl font-semibold tracking-[-0.02em]">
-        Finn veien ut i mørket
+        <Ord tekst="Fakkelen brenner ut" />
       </h2>
-      <p className="text-[17px] leading-relaxed text-background/80">
-        Fakkelen har nesten brent ut. Gå hele ruten tilbake til utgangen, alle {antall} stedene. På hvert sted: hva betyr
-        det som lå der?
+      <p className="pult-inn text-[17px] text-background/75" style={nr(3)}>
+        Gå ut igjen. Hva betyr det som lå på hvert sted?
       </p>
-      <div className="pt-1">
-        <button
-          type="button"
-          onClick={onGa}
-          className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark"
-        >
+      <div className="pult-inn pt-1" style={nr(4)}>
+        <button type="button" onClick={onGa} autoFocus className={PRIMAR}>
           Gå
           <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
         </button>
@@ -1006,9 +900,7 @@ function Ferdig({
   kart,
   r,
   forsteGang,
-  ting,
-  scener,
-  dorfeil,
+  bommet,
   tilbake,
   onTid,
   api,
@@ -1017,91 +909,75 @@ function Ferdig({
   kart: Kart;
   r: Resultat;
   forsteGang: boolean;
-  ting: Ting[];
-  scener: Scener;
-  dorfeil: Record<number, number[]>;
+  bommet: Ting[];
   tilbake: string;
   onTid: () => void;
   api: EscapeApi;
   temaId: string;
 }) {
-  // Stedene eleven bommet på, i en dør eller i finalen.
-  const bommet = ting.filter((t) => {
-    const iRom = ting.filter((u) => u.rom === t.rom).indexOf(t);
-    return (dorfeil[t.rom]?.[iRom] ?? 0) > 0 || (dorfeil[5]?.[ting.indexOf(t)] ?? 0) > 0;
-  });
-  const nyRekord = r.teller && (r.forrigeBeste === null || r.tidMs < r.forrigeBeste);
+  const nyRekord = r.teller && r.forrigeBeste !== null && r.tidMs < r.forrigeBeste;
+  const poeng = r.poeng + r.bonus;
 
   return (
-    <section aria-labelledby="ute" className="flex flex-col gap-6 rise">
+    <section aria-labelledby="ute" className="flex flex-col gap-6">
       <div className="flex flex-col gap-2">
-        <p className="text-sm text-lampe">{r.feilfri ? "Feilfri flukt" : "Du er ute"}</p>
+        {r.feilfri && (
+          <p className="pult-inn text-sm font-semibold text-lampe" style={nr(0)}>
+            Feilfri flukt
+          </p>
+        )}
         <h2 id="ute" className="font-display text-5xl font-semibold tracking-[-0.025em] leading-[1.02]">
-          Du kom deg ut!
+          <Ord tekst="Du kom deg ut!" />
         </h2>
       </div>
 
-      <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-natt-linje bg-natt-linje">
+      <dl className="pult-inn grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-natt-linje bg-natt-linje" style={nr(3)}>
         <div className="bg-natt-hevet px-4 py-3.5 flex flex-col gap-0.5">
           <dt className="text-xs text-background/55">Riktig på første forsøk</dt>
           <dd className="text-2xl font-semibold tabular-nums">
-            {r.riktige} <span className="text-base font-medium text-background/50">av {r.av}</span>
+            <Telling til={r.riktige} /> <span className="text-base font-medium text-background/50">av {r.av}</span>
           </dd>
         </div>
         <div className="bg-natt-hevet px-4 py-3.5 flex flex-col gap-0.5">
           <dt className="text-xs text-background/55">{r.teller ? "Tid" : "Poeng"}</dt>
           <dd className="text-2xl font-semibold tabular-nums text-lampe">
-            {r.teller ? formaterTid(r.tidMs) : `+${r.poeng + r.bonus}`}
+            {r.teller ? formaterTid(r.tidMs) : <Telling til={poeng} foran="+" />}
           </dd>
         </div>
       </dl>
 
-      <div className="flex flex-col gap-2 text-[15px] text-background/80">
-        {r.teller && nyRekord && r.forrigeBeste !== null && <p>Ny rekord! Forrige beste var {formaterTid(r.forrigeBeste)}.</p>}
-        {r.teller && r.poeng + r.bonus > 0 && <p>+{r.poeng + r.bonus} poeng.</p>}
-        {r.bonus > 0 && <p>15 av poengene er bonus for feilfri flukt.</p>}
-        {r.poeng + r.bonus === 0 && (
-          <p className="text-background/60">
-            Ingen nye poeng denne gangen: du får poeng for escape room én gang per tema per dag, og innenfor dagens tak.
-          </p>
-        )}
+      <div className="pult-inn flex flex-col gap-1.5 text-[15px] text-background/80" style={nr(4)}>
+        {nyRekord && <p className="font-semibold text-lampe">Ny rekord! Forrige beste var {formaterTid(r.forrigeBeste!)}.</p>}
+        {r.teller && poeng > 0 && <p>+{poeng} poeng.</p>}
+        {r.bonus > 0 && <p>Inkludert 15 i bonus for feilfri flukt.</p>}
+        {poeng === 0 && <p className="text-background/60">Ingen nye poeng nå – escape room gir poeng én gang per tema per dag.</p>}
         {forsteGang && (
           <p>
-            <span className="font-semibold text-lampe">Flukt på tid er låst opp.</span> Kom deg ut så raskt du kan – hver feil
-            gir 5 sekunder ekstra. I morgen dukker {kart.bestemt} opp under «I dag» på startsiden, så du kan gå ruten igjen.
+            <span className="font-semibold text-lampe">Flukt på tid er låst opp.</span> I morgen kan du gå ruten igjen fra
+            startsiden.
           </p>
         )}
       </div>
 
       {bommet.length > 0 && (
-        <div className="flex flex-col gap-3">
-          <h3 className="text-sm font-semibold">Øv litt mer på disse</h3>
+        <div className="pult-inn flex flex-col gap-3" style={nr(5)}>
+          <h3 className="text-sm font-semibold">Øv mer på disse</h3>
           <ul className="flex flex-col border-t border-natt-linje">
-            {bommet.map((t) => {
-              const sted = kart.rom[t.rom - 1].steder.find((s) => s.plass === t.plass)!;
-              return (
-                <li key={nokkel(t.rom, t.plass)} className="border-b border-natt-linje py-3 flex flex-col gap-0.5">
-                  <span className="text-sm">
-                    <span className="text-background/60">{storForbokstav(sted.hvor)}:</span>{" "}
-                    <span className="font-semibold text-lampe">{t.begrep}</span>
-                    <span className="text-background/70"> – {t.betydning}</span>
-                  </span>
-                  {scener[nokkel(t.rom, t.plass)] && (
-                    <span className="font-display italic text-[15px] text-background/65">{scener[nokkel(t.rom, t.plass)].tekst}</span>
-                  )}
-                </li>
-              );
-            })}
+            {bommet.map((t) => (
+              <li key={nokkel(t.rom, t.plass)} className="border-b border-natt-linje py-3 text-sm">
+                <span className="font-semibold text-lampe">{t.begrep}</span>
+                <span className="text-background/70"> – {t.betydning}</span>
+                <span className="block text-xs text-background/45 mt-0.5">
+                  {storForbokstav(finnSted(kart, t.rom, t.plass)?.hvor ?? "")}
+                </span>
+              </li>
+            ))}
           </ul>
         </div>
       )}
 
-      <div className="flex flex-wrap items-center gap-3">
-        <button
-          type="button"
-          onClick={onTid}
-          className="group trykk trykk-gul inline-flex items-center gap-2 rounded-xl bg-merke text-pa-merke px-5 py-3 text-sm font-semibold hover:bg-merke-dark"
-        >
+      <div className="pult-inn flex flex-wrap items-center gap-3" style={nr(6)}>
+        <button type="button" onClick={onTid} className={PRIMAR}>
           <Timer size={16} />
           {r.teller ? "Prøv igjen på tid" : "Flukt på tid"}
         </button>
