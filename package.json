@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test:sql": "node --test scripts/sql/test.mjs",
+    "test:sql:rettelser": "node scripts/sql/test.mjs --rettelser",
     "content:check": "node scripts/check-content.mjs",
     "content:seed": "node scripts/check-content.mjs && node scripts/build-seed.mjs",
     "content:import": "node scripts/check-content.mjs && node scripts/import-supabase.mjs",
@@ -24,8 +26,7 @@
     "ai:vurder-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/vurder-test.mjs",
     "ai:kallenavn-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/kallenavn-test.mjs",
     "kallenavn:sql": "node scripts/kallenavn-sql.mjs",
-    "merker": "node scripts/lag-merker.mjs",
-    "test:sql": "node --test scripts/sql/test.mjs"
+    "merker": "node scripts/lag-merker.mjs"
   },
   "dependencies": {
     "@stripe/stripe-js": "^9.17.0",
