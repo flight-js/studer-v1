@@ -71,3 +71,30 @@ it("oppdaterer status 400 ms etter en poenghendelse", async () => {
   await act(() => vi.advanceTimersByTimeAsync(1));
   expect(result.current).toEqual(status(15));
 });
+
+it("beholder ny brukers status når forrige brukers svar kommer sist", async () => {
+  let svarForrige!: (svar: Med<Poengstatus>) => void;
+  hent.mockReturnValueOnce(new Promise((svar) => { svarForrige = svar; }));
+  const { result, rerender } = renderHook(useDeltPoengstatus);
+  innlogging.bruker = { id: "b" };
+  rerender();
+  await act(() => vi.advanceTimersByTimeAsync(0));
+  expect(result.current).toEqual(status(10));
+
+  await act(async () => { svarForrige(status(99)); });
+  expect(result.current).toEqual(status(10));
+});
+
+it("avbryter utsatt oppdatering for forrige bruker ved kontobytte", async () => {
+  const { result, rerender } = renderHook(useDeltPoengstatus);
+  await act(() => vi.advanceTimersByTimeAsync(0));
+  window.dispatchEvent(new Event("studer:poeng"));
+
+  innlogging.bruker = { id: "b" };
+  hent.mockResolvedValue(status(20));
+  rerender();
+  expect(result.current).toBeNull();
+  await act(() => vi.advanceTimersByTimeAsync(400));
+  expect(result.current).toEqual(status(20));
+  expect(hent).toHaveBeenCalledTimes(2);
+});
