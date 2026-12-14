@@ -24,7 +24,8 @@
     "ai:vurder-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/vurder-test.mjs",
     "ai:kallenavn-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/kallenavn-test.mjs",
     "kallenavn:sql": "node scripts/kallenavn-sql.mjs",
-    "merker": "node scripts/lag-merker.mjs"
+    "merker": "node scripts/lag-merker.mjs",
+    "test:sql": "node --test scripts/sql/test.mjs"
   },
   "dependencies": {
     "@stripe/stripe-js": "^9.17.0",
@@ -37,6 +38,7 @@
     "react-dom": "19.2.8"
   },
   "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
