@@ -17,6 +17,7 @@
 //   AI_GRENSE_VURDERING_TOTALT            vurderinger per dag for hele appen, standard 30000
 // Grensene vises aldri for eleven.
 
+import { cors, grense, lesForesporsel, svar } from "../_shared/http.ts";
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
 import {
   lagInnhold,
@@ -28,12 +29,6 @@ import {
   VURDERING_FORMAT,
   type Vanskelighet,
 } from "./prompt.ts";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const env = (navn: string, standard = "") => Deno.env.get(navn)?.trim() || standard;
 const tall = (navn: string, standard: number) => {
@@ -56,13 +51,6 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   const nye = Deno.env.get(`SUPABASE_${type}_KEYS`);
   if (nye) return JSON.parse(nye).default;
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
-}
-
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
 }
 
 async function sha256(tekst: string) {
@@ -162,12 +150,9 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!API_NOKKEL) return svar(503, { feil: "ikke-satt-opp" });
 
-  let temaId: unknown, nokkel: unknown, elevsvar: unknown, elevbilder: unknown, proveId: unknown;
-  try {
-    ({ temaId, nokkel, svar: elevsvar, bilder: elevbilder = [], prove: proveId } = await req.json());
-  } catch {
-    return svar(400, { feil: "ugyldig" });
-  }
+  const body = await lesForesporsel(req, grense.vurder);
+  if (body instanceof Response) return body;
+  const { temaId, nokkel, svar: elevsvar, bilder: elevbilder = [], prove: proveId } = body;
   if (
     typeof temaId !== "string" || temaId.length > 200 ||
     typeof nokkel !== "string" || nokkel.length > 20 ||

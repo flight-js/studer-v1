@@ -17,6 +17,7 @@
 // Deployes med verify_jwt = false: Stripe sender ingen Supabase-token, så
 // signaturen er autentiseringen.
 
+import { lesHendelse, svarfelt } from "../_shared/http.ts";
 import Stripe from "npm:stripe@22";
 import { createClient } from "npm:@supabase/supabase-js@2";
 
@@ -147,16 +148,17 @@ async function synkroniser(kunde: string, brukerId: string, epost: string | null
 }
 
 Deno.serve(async (req) => {
-  if (req.method !== "POST") return new Response("Metode ikke tillatt", { status: 405 });
-  if (!stripe || !SIGNERING) return new Response("Ikke satt opp", { status: 503 });
+  if (req.method !== "POST") return new Response("Metode ikke tillatt", { status: 405, headers: svarfelt });
+  if (!stripe || !SIGNERING) return new Response("Ikke satt opp", { status: 503, headers: svarfelt });
 
   const signatur = req.headers.get("Stripe-Signature");
-  const body = await req.text();
+  const body = await lesHendelse(req);
+  if (body instanceof Response) return body;
   let hendelse: Stripe.Event;
   try {
     hendelse = await stripe.webhooks.constructEventAsync(body, signatur ?? "", SIGNERING, undefined, krypto);
   } catch {
-    return new Response("Ugyldig signatur", { status: 400 });
+    return new Response("Ugyldig signatur", { status: 400, headers: svarfelt });
   }
 
   const objekt = hendelse.data.object as { customer?: string | { id: string } | null };
@@ -194,10 +196,10 @@ Deno.serve(async (req) => {
         } catch (e) {
           console.error("Synkronisering feilet", e instanceof Error ? e.message : String(e));
           // 500 gjør at Stripe prøver igjen senere.
-          return new Response("Feil", { status: 500 });
+          return new Response("Feil", { status: 500, headers: svarfelt });
         }
       }
       break;
   }
-  return new Response(JSON.stringify({ mottatt: true }), { headers: { "Content-Type": "application/json" } });
+  return new Response(JSON.stringify({ mottatt: true }), { headers: { ...svarfelt, "Content-Type": "application/json" } });
 });

@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { samtaleutdrag, type Melding } from "../../supabase/functions/_shared/samtale";
 import { useEffect, useImperativeHandle, useLayoutEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUp, Chat, Close, Lock } from "@/components/icons";
 import { useAuth, useTilgang } from "@/lib/auth";
@@ -15,8 +16,6 @@ import { voksMedInnhold } from "@/lib/voksefelt";
 // (supabase/functions/chat), som har API-nøkkelen og holder bruksgrensene.
 // Grensene er skjult: eleven får aldri se tall, bare en vennlig melding.
 // Samtalen finnes bare her i nettleseren og forsvinner når siden lukkes.
-
-type Melding = { rolle: "bruker" | "assistent"; tekst: string };
 
 const FORSLAG = ["Forklar temaet kort", "Hva er de viktigste begrepene?", "Gi meg en øvingsoppgave"];
 
@@ -169,7 +168,11 @@ function AiHjelp({
           Authorization: `Bearer ${token}`,
           "Content-Type": "application/json",
         },
-        body: JSON.stringify({ temaId, meldinger: samtale }),
+        // Send bare samtaledelen som chat-funksjonen bruker. Hele samtalen vises fortsatt lokalt.
+        body: JSON.stringify({
+          temaId,
+          meldinger: samtaleutdrag(samtale),
+        }),
         signal: kontroller.signal,
       });
       if (!res.ok || !res.body) throw new Chatfeil(await feiltekst(res));

@@ -30,14 +30,9 @@
 //   KALLENAVN_BYTTER_UKE          nye kallenavn per 7 dager, standard 3 (må stemme
 //                                 med triggeren sjekk_kallenavn i databasen)
 
+import { cors, grense, lesForesporsel, svar } from "../_shared/http.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
 import { lagSjekk, lesSjekk, MAKS_KALLENAVN, meldingFor, SJEKK_FORMAT } from "./prompt.ts";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const env = (navn: string, standard = "") => Deno.env.get(navn)?.trim() || standard;
 const tall = (navn: string, standard: number) => {
@@ -61,13 +56,6 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   const nye = Deno.env.get(`SUPABASE_${type}_KEYS`);
   if (nye) return JSON.parse(nye).default;
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
-}
-
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
 }
 
 async function sha256(tekst: string) {
@@ -128,12 +116,9 @@ Deno.serve(async (req) => {
   const brukerId = claims?.role === "authenticated" ? claims.sub : undefined;
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
 
-  let kallenavn: unknown;
-  try {
-    ({ kallenavn } = await req.json());
-  } catch {
-    return svar(400, { feil: "ugyldig" });
-  }
+  const body = await lesForesporsel(req, grense.liten);
+  if (body instanceof Response) return body;
+  const { kallenavn } = body;
   if (kallenavn !== null && typeof kallenavn !== "string") return svar(400, { feil: "ugyldig" });
   const tekst = typeof kallenavn === "string" ? kallenavn : "";
   if (tekst.length > MAKS_KALLENAVN * 3) return svar(400, { feil: "ugyldig" });

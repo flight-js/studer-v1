@@ -21,14 +21,9 @@
 //   EPOST_FRA      valgfri, standard «Studer <SMTP_BRUKER>»
 //   SITE_URL       valgfri, standard https://studer.no (lenken i e-posten)
 
+import { cors, grense, lesForesporsel, svar } from "../_shared/http.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
 import nodemailer from "npm:nodemailer@6";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const env = (navn: string, standard = "") => Deno.env.get(navn)?.trim() || standard;
 const SMTP_VERT = env("SMTP_VERT");
@@ -56,13 +51,6 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   const nye = Deno.env.get(`SUPABASE_${type}_KEYS`);
   if (nye) return JSON.parse(nye).default;
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
-}
-
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
 }
 
 const html = (t: string) =>
@@ -141,12 +129,9 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!post || !FRA) return svar(503, { feil: "ikke-satt-opp" });
 
-  let belonning: unknown, epost: unknown;
-  try {
-    ({ belonning, epost } = await req.json());
-  } catch {
-    return svar(400, { feil: "ugyldig" });
-  }
+  const body = await lesForesporsel(req, grense.liten);
+  if (body instanceof Response) return body;
+  const { belonning, epost } = body;
   if (typeof belonning !== "string" || !/^[0-9a-f-]{36}$/.test(belonning)) return svar(400, { feil: "ugyldig" });
   const adresse = typeof epost === "string" ? epost.trim().toLowerCase() : "";
   if (adresse.length > 254 || !GYLDIG_EPOST.test(adresse)) return svar(400, { feil: "epost" });

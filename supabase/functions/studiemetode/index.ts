@@ -18,6 +18,7 @@
 //   AI_GRENSE_VURDERING      vurderinger per dag per elev, standard 150
 //   AI_GRENSE_VURDERING_TOTALT  vurderinger per dag for hele appen, standard 30000
 
+import { cors, grense, lesForesporsel, svar } from "../_shared/http.ts";
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
 import { delOpp } from "./punkter.ts";
 import {
@@ -31,12 +32,6 @@ import {
   MAKS_BLURT,
   MAKS_FORKLARING,
 } from "./prompt.ts";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const env = (navn: string, standard = "") => Deno.env.get(navn)?.trim() || standard;
 const tall = (navn: string, standard: number) => {
@@ -58,13 +53,6 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   const nye = Deno.env.get(`SUPABASE_${type}_KEYS`);
   if (nye) return JSON.parse(nye).default;
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
-}
-
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
 }
 
 async function sha256(tekst: string) {
@@ -164,12 +152,8 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!API_NOKKEL) return svar(503, { feil: "ikke-satt-opp" });
 
-  let body: Record<string, unknown>;
-  try {
-    body = await req.json();
-  } catch {
-    return svar(400, { feil: "ugyldig" });
-  }
+  const body = await lesForesporsel(req, grense.tekst);
+  if (body instanceof Response) return body;
   const { metode, temaId, tekst, begrep, runde, sporsmal } = body;
   const erBlurting = metode === "blurting";
   const erFeynman = metode === "feynman";

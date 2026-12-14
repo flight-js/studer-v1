@@ -18,6 +18,8 @@
 //   AI_GRENSE_TOTALT      meldinger per dag for hele appen, standard 3000
 // Grensene vises aldri for eleven.
 
+import { samtaleutdrag } from "../_shared/samtale.ts";
+import { cors, grense, lesForesporsel, svar, svarfelt } from "../_shared/http.ts";
 import { createClient } from "npm:@supabase/supabase-js@2";
 import {
   avvisning,
@@ -30,12 +32,6 @@ import {
   type Temakontekst,
   TEMAVAKT_FORMAT,
 } from "./prompt.ts";
-
-const cors = {
-  "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
-  "Access-Control-Allow-Methods": "POST, OPTIONS",
-};
 
 const env = (navn: string, standard = "") => Deno.env.get(navn)?.trim() || standard;
 const tall = (navn: string, standard: number) => {
@@ -52,8 +48,6 @@ const GRENSE_MINUTT = tall("AI_GRENSE_MINUTT", 5);
 const GRENSE_TOTALT = tall("AI_GRENSE_TOTALT", 3000);
 const ER_OPENAI = new URL(BASE_URL).hostname.endsWith("openai.com");
 
-const MAKS_MELDINGER = 10; // så mye av samtalen som sendes med
-const MAKS_TEGN = 1500; // per melding
 
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
 
@@ -63,16 +57,9 @@ function supabaseNokkel(type: "PUBLISHABLE" | "SECRET"): string {
   return Deno.env.get(type === "SECRET" ? "SUPABASE_SERVICE_ROLE_KEY" : "SUPABASE_ANON_KEY")!;
 }
 
-function svar(status: number, body: Record<string, unknown>) {
-  return new Response(JSON.stringify(body), {
-    status,
-    headers: { ...cors, "Content-Type": "application/json" },
-  });
-}
-
 function tekststrom(tekst: ReadableStream<Uint8Array> | string) {
   return new Response(tekst, {
-    headers: { ...cors, "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" },
+    headers: { ...svarfelt, ...cors, "Content-Type": "text/plain; charset=utf-8" },
   });
 }
 
@@ -82,15 +69,7 @@ async function sha256(tekst: string) {
 }
 
 function lesMeldinger(verdi: unknown): Melding[] | null {
-  if (!Array.isArray(verdi)) return null;
-  const meldinger = verdi
-    .filter(
-      (m): m is Melding =>
-        !!m && (m.rolle === "bruker" || m.rolle === "assistent") && typeof m.tekst === "string"
-    )
-    .map((m) => ({ rolle: m.rolle, tekst: m.tekst.trim().slice(0, MAKS_TEGN) }))
-    .filter((m) => m.tekst)
-    .slice(-MAKS_MELDINGER);
+  const meldinger = samtaleutdrag(verdi);
   if (!meldinger.length || meldinger[meldinger.length - 1].rolle !== "bruker") return null;
   return meldinger;
 }
@@ -206,14 +185,10 @@ Deno.serve(async (req) => {
   if (!brukerId) return svar(401, { feil: "ikke-innlogget" });
   if (!API_NOKKEL) return svar(503, { feil: "ikke-satt-opp" });
 
-  let temaId: unknown, meldinger: Melding[] | null;
-  try {
-    const body = await req.json();
-    temaId = body.temaId;
-    meldinger = lesMeldinger(body.meldinger);
-  } catch {
-    return svar(400, { feil: "ugyldig" });
-  }
+  const body = await lesForesporsel(req, grense.tekst);
+  if (body instanceof Response) return body;
+  const { temaId } = body;
+  const meldinger = lesMeldinger(body.meldinger);
   if (typeof temaId !== "string" || temaId.length > 200 || !meldinger) {
     return svar(400, { feil: "ugyldig" });
   }
