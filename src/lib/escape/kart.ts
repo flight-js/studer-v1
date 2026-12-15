@@ -1,5 +1,5 @@
 // Kartene i escape room. Stedene (rom, plass, navn, hvor) må stemme med
-// escape_plasser i supabase/migrations/20261214120000_escape_room.sql – rett
+// escape_plasser i supabase/migrations/*_escape_*.sql – rett
 // begge steder. x og y er koordinater i planen (viewBox 0 0 360 230), brukt av
 // 2D-visningen (components/escape/Plan.tsx).
 
@@ -204,7 +204,46 @@ export const HUSET = nyttKart(
   ]
 );
 
-export const KART: Record<string, Kart> = { grav: GRAV, salen: SALEN, huset: HUSET };
+export const KAFFEBAR = nyttKart(
+  "kaffebar", "Kaffebaren", "kaffebaren",
+  "Marmorbord og egne bord for aviser er typisk for kaffehusene i Wien. Følg morgenavisa gjennom vår egen kaffebar.",
+  [
+    ["Inngangen", "Dagens aviser ligger like innenfor døra.", [
+      ["dørbjella", "under dørbjella", "En liten messingklokke på en fjær."],
+      ["avisbunten", "i avisbunten", "Ferske aviser med hyssing rundt."],
+      ["paraplystativet", "i paraplystativet", "En rød paraply i et høyt stativ."],
+      ["menytavla", "på menytavla", "En svart tavle med en kritttegning av en kopp."],
+      ["stumtjeneren", "på stumtjeneren", "En hattehylle på fot med en stråhatt."],
+    ]],
+    ["Disken", "Finn veien forbi disken der koppene står.", [
+      ["kverna", "i kverna", "En glassbeholder med mørke bønner."],
+      ["espressomaskinen", "ved espressomaskinen", "En kobbermaskin med to runde målere."],
+      ["melkekanna", "i melkekanna", "Ei blank stålkanne med melkeskum."],
+      ["koppetårnet", "i koppetårnet", "Fem skjeve kopper med blå kant."],
+      ["kassa", "i kassa", "Et grønt kasseapparat med runde taster."],
+    ]],
+    ["Bakeriet", "Følg deigen fra bollen til bakerista.", [
+      ["melsekken", "i melsekken", "En åpen sekk med en trespade."],
+      ["eltebollen", "i eltebollen", "En gul bolle med hevet deig."],
+      ["kjevla", "under kjevla", "Ei kjevle over et stykke deig."],
+      ["ovnen", "i ovnen", "En steinovn med rund åpning."],
+      ["bakerista", "på bakerista", "Ei rist med nystekte horn."],
+    ]],
+    ["Vinterhagen", "En fast gjest har lagt igjen brillene sine.", [
+      ["sitrontreet", "i sitrontreet", "Et lite tre med tre gule sitroner."],
+      ["avisbordet", "på avisbordet", "En vifte av aviser i treholdere."],
+      ["kurvstolen", "i kurvstolen", "En flettet stol med en stripete pute."],
+      ["marmorbordet", "på marmorbordet", "Et rundt bord med en kopp og lesebriller."],
+      ["fontenen", "i fontenen", "Et lite steinbasseng med en fisk av bronse."],
+    ]],
+  ]
+);
+
+export const KART: Record<string, Kart> = { grav: GRAV, salen: SALEN, huset: HUSET, kaffebar: KAFFEBAR };
+
+export function finnKart(id: string | null): Kart {
+  return id && Object.hasOwn(KART, id) ? KART[id] : GRAV;
+}
 
 export const finnSted = (kart: Kart, rom: number, plass: number) =>
   kart.rom[rom - 1]?.steder.find((s) => s.plass === plass) ?? null;

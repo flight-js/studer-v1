@@ -212,12 +212,10 @@ def jakke(g,m=rod,h=1.278):
     l(g,[(0,-.176,y+.016),(0,-.15,1.472),(0,-.152,1.733)],.008,gull,myk=True)
     ring(g,(0,0,1.934),.141,.092,.031,m)
 
-def avis(g):
+def avis(g,tittel="LE JOURNAL",dato="PARIS     1911"):
     b(g,(0,0,0),(1.036,.716,.01),papir)
-    tekst(g,"LE JOURNAL",0,.234,.009,.126,svart,Z)
-    tekst(g,"PARIS     1911",0,.121,.009,.046,svart,Z)
+    tekst(g,tittel,0,.234,.009,.126,svart,Z)
+    tekst(g,dato,0,.121,.009,.046,svart,Z)
     for i in range(5):
         for j in range(17):
             b(g,((i-2)*.191,.052-j*.021,.008),(.158 if j%5 else .127,.006,.006),mork,0)
-
-
