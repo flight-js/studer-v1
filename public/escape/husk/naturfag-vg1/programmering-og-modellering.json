@@ -1,0 +1,18 @@
+{
+ "datamodell": "l en datamaskin som lager liksom-klima",
+ "simulering": "l en datamaskin som kaster terning ti tusen ganger",
+ "variabel i python": "t en eske med navnelapp og et tall",
+ "løkke": "t en karusell som kjører samme runde igjen",
+ "liste": "t en bolle med alle målingene på rekke",
+ "matplotlib": "l en digital kunstner som tegner kurver",
+ "tidssteg (dt)": "t et lite klokkehakk mellom to utregninger",
+ "eulers metode": "l en vandrer som regner ut neste skritt",
+ "mindre tidssteg": "s en kurve av små, korte streker",
+ "halveringstid": "t ei kake som halveres like ofte",
+ "n = n₀ · (1/2)^(t/t)": "s en kurve som halverer seg i faste hopp",
+ "bæreevne (k)": "t en øy med plass til akkurat så mange",
+ "logistisk vekst": "l kaniner som stanser når maten tar slutt",
+ "terminalfart": "l en fallskjermhopper med jevn toppfart",
+ "gyldighetsområde": "t et gjerde rundt x-ene som gir mening",
+ "radioaktiv nedbrytning": "s N-null som halveres for hver halveringstid"
+}
