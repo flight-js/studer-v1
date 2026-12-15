@@ -1,6 +1,6 @@
-# Tre kart til vurdering
+# Salen, Huset i 1986 og Kaffebaren
 
-Dette er forslag. Hver tabell leses ovenfra og ned gjennom fire rom. I hvert rom følger blikket fem tydelige silhuetter fra inngang til utgang. I finalen går eleven motsatt vei.
+Hver tabell leses ovenfra og ned gjennom fire rom. I hvert rom følger blikket fem tydelige silhuetter fra inngang til utgang. I finalen går eleven motsatt vei.
 
 ## Salen · Det tomme feltet
 
@@ -91,8 +91,28 @@ Den oppdiktede kaffebaren åpner om noen minutter. Du følger dagens avis fra in
 
 ## Kartvalg og merker
 
-I dag sender `src/app/escape/page.tsx` temaet videre uten kartvalg. Både Escape og Rute bruker GRAV som standard. Foreslår et kartvalg per tema før introen, med graven som standard for gamle lenker. Send kart-ID gjennom start, repetisjon, toppliste og lenker fra dagens palasser. Slå opp verdien i KART og behold eksisterende plassering per kart.
+Velg kart i introen til et tema. `?kart=salen`, `?kart=huset` og `?kart=kaffebar` åpner kartet direkte. Gamle lenker og ukjente verdier åpner graven. «I dag» sender med både kartet og `rute=1`. Omvisningen huskes per kart i nettleseren. Kortene plasseres per elev, tema og kart på serveren.
 
-`src/lib/merker.ts` har Første flukt, Alt riktig, Palassbygger og Ut av graven. Foreslår Tyven (salen), Tilbake til 1986 (huset) og Morgenfugl (kaffebar) ved første fullførte runde per kart. Hvert kart trenger også et ikon, et eget reservekart og en egen SQL-migrasjon med plasser og vilkår for merket.
+Eieren må kjøre disse migrasjonene i rekkefølge før publisering. De legger bare til plasser. Vilkårene for merkene finnes allerede i `merke_fremgang`.
 
-Ingen av de tre kartene er modellert. Avklar rute, tekster og merker før modellering. En eventuell bildefil av Mona Lisa må avklares separat før nedlasting.
+| Kart | SQL-fil i `supabase/migrations` | Merke |
+|---|---|---|
+| Salen | `20261215010000_escape_salen.sql` | Tyven |
+| Huset i 1986 | `20261215020000_escape_huset.sql` | Tilbake til 1986 |
+| Kaffebaren | `20261215030000_escape_kaffebar.sql` | Morgenfugl |
+
+## Bygg og målinger 15. desember 2026
+
+Kjør `npm run escape:render -- salen`, `npm run escape:render -- huset` eller `npm run escape:render -- kaffebar`. Blender bruker `scripts/escape/interior.py` og skriptet med kartets navn. Råbilder og prøver blir i `escape-render`. Se [oppsettet for Blender](escape-graven.md) og [kilden til portrettet](../ASSETS_LICENSES.md). Hvert kart har 33 motiver med to størrelser i AVIF og WebP. De 132 bildefilene og seks JSON-filene per kart er med i totalen.
+
+Målt lokalt i Chrome ved 390 × 844, pikseltetthet 3 og 4× CPU-struping. Én måling per kart med tom nettleserbuffer, ingen nettverksstruping, komprimert statisk eksport og lokalt prøve-API. Tiden går fra navigasjon til første rom etter to automatiske klikk uten lesepause. Overført innhold er summen av `encodedBodySize` for dokument og ressurser. Bildefrekvens er `requestAnimationFrame` i snitt over fem stopp, med 555 ms pause ved hvert stopp.
+
+| Kart | Totalt, byte | Fram til rom 1, byte | Til rom 1 | Fra start av omvisning | Bilder/s |
+|---|---:|---:|---:|---:|---:|
+| Salen | 4 982 480 | 594 011 | 1 558 ms | 105 ms | 56 |
+| Huset i 1986 | 4 891 470 | 595 142 | 1 658 ms | 101 ms | 56 |
+| Kaffebaren | 4 902 811 | 594 824 | 1 675 ms | 126 ms | 50 |
+
+WebKit på Windows ved 390 × 844 lastet tidligere ti bildefiler i Huset. Etter endringen i `picture` lastet den fire. Overført innhold falt fra 1 010 735 til 646 910 byte. Første rom kom etter 1 710 ms. Snittet var 44 bilder/s i de fem stoppene med enklere bevegelser. Det var fortsatt enkeltintervaller rundt 120 ms ved bildebytter. Når to intervaller overstiger 45 ms under første visning eller overgang, går visningen over til direkte bytter. Redusert bevegelse gir direkte bytter fra start.
+
+Faktisk minnebruk og bildefrekvens i Safari på en fysisk iPhone er ikke målt. Fire dekodede bilder på 756 × 483 med fire byte per piksel tar omkring 5,6 MiB. Nettleserbuffer, grafikkflater, dekoder og resten av appen kommer i tillegg. Sjekk både stående og liggende format på telefon før publisering.
