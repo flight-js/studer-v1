@@ -84,6 +84,25 @@ it("holder finalen lukket ved tapt kvittering og fryser klokka på servertiden",
   expect(screen.getByText("Feilfri flukt")).toBeTruthy();
 });
 
+it("viser samme huskebilde under læring og etter at eleven har hentet fram svaret", async () => {
+  const api = lagApi();
+  const bilde = /Trykk «Ord 0» og «Svar 0» inn i leirseglet/;
+  vi.stubGlobal("localStorage", { getItem: () => "sett" });
+  await act(async () => { render(<Escape api={api} {...tema} />); });
+  await trykk("Gå inn i graven igjen");
+  expect(screen.getByText(bilde)).toBeTruthy();
+  cleanup();
+  await start(api);
+  expect(screen.queryByText(bilde)).toBeNull();
+  cleanup();
+  await act(async () => { render(<Rute api={api} {...tema} />); });
+  expect(screen.queryByText(bilde)).toBeNull();
+  await trykk("Vis svaret");
+  expect(screen.getByText(bilde)).toBeTruthy();
+  await trykk("Husket det");
+  expect(screen.queryByText(bilde)).toBeNull();
+});
+
 it("beholder hele repetisjonen og prøver på nytt med opprinnelig forfallsdato", async () => {
   const api = lagApi();
   const lagre = vi.spyOn(api, "gattRuten").mockRejectedValueOnce(new Error("Ingen nett"));

@@ -101,6 +101,12 @@ Eieren må kjøre disse migrasjonene i rekkefølge før publisering. De legger b
 | Huset i 1986 | `20261215020000_escape_huset.sql` | Tilbake til 1986 |
 | Kaffebaren | `20261215030000_escape_kaffebar.sql` | Morgenfugl |
 
+## Huskebilder på kortene
+
+Alle fire kart bruker `src/lib/escape/huskebilde.ts`. Ved plassering viser spillet en kort setning med en handling som passer til gjenstanden. I «Gå ruten» vises den først etter «Vis svaret». Dører og finale bruker fortsatt de opprinnelige begrepene og betydningene. Spillet lager teksten lokalt, uten nettverkskall eller endring av lagrede palasser.
+
+Et konkret motiv krever treff på både begrep og definisjon. Ellers kobles begrepet til en kort oversettelse, et uttrykk eller et nøkkelord hentet fra definisjonen. Ved lange uttrykk eller manglende treff brukes selve begrepet. Legg til en scene i `scener` når et sted endrer navn. Testene dekker alle 80 stedene.
+
 ## Bygg og målinger 15. desember 2026
 
 Kjør `npm run escape:render -- salen`, `npm run escape:render -- huset` eller `npm run escape:render -- kaffebar`. Blender bruker `scripts/escape/interior.py` og skriptet med kartets navn. Råbilder og prøver blir i `escape-render`. Se [oppsettet for Blender](escape-graven.md) og [kilden til portrettet](../ASSETS_LICENSES.md). Hvert kart har 33 motiver med to størrelser i AVIF og WebP. De 132 bildefilene og seks JSON-filene per kart er med i totalen.

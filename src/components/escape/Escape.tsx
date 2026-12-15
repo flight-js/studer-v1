@@ -10,6 +10,7 @@ import { GRAV, KART, finnSted, storForbokstav, type Kart } from "@/lib/escape/ka
 import { nokkel, type EscapeApi, type Palassinfo, type Resultat, type Start, type Ting } from "@/lib/escape/palass";
 import { stokk } from "@/lib/stokk";
 import { forsteBesok, Omvisning } from "./Omvisning";
+import { Huskebilde } from "./Huskebilde";
 import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // Escape room: et huskepalass for temaet.
@@ -771,6 +772,7 @@ function Lar({
             {ting.begrep}
           </h2>
           <p className="text-[15px] leading-relaxed text-background/80">{ting.betydning}</p>
+          <Huskebilde sted={sted} ting={ting} />
         </div>
       </div>
       <div className="flex flex-col items-start gap-2.5">
