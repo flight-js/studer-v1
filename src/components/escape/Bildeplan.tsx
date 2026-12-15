@@ -2,13 +2,16 @@
 
 import { useEffect, useEffectEvent, useRef, useState, type ComponentProps } from "react";
 import { storForbokstav } from "@/lib/escape/kart";
-import utsnitt from "../../../public/escape/grav/kart.json";
+import grav from "../../../public/escape/grav/kart.json";
+import salen from "../../../public/escape/salen/kart.json";
+import huset from "../../../public/escape/huset/kart.json";
+import kaffebar from "../../../public/escape/kaffebar/kart.json";
 import type { Plantegning } from "./Plan";
 import stil from "./Bildeplan.module.css";
 
 type Punkt = { x: number; y: number };
 type Snitt = { steder: Record<string, Punkt>; dorer: Record<string, Punkt>; rom?: Record<string, Punkt[]> };
-const bilder: Record<string, Snitt> = utsnitt;
+const utsnitt = { grav, salen, huset, kaffebar };
 const fil = (r: number, id: string) => (r > 1 ? `r${r}-` : "") + id;
 const midt = { x: 0.5, y: 0.5 };
 
@@ -18,13 +21,14 @@ function sentrum(ramme?: Punkt[]) {
 }
 
 // Maks 2×, også på 3×-skjermer. Nettleseren velger kodek før nedlasting.
-function Foto({ id, bakgrunn, klar, feil }: {
+function Foto({ mappe, id, bakgrunn, klar, feil }: {
+  mappe: string;
   id: string;
   bakgrunn?: boolean;
   klar?: (id: string) => void;
   feil?: (id: string) => void;
 }) {
-  const sti = "/escape/grav/" + id;
+  const sti = `/escape/${mappe}/${id}`;
   const [webp, brukWebp] = useState(false);
   const aktiv = !!klar;
   const ref = useRef<HTMLImageElement>(null);
@@ -54,16 +58,16 @@ function Foto({ id, bakgrunn, klar, feil }: {
     };
   }, [aktiv, webp]);
 
-  const liten = "(max-width: 480px)";
+  const liten = "(max-width: 480px), (max-height: 480px) and (max-width: 1023px)";
   const kilde = (type: string) => `${sti}@1x.${type} 1x, ${sti}@2x.${type} 2x`;
   return (
     <picture hidden={bakgrunn} data-foto={id}>
       {!webp && <source type="image/avif" media={liten} srcSet={sti + "@1x.avif"} />}
       {!webp && <source type="image/avif" srcSet={kilde("avif")} />}
-      <source type="image/webp" media={liten} srcSet={sti + "@1x.webp"} />
-      {/* Forhåndskodede varianter til statisk eksport. */}
+      <source type="image/webp" media="(min-width: 481px) and (min-height: 481px), (min-width: 1024px)" srcSet={kilde("webp")} />
+      {/* WebKit kan starte en ekstra 2×-lasting før picture er montert hvis img har srcSet. */}
       <img alt="" className="absolute inset-0 h-full w-full" decoding="async" draggable={false}
-        srcSet={kilde("webp")} src={sti + "@1x.webp"} fetchPriority={bakgrunn ? "low" : "high"}
+        src={sti + "@1x.webp"} fetchPriority={bakgrunn ? "low" : "high"}
         ref={ref}
       />
     </picture>
@@ -77,6 +81,7 @@ type Valg = ComponentProps<typeof Plantegning> & {
 
 export function Bildeplan({ rom, kart, lampe, status, steder, lyst, etikett, klikkbar, onSted,
   morke, modus, beskrivelse, apne = 0, reserve, onRom }: Valg) {
+  const bilder: Record<string, Snitt> = utsnitt[kart.id];
   const r = rom ?? 1;
   const plass = lampe && typeof lampe === "object" && "plass" in lampe && !lyst ? lampe.plass : null;
   const sted = `${r}-${plass}`;
@@ -89,15 +94,15 @@ export function Bildeplan({ rom, kart, lampe, status, steder, lyst, etikett, kli
   const [treg, vent] = useState("");
   const flate = useRef<HTMLDivElement>(null);
   const [lett, settLett] = useState(false);
-  // Mål bare under første overgang. Unngå videre kamerakjøring ved gjentatte lange bilder.
+  // Mål første visning og første overgang. To lange bilder er nok til å velge direkte bytter.
   const maalt = useRef(false);
   const sistVist = useRef("");
   useEffect(() => {
     if (!vist) return;
     const byttet = sistVist.current && sistVist.current !== vist;
     sistVist.current = vist;
-    if (!byttet || maalt.current || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    let sist = 0;
+    if (maalt.current || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let sist = performance.now();
     let trege = 0;
     let antall = 0;
     let ramme = requestAnimationFrame(maal);
@@ -106,8 +111,14 @@ export function Bildeplan({ rom, kart, lampe, status, steder, lyst, etikett, kli
       if (sist && t - sist > 45) trege++;
       sist = t;
       if (trege >= 2 || ++antall >= 9) {
-        maalt.current = true;
-        if (trege >= 2) settLett(true);
+        maalt.current = !!byttet || trege >= 2;
+        if (trege >= 2) {
+          settLett(true);
+          behold("");
+          flate.current?.querySelectorAll("picture").forEach((lag) => {
+            lag.getAnimations?.().forEach((a) => a.cancel());
+          });
+        }
       } else ramme = requestAnimationFrame(maal);
     }
     return () => cancelAnimationFrame(ramme);
@@ -162,12 +173,12 @@ export function Bildeplan({ rom, kart, lampe, status, steder, lyst, etikett, kli
   return (
     <div ref={flate} className={stil.scene} data-mal={id} data-vist={vist} data-klar={klart} data-lett={lett}>
       {visReserve && <div className="absolute inset-0 z-10 bg-natt">{reserve}</div>}
-      {klart && forrige && forrige !== id && <Foto key={forrige} id={forrige} />}
-      {vist && !klart && <Foto key={vist} id={vist} />}
-      <Foto key={id} id={id} klar={bytt} feil={meldFeil} />
+      {klart && forrige && forrige !== id && <Foto mappe={kart.id} key={forrige} id={forrige} />}
+      {vist && !klart && <Foto mappe={kart.id} key={vist} id={vist} />}
+      <Foto mappe={kart.id} key={id} id={id} klar={bytt} feil={meldFeil} />
       {klart && (
         <>
-          {[neste, nesteRom].filter((v) => v && v !== id).map((v) => <Foto key={"last-" + v} id={v} bakgrunn />)}
+          {[neste, nesteRom].filter((v) => v && v !== id).map((v) => <Foto mappe={kart.id} key={"last-" + v} id={v} bakgrunn />)}
           <svg className="pointer-events-none absolute inset-0 size-full" role="img" aria-label={beskrivelse} viewBox="0 0 360 230">
             {modus === "fri" && <polyline points={steder.map(({rom, plass}) => {
               const p = snitt.steder[`${rom}-${plass}`];

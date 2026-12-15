@@ -30,6 +30,17 @@ const EKSKLUSIVE: Record<string, { navn: string; ikon: Ikon; klasse: string }> =
   },
 };
 
+function kartikon(sti: string): Ikon {
+  return function Kartikon(s) {
+    return (
+      <svg width={s} height={s} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.85"
+        strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d={sti} />
+      </svg>
+    );
+  };
+}
+
 const TJENTE_IKONER: Record<string, Ikon> = {
   "merke-uke": (s) => <Flamme size={s} fylt />,
   "merke-maaned": (s) => <Kalender size={s} />,
@@ -43,6 +54,9 @@ const TJENTE_IKONER: Record<string, Ikon> = {
   "merke-flukt": (s) => <LogOut size={s} />,
   "merke-husker-alt": (s) => <Lyspare size={s} />,
   "merke-palassbygger": (s) => <Soyler size={s} />,
+  "merke-tyven": kartikon("M4 2h16v20H4z M9 9a3 3 0 1 0 6 0a3 3 0 1 0-6 0 M7 18c0-6 10-6 10 0Z"),
+  "merke-1986": kartikon("M2 5h20v14H2z M7 14a3 3 0 1 1 0-6h10a3 3 0 1 1 0 6Z M7 11h.1m9.9 0h.1 M8 19l1-2h6l1 2"),
+  "merke-gjest": kartikon("M3 8h14v4a7 7 0 0 1-14 0Z M17 9h2a3 3 0 0 1 0 6h-2 M2 22h17 M7 5V2m5 3V2"),
   "merke-grav": (s) => <Pyramide size={s} />,
 };
 

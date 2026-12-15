@@ -55,7 +55,7 @@ export function IDag({
         {ruter.map((p) => (
           <li key={p.palass} className="border-b border-natt-linje">
             <Link
-              href={`${temaHref("/escape", p.temaId)}&rute=1`}
+              href={`${temaHref("/escape", p.temaId)}&kart=${encodeURIComponent(p.kart)}&rute=1`}
               className="trykk-forelder group flex items-center justify-between gap-6 py-6 sm:py-7 rounded-lg"
             >
               <span className="flex flex-col gap-2 min-w-0">

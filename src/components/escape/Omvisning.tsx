@@ -5,6 +5,13 @@ import { ArrowRight } from "@/components/icons";
 import { storForbokstav, type Kart, type Rom, type Sted } from "@/lib/escape/kart";
 import { Plan, SCENE } from "./Plan";
 
+const overskrift = {
+  grav: "Funnet i Kongenes dal",
+  salen: "Tyveriet i Louvre",
+  huset: "Sommeren 1986",
+  kaffebar: "En morgen i Wien",
+};
+
 const minne = (kart: Kart) => "studer.omvisning." + kart.id;
 
 export function forsteBesok(kart: Kart) {
@@ -25,7 +32,7 @@ export function Omvisning({ kart, onStart }: { kart: Kart; onStart: () => void }
   ])];
   const { rom, sted } = stopp[i];
   const siste = i === stopp.length - 1;
-  const tittel = sted ? storForbokstav(sted.navn) : rom?.navn ?? "Funnet i Kongenes dal";
+  const tittel = sted ? storForbokstav(sted.navn) : rom?.navn ?? overskrift[kart.id];
   const tekst = sted?.fakta ?? (rom ? kart.omRom?.[rom.nr - 1] : kart.historie);
   function ferdig() {
     try {

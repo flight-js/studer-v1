@@ -4,9 +4,9 @@ import { gsap } from "gsap";
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Check, Close, Lock, Pokal, Timer } from "@/components/icons";
-import { Navnemerker } from "@/components/konkurranse/Navnemerke";
+import { Merkeikon, Navnemerker } from "@/components/konkurranse/Navnemerke";
 import { formaterTid, type Toppplass } from "@/lib/konkurranse";
-import { GRAV, finnSted, storForbokstav, type Kart } from "@/lib/escape/kart";
+import { GRAV, KART, finnSted, storForbokstav, type Kart } from "@/lib/escape/kart";
 import { nokkel, type EscapeApi, type Palassinfo, type Resultat, type Start, type Ting } from "@/lib/escape/palass";
 import { stokk } from "@/lib/stokk";
 import { forsteBesok, Omvisning } from "./Omvisning";
@@ -14,7 +14,7 @@ import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // Escape room: et huskepalass for temaet.
 //
-// Rom for rom legger eleven hvert begrep på et sted i graven: trykk på stedet
+// Rom for rom legger eleven hvert begrep på et sted på kartet: trykk på stedet
 // som lyser (eller på knappen), så flyr kortet dit. Eleven ser over rommet og
 // må huske hva som lå hvor for å låse opp døra videre. Etter fjerde rom
 // slukner fakkelen, og eleven går ruten baklengs ut og svarer på hva tingene
@@ -177,7 +177,7 @@ export function Escape({
           ? "Temaet har for få begreper til et huskepalass. Det trengs minst åtte."
           : melding.includes("For mange")
             ? "Du har startet mange runder den siste timen. Vent litt og prøv igjen."
-            : "Fikk ikke åpnet graven. Sjekk nettet og prøv igjen.",
+            : "Fikk ikke åpnet kartet. Sjekk nettet og prøv igjen.",
       });
     } finally {
       starter.current = false;
@@ -603,6 +603,34 @@ function Klokke({ startet, straffer, sluttid }: { startet: number; straffer: num
 
 // ---------------------------------------------------------------- Introen
 
+const KARTVALG = [
+  [KART.grav, "Graven", "merke-grav"],
+  [KART.salen, "Salen", "merke-tyven"],
+  [KART.huset, "Huset", "merke-1986"],
+  [KART.kaffebar, "Kaffebaren", "merke-gjest"],
+] as const;
+
+function Kartvalg({ kart, starter }: { kart: Kart; starter: boolean }) {
+  const velg = (id: string) => {
+    if (kart.id === id) return;
+    const url = new URL(window.location.href);
+    url.searchParams.set("kart", id);
+    window.history.replaceState(null, "", url);
+  };
+  return (
+    <div role="group" aria-label="Velg huskepalass" className="grid grid-cols-4 gap-1 rounded-2xl border border-natt-linje p-1">
+      {KARTVALG.map(([valg, navn, merke]) => (
+        <button key={valg.id} type="button" aria-pressed={kart.id === valg.id} aria-label={valg.navn}
+          disabled={starter} onClick={() => velg(valg.id)}
+          className="flex min-h-15 flex-col items-center justify-center gap-1.5 rounded-xl text-[11px] min-[380px]:text-xs sm:text-sm font-semibold text-background/75 hover:text-lampe aria-pressed:bg-lampe/15 aria-pressed:text-lampe focus-visible:outline-2 focus-visible:outline-lampe">
+          <Merkeikon merke={merke} size={21} />
+          {navn}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function Intro({
   kart,
   info,
@@ -662,7 +690,7 @@ function Intro({
             onClick={() => onStart(false)}
             className={`${PRIMAR} px-6 py-3.5 text-[15px]`}
           >
-            {starter ? "Åpner graven …" : info ? `Gå inn i ${kart.bestemt} igjen` : `Gå inn i ${kart.bestemt}`}
+            {starter ? `Åpner ${kart.bestemt} …` : info ? `Gå inn i ${kart.bestemt} igjen` : `Gå inn i ${kart.bestemt}`}
             <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
           </button>
           {info?.fullfort && (
@@ -679,20 +707,23 @@ function Intro({
         </div>
         {kart.historie && (
           <button type="button" className="self-start py-2 text-sm font-semibold text-lampe underline-offset-4 hover:underline"
-            onClick={onTur} disabled={starter || laster}>Se omvisningen igjen</button>
+            onClick={onTur} disabled={starter || laster}>{info ? "Se omvisningen igjen" : "Se omvisningen"}</button>
         )}
         {info?.fullfort && <Toppliste api={api} temaId={temaId} kart={kart} />}
       </div>
 
-      <div className="order-1 lg:order-2 rounded-2xl overflow-hidden border border-natt-linje shadow-[0_30px_80px_-40px_rgba(0,0,0,0.8)]">
-        <Plan
-          kart={kart}
-          rom={null}
-          modus="oversikt"
-          apne={0}
-          steder={kart.rom.flatMap((r) => r.steder.map((s) => ({ rom: r.nr, plass: s.plass })))}
-          beskrivelse={`Plan over ${kart.navn.toLowerCase()} med fire rom.`}
-        />
+      <div className="order-1 lg:order-2 flex flex-col gap-3">
+        <Kartvalg kart={kart} starter={starter} />
+        <div className="rounded-2xl overflow-hidden border border-natt-linje shadow-[0_30px_80px_-40px_rgba(0,0,0,0.8)]">
+          <Plan
+            kart={kart}
+            rom={null}
+            modus="oversikt"
+            apne={0}
+            steder={kart.rom.flatMap((r) => r.steder.map((s) => ({ rom: r.nr, plass: s.plass })))}
+            beskrivelse={`Plan over ${kart.navn.toLowerCase()} med fire rom.`}
+          />
+        </div>
       </div>
     </main>
   );

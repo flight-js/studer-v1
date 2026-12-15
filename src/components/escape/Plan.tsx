@@ -93,6 +93,22 @@ const GRAV_DORER = [
   { nr: 5, a: { x: 57, y: 1.5 }, b: { x: 73, y: 1.5 }, hengsel: "0% 50%", vinkel: -82 },
 ];
 
+// De tre nye kartene går med klokka fra øverst til venstre.
+// SVG-reserven bruker samme rom og nummerering som bildene.
+const ROM_APNINGER: Record<number, Apning[]> = {
+  1: [{ side: "venstre", fra: 49, til: 67 }, { side: "hoyre", fra: 49, til: 67 }],
+  2: [{ side: "venstre", fra: 49, til: 67 }, { side: "bunn", fra: 260, til: 278 }],
+  3: [{ side: "topp", fra: 260, til: 278 }, { side: "venstre", fra: 163, til: 181 }],
+  4: [{ side: "hoyre", fra: 163, til: 181 }, { side: "venstre", fra: 166, til: 184 }],
+};
+const ROM_DORER = [
+  { nr: 2, a: { x: 194, y: 49 }, b: { x: 194, y: 67 }, hengsel: "50% 0%", vinkel: -82 },
+  { nr: 3, a: { x: 260, y: 128 }, b: { x: 278, y: 128 }, hengsel: "0% 50%", vinkel: 82 },
+  { nr: 4, a: { x: 166, y: 163 }, b: { x: 166, y: 181 }, hengsel: "50% 0%", vinkel: 82 },
+  { nr: 5, a: { x: 16, y: 166 }, b: { x: 16, y: 184 }, hengsel: "50% 0%", vinkel: -82 },
+];
+const ROM_GANGER = ["M166 49H194M166 67H194", "M260 102V128M278 102V128", "M166 163H194M166 181H194"];
+
 // Gangene mellom rommene, og trappa ned fra dalen.
 const GANGER = [
   "M57 0L57 62M73 0L73 62",
@@ -164,7 +180,7 @@ const MARKOR: Record<Stedstatus, { sirkel: string; tall: string }> = {
 
 export function Plan(props: React.ComponentProps<typeof Plantegning> & { onRom?: (rom: number) => void }) {
   const reserve = <Plantegning {...props} />;
-  return props.kart.id === "grav" ? <Bildeplan {...props} reserve={reserve} /> : reserve;
+  return <Bildeplan key={props.kart.id} {...props} reserve={reserve} />;
 }
 
 export function Plantegning({
@@ -224,7 +240,12 @@ export function Plantegning({
   const vistRom = framme ? rom : null;
 
   const aktivtRom = vistRom ? kart.rom[vistRom - 1] : null;
+  const grav = kart.id === "grav";
+  const ganger = grav ? GANGER : ROM_GANGER;
+  const apninger = grav ? GRAV_APNINGER : ROM_APNINGER;
+  const hengsler = grav ? GRAV_DORER : ROM_DORER;
   const z = zoomTil(aktivtRom);
+  if (!grav && !aktivtRom) z.tx = X0;
   const sted = (r: number, p: number) => kart.rom[r - 1]?.steder.find((s) => s.plass === p);
 
   let lys: Punkt | null = null;
@@ -252,7 +273,7 @@ export function Plantegning({
     forrigeApne.current = apne;
     const rolig = roligBevegelse();
     const tidslinjer: gsap.core.Timeline[] = [];
-    for (const d of GRAV_DORER) {
+    for (const d of hengsler) {
       const dor = dorer.current[d.nr];
       const lyset = glod.current[d.nr];
       if (!dor || !lyset) continue;
@@ -277,9 +298,9 @@ export function Plantegning({
       }
     }
     return () => tidslinjer.forEach((tl) => tl.progress(1).kill());
-  }, [apne]);
+  }, [apne, hengsler]);
 
-  const rute: Punkt[] = [kart.utgang];
+  const rute: Punkt[] = grav ? [kart.utgang] : [];
   let iRom = 0;
   for (const s of steder) {
     if (s.rom !== iRom) {
@@ -360,7 +381,7 @@ export function Plantegning({
                 }`}
               />
               <path
-                d={vegger(r.omrade, GRAV_APNINGER[r.nr] ?? [])}
+                d={vegger(r.omrade, apninger[r.nr] ?? [])}
                 fill="none"
                 strokeLinecap="round"
                 strokeWidth={1.6}
@@ -377,8 +398,8 @@ export function Plantegning({
           className={`stroke-lampe ${oversikt ? "esc-rom-inn" : ""}`}
           style={{ "--i": 4 } as React.CSSProperties}
         >
-          <path d={TRAPP} strokeWidth={1} vectorEffect="non-scaling-stroke" strokeOpacity={0.35} />
-          {GANGER.map((d) => (
+          <path d={grav ? TRAPP : ""} strokeWidth={1} vectorEffect="non-scaling-stroke" strokeOpacity={0.35} />
+          {ganger.map((d) => (
             <path key={d} d={d} strokeWidth={1.25} vectorEffect="non-scaling-stroke" strokeOpacity={0.5} />
           ))}
           <path
@@ -405,7 +426,7 @@ export function Plantegning({
 
         {/* Dørene som låses opp, og lyset som slår inn når de åpnes */}
         {!fri &&
-          GRAV_DORER.map((d) => (
+          hengsler.map((d) => (
             <g key={d.nr}>
               <circle
                 ref={(el) => {
@@ -440,7 +461,8 @@ export function Plantegning({
           aria-hidden="true"
         >
           {kart.rom.map((r) => {
-            const n = NAVN_I_OVERSIKT[r.nr];
+            const n = grav ? NAVN_I_OVERSIKT[r.nr] :
+              { x: r.omrade.x + r.omrade.b / 2, y: r.omrade.y + 15, anker: "middle" as const };
             return (
               <text key={r.nr} x={n.x} y={n.y} textAnchor={n.anker} className={last(r.nr) ? "opacity-40" : undefined}>
                 {r.navn}
@@ -542,7 +564,7 @@ export function Plantegning({
           className="fill-natt/90 stroke-lampe/20"
         />
         <g transform={`translate(${MINI_X + MINI_PAD - 30 * MINI} ${MINI_Y + MINI_PAD}) scale(${MINI})`}>
-          <path d={GANGER.join("")} fill="none" strokeWidth={1} vectorEffect="non-scaling-stroke" className="stroke-lampe/35" />
+          <path d={ganger.join("")} fill="none" strokeWidth={1} vectorEffect="non-scaling-stroke" className="stroke-lampe/35" />
           {kart.rom.map((r) => (
             <rect
               key={r.nr}

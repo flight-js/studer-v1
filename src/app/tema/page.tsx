@@ -289,7 +289,7 @@ function Tema() {
                   title="Escape room"
                   text={
                     <>
-                      Huskepalass i Faraoens grav<Dot />husk hva som lå hvor for å komme deg ut
+                      Velg mellom fire huskepalasser<Dot />husk hva som lå hvor for å komme deg ut
                     </>
                   }
                   icon={<Pyramide size={22} />}
