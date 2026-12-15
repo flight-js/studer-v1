@@ -1,0 +1,19 @@
+{
+ "hypotesetest": "l en påstand stilt for retten",
+ "nullhypotese h₀": "l en tiltalt som er uskyldig til bevist",
+ "alternativ hypotese h₁": "l en aktor med ny påstand",
+ "ensidig test": "s en hale bare på én side",
+ "tosidig test": "s to haler, dobbel p-verdi",
+ "signifikansnivå α": "t en dørterskel på fem prosent",
+ "p-verdi": "s sjansen for noe minst like rart",
+ "forkaste h₀": "l en dom: påstanden kastes ut",
+ "teststørrelse": "t et tall som går i vitneboksen",
+ "z for andel": "s avviket delt på standardfeilen",
+ "type i-feil": "l en uskyldig som dømmes",
+ "type ii-feil": "l en skyldig som går fri",
+ "beholde h₀": "l en frifunnet, ikke bevist uskyldig",
+ "statistisk signifikant": "t en bitte liten forskjell med stort stempel",
+ "skjevt utvalg": "t en spørreundersøkelse bare på fotballkamp",
+ "teststørrelse for andel": "t en målestokk for hvor rar andelen er",
+ "observert andel": "s antall treff delt på alle spurte"
+}

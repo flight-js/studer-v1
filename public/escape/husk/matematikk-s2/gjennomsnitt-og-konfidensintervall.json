@@ -1,0 +1,18 @@
+{
+ "standardfeil": "s spredning delt på roten av n",
+ "z for gjennomsnitt": "s avstanden til snittet delt på standardfeilen",
+ "utvalgets standardavvik s": "t en spredning målt i utvalget selv",
+ "t-fordelingen": "t en klokke med tjukkere føtter",
+ "ttest_1samp": "t en Python-knapp for t-test",
+ "95 % konfidensintervall for μ": "s snittet pluss-minus 1,96 standardfeil",
+ "95 % konfidensintervall for andel": "s andelen pluss-minus 1,96 standardfeil",
+ "tolking av konfidensintervall": "l nitten av tjue garn som fanger fisken",
+ "feilmargin": "t en usikkerhetssky rundt målingen",
+ "halvere feilmarginen": "l fire ganger flere spurte, halvt så usikkert",
+ "99 % konfidensintervall": "t et bredere garn for sikrere fangst",
+ "test og intervall": "l en nullverdi utenfor garnet",
+ "representativt utvalg": "t en miniutgave av hele Norge",
+ "feilmargin i meningsmåling": "t en feilmargin som ikke ser skjevheter",
+ "1,96": "s nesten to skritt fra midten",
+ "teststørrelse for kjent standardavvik": "t en målestokk for hvor rart snittet er"
+}

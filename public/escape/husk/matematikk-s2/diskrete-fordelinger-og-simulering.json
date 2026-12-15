@@ -1,3 +1,21 @@
 {
- "store talls lov": "t en mynt som roer seg ved halvparten"
+ "uniform fordeling": "t en terning med like sjanser",
+ "binomisk fordeling": "t ti myntkast på rad",
+ "binomisk sannsynlighet": "s antall veier ganger treff ganger bom",
+ "e og var binomisk": "s np, og np ganger én minus p",
+ "hypergeometrisk fordeling": "t kort som trekkes uten å legges tilbake",
+ "hypergeometrisk sannsynlighet": "s røde veier ganger blå veier over alle",
+ "e hypergeometrisk": "s trekk ganger andelen røde",
+ "poissonfordeling": "l kunder som kommer tilfeldig gjennom døra",
+ "poisson sannsynlighet": "s lambda i k-te over k fakultet",
+ "e og var poisson": "s lambda både i snitt og varians",
+ "simulering": "l en datamaskin som kaster terning ti tusen ganger",
+ "store talls lov": "t en mynt som roer seg ved halvparten",
+ "histogram": "s søyler som står tett i tett",
+ "overbooking": "l et fly med flere passasjerer enn seter",
+ "random.randint(1, 6)": "t en terning kastet av Python",
+ "forventning binomisk fordeling": "s antall forsøk ganger sjansen",
+ "varians binomisk fordeling": "s np ganger sjansen for bom",
+ "forventning hypergeometrisk fordeling": "s n ganger m over N",
+ "varians poissonfordeling": "l en fordeling der variansen også er lambda"
 }

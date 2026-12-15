@@ -1,0 +1,17 @@
+{
+ "rekursiv formel": "l et ledd som spør ledd foran seg",
+ "startverdi": "t en første dominobrikke",
+ "eksplisitt formel": "l en snarvei rett til ledd n",
+ "rekursiv sparemodell": "t en sparegris: rente på alt, så nytt innskudd",
+ "rekursiv lånemodell": "t et lån som vokser og krympes hver måned",
+ "bestand med fangst": "l fisk som yngler og fiskes hvert år",
+ "for-løkke": "l en løper med nøyaktig hundre runder",
+ "while-løkke": "l en løper som fortsetter så lenge det regner",
+ "liste": "t en bolle med alle målingene på rekke",
+ "append": "l en hånd som legger bakerst i lista",
+ "likevektsverdi": "f et badekar med like mye inn og ut",
+ "stabil likevekt": "t en kule i bunnen av en bolle",
+ "ustabil likevekt": "t en kule på toppen av en ball",
+ "regneark og rekursjon": "t en regnearkcelle dratt nedover",
+ "utforsking": "l en hånd som vrir på én skruknapp"
+}

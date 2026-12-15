@@ -1,3 +1,21 @@
 {
- "vekstfart ved eksponentiell vekst": "s k ganger det du har fra før"
+ "eksponentiell vekst": "l kaniner som blir flere raskere og raskere",
+ "a · bᵗ": "s startverdi ganger vekstfaktor, t ganger",
+ "k = ln b": "s ln av b er farten k",
+ "vekstfart ved eksponentiell vekst": "s k ganger det du har fra før",
+ "doblingstid": "v en gjærdeig som dobler på fast tid",
+ "halveringstid": "t ei kake som halveres like ofte",
+ "logistisk vekst": "l kaniner som stanser når maten tar slutt",
+ "bæreevne k": "t et tjern med plass til bare hundre ørreter",
+ "startverdi logistisk": "s K delt på én pluss a",
+ "vendepunkt logistisk": "l et halvfullt bur når ln a over b",
+ "største vekstfart logistisk": "s farten b ganger K over fire",
+ "regeksp": "s en bratt bue gjennom prikkesvermen",
+ "reglogistisk": "s en S-kurve gjennom prikkesvermen",
+ "logistisk vekstfart": "s N ganger ledig plass i tjernet",
+ "ekstrapolering": "l en baby som spås ti meter høy",
+ "sammenheng mellom vekstfaktorer": "l en tolk mellom b-språk og e-språk",
+ "startverdi i logistisk modell": "s K over én pluss a ved start",
+ "tidspunkt for vendepunkt": "s ln a delt på b",
+ "vekstfart ved logistisk vekst": "l mange kaniner, lite ledig plass, lavere fart"
 }

@@ -1,0 +1,23 @@
+{
+ "stokastisk variabel": "t et tall klistret på hvert utfall",
+ "sannsynlighetsfordeling": "t en tabell der alle P blir én",
+ "forventningsverdi": "s håndfull ganger andelen røde",
+ "e(x) for terning": "l en terning som lander på 3,5 i snitt",
+ "varians": "s avstander fra midten ganget med seg selv",
+ "standardavvik": "l en gjeng i ulik avstand fra midten",
+ "e(ax + b)": "s snittet ganges og flyttes",
+ "var(ax + b)": "s a i andre, og b forsvinner",
+ "e(x + y)": "s snitt pluss snitt",
+ "var(x + y)": "s usikkerhet pluss usikkerhet, hvis uavhengige",
+ "sum av n variabler": "s n ganger snittet, roten av n spredning",
+ "gjennomsnitt av n variabler": "s samme snitt, spredning delt på roten av n",
+ "risiko": "l en linedanser med stort slingringsmonn",
+ "negativ forventning": "l en gambler med stadig tynnere lommebok",
+ "forsikring": "t tusen paraplyer som betaler for én storm",
+ "standardavvik fra varians": "s roten av variansen",
+ "forventning ved lineær transformasjon": "t et målebånd som strekkes og flyttes",
+ "varians ved lineær transformasjon": "s spredningen ganget med a i andre",
+ "forventning av sum": "t to terninger: sju i snitt",
+ "varians av uavhengig sum": "l to uavhengige venner med hver sin varians",
+ "standardavvik ved lineær transformasjon": "s tallverdien av a ganger sigma"
+}
