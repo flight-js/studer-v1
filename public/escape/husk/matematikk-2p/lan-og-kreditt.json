@@ -1,0 +1,17 @@
+{
+ "budsjett": "t en vekt med penger inn og ut",
+ "buffer": "t en redningsvest av sparepenger",
+ "renter": "t en leiepris for å låne penger",
+ "avdrag": "l en hammer som slår biter av lånet",
+ "terminbeløp": "t en regning med både avdrag og rente",
+ "serielån": "t like biter lån og stadig tynnere regning",
+ "annuitetslån": "t like store regninger, med mest rente først",
+ "annuitetslån vs. serielån": "t to lån: flat linje og trapp nedover",
+ "funksjonen avdrag i regneark": "t en regnearkrute som spytter ut samme termin",
+ "nominell rente": "t en pen prislapp som skjuler gebyrene",
+ "effektiv rente": "t en prislapp der alle gebyrene er med",
+ "rentefri periode": "t en kalender der førti dager er gratis",
+ "forbrukslån": "l en lånehai uten krav om pant",
+ "betalingsanmerkning": "t et rødt stempel som stenger bankdøra",
+ "gjeldsregisteret": "t en liste banken leser før den låner ut"
+}
