@@ -9,7 +9,8 @@ const trukket = tall();
 let temaer = 0;
 
 for (const fag of pensumRader().innhold) {
-  for (const { innhold, flashcards } of fag.temaer) {
+  for (const { tema, innhold, flashcards } of fag.temaer) {
+    if (tema.slug === "repetisjon") continue; // Samme avgrensning som src/app/escape/page.tsx.
     const definert = new Set(innhold.begreper.filter((b) => b.hoyre.trim()).map((b) => navn(b.venstre)));
     const begreper = new Set(flashcards.map((k) => navn(k.begrep)));
     const formler = new Set(innhold.formler

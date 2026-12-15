@@ -9,6 +9,7 @@ import { formaterTid, type Toppplass } from "@/lib/konkurranse";
 import { GRAV, finnSted, storForbokstav, type Kart } from "@/lib/escape/kart";
 import { nokkel, type EscapeApi, type Palassinfo, type Resultat, type Start, type Ting } from "@/lib/escape/palass";
 import { stokk } from "@/lib/stokk";
+import { forsteBesok, Omvisning } from "./Omvisning";
 import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // Escape room: et huskepalass for temaet.
@@ -23,11 +24,12 @@ import { Plan, SCENE, type Stedstatus } from "./Plan";
 // feil gir 5 sekunder ekstra. Tiden måles av serveren.
 //
 // Bevegelsene: kameraet, fakkelen og dørene ligger i Plan.tsx; kortet som flyr
-// til stedet styres med GSAP her. Med redusert bevegelse hopper kortet rett
+// til stedet bruker Web Animations her. Med redusert bevegelse hopper kortet rett
 // på plass.
 
 type Fase =
   | { t: "intro" }
+  | { t: "tur" }
   | { t: "starter" }
   | { t: "lar"; rom: number; i: number }
   | { t: "sett"; rom: number }
@@ -49,7 +51,7 @@ const nr = (i: number) => ({ "--i": i }) as React.CSSProperties;
 // Kortet løfter seg fra panelet og flyr i en bue ned på stedet i planen, der
 // det krymper til størrelsen på markøren. Løses når kortet har landet.
 function flyTil(fra: HTMLElement | null, til: Element | null, tekst: string, fly: HTMLElement | null): Promise<void> {
-  if (!fra || !til || !fly || roligBevegelse()) return Promise.resolve();
+  if (!fra || !til || !fly || til.closest('[data-lett="true"]') || roligBevegelse()) return Promise.resolve();
   const a = fra.getBoundingClientRect();
   const b = til.getBoundingClientRect();
   const sx = a.left + a.width / 2;
@@ -61,29 +63,21 @@ function flyTil(fra: HTMLElement | null, til: Element | null, tekst: string, fly
   const ky = Math.min(sy, ey) - Math.max(70, Math.abs(sx - ex) * 0.3);
   const slutt = Math.max(0.08, 40 / a.width);
   fly.textContent = tekst;
-  gsap.set(fly, { display: "flex", width: a.width, height: a.height, x: sx, y: sy, xPercent: -50, yPercent: -50, scale: 1, rotation: 0, opacity: 1 });
-  const p = { t: 0 };
-  return new Promise((ferdig) => {
-    gsap.to(p, {
-      t: 1,
-      duration: 0.62,
-      ease: "power2.inOut",
-      onUpdate() {
-        const t = p.t;
-        const u = 1 - t;
-        gsap.set(fly, {
-          x: u * u * sx + 2 * u * t * kx + t * t * ex,
-          y: u * u * sy + 2 * u * t * ky + t * t * ey,
-          scale: 1 - (1 - slutt) * t,
-          rotation: -7 * Math.sin(Math.PI * t),
-        });
-      },
-      onComplete() {
-        gsap.to(fly, { opacity: 0, duration: 0.14, ease: "power1.out", onComplete: () => void gsap.set(fly, { display: "none" }) });
-        ferdig();
-      },
-    });
+  // Én ferdig kurve på kompositoren, uten ny beregning på hovedtråden per bilde.
+  if (!fly.animate) return Promise.resolve();
+  Object.assign(fly.style, { display: "flex", width: a.width + "px", height: a.height + "px" });
+  const bane = Array.from({ length: 17 }, (_, i) => {
+    const t = i / 16;
+    const u = 1 - t;
+    const x = u*u*sx + 2*u*t*kx + t*t*ex;
+    const y = u*u*sy + 2*u*t*ky + t*t*ey;
+    return {
+      transform: `translate3d(${x}px,${y}px,0) translate(-50%,-50%) scale(${1-(1-slutt)*t}) rotate(${-6*Math.sin(Math.PI*t)}deg)`,
+      opacity: Math.min(1, 8*u),
+    };
   });
+  const tur = fly.animate(bane, { duration: 430, easing: "cubic-bezier(.34,.05,.22,1)" });
+  return tur.finished.then(() => undefined, () => undefined).finally(() => { fly.style.display = "none"; });
 }
 
 export function Escape({
@@ -286,8 +280,10 @@ export function Escape({
     status = svarstatus;
     morke = fase.t === "finale";
   } else if (fase.t === "apen") {
+    planRom = fase.rom;
     lampe = fase.rom < 4 ? { dor: fase.rom + 1 } : "ut";
   } else if (fase.t === "morket" || fase.t === "avslutter") {
+    planRom = fase.t === "morket" ? 4 : null;
     lampe = fase.t === "morket" ? { dor: 4 } : "ut";
     morke = true;
   } else if (fase.t === "ferdig") {
@@ -304,7 +300,7 @@ export function Escape({
           ? 0
           : 4;
 
-  const iSpillet = fase.t !== "intro" && fase.t !== "starter" && fase.t !== "ferdig";
+  const iSpillet = fase.t !== "tur" && fase.t !== "intro" && fase.t !== "starter" && fase.t !== "ferdig";
   const romNavn = planRom ? kart.rom[planRom - 1].navn : kart.navn;
   const beskrivelse = planRom
     ? `Plan over ${romNavn.toLowerCase()} i ${kart.navn.toLowerCase()}${etikett ? `. Fakkelen står ved ${etikett}.` : "."}`
@@ -312,7 +308,7 @@ export function Escape({
 
   return (
     <div className="fs-natt flex-1 flex flex-col bg-natt text-background">
-      <header className="sticky top-0 z-40 bg-natt/90 backdrop-blur-md border-b border-natt-linje">
+      <header className="sticky top-0 z-40 bg-natt lg:bg-natt/90 lg:backdrop-blur-md border-b border-natt-linje">
         <div className={`${SCENE.bredde} mx-auto flex items-center gap-4 px-5 sm:px-8 h-16`}>
           <Link
             href={tilbake}
@@ -343,8 +339,13 @@ export function Escape({
         className="fixed left-0 top-0 z-50 hidden items-center justify-center rounded-2xl border border-lampe/60 bg-[#1f1b12] px-5 text-center font-display text-[28px] font-semibold text-lampe shadow-[0_0_40px_rgba(255,217,140,0.3)] pointer-events-none will-change-transform"
       />
 
-      {fase.t === "intro" || fase.t === "starter" ? (
-        <Intro kart={kart} info={info} starter={fase.t === "starter"} feil={feil} onStart={start} api={api} temaId={temaId} />
+      {fase.t === "tur" ? (
+        <Omvisning kart={kart} onStart={() => void start(false)} />
+      ) : fase.t === "intro" || fase.t === "starter" ? (
+        <Intro kart={kart} info={info} starter={fase.t === "starter"} feil={feil} onStart={(tid) => {
+          if (!tid && forsteBesok(kart)) setFase({ t: "tur" });
+          else void start(tid);
+        }} onTur={() => setFase({ t: "tur" })} api={api} temaId={temaId} />
       ) : (
         <main
           id="innhold"
@@ -549,7 +550,7 @@ function Overlinje({ tekst, n, av, las = false, id }: { tekst: string; n: number
     <div className="flex items-center justify-between gap-4">
       <h2 id={id} className="inline-flex min-w-0 items-center gap-2 text-[13px] font-semibold uppercase tracking-[0.08em] text-lampe/85">
         {las && <Lock size={14} className="shrink-0" />}
-        <span className="truncate">{tekst}</span>
+        <span className="leading-snug">{tekst}</span>
       </h2>
       <span className="flex shrink-0 items-center gap-1">
         <span className="sr-only">
@@ -559,7 +560,7 @@ function Overlinje({ tekst, n, av, las = false, id }: { tekst: string; n: number
           <span
             key={j}
             aria-hidden="true"
-            className={`h-1 rounded-full transition-colors duration-300 ${av > 6 ? "w-2" : "w-5"} ${
+            className={`h-1 rounded-full transition-colors duration-300 ${av > 6 ? "w-1 sm:w-2" : "w-3.5 sm:w-5"} ${
               j < n ? "bg-lampe" : j === n ? "bg-lampe/45" : "bg-background/12"
             }`}
           />
@@ -608,6 +609,7 @@ function Intro({
   starter,
   feil,
   onStart,
+  onTur,
   api,
   temaId,
 }: {
@@ -615,6 +617,7 @@ function Intro({
   info: Palassinfo | null | undefined;
   starter: boolean;
   feil: Feilmelding | null;
+  onTur: () => void;
   onStart: (medTid: boolean) => void;
   api: EscapeApi;
   temaId: string;
@@ -674,6 +677,10 @@ function Intro({
             </button>
           )}
         </div>
+        {kart.historie && (
+          <button type="button" className="self-start py-2 text-sm font-semibold text-lampe underline-offset-4 hover:underline"
+            onClick={onTur} disabled={starter || laster}>Se omvisningen igjen</button>
+        )}
         {info?.fullfort && <Toppliste api={api} temaId={temaId} kart={kart} />}
       </div>
 
@@ -740,7 +747,6 @@ function Lar({
           Legg {sted.hvor}
           <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
         </button>
-        {forste && <p className="text-sm text-background/55">… eller trykk på stedet som lyser.</p>}
       </div>
     </section>
   );

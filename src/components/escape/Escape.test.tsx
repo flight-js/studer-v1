@@ -109,3 +109,32 @@ it("tilbyr ny start når runden er utløpt, uten å gjenta et avvist svar", asyn
   await trykk("Flukt på tid");
   expect(screen.getByText("Ord 0").closest("button")?.disabled).toBe(false);
 });
+
+it("viser hele omvisningen før start, og husker kartet ved neste besøk", async () => {
+  const minne = new Map<string, string>();
+  vi.stubGlobal("localStorage", { getItem: (k: string) => minne.get(k), setItem: (k: string, v: string) => minne.set(k, v) });
+  const api = lagApi();
+  const kall = vi.spyOn(api, "start");
+  const vis = async () => { await act(async () => { render(<Escape api={api} {...tema} />); }); };
+  await vis();
+  await trykk("Gå inn i graven igjen");
+  await trykk("Start omvisningen");
+  await trykk("Neste");
+  expect(screen.getByText("Den forseglede døra")).toBeTruthy();
+  await trykk("Tilbake");
+  for (let i = 0; i < 23; i++) await trykk("Neste");
+  expect(screen.getByText("Tjenerfigurene")).toBeTruthy();
+  expect(kall).not.toHaveBeenCalled();
+  await trykk("Start runden", true);
+  expect(kall).toHaveBeenCalledTimes(1);
+  cleanup();
+  await vis();
+  await trykk("Gå inn i graven igjen");
+  expect(kall).toHaveBeenCalledTimes(2);
+  cleanup();
+  await vis();
+  await trykk("Se omvisningen igjen");
+  expect(kall).toHaveBeenCalledTimes(2);
+  await trykk("Hopp over omvisningen");
+  expect(kall).toHaveBeenLastCalledWith(tema.temaId, "grav", false);
+});

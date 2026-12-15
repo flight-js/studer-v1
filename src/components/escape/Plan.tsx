@@ -1,5 +1,7 @@
 "use client";
 
+import stil from "./Bildeplan.module.css";
+import { Bildeplan } from "./Bildeplan";
 import { gsap } from "gsap";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { BREDDE, HOYDE, type Kart, type Rom } from "@/lib/escape/kart";
@@ -136,11 +138,11 @@ const MINI_Y = HOYDE - 12 - MINI_H;
 export const SCENE = {
   bredde: "max-w-[1360px]",
   main:
-    "flex-1 w-full max-w-[1360px] mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:pt-8 lg:pb-12 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] xl:grid-cols-[minmax(0,1fr)_420px] lg:gap-12 lg:items-start lg:content-center lg:min-h-[calc(100dvh-4rem)]",
+    stil.oppsett + " flex-1 w-full max-w-[1360px] mx-auto px-0 sm:px-8 sm:pt-6 pb-20 lg:pt-8 lg:pb-12 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] xl:grid-cols-[minmax(0,1fr)_420px] lg:gap-12 lg:items-start lg:content-center lg:min-h-[calc(100dvh-4rem)]",
   // Står fast under headeren på mobil (ikke på sluttskjermen, der eleven leser).
   fast: "sticky top-16 z-30 max-lg:landscape:static max-lg:landscape:z-auto",
   plan:
-    "relative w-full lg:z-auto lg:sticky lg:top-24 lg:max-w-[calc((100dvh-10rem)*1.565)] lg:justify-self-center sm:rounded-2xl overflow-hidden border-b sm:border border-natt-linje bg-natt shadow-[0_30px_80px_-40px_rgba(0,0,0,0.8)]",
+    stil.kart + " relative w-full lg:z-auto lg:sticky lg:top-24 lg:max-w-[calc((100dvh-10rem)*1.565)] lg:justify-self-center sm:rounded-2xl overflow-hidden border-b sm:border border-natt-linje bg-natt lg:shadow-[0_30px_80px_-40px_rgba(0,0,0,0.8)]",
   panel: "px-5 sm:px-0 pt-6 lg:pt-1 max-w-xl w-full mx-auto lg:mx-0",
 };
 
@@ -160,7 +162,12 @@ const MARKOR: Record<Stedstatus, { sirkel: string; tall: string }> = {
   venter: { sirkel: "fill-natt stroke-lampe/35", tall: "fill-lampe/45" },
 };
 
-export function Plan({
+export function Plan(props: React.ComponentProps<typeof Plantegning> & { onRom?: (rom: number) => void }) {
+  const reserve = <Plantegning {...props} />;
+  return props.kart.id === "grav" ? <Bildeplan {...props} reserve={reserve} /> : reserve;
+}
+
+export function Plantegning({
   kart,
   rom,
   steder,
