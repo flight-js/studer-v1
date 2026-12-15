@@ -1,3 +1,20 @@
 {
+ "generator": "l en magnet som snurrer i en spole",
+ "vekselspenning": "f strøm som snur seg hundre ganger i sekundet",
+ "50 hz": "f en brumming: femti runder i sekundet",
+ "turbin": "t et skovlhjul med vann i ansiktet",
+ "vannkraft": "f en foss som tenner lys i fabrikken",
+ "vindkraft": "f en turbin som venter på vinden",
+ "solceller": "t et tak som drikker sollys",
+ "transformator": "t to spoler rundt samme jernramme",
+ "u₁/u₂ = n₁/n₂": "s spenning følger antall vindinger",
+ "høyspentoverføring": "t høye master som sparer på varmen",
+ "varmetap": "s motstand ganger strøm i andre",
+ "induksjonstopp": "t en kald plate som koker gryta",
+ "trådløs lading": "l to spoler som hvisker gjennom mobildekselet",
+ "regenerativ bremsing": "l en elbil som spiser farten i bakken",
+ "virvelstrømsbrems": "t et fritt fall-tårn som bremser uten berøring",
+ "transformatorens spenningsforhold": "s U over U, N over N",
+ "varmetap i ledning": "t en varm skjøteledning",
  "elektrisk effekt": "s spenning ganger strøm"
 }

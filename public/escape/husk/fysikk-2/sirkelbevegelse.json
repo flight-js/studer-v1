@@ -1,0 +1,19 @@
+{
+ "krumlinjet bevegelse": "l en bil som dras inn i svingen",
+ "jevn sirkelbevegelse": "l en hest på karusell med jevn fart",
+ "periode t": "t en stoppeklokke for én runde",
+ "banefart": "s omkretsen delt på rundetiden",
+ "sentripetalakselerasjon": "s farten i andre over r, innover",
+ "sentripetalkraft": "l et tau som holder hunden i ring",
+ "friksjon i sving": "t dekk som biter i svingen",
+ "loop – toppen": "l en vogn opp ned: tyngde pluss skinne",
+ "minimumsfart i loop": "s roten av g ganger r",
+ "loop – bunnen": "l en passasjer presset ned i setet",
+ "dosert sving": "t en velodrom som heller innover",
+ "sentrifugalkraft": "f et dytt utover som ikke finnes",
+ "treghet": "t en kaffekopp som fortsetter når bilen bremser",
+ "baneakselerasjon": "l en bil som gasser gjennom svingen",
+ "snordrag": "t en stram snor med ball i ring",
+ "banefart fra periode": "s to pi r over T",
+ "periode fra banefart": "s to pi r over v"
+}

@@ -1,0 +1,22 @@
+{
+ "numerisk metode": "l en vandrer som tar ett lite steg",
+ "tidssteg δt": "t et lite klokkehakk der alt står stille",
+ "eulers metode": "l en vandrer som regner ut neste skritt",
+ "oppdatering av fart": "s gammel fart pluss akselerasjon ganger tid",
+ "oppdatering av posisjon": "s gammel plass pluss fart ganger tid",
+ "lite tidssteg": "l en maur med bitte små skritt",
+ "halvering av tidssteget": "t halve skritt som gir samme svar",
+ "luftmotstand l = kv²": "l en syklist som presser mot veggen av luft",
+ "terminalfart": "l en fallskjermhopper med jevn toppfart",
+ "komponenter": "t en pil delt i bortover og oppover",
+ "løkke": "l en robot som gjentar regnestykket runde etter runde",
+ "parameter": "t en skruknapp merket k på modellen",
+ "simulering": "f en ball som flyr inni datamaskinen",
+ "ellipsebane": "l en planet i en flatklemt ring",
+ "modellvurdering": "t en simulering lagt oppå ekte målinger",
+ "newtons andre lov": "s summen av kreftene delt på massen",
+ "luftmotstandsmodell": "s k ganger v i andre",
+ "nettokraft med luftmotstand": "s tyngden minus k v i andre",
+ "akselerasjon med luftmotstand": "s g minus k over m ganger v²",
+ "luftmotstand ved lav fart": "s k ganger v, uten kvadrat"
+}
