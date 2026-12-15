@@ -18,12 +18,12 @@
  "kvotient av potenser": "s øverste eksponent minus den nederste",
  "potens av potens": "s to ganger tre som blir seks på toppen",
  "potens med eksponent null": "s en null i hatten som gir ener",
- "negativ eksponent": "l en potens som stuper ned under brøkstreken",
+ "negativ eksponent": "t en heis med minus ned i kjelleren",
  "potens med brøkeksponent": "s en brøk på toppen som blir rot",
  "ti opphøyd i logaritme": "l en tier og en lg som opphever hverandre",
  "logaritme av tierpotens": "l en lg og en tier som nuller ut",
- "logaritme av produkt": "l en gangemaskin som blir til pluss",
- "logaritme av brøk": "l en delestrek som blir til minus",
- "logaritme av potens": "l en eksponent som hopper ned foran lg",
+ "logaritme av produkt": "l to logaritmer som går sammen med pluss",
+ "logaritme av brøk": "l to logaritmer skilt av et minustegn",
+ "logaritme av potens": "t en eksponent flyttet ned på bakken",
  "ph-formelen": "s minus lg av H-tre-O-pluss"
 }

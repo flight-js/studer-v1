@@ -19,7 +19,7 @@
  "molvolum": "t en gassballong på 24,5 liter",
  "masseprosent": "t en sukkerandel i en hel kake",
  "gjeldende siffer": "t et upresist målebånd som styrer svaret",
- "stoffmengde fra masse": "s masse på loftet, molar masse i kjelleren",
+ "stoffmengde fra masse": "t en vekt delt på vekten av ett mol",
  "masse fra stoffmengde": "s mol ganger molar masse",
  "partikkelantall fra stoffmengde": "s mol ganger Avogadros kjempetall"
 }
