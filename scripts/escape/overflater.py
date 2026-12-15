@@ -100,6 +100,20 @@ def overflate(m, navn, lys, mork, metall, ru, pos, grov, fin):
         basis = miks(farge(grov,(.23,mork),(.74,lys)), riper, .5, "MULTIPLY")
         ruhet = miks(grov,børstet,.59)
         fin = børstet
+        if navn == "Bladgull":
+            # Små brudd i bladgullet lar den mørkere grunningen skinne gjennom.
+            flak = stoy(p, 47, 5, .32)
+            slitasje = farge(flak, (.245,(1,)*3), (.329,(0,)*3))
+            basis = miks(basis, (.205,.068,.017), slitasje)
+            ruhet = miks(ruhet, (.97,)*3, slitasje)
+            fin = miks(fin, flak, .57)
+    elif navn in ("Lasurstein", "Turkis"):
+        # Smale årer i innlagt stein.
+        åre = stoy(vektor("MULTIPLY",p,(1,.63,2.8)), 18, 4, .54)
+        stripe = farge(åre, (.31,(.88,)*3), (.381,(0,)*3))
+        mineral = (.57,.364,.105) if navn == "Lasurstein" else (.04,.057,.034)
+        basis = miks(farge(grov,(.22,mork),(.74,lys)), mineral, stripe)
+        bsdf.inputs["Coat Weight"].default_value = .38
     elif navn in ("Lær", "Skinn"):
         node = n.new("ShaderNodeTexVoronoi")
         node.feature = "DISTANCE_TO_EDGE"

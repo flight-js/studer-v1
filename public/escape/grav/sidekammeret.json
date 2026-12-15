@@ -41,11 +41,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "r2-rom@1x.avif",
-            "byte": 20950
+            "byte": 25524
           },
           "webp": {
             "sti": "r2-rom@1x.webp",
-            "byte": 34054
+            "byte": 41160
           }
         },
         {
@@ -53,11 +53,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "r2-rom@2x.avif",
-            "byte": 56379
+            "byte": 76148
           },
           "webp": {
             "sti": "r2-rom@2x.webp",
-            "byte": 93134
+            "byte": 118380
           }
         }
       ]
@@ -101,11 +101,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "r2-mork@1x.avif",
-            "byte": 11652
+            "byte": 13467
           },
           "webp": {
             "sti": "r2-mork@1x.webp",
-            "byte": 19814
+            "byte": 21964
           }
         },
         {
@@ -113,11 +113,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "r2-mork@2x.avif",
-            "byte": 28727
+            "byte": 36081
           },
           "webp": {
             "sti": "r2-mork@2x.webp",
-            "byte": 51762
+            "byte": 59734
           }
         }
       ]
@@ -161,11 +161,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "r2-apen@1x.avif",
-            "byte": 20825
+            "byte": 25523
           },
           "webp": {
             "sti": "r2-apen@1x.webp",
-            "byte": 34694
+            "byte": 41268
           }
         },
         {
@@ -173,11 +173,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "r2-apen@2x.avif",
-            "byte": 56192
+            "byte": 75991
           },
           "webp": {
             "sti": "r2-apen@2x.webp",
-            "byte": 93254
+            "byte": 118564
           }
         }
       ]
@@ -192,27 +192,27 @@
       "dorer": {},
       "varianter": [
         {
-          "bredde": 612,
-          "hoyde": 391,
+          "bredde": 768,
+          "hoyde": 491,
           "avif": {
             "sti": "r2-sted-1@1x.avif",
-            "byte": 20914
+            "byte": 38712
           },
           "webp": {
             "sti": "r2-sted-1@1x.webp",
-            "byte": 30602
+            "byte": 58254
           }
         },
         {
-          "bredde": 1224,
-          "hoyde": 782,
+          "bredde": 1280,
+          "hoyde": 818,
           "avif": {
             "sti": "r2-sted-1@2x.avif",
-            "byte": 57732
+            "byte": 78995
           },
           "webp": {
             "sti": "r2-sted-1@2x.webp",
-            "byte": 81022
+            "byte": 114868
           }
         }
       ]
@@ -227,27 +227,27 @@
       "dorer": {},
       "varianter": [
         {
-          "bredde": 612,
-          "hoyde": 391,
+          "bredde": 768,
+          "hoyde": 491,
           "avif": {
             "sti": "r2-sted-2@1x.avif",
-            "byte": 21679
+            "byte": 37778
           },
           "webp": {
             "sti": "r2-sted-2@1x.webp",
-            "byte": 33890
+            "byte": 58778
           }
         },
         {
-          "bredde": 1224,
-          "hoyde": 782,
+          "bredde": 1280,
+          "hoyde": 818,
           "avif": {
             "sti": "r2-sted-2@2x.avif",
-            "byte": 56972
+            "byte": 75948
           },
           "webp": {
             "sti": "r2-sted-2@2x.webp",
-            "byte": 85198
+            "byte": 111072
           }
         }
       ]
@@ -262,27 +262,27 @@
       "dorer": {},
       "varianter": [
         {
-          "bredde": 612,
-          "hoyde": 391,
+          "bredde": 768,
+          "hoyde": 491,
           "avif": {
             "sti": "r2-sted-3@1x.avif",
-            "byte": 17936
+            "byte": 35898
           },
           "webp": {
             "sti": "r2-sted-3@1x.webp",
-            "byte": 26734
+            "byte": 55518
           }
         },
         {
-          "bredde": 1224,
-          "hoyde": 782,
+          "bredde": 1280,
+          "hoyde": 818,
           "avif": {
             "sti": "r2-sted-3@2x.avif",
-            "byte": 48452
+            "byte": 74737
           },
           "webp": {
             "sti": "r2-sted-3@2x.webp",
-            "byte": 71452
+            "byte": 109020
           }
         }
       ]
@@ -297,27 +297,27 @@
       "dorer": {},
       "varianter": [
         {
-          "bredde": 612,
-          "hoyde": 391,
+          "bredde": 768,
+          "hoyde": 491,
           "avif": {
             "sti": "r2-sted-4@1x.avif",
-            "byte": 21113
+            "byte": 37427
           },
           "webp": {
             "sti": "r2-sted-4@1x.webp",
-            "byte": 36378
+            "byte": 62536
           }
         },
         {
-          "bredde": 1224,
-          "hoyde": 782,
+          "bredde": 1280,
+          "hoyde": 818,
           "avif": {
             "sti": "r2-sted-4@2x.avif",
-            "byte": 53655
+            "byte": 72466
           },
           "webp": {
             "sti": "r2-sted-4@2x.webp",
-            "byte": 90872
+            "byte": 119004
           }
         }
       ]
@@ -332,27 +332,27 @@
       "dorer": {},
       "varianter": [
         {
-          "bredde": 612,
-          "hoyde": 391,
+          "bredde": 768,
+          "hoyde": 491,
           "avif": {
             "sti": "r2-sted-5@1x.avif",
-            "byte": 15095
+            "byte": 28233
           },
           "webp": {
             "sti": "r2-sted-5@1x.webp",
-            "byte": 19574
+            "byte": 37278
           }
         },
         {
-          "bredde": 1224,
-          "hoyde": 782,
+          "bredde": 1280,
+          "hoyde": 818,
           "avif": {
             "sti": "r2-sted-5@2x.avif",
-            "byte": 39051
+            "byte": 53609
           },
           "webp": {
             "sti": "r2-sted-5@2x.webp",
-            "byte": 49550
+            "byte": 71876
           }
         }
       ]
