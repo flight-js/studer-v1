@@ -1,0 +1,17 @@
+{
+ "simulering": "l en datamaskin som kaster terning ti tusen ganger",
+ "random-modulen": "t en importert eske full av tilfeldige tall",
+ "randint(1, 6)": "t en digital terning fra én til seks",
+ "random()": "t et desimaltall trukket mellom null og én",
+ "random() < 0,3": "t et lykkehjul der tre av ti felt vinner",
+ "teller": "t en klikketeller som øker med én",
+ "antall forsøk": "l en løkke som løper ti tusen runder",
+ "relativ frekvens i simulering": "s telleren delt på ti tusen forsøk",
+ "anslag": "l en skytter som treffer nesten midt i blinken",
+ "variasjon mellom kjøringer": "l to kjøringer som gir litt ulike svar",
+ "teoretisk sannsynlighet": "s et fasitsvar regnet ut uten terningkast",
+ "bursdagsproblemet": "l to i klassen som blåser ut lys samtidig",
+ "simulere to terninger": "t to digitale terninger med summen på lokket",
+ "feil grenser": "t en terning med en ulovlig null",
+ "når simulere?": "l en hjerne som lar maskinen kaste terningen"
+}

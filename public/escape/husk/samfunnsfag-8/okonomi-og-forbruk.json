@@ -1,0 +1,17 @@
+{
+ "inntekt": "f penger som renner inn på kontoen",
+ "bruttolønn": "t en hel lønnspose før skatten tar sitt",
+ "nettolønn": "t en lønnspose etter at skatten har spist",
+ "skatt": "t en felles sparegris som bygger skole og vei",
+ "budsjett": "t en vekt med penger inn og ut",
+ "faste utgifter": "t en husleieregning som kommer likt hver måned",
+ "variable utgifter": "l en matregning som krymper og vokser",
+ "buffer": "t en redningsvest av sparepenger",
+ "rente": "l et lån som spiser litt ekstra hvert år",
+ "inkasso": "t et sint brev med gebyr på ubetalt regning",
+ "inflasjon": "l en brusflaske som blir dyrere hvert år",
+ "angrerett": "t en nettpakke som sendes tilbake innen 14 dager",
+ "reklamasjon": "t en ødelagt mobil med kvittering på disken",
+ "levestandard": "t et hus med bil og full garasje",
+ "livskvalitet": "l en glad person med god helse og venner"
+}

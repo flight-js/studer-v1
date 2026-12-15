@@ -1,0 +1,18 @@
+{
+ "numerisk integrasjon": "l en datamaskin som teller stolper",
+ "når numerisk?": "t en bunke målinger, men ingen formel",
+ "e^(−x²)": "s en klokkekurve uten oppskrift tilbake",
+ "midtpunktmetoden": "t stolper som treffer grafen på midten",
+ "trapesmetoden": "t skrå tak over stolpene",
+ "trapesformelen": "s halve endepunkter, hele i midten",
+ "simpsons metode": "t parabler lagt over tre og tre punkt",
+ "simpsons vekter": "s én, fire, to, fire, én",
+ "feil i rektangelmetoder": "s dobbelt så mange, halve feilen",
+ "feil i trapes og midtpunkt": "s dobbelt så mange, en firedels feil",
+ "feil i simpson": "s dobbelt så mange, en sekstendels feil",
+ "trapes ved oppoverkrumning": "t en strek som ligger over den smilende grafen",
+ "pseudokode": "t en kladd før den ekte koden",
+ "testing av algoritme": "t et integral der fasiten er kjent",
+ "stabilisering": "l et desimaltall som slutter å skjelve",
+ "delintervallbredde": "s b minus a delt på n"
+}

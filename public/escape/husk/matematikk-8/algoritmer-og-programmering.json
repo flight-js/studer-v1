@@ -1,0 +1,17 @@
+{
+ "algoritme": "t en kakeoppskrift som alltid blir ferdig",
+ "program": "t en oppskrift skrevet på datamaskinens språk",
+ "variabel (i programmering)": "t en boks merket sum som får nytt innhold",
+ "sekvens": "l maur som går én etter én i rekkefølge",
+ "løkke": "t en karusell som kjører samme runde igjen",
+ "for-løkke": "l en løper med nøyaktig hundre runder",
+ "while-løkke": "l en løper som fortsetter så lenge det regner",
+ "betingelse (if)": "t en skillevei med skiltene sant og usant",
+ "% (modulo)": "t to boller til overs av sytten",
+ "print": "l en papegøye som leser opp variabelen på skjermen",
+ "flytskjema": "s bokser og valg bundet sammen med piler",
+ "teste": "l en smaker som alt vet hvordan svaret smaker",
+ "feilsøke": "l en detektiv med lupe etter én feil linje",
+ "evig løkke": "l en hamster i hjulet uten stoppknapp",
+ "effektiv algoritme": "t en snarvei forbi hundre plusstykker"
+}

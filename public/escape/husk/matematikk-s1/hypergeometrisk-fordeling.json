@@ -1,0 +1,19 @@
+{
+ "hypergeometrisk situasjon": "t en pose med røde og blå kuler",
+ "n (hele gruppen)": "t en hel pose med alle kulene",
+ "m (spesielle)": "t røde kuler i en blandet pose",
+ "n (utvalget)": "t en håndfull kuler på bordet",
+ "hypergeometrisk sannsynlighet": "s røde veier ganger blå veier over alle",
+ "forventningsverdi": "s håndfull ganger andelen røde",
+ "2 jenter i komité på 4 (12 j, 8 g)": "l to jenter og to gutter rundt bordet",
+ "c(20, 4)": "l fire av tjue på 4845 måter",
+ "ingen defekte av 4 (5 defekte av 50)": "t fire hele lyspærer fra en delvis ødelagt eske",
+ "3 rette i lotto": "t tre kryss på kupongen hver niende gang",
+ "7 rette i lotto": "t én vinnerkupong blant fem millioner",
+ "forskjell fra binomisk": "t en godtepose som endres for hver bit",
+ "tilnærming med binomisk": "t en teskje sukker fra en full sekk",
+ "tommelfingerregel": "t en tidel av kaka som grense",
+ "fangst–gjenfangst": "l merkede fisker som går i garnet igjen",
+ "forventningsverdi for hypergeometrisk fordeling": "s håndfull ganger røde over alle",
+ "sannsynlighet i binomisk tilnærming": "s røde kuler over alle kulene"
+}

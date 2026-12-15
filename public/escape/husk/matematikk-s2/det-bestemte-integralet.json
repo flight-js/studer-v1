@@ -1,0 +1,20 @@
+{
+ "δx": "s b minus a delt på n",
+ "venstresum": "t stolper med venstre hjørne på grafen",
+ "høyresum": "t stolper med høyre hjørne på grafen",
+ "bestemt integral": "t uendelig mange papirtynne stolper",
+ "integrand": "t et innpakket f mellom integraltegn og dx",
+ "nedre og øvre grense": "t to gjerdestolper på hver side av arealet",
+ "integraltegnet": "t en utstrakt S for sum",
+ "areal med fortegn": "f areal under vann teller minus",
+ "samlet areal": "s alle arealbiter lagt sammen uten minus",
+ "integral av en rate": "t en bøtte under en rennende kran",
+ "enhet til integralet": "s y-enhet ganger x-enhet",
+ "integral av fart": "t et speedometer som blir til kilometer",
+ "integral av grenseinntekt": "t en kassabeholdning som vokser vare for vare",
+ "sumvenstre og sumhøyre": "t en GeoGebra-knapp som tegner stolper",
+ "oppdeling av intervall": "t to teppebiter sydd sammen i b",
+ "bredde på delintervall": "t én smal stolpe under grafen",
+ "integral av en sum": "s to areal lagt oppå hverandre",
+ "konstantfaktor i integral": "s et tall løftet ut foran tegnet"
+}

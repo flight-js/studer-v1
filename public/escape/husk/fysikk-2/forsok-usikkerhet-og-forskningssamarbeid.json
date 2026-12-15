@@ -1,0 +1,17 @@
+{
+ "hypotese": "l en gjetning som stiller seg til testing",
+ "absolutt usikkerhet": "t en linjal med pluss-minus bak tallet",
+ "relativ usikkerhet": "s feilen delt på hele målingen",
+ "standardavvik": "l en gjeng i ulik avstand fra midten",
+ "usikkerhet ved addisjon": "s centimeterfeil lagt til centimeterfeil",
+ "usikkerhet ved multiplikasjon": "s prosentfeil lagt til prosentfeil",
+ "linearisering": "t en krum graf strukket til linjal",
+ "systematisk feil": "t en badevekt som starter på to kilo",
+ "gyldighet": "t en nøkkel som passer konklusjonens lås",
+ "cern": "l partikler som krasjer i en tunnel",
+ "higgs-partikkelen": "f en usynlig sirup som gir partikler masse",
+ "ligo": "t to lange rør som hører romtiden skjelve",
+ "gravitasjonsbølger": "f ringer i vannet, bare i romtiden",
+ "event horizon telescope": "f en oransje smultring rundt mørket",
+ "james webb-romteleskopet": "t et gullspeil som ser gamle galakser"
+}

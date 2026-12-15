@@ -1,0 +1,17 @@
+{
+ "måleusikkerhet": "t en linjal med pluss-minus på kanten",
+ "tilfeldig feil": "l en bueskytter med spredte piler",
+ "systematisk feil": "t en badevekt som starter på to kilo",
+ "gjennomsnitt": "t en bollehaug samlet og delt helt likt",
+ "median": "l en elev midt i en rekke etter høyde",
+ "variasjonsbredde": "s største tall minus minste tall",
+ "standardavvik": "l en gjeng i ulik avstand fra midten",
+ "stdav": "t en regnearkrute som måler spredning",
+ "relativ usikkerhet": "s feilen delt på hele målingen",
+ "uteligger": "l en giraff blant sauene",
+ "glidende gjennomsnitt": "t et strykejern som glatter ut grafen",
+ "feilstolper": "s små antenner over og under punktet",
+ "støy": "f susing på linja som drukner beskjeden",
+ "gjeldende siffer": "t et upresist målebånd som styrer svaret",
+ "teste et tiltak": "t to spredninger veid før og etter"
+}

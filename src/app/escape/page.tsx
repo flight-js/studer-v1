@@ -1,9 +1,7 @@
 "use client";
 
-import { useSearchParams } from "next/navigation";
 import { Suspense } from "react";
-import { Escape } from "@/components/escape/Escape";
-import { Rute } from "@/components/escape/Rute";
+import { Kartspill } from "@/components/escape/Kartspill";
 import { Ovingstopp, useOvingsinnhold } from "@/components/Ovingsramme";
 import { Feil, Laster } from "@/components/Tilstand";
 import { erEgetTema } from "@/lib/egne";
@@ -23,11 +21,10 @@ export default function EscapePage() {
 }
 
 function EscapeInnhold() {
-  const rute = useSearchParams().has("rute");
   const { id, data, tilstand, tilbake } = useOvingsinnhold("escape", hentTema, {
     premium: {
       tittel: "Escape room er med i Premium",
-      tekst: "Lær begrepene i temaet med et huskepalass: legg dem på faste steder i Faraoens grav, se dem for deg, og husk hva som lå hvor for å komme deg ut.",
+      tekst: "Velg et huskepalass og legg hvert begrep på et fast sted. Husk hva som lå hvor for å komme deg ut.",
     },
   });
   if (tilstand || !data) {
@@ -53,9 +50,5 @@ function EscapeInnhold() {
       </>
     );
   }
-  return rute ? (
-    <Rute key={id} api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />
-  ) : (
-    <Escape key={id} api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />
-  );
+  return <Kartspill api={supabaseApi} temaId={id} temaNavn={data.navn} tilbake={tilbake} />;
 }

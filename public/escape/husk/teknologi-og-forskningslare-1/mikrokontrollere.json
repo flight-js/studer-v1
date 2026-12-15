@@ -1,0 +1,17 @@
+{
+ "mikrokontroller": "t en micro:bit som lytter til sensorene",
+ "arduino uno": "t et blått kort med fjorten digitale pinner",
+ "micro:bit": "t et kort med to knapper og lysprikker",
+ "inngang": "l et øre som lytter på sensoren",
+ "utgang": "l en munn som tenner lys og motor",
+ "setup()": "l en morgenrutine som bare skjer én gang",
+ "loop()": "l en hamster som løper til strømmen går",
+ "pinmode": "l en dørvakt som bestemmer inn eller ut",
+ "digitalwrite": "t en lysbryter med HIGH og LOW",
+ "analogread": "t en måler fra null til 1023",
+ "terskelverdi": "t en strek på veggen som utløser alarmen",
+ "koblingsbrett": "t en hvit plate full av små hull",
+ "formotstand": "t en stram kran foran lysdioden",
+ "transistor": "l en liten finger som styrer en stor motor",
+ "seriell monitor": "t en chat der brikken skriver tallene sine"
+}

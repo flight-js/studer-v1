@@ -1,0 +1,21 @@
+{
+ "kontinuerlig variabel": "f en høyde med uendelig mange desimaler",
+ "sannsynlighetstetthet": "s en kurve der arealet er sjansen",
+ "p(a < x < b)": "s integralet av klokka fra a til b",
+ "p(x = a) kontinuerlig": "s en strek uten bredde: null sjanse",
+ "normalfordeling": "t en klokke med mest i midten",
+ "μ ± σ": "s to av tre nær midten",
+ "μ ± 2σ": "s nitten av tjue innen to skritt",
+ "μ ± 3σ": "s nesten alle innen tre skritt",
+ "standardisering": "t en målestokk i antall standardavvik",
+ "standardnormalfordeling": "t en klokke sentrert i null",
+ "φ(z)": "s arealet til venstre for z",
+ "z for 5 % nedre hale": "s minus 1,645 for nedre fem prosent",
+ "inversnormal": "l en som kjenner sjansen og finner x",
+ "norm.cdf": "t en Python-linje som måler klokkeareal",
+ "skjevfordeling": "l en fordeling med lang rottehale",
+ "sannsynlighet som areal": "t maling under klokka mellom a og b",
+ "standardisering av normalfordeling": "s trekk fra snittet, del på spredningen",
+ "kumulativ standardnormalfordeling": "t en tabell over klokkas venstre side",
+ "sannsynlighet under grense": "s mindre enn eller lik spiller ingen rolle"
+}

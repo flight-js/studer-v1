@@ -84,6 +84,36 @@ it("holder finalen lukket ved tapt kvittering og fryser klokka på servertiden",
   expect(screen.getByText("Feilfri flukt")).toBeTruthy();
 });
 
+it("viser samme huskebilde under læring og etter at eleven har hentet fram svaret", async () => {
+  const api = lagApi();
+  const bilde = "Bak gravdøra ligger det en lampe som lyser.";
+  const hent = vi.fn(async () => Response.json({ "ord 0": "t en lampe som lyser" }));
+  vi.stubGlobal("fetch", hent);
+  vi.stubGlobal("localStorage", { getItem: () => "sett" });
+  await act(async () => { render(<Escape api={api} {...tema} />); });
+  await trykk("Gå inn i graven igjen");
+  expect(screen.getByText(bilde)).toBeTruthy();
+  cleanup();
+  await start(api);
+  expect(screen.queryByText(bilde)).toBeNull();
+  cleanup();
+  await act(async () => { render(<Rute api={api} {...tema} />); });
+  expect(screen.queryByText(bilde)).toBeNull();
+  await trykk("Vis svaret");
+  expect(screen.getByText(bilde)).toBeTruthy();
+  await trykk("Husket det");
+  expect(screen.queryByText(bilde)).toBeNull();
+});
+
+it("spiller videre uten huskebilde når fila mangler", async () => {
+  vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("Ingen nett"); }));
+  vi.stubGlobal("localStorage", { getItem: () => "sett" });
+  await act(async () => { render(<Escape api={lagApi()} {...tema} />); });
+  await trykk("Gå inn i graven igjen");
+  expect(screen.getByText("Ord 0")).toBeTruthy();
+  expect(screen.queryByText("Huskebilde.")).toBeNull();
+});
+
 it("beholder hele repetisjonen og prøver på nytt med opprinnelig forfallsdato", async () => {
   const api = lagApi();
   const lagre = vi.spyOn(api, "gattRuten").mockRejectedValueOnce(new Error("Ingen nett"));
@@ -108,4 +138,33 @@ it("tilbyr ny start når runden er utløpt, uten å gjenta et avvist svar", asyn
   expect(screen.queryByText("Prøv igjen")).toBeNull();
   await trykk("Flukt på tid");
   expect(screen.getByText("Ord 0").closest("button")?.disabled).toBe(false);
+});
+
+it("viser hele omvisningen før start, og husker kartet ved neste besøk", async () => {
+  const minne = new Map<string, string>();
+  vi.stubGlobal("localStorage", { getItem: (k: string) => minne.get(k), setItem: (k: string, v: string) => minne.set(k, v) });
+  const api = lagApi();
+  const kall = vi.spyOn(api, "start");
+  const vis = async () => { await act(async () => { render(<Escape api={api} {...tema} />); }); };
+  await vis();
+  await trykk("Gå inn i graven igjen");
+  await trykk("Start omvisningen");
+  await trykk("Neste");
+  expect(screen.getByText("Den forseglede døra")).toBeTruthy();
+  await trykk("Tilbake");
+  for (let i = 0; i < 23; i++) await trykk("Neste");
+  expect(screen.getByText("Tjenerfigurene")).toBeTruthy();
+  expect(kall).not.toHaveBeenCalled();
+  await trykk("Start runden", true);
+  expect(kall).toHaveBeenCalledTimes(1);
+  cleanup();
+  await vis();
+  await trykk("Gå inn i graven igjen");
+  expect(kall).toHaveBeenCalledTimes(2);
+  cleanup();
+  await vis();
+  await trykk("Se omvisningen igjen");
+  expect(kall).toHaveBeenCalledTimes(2);
+  await trykk("Hopp over omvisningen");
+  expect(kall).toHaveBeenLastCalledWith(tema.temaId, "grav", false);
 });

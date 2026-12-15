@@ -1,0 +1,17 @@
+{
+ "tilordning": "t en boks merket x som får tallet fem",
+ "==": "l to like skåler med spørsmålstegn mellom",
+ "**": "l to stjerner som løfter tretallet opp",
+ "//": "l to skråstreker som kutter av desimalene",
+ "%": "t to boller til overs fra deling på fem",
+ "range(1, 6)": "l en rekke som stopper rett før seksdøra",
+ "for-løkke": "l en løper med nøyaktig hundre runder",
+ "while-løkke": "l en løper som fortsetter så lenge det regner",
+ "if / elif / else": "t tre dører: hvis, ellers hvis og ellers",
+ "def": "l en oppfinner som døper sin egen maskin",
+ "return": "l en automat som dytter svaret ut igjen",
+ "innrykk": "t trappetrinn av mellomrom i margen",
+ "sporingstabell": "s en tabell der verdiene følges linje for linje",
+ "desimalpunktum": "t et komma som er blitt punktum",
+ "program vs. bevis": "l tusen hvite svaner, men ingen garanti"
+}

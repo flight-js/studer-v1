@@ -57,6 +57,22 @@ async function start(tema = "f:1", tid = false) {
   return runde;
 }
 
+test("fire kart gir fire egne palasser med faste plasseringer i samme tema", async () => {
+  await elev(a);
+  const palasser = new Set();
+  for (const kart of ["grav", "salen", "huset", "kaffebar"]) {
+    const sql = "select public.start_escape('f:1', $1, false) as spill";
+    const { spill } = await en(sql, [kart]);
+    const { spill: igjen } = await en(sql, [kart]);
+    assert.equal(spill.ny, true);
+    assert.equal(igjen.palass, spill.palass);
+    assert.deepEqual(igjen.plassering, spill.plassering);
+    assert.equal(spill.plassering.length, 10);
+    palasser.add(spill.palass);
+  }
+  assert.equal(palasser.size, 4);
+});
+
 test("samme elev og tema gir samme palass og plassering i nye runder", async () => {
   await elev(a);
   const forste = await start();

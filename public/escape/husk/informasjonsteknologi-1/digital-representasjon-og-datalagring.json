@@ -1,0 +1,18 @@
+{
+ "bit": "f en lysbryter som er av eller på",
+ "byte": "t åtte lysbrytere på rad",
+ "1011₂": "s åtte pluss to pluss én",
+ "ff i heksadesimal": "l to F-er som topper seg på 255",
+ "ascii": "t en gammel skrivemaskin med 128 taster",
+ "utf-8": "t en Å som tar to seter",
+ "piksel": "t én perle i et perlebrett",
+ "rgb": "f tre lommelykter: rød, grønn og blå",
+ "vektorgrafikk": "t en logo like skarp på en husvegg",
+ "samplingsfrekvens": "f en lydbølge målt tusenvis av ganger",
+ "tapsfri komprimering": "t en vakuumpose som blåses helt opp igjen",
+ "tapsbasert komprimering": "t et foto med kornete kanter",
+ "csv": "s verdier på rekke med komma imellom",
+ "json": "s nøkkel, kolon, verdi i krøllparentes",
+ "primærnøkkel": "t et fødselsnummer for hver rad",
+ "sql": "l en bibliotekar du ber: velg fra tabellen"
+}

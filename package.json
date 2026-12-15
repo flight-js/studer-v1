@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "escape:render": "node scripts/escape/render.mjs",
     "start": "next start",
     "lint": "eslint",
     "test:sql": "node --test scripts/sql/test.mjs",
@@ -19,6 +20,7 @@
     "content:niva": "node scripts/nivasjekk.mjs",
     "content:rapporter": "node scripts/rapporter.mjs",
     "content:forside": "node scripts/lag-forsidedata.mjs",
+    "content:huske": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/huskekoblinger.mjs",
     "forslag": "node scripts/forslag.mjs",
     "skoler": "node scripts/hent-skoler.mjs",
     "ai:test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/ai-test.mjs",

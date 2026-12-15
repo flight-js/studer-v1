@@ -1,0 +1,20 @@
+{
+ "parameterframstilling": "l en maur styrt av klokka t",
+ "posisjonsvektor": "f en GPS-prikk som flytter seg med tida",
+ "fartsvektor": "s posisjonen derivert til en fartspil",
+ "banefart": "s Pytagoras på fartens to deler",
+ "akselerasjonsvektor": "s en fart med ett merke blir gass",
+ "skrått kast": "f en basketball i fin bue",
+ "akselerasjon i skrått kast": "l en ball som bare dras nedover",
+ "høyeste punkt i kast": "l en ball som puster ut på toppen",
+ "sirkelbevegelse": "l en hest på karusell: cosinus, sinus",
+ "banefart i sirkelbevegelse": "s radius ganger vinkelfart",
+ "sentripetalakselerasjon": "s radius ganger omega i andre, innover",
+ "horisontal tangent": "l en ball øverst i buen",
+ "vertikal tangent": "l en klatrer på loddrett strek",
+ "buelengde": "t et målebånd lagt langs svingene",
+ "skruelinje": "t en vindeltrapp som stiger jevnt",
+ "akselerasjon ved skrått kast": "s null bortover, minus g opp",
+ "fartsvektor i sirkelbevegelse": "l en gnist som flyr av slipeskiva",
+ "akselerasjon i sirkelbevegelse": "s minus omega i andre ganger posisjonen"
+}

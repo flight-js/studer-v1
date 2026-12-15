@@ -1,0 +1,22 @@
+{
+ "skivemetoden": "t et brød delt i tynne skiver",
+ "omdreiningslegeme": "t en krukke på dreieskiva",
+ "volum rundt x-aksen": "s pi ganger integralet av f i andre",
+ "tverrsnitt ved rotasjon": "t en myntskive med radius f",
+ "kjeglevolum": "t en iskrem: en tredel av sylinderen",
+ "kulevolum": "t en kule: fire tredels pi r³",
+ "sylindervolum": "t en hermetikkboks: bunn ganger høyde",
+ "legeme med hulrom": "t en dorull med hull i midten",
+ "vanlig feil med hulrom": "l en elev som kvadrerer for sent, altså feil",
+ "rotasjon om y-aksen": "t en krukke snurret rundt y-aksen",
+ "største radius": "t en tønne på sitt tjukkeste",
+ "1 dm³": "t en melkekartong på én liter",
+ "halvfull tank": "t en tank fylt nøyaktig halvveis",
+ "numerisk volum": "t et målebånd rundt en vase, mange steder",
+ "enhet for volum": "t en sukkerbit på én kubikkcentimeter",
+ "volum med skivemetoden": "s skivearealet integrert fra a til b",
+ "tverrsnittsareal ved rotasjon": "s pi ganger radien i andre",
+ "volum med hulrom": "s stort kvadrat minus lite kvadrat, ganger pi",
+ "volum rundt y-aksen": "s pi ganger integralet av x i andre",
+ "areal fra målt radius": "s pi ganger målt radius i andre"
+}

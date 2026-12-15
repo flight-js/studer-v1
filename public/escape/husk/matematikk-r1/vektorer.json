@@ -1,0 +1,23 @@
+{
+ "vektor": "t en pil med både lengde og retning",
+ "skalar": "t en vekt uten pil på",
+ "ab⃗ på koordinatform": "s sluttpunkt minus startpunkt i klamme",
+ "fra a(1, 2) til b(4, 6)": "s tre bortover og fire oppover",
+ "vektorsum": "l to piler som går etter hverandre",
+ "t · [a, b]": "l en pil som strekkes t ganger",
+ "lengden av [a, b]": "s pytagoras på en pil",
+ "|[3, 4]|": "s tre og fire som gir fem",
+ "parallelle vektorer": "t to piler som peker langs samme skinne",
+ "skalarprodukt": "s to lengder ganger cosinus imellom",
+ "skalarprodukt på koordinatform": "s x ganger x pluss y ganger y",
+ "u⃗ · v⃗ = 0": "t to piler som hjørnet på et ark",
+ "vinkel mellom [1, 0] og [1, 1]": "s en vannrett pil og en halvskrå",
+ "arbeid som skalarprodukt": "l en hest som drar sleden på skrå",
+ "nullvektoren": "l en pil uten lengde som ikke vet retning",
+ "vektorsum på koordinatform": "s x-er for seg og y-er for seg",
+ "vektordifferanse på koordinatform": "s x minus x og y minus y",
+ "skalarmultiplikasjon av vektor": "s t som ganges inn i begge rutene",
+ "lengde av en vektor": "t et målebånd langs pila, med kvadratrot",
+ "kriterium for parallelle vektorer": "s en pil som er t ganger den andre",
+ "skalarprodukt med vinkel": "s lengde ganger lengde ganger cosinus"
+}

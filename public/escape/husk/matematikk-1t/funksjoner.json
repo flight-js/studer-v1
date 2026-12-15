@@ -1,0 +1,21 @@
+{
+ "definisjonsmengde": "l x-er som får slippe inn i funksjonen",
+ "verdimengde": "l y-er som klarer å komme ut igjen",
+ "ekstremalpunkt": "t et fjell og en dal på samme graf",
+ "asymptote": "s en vegg grafen aldri helt når",
+ "polynomfunksjon av grad n": "s en berg-og-dal-bane med begrenset antall topper",
+ "rasjonal funksjon": "t en brøk med x oppe og nede",
+ "vertikal asymptote": "s en loddrett vegg der nevneren blir null",
+ "horisontal asymptote ved lik grad": "s en flat strek fra de største leddene",
+ "f(x) = (2x + 1)/(x − 3)": "s en vegg ved tre og tak ved to",
+ "eksponentialfunksjon": "s startverdi ganger vekstfaktor opphøyd i x",
+ "a > 1 i b · aˣ": "l kaniner som blir flere og flere",
+ "0 < a < 1 i b · aˣ": "f en kaffekopp som kjølner, men aldri helt",
+ "potensfunksjon": "s x på gulvet med fast tall i hatten",
+ "√x som potens": "s x med en halv som hatt",
+ "1/x som potens": "s x med minus én som hatt",
+ "kvadratrot som potens": "l en rot som gjemmer seg som halv",
+ "brøk som potens": "l en brøk som gjemmer seg som minus én",
+ "areal av kvadrat": "s et kvadrat med side ganger side",
+ "volum av kube": "t en terning med side opphøyd i tre"
+}

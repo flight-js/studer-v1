@@ -1,0 +1,17 @@
+{
+ "datasett": "t en kurv med høydene til hele klassen",
+ "frekvens": "l en gjøk som teller hvor ofte den roper",
+ "relativ frekvens": "s antall treff delt på alle, i prosent",
+ "sentralmål": "t tre kompass: gjennomsnitt, median og typetall",
+ "gjennomsnitt": "t en bollehaug samlet og delt helt likt",
+ "median": "l en elev midt i en rekke etter høyde",
+ "typetall": "t en skostørrelse som nesten alle har",
+ "ekstremverdi": "l en kjempe som drar opp snittet i barnehagen",
+ "spredningsmål": "l et målebånd som viser hvor spredt flokken er",
+ "variasjonsbredde": "s største tall minus minste tall",
+ "nedre kvartil": "l en midterste elev blant de laveste",
+ "øvre kvartil": "l en midterste elev blant de høyeste",
+ "kvartilbredde": "t en boks rundt de midterste femti prosentene",
+ "frekvenstabell": "s en tabell med verdier og tellestreker",
+ "velge sentralmål": "l en lege som velger riktig snittmedisin"
+}

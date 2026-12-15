@@ -1,0 +1,20 @@
+{
+ "kostnadsfunksjon k(x)": "t en regning som vokser med hver vaffel",
+ "faste kostnader": "t en husleie selv når bakeriet er stengt",
+ "variable kostnader": "t en melpose som krymper for hver vaffel",
+ "inntektsfunksjon": "s pris ganger antall solgte",
+ "overskudd": "t en kasse tømt for regninger ved stengetid",
+ "grensekostnad": "t en prislapp på akkurat den neste vaffelen",
+ "grenseinntekt": "f et klirr i kassa for én billett til",
+ "største overskudd": "l to bakker som er like bratte",
+ "enhetskostnad": "t en regning delt på antall vafler",
+ "minste enhetskostnad": "s to kurver som krysser i bunnen",
+ "k(x) = 0,5x² + 20x + 800, pris 100 kr": "l åtti solgte vafler og 2400 i kassa",
+ "minste enhetskostnad i eksempelet": "t førti vafler til seksti kroner stykket",
+ "p(x) = 200 − 2x": "l femti kunder som gir fem tusen",
+ "største inntekt og største overskudd": "l en rik butikk med enda større regninger",
+ "definisjonsmengde i optimering": "t et gjerde fra null til femten",
+ "overskuddsfunksjon": "s kassa minus regningene",
+ "inntekt ved fast pris": "t en kasse med samme pris per solgte boks",
+ "størst overskudd": "s to stigninger med likhetstegn imellom"
+}

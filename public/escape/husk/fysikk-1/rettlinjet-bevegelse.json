@@ -1,0 +1,23 @@
+{
+ "forflytning": "l fotspor fra start til slutt, ikke omveien",
+ "gjennomsnittsfart": "l en bilist med snittfart fra by til by",
+ "akselerasjon": "l en gasspedal som endrer speedometeret",
+ "stigningstall i s-t-graf": "s en bratt posisjonsgraf som røper farten",
+ "stigningstall i v-t-graf": "s en bratt fartsgraf som røper gassen",
+ "areal under v-t-graf": "s et skravert område som blir til meter",
+ "v = v₀ + at": "s startfart pluss gass ganger tid",
+ "s = v₀t + ½at²": "s startfart ganger tid pluss halv gass",
+ "v² − v₀² = 2as": "l en bevegelseslikning som har mistet klokka",
+ "s = ½(v₀ + v)t": "s snittet av to farter ganger tiden",
+ "g": "f et eple som faller med 9,81",
+ "fritt fall": "f en stein i vakuum, bare dratt av jorda",
+ "toppunkt i loddrett kast": "l en ball som henger stille et øyeblikk",
+ "positiv retning": "s en pil med plusstegn på spissen",
+ "konstant akselerasjon": "l en fot som står helt jevnt på gassen",
+ "fart ved konstant akselerasjon": "s ny fart er gammel fart pluss gass",
+ "forflytning ved konstant akselerasjon": "s startmeter pluss en halv a t i andre",
+ "tidløs bevegelseslikning": "l to farter i andre uten klokke",
+ "forflytning fra gjennomsnittsfart": "s halve fartssummen ganger tiden",
+ "akselerasjon fra fartsendring": "s fartsendring delt på tid",
+ "fart fra forflytning": "s forflytning delt på tid"
+}

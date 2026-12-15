@@ -1,0 +1,23 @@
+{
+ "sammensatt måleenhet": "s kilometer på taket, timer i kjelleren",
+ "«per»": "t en brøkstrek forkledd som ordet per",
+ "fart": "l en løper med meter over sekunder",
+ "strekning fra fart": "l en bil som ganger farten med kjøretida",
+ "tid fra fart": "l en turgåer som deler veien på farten",
+ "1 m/s": "l en snegle som blir 3,6 i timefart",
+ "m/s til km/h": "l en sprinter som ganges med 3,6",
+ "km/h til m/s": "l en bil som deles på 3,6",
+ "minutter til timer": "t en kvartbit av timen som mangler i 0,75",
+ "tetthet": "t en blykule og en bomullsdott, like store",
+ "tettheten til vann": "t en terning vann på nøyaktig ett gram",
+ "enhetspris": "t et prisskilt som viser kroner per kilo",
+ "befolkningstetthet": "l folk som trenges på én rute i kartet",
+ "kilowattime (kwh)": "f en ovn på én kilowatt i én time",
+ "enheter i utregningen": "l enheter som er med på hele regneturen",
+ "fart fra strekning og tid": "s strekning på taket, tid i kjelleren",
+ "strekning fra fart og tid": "s fart og tid som ganges til strekning",
+ "tid fra strekning og fart": "s strekning på taket, fart i kjelleren",
+ "omregning fra m/s til km/h": "t en bro merket 3,6 fra sekund til time",
+ "kilometer til meter": "l tusen meterstokker på rad",
+ "timer til sekunder": "l en time som tikker 3600 ganger"
+}

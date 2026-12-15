@@ -1,0 +1,17 @@
+{
+ "variabel": "t en eske merket x med skiftende innhold",
+ "datatyper": "t fem skuffer: heltall, desimal, tekst, sant, liste",
+ "if / elif / else": "t tre dører: hvis, ellers hvis og ellers",
+ "for-løkke": "l en løper med nøyaktig hundre runder",
+ "while-løkke": "l en løper som fortsetter så lenge det regner",
+ "funksjon": "t en automat som gir én brus per knapp",
+ "parameter": "t en myntinnkastsprekk foran på automaten",
+ "returverdi": "t en brusboks som faller ut av automaten",
+ "print og return": "t en høyttaler og en hånd som gir",
+ "lokal variabel": "l en gjest som aldri forlater rommet sitt",
+ "kommentar i python": "s en hashtag som maskinen hopper over",
+ "docstring": "t en bruksanvisning limt øverst på maskinen",
+ "syntaksfeil": "t en setning uten punktum som maskinen nekter",
+ "logisk feil": "l en glad robot som svarer feil",
+ "debugger": "l en detektiv som går linje for linje"
+}

@@ -1,0 +1,23 @@
+{
+ "variabel": "t en eske merket x med skiftende innhold",
+ "konstant": "t en stein som aldri endrer verdi",
+ "formel": "t en oppskrift skrevet med bokstaver",
+ "p = 50 + 15x": "t et taksameter som starter på femti",
+ "f = 1,8c + 32": "f et termometer ganget 1,8 pluss 32",
+ "c = (f − 32)/1,8": "f et termometer minus 32, delt på 1,8",
+ "kmi": "t en badevekt delt på høyden to ganger",
+ "a = πr²": "s en sirkel med pi og to radier",
+ "snu en formel": "l en formel som slår salto",
+ "t = s/v": "t en klokke født av en fartsformel",
+ "generalisere": "t en nøkkel som passer til alle låsene",
+ "k = 150n + 50": "t 150 kroner per billett og femti i gebyr",
+ "bruttolønn": "t en hel lønnspose før skatten tar sitt",
+ "nettolønn": "t en lønnspose etter at skatten har spist",
+ "vurdere svaret": "l en kinovakt som nekter minus to personer",
+ "strekning fra fart og tid": "s fart og tid som ganges til strekning",
+ "fahrenheit fra celsius": "s C ganger 1,8 og 32 på toppen",
+ "sirkelareal": "t en pizza av pi og to radier",
+ "tid fra strekning og fart": "s strekning på taket, fart i kjelleren",
+ "celsius fra fahrenheit": "s F minus 32, så delt på 1,8",
+ "rektangelareal": "t en teppebit av lengde ganger bredde"
+}

@@ -1,0 +1,17 @@
+{
+ "algoritme": "t en oppskrift med steg og en slutt",
+ "pseudokode": "t en oppskrift skrevet halvt norsk, halvt kode",
+ "lineært søk": "l en som blar gjennom hver side i boka",
+ "binært søk": "l en som slår opp midt i telefonkatalogen",
+ "binært søk i 1 million elementer": "t tjue brett av et kjempestort ark",
+ "boblesortering": "f små bobler som stiger forbi naboen",
+ "utvalgssortering": "l en som alltid plukker den korteste først",
+ "flettesortering": "t en glidelås som fletter to sorterte halvdeler",
+ "tidskompleksitet": "l en kø som vokser raskere enn kundene",
+ "o(1)": "t en merket krok du finner med én gang",
+ "nøstede løkker": "t en klokke der viserne går inni hverandre",
+ "set og dict": "t en garderobe med nummer på hver jakke",
+ "rekursiv algoritme": "t et speil som viser et mindre speil",
+ "grådig algoritme": "l en sulten som tar den største biten nå",
+ "modulen time": "t en stoppeklokke hengt rundt koden"
+}

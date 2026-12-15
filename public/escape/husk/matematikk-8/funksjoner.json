@@ -1,0 +1,18 @@
+{
+ "funksjon": "t en automat som gir én brus per knapp",
+ "uavhengig variabel": "l en x som velger helt fritt",
+ "avhengig variabel": "l en y som går i bånd etter x",
+ "f(x)": "t en maskin merket f som svelger x",
+ "funksjonsuttrykk": "t en oppskrift som lager y av x",
+ "verditabell": "s to kolonner med x og tilhørende y",
+ "graf": "s en strek som tegner funksjonen i rutenettet",
+ "koordinatsystem": "s to akser som krysses i rett vinkel",
+ "origo": "t et veikryss der begge aksene er null",
+ "koordinater (x, y)": "t et skattekart: først bortover, så opp",
+ "lineær funksjon": "s en snorrett strek gjennom rutenettet",
+ "stigningstall": "t en trapp der hvert steg er like høyt",
+ "konstantledd": "l en graf som starter turen på y-aksen",
+ "ikke-lineær funksjon": "s en graf som bøyer seg og blir brattere",
+ "skala på aksene": "l en strukket y-akse som gjør haug til fjell",
+ "areal av kvadrat": "s et kvadrat med side ganger side"
+}

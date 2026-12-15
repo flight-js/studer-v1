@@ -1,0 +1,21 @@
+{
+ "multiplikasjonsprinsippet": "t tre gensere og fire bukser på rekke",
+ "ordnet utvalg": "l løpere på pallen: gull, sølv, bronse",
+ "uordnet utvalg": "t en fruktsalat der rekkefølgen er likegyldig",
+ "med tilbakelegging": "t en kule som legges tilbake i posen",
+ "ordnet med tilbakelegging": "s n ganger seg selv r ganger",
+ "ordnet uten tilbakelegging": "l en kø der plassene fylles én etter én",
+ "uordnet uten tilbakelegging": "t en hånd med kort uten rekkefølge",
+ "n!": "t en trapp av tall ned til én",
+ "0!": "t en tom hylle, ordnet på én måte",
+ "5!": "l fem venner på rad på 120 måter",
+ "pin-kode med 4 siffer": "t en hengelås med fire hjul",
+ "gull, sølv og bronse blant 10": "s ti ganger ni ganger åtte",
+ "c(10, 3)": "l tre av ti som velges til quizlaget",
+ "c(34, 7)": "t en Lotto-kupong med over fem millioner rekker",
+ "pascals trekant": "t en pyramide der to tall blir ett",
+ "uordnet utvalg uten tilbakelegging": "s n-fakultet over r-fakultet og resten",
+ "symmetri for binomialkoeffisienter": "l like mange lag som benkeslitere",
+ "nullfakultet": "s én måte å ordne ingenting på",
+ "binomialkoeffisienter ved ytterpunktene": "t én tom og én full busstur"
+}

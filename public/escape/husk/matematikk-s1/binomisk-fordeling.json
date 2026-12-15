@@ -1,0 +1,18 @@
+{
+ "binomisk forsøk – krav 1": "l en straffeskytter med nøyaktig n forsøk",
+ "binomisk forsøk – krav 2": "l en straffeskytter som scorer eller bommer",
+ "binomisk forsøk – krav 3": "l en straffeskytter som aldri blir sliten",
+ "binomisk forsøk – krav 4": "l en straffeskytter som glemmer forrige skudd",
+ "binomisk sannsynlighet": "s antall veier ganger treff ganger bom",
+ "forventningsverdi i binomisk fordeling": "s antall skudd ganger treffsjansen",
+ "5 kron på 10 myntkast": "t ti mynter med nøyaktig fem kron",
+ "p(x ≥ k)": "s hele kaka minus alt under k",
+ "kumulativ sannsynlighet": "t en trapp av stolper summert opp til k",
+ "ingen defekte av 5 når p = 0,2": "t fem feilfrie lyspærer på rekke",
+ "gjetting på 10 spørsmål med 4 alternativer": "l en tipper med to og en halv rett",
+ "overbooking": "l et fly med flere passasjerer enn seter",
+ "trekk fra liten gruppe uten tilbakelegging": "t en liten pose som tømmes for hvert trekk",
+ "symmetrisk binomisk fordeling": "t et fjell som er likt på begge sider",
+ "binomisk(n, p, k, true)": "t en GeoGebra-knapp som legger sammen stolpene",
+ "minst k suksesser": "l mange som ikke bommet for mye"
+}

@@ -1,0 +1,17 @@
+{
+ "indeks": "t en målestokk der basisåret er hundre",
+ "basisår": "t et startskudd der alt settes til hundre",
+ "kpi": "t en handlekurv som veies hvert år",
+ "inflasjon": "l en brusflaske som blir dyrere hvert år",
+ "pris₂ / pris₁ = indeks₂ / indeks₁": "s to brøker i vater: pris og indeks",
+ "kroneverdi": "s hundre delt på prisindeksen",
+ "kroneverdi 0,80": "t en krone som er bitt av",
+ "nominell lønn": "t et tall på lønnsslippen, rett fram",
+ "reallønn": "t en lønnspose målt i brød",
+ "reallønn i basisårets kroner": "s lønn ganger hundre delt på prisindeks",
+ "reallønnsvekst": "l en lønn som løper fra prisene",
+ "bruttoinntekt": "t en hel lønnskake før skatten spiser",
+ "nettoinntekt": "t en kake som ligger igjen etter skatten",
+ "trinnskatt": "t en skattetrapp med dyrere trinn oppover",
+ "prosenttrekk": "t en fast prosentbit kuttet av hver måned"
+}

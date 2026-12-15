@@ -1,0 +1,17 @@
+{
+ "brukervennlighet": "t en dør du aldri drar feil vei",
+ "konsistens": "l tvillingknapper med samme farge og oppførsel",
+ "persona": "l en oppdiktet bruker med navn og kaffekopp",
+ "wireframe": "s firkanter med kryss på et ark",
+ "prototype": "t en papputgave av noe som skal bli stort",
+ "brukertesting": "l en fremmed som klikker mens du tier",
+ "universell utforming": "t en rampe alle bruker, også med barnevogn",
+ "wcag": "t en internasjonal sjekkliste for nettsider for alle",
+ "wcag-prinsippene": "t fire søyler: se, bruke, forstå, tåle",
+ "kontrastkrav for vanlig tekst": "t svart skrift på hvitt papir",
+ "alt-tekst": "l en venn som beskriver bildet i øret",
+ "skjermleser": "l en stemme som leser knappene høyt",
+ "tastaturnavigasjon": "l en mus på ferie, bare tab-tasten jobber",
+ "label": "t et navneskilt på hvert skjemafelt",
+ "digitaliseringsdirektoratet": "l en kontrollør som sjekker nettsider for alle"
+}

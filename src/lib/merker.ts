@@ -24,6 +24,9 @@ export const MERKER: Tjentmerke[] = [
   { id: "merke-husker-alt", navn: "Husker alt", krav: "Kom deg ut av et escape room uten én eneste feil.", enhet: "feilfrie flukter" },
   { id: "merke-palassbygger", navn: "Palassbygger", krav: "Kom deg ut av huskepalasser i ti ulike temaer.", enhet: "palasser" },
   { id: "merke-grav", navn: "Ut av graven", krav: "Kom deg ut av Faraoens grav.", enhet: "flukter" },
+  { id: "merke-tyven", navn: "Tyven", krav: "Kom deg ut av Museet i Paris.", enhet: "flukter" },
+  { id: "merke-1986", navn: "Tilbake til 1986", krav: "Kom deg ut av Huset i 1986.", enhet: "flukter" },
+  { id: "merke-gjest", navn: "Morgenfugl", krav: "Kom deg ut av Kaffebaren.", enhet: "flukter" },
   { id: "merke-gave", navn: "Gavmild", krav: "Gi en venn en gratis uke, og vennen løser den inn.", enhet: "gaver" },
 ];
 

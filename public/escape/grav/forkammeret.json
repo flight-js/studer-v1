@@ -1,0 +1,441 @@
+{
+  "kart": "grav",
+  "rom": 1,
+  "bilder": {
+    "oversikt": {
+      "steder": {
+        "1": {
+          "x": 0.31977,
+          "y": 0.46836
+        },
+        "2": {
+          "x": 0.48199,
+          "y": 0.6499
+        },
+        "3": {
+          "x": 0.52206,
+          "y": 0.43605
+        },
+        "4": {
+          "x": 0.66996,
+          "y": 0.552
+        },
+        "5": {
+          "x": 0.7635,
+          "y": 0.3972
+        }
+      },
+      "dorer": {
+        "inngang": {
+          "x": 0.31989,
+          "y": 0.4854
+        },
+        "gravkammer": {
+          "x": 0.79747,
+          "y": 0.39139
+        }
+      },
+      "rom": {
+        "1": [
+          {
+            "x": 0.2177,
+            "y": 0.61384
+          },
+          {
+            "x": 0.73819,
+            "y": 0.35501
+          },
+          {
+            "x": 0.8417,
+            "y": 0.58585
+          },
+          {
+            "x": 0.28694,
+            "y": 0.88824
+          }
+        ]
+      },
+      "varianter": [
+        {
+          "bredde": 756,
+          "hoyde": 483,
+          "avif": {
+            "sti": "oversikt@1x.avif",
+            "byte": 24473
+          },
+          "webp": {
+            "sti": "oversikt@1x.webp",
+            "byte": 38922
+          }
+        },
+        {
+          "bredde": 1512,
+          "hoyde": 966,
+          "avif": {
+            "sti": "oversikt@2x.avif",
+            "byte": 71488
+          },
+          "webp": {
+            "sti": "oversikt@2x.webp",
+            "byte": 116212
+          }
+        }
+      ]
+    },
+    "rom": {
+      "steder": {
+        "1": {
+          "x": 0.28126,
+          "y": 0.42975
+        },
+        "2": {
+          "x": 0.44199,
+          "y": 0.61317
+        },
+        "3": {
+          "x": 0.51189,
+          "y": 0.43576
+        },
+        "4": {
+          "x": 0.67456,
+          "y": 0.5718
+        },
+        "5": {
+          "x": 0.7896,
+          "y": 0.4312
+        }
+      },
+      "dorer": {
+        "inngang": {
+          "x": 0.28232,
+          "y": 0.45929
+        },
+        "gravkammer": {
+          "x": 0.82984,
+          "y": 0.43928
+        }
+      },
+      "varianter": [
+        {
+          "bredde": 756,
+          "hoyde": 483,
+          "avif": {
+            "sti": "rom@1x.avif",
+            "byte": 26120
+          },
+          "webp": {
+            "sti": "rom@1x.webp",
+            "byte": 42542
+          }
+        },
+        {
+          "bredde": 1512,
+          "hoyde": 966,
+          "avif": {
+            "sti": "rom@2x.avif",
+            "byte": 78042
+          },
+          "webp": {
+            "sti": "rom@2x.webp",
+            "byte": 128806
+          }
+        }
+      ]
+    },
+    "mork": {
+      "steder": {
+        "1": {
+          "x": 0.28126,
+          "y": 0.42975
+        },
+        "2": {
+          "x": 0.44199,
+          "y": 0.61317
+        },
+        "3": {
+          "x": 0.51189,
+          "y": 0.43576
+        },
+        "4": {
+          "x": 0.67456,
+          "y": 0.5718
+        },
+        "5": {
+          "x": 0.7896,
+          "y": 0.4312
+        }
+      },
+      "dorer": {
+        "inngang": {
+          "x": 0.28232,
+          "y": 0.45929
+        },
+        "gravkammer": {
+          "x": 0.82984,
+          "y": 0.43928
+        }
+      },
+      "varianter": [
+        {
+          "bredde": 756,
+          "hoyde": 483,
+          "avif": {
+            "sti": "mork@1x.avif",
+            "byte": 14825
+          },
+          "webp": {
+            "sti": "mork@1x.webp",
+            "byte": 23912
+          }
+        },
+        {
+          "bredde": 1512,
+          "hoyde": 966,
+          "avif": {
+            "sti": "mork@2x.avif",
+            "byte": 41089
+          },
+          "webp": {
+            "sti": "mork@2x.webp",
+            "byte": 69084
+          }
+        }
+      ]
+    },
+    "apen": {
+      "steder": {
+        "1": {
+          "x": 0.28126,
+          "y": 0.42975
+        },
+        "2": {
+          "x": 0.44199,
+          "y": 0.61317
+        },
+        "3": {
+          "x": 0.51189,
+          "y": 0.43576
+        },
+        "4": {
+          "x": 0.67456,
+          "y": 0.5718
+        },
+        "5": {
+          "x": 0.7896,
+          "y": 0.4312
+        }
+      },
+      "dorer": {
+        "inngang": {
+          "x": 0.28232,
+          "y": 0.45929
+        },
+        "gravkammer": {
+          "x": 0.82984,
+          "y": 0.43928
+        }
+      },
+      "varianter": [
+        {
+          "bredde": 756,
+          "hoyde": 483,
+          "avif": {
+            "sti": "apen@1x.avif",
+            "byte": 26064
+          },
+          "webp": {
+            "sti": "apen@1x.webp",
+            "byte": 42296
+          }
+        },
+        {
+          "bredde": 1512,
+          "hoyde": 966,
+          "avif": {
+            "sti": "apen@2x.avif",
+            "byte": 77924
+          },
+          "webp": {
+            "sti": "apen@2x.webp",
+            "byte": 128696
+          }
+        }
+      ]
+    },
+    "sted-1": {
+      "steder": {
+        "1": {
+          "x": 0.49102,
+          "y": 0.39277
+        }
+      },
+      "dorer": {},
+      "varianter": [
+        {
+          "bredde": 768,
+          "hoyde": 491,
+          "avif": {
+            "sti": "sted-1@1x.avif",
+            "byte": 31291
+          },
+          "webp": {
+            "sti": "sted-1@1x.webp",
+            "byte": 47226
+          }
+        },
+        {
+          "bredde": 1280,
+          "hoyde": 818,
+          "avif": {
+            "sti": "sted-1@2x.avif",
+            "byte": 65691
+          },
+          "webp": {
+            "sti": "sted-1@2x.webp",
+            "byte": 96566
+          }
+        }
+      ]
+    },
+    "sted-2": {
+      "steder": {
+        "2": {
+          "x": 0.53119,
+          "y": 0.36694
+        }
+      },
+      "dorer": {},
+      "varianter": [
+        {
+          "bredde": 768,
+          "hoyde": 491,
+          "avif": {
+            "sti": "sted-2@1x.avif",
+            "byte": 39596
+          },
+          "webp": {
+            "sti": "sted-2@1x.webp",
+            "byte": 64356
+          }
+        },
+        {
+          "bredde": 1280,
+          "hoyde": 818,
+          "avif": {
+            "sti": "sted-2@2x.avif",
+            "byte": 83572
+          },
+          "webp": {
+            "sti": "sted-2@2x.webp",
+            "byte": 132202
+          }
+        }
+      ]
+    },
+    "sted-3": {
+      "steder": {
+        "3": {
+          "x": 0.49599,
+          "y": 0.23389
+        }
+      },
+      "dorer": {},
+      "varianter": [
+        {
+          "bredde": 768,
+          "hoyde": 491,
+          "avif": {
+            "sti": "sted-3@1x.avif",
+            "byte": 38230
+          },
+          "webp": {
+            "sti": "sted-3@1x.webp",
+            "byte": 61962
+          }
+        },
+        {
+          "bredde": 1280,
+          "hoyde": 818,
+          "avif": {
+            "sti": "sted-3@2x.avif",
+            "byte": 74727
+          },
+          "webp": {
+            "sti": "sted-3@2x.webp",
+            "byte": 122838
+          }
+        }
+      ]
+    },
+    "sted-4": {
+      "steder": {
+        "4": {
+          "x": 0.51945,
+          "y": 0.53996
+        }
+      },
+      "dorer": {},
+      "varianter": [
+        {
+          "bredde": 768,
+          "hoyde": 491,
+          "avif": {
+            "sti": "sted-4@1x.avif",
+            "byte": 47747
+          },
+          "webp": {
+            "sti": "sted-4@1x.webp",
+            "byte": 79588
+          }
+        },
+        {
+          "bredde": 1280,
+          "hoyde": 818,
+          "avif": {
+            "sti": "sted-4@2x.avif",
+            "byte": 100204
+          },
+          "webp": {
+            "sti": "sted-4@2x.webp",
+            "byte": 163134
+          }
+        }
+      ]
+    },
+    "sted-5": {
+      "steder": {
+        "5": {
+          "x": 0.50008,
+          "y": 0.44297
+        }
+      },
+      "dorer": {},
+      "varianter": [
+        {
+          "bredde": 768,
+          "hoyde": 491,
+          "avif": {
+            "sti": "sted-5@1x.avif",
+            "byte": 37125
+          },
+          "webp": {
+            "sti": "sted-5@1x.webp",
+            "byte": 57330
+          }
+        },
+        {
+          "bredde": 1280,
+          "hoyde": 818,
+          "avif": {
+            "sti": "sted-5@2x.avif",
+            "byte": 80182
+          },
+          "webp": {
+            "sti": "sted-5@2x.webp",
+            "byte": 121742
+          }
+        }
+      ]
+    }
+  }
+}

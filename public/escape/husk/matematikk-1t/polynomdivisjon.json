@@ -1,0 +1,17 @@
+{
+ "polynom": "l x-er som bare har hele potenser",
+ "grad": "l en høyeste eksponent på tronen",
+ "antall nullpunkter": "s en graf som krysser aksen maks n ganger",
+ "polynomdivisjon": "t en trapp av deling, ganging og minus",
+ "rest": "t to boller til overs etter deling",
+ "faktorsetningen": "l en null som avslører en skjult faktor",
+ "mulige heltallige nullpunkter": "t siste tall delt opp i mulige svar",
+ "x² − 5x + 6": "s to parenteser med to og tre",
+ "x³ − 6x² + 11x − 6": "s tre parenteser med én, to og tre",
+ "(x² + 3x + 5) : (x + 1)": "s x pluss to med tre til overs",
+ "rasjonalt uttrykk": "t en brøk med polynom oppe og nede",
+ "forkorte rasjonale uttrykk": "l like parenteser som strykes oppe og nede",
+ "definisjonsmengde for brøk": "t et stoppskilt: ingen null i nevneren",
+ "fortegnsskjema": "t pluss- og minussoner langs en tallinje",
+ "skrå asymptote": "s en skrå strek grafen nesten følger"
+}

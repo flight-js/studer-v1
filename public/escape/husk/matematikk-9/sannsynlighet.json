@@ -1,0 +1,17 @@
+{
+ "sannsynlighet": "s en skala fra null til én",
+ "tilfeldig forsøk": "t en terning som fortsatt triller",
+ "utfall": "t en terning som stopper på fire",
+ "utfallsrom": "t en terning med alle seks sidene brettet ut",
+ "hendelse": "t tre terningsider i én pose: to, fire, seks",
+ "gunstige / mulige": "s ønskede utfall delt på alle utfall",
+ "uniform modell": "t et lykkehjul med like store felt",
+ "umulig og sikker": "s null for aldri og én for alltid",
+ "komplementær hendelse": "t en pose med alt unntatt rød kule",
+ "relativ frekvens": "s antall treff delt på antall forsøk",
+ "de store talls lov": "l tusen myntkast som roer seg ved halvparten",
+ "valgtre": "v et tre der hver grein er et utfall",
+ "uavhengige forsøk": "l to terninger som aldri har møtt hverandre",
+ "rettferdig spill": "l to spillere med nøyaktig like stor vinnersjanse",
+ "terningen har ingen hukommelse": "l en terning med total hukommelsestap"
+}

@@ -1,0 +1,18 @@
+{
+ "html": "t et skjelett av merkelapper i vinkelklammer",
+ "css": "t et klesskap for nettsider",
+ "head": "l et hode med tittel du ikke ser",
+ "body": "l en kropp alle ser på skjermen",
+ "a href": "t en dør merket href",
+ "img alt": "l en stemme som forklarer bildet",
+ "ul, ol og li": "t en handleliste med prikker, en med tall",
+ "semantiske elementer": "t et hus der hvert rom har navneskilt",
+ "attributt": "t en liten lapp festet på elementet",
+ "klasseselektor": "t en punktum-lue på alle i samme lag",
+ "id-selektor": "t en hashtag på bare én person",
+ "kaskade": "f en foss der siste regel vinner",
+ "boksmodellen": "t en gave: innhold, fyll, eske og avstand",
+ "flexbox": "t en elastisk hylle som retter bøkene",
+ "media query": "t en bryter som klikker når skjermen krymper",
+ "responsiv design": "l en nettside som trekker inn magen"
+}

@@ -1,0 +1,23 @@
+{
+ "eksponentiell modell": "v en gjærdeig som vokser med fast prosent",
+ "vekstfaktor": "s én pluss prosenten, eller én minus",
+ "modell med e": "s e med vekst k på toppen",
+ "f′(t) = k · f(t)": "l en snøball som vokser med sin egen størrelse",
+ "doblingstid": "v en gjærdeig som dobler på fast tid",
+ "doblingstid ved 5 % vekst": "t penger som dobles på fjorten år",
+ "halveringstid": "t ei kake som halveres like ofte",
+ "logistisk modell": "s K over én pluss krympende e",
+ "bæreevne k": "t et tjern med plass til bare hundre ørreter",
+ "n(0) i logistisk modell": "s K over én pluss a ved start",
+ "vendepunkt i logistisk vekst": "l en surfer på halve høyden av bølgen",
+ "n′ = kn(1 − n/k)": "l kaniner som vokser til buret er fullt",
+ "s-kurve": "s en liggende S som flater ut",
+ "reglogist": "t en GeoGebra-knapp som tegner S-kurven",
+ "ekstrapolering": "l en baby som spås ti meter høy",
+ "vekstkonstant fra vekstfaktor": "s naturlig logaritme av vekstfaktoren",
+ "derivasjon av eksponentialfunksjon": "s k-en som hopper ned foran e",
+ "vekstfart ved eksponentiell vekst": "s k ganger det du har fra før",
+ "startverdi i logistisk modell": "t en startstrek ved K over én pluss a",
+ "logistisk vekstfart": "s N ganger ledig plass i tjernet",
+ "vekstfaktor ved vekst": "s én pluss prosenten som desimaltall"
+}
