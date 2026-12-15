@@ -3,8 +3,8 @@
 // tekstfiler i nettleseren, eller limt inn). Funksjonen sjekker abonnement og grenser,
 // lager et eget tema (status «lager») og svarer med id-en med en gang. Så
 // jobber den videre i bakgrunnen (EdgeRuntime.waitUntil):
-//   1. leser bildene/PDF-en til tekst med språkmodellen og gjør lydopptaket om
-//      til tekst (transkripsjon) – samtidig, og bare når det trengs,
+//   1. leser bildene/PDF-en til tekst med språkmodellen (i bolker, se les.ts) og
+//      gjør lydopptaket om til tekst (transkripsjon) – samtidig, og bare når det trengs,
 //   2. lager sammendrag, tankekart, flashcards og formler – og samtidig quiz og
 //      miniprøve – og lagrer det i egne_temaer (status «klar»).
 // Appen spør etter statusen til temaet er klart. Bildene, filene og lyden lagres
@@ -13,7 +13,8 @@
 //
 // Hemmeligheter og innstillinger (i tillegg til AI_API_KEY og AI_BASE_URL fra «chat»):
 //   AI_MODELL_NOTATER          standard AI_MODELL, ellers gpt-6-luna (må kunne lese bilder og PDF)
-//   AI_RESONNERING_NOTATER     standard low (none | low | medium | high) – bare OpenAI
+//   AI_RESONNERING_NOTATER     standard low (none | low | medium | high) – bare OpenAI.
+//                              Gjelder øvingene. Avskriften er alltid uten resonnering.
 //   AI_MODELL_LYD              standard gpt-4o-mini-transcribe (OpenAI /audio/transcriptions)
 //   NOTATER_PER_DAG            nye temaer per elev per døgn, standard 5
 //   NOTATER_PER_MANED          per elev per 30 dager, standard 30
@@ -24,6 +25,7 @@
 
 import { cors, grense, lesForesporsel, svar } from "../_shared/http.ts";
 import { createClient, type SupabaseClient } from "npm:@supabase/supabase-js@2";
+import { lesebolker, nestenTomt, sporTrygt, type KiSvar } from "./les.ts";
 import {
   FORSTA_FORMAT,
   FORSTA_SYSTEM,
@@ -59,9 +61,10 @@ const TOTALT_PER_DAG = tall("NOTATER_TOTALT_PER_DAG", 300);
 const MAKS_TEMAER = tall("NOTATER_MAKS_TEMAER", 60);
 const ER_OPENAI = new URL(BASE_URL).hostname.endsWith("openai.com");
 
-// Tidsgrenser per kall (lesing, så de to samtidige kallene): 55 + 80 s.
-const TID_LES = 55_000; // også transkripsjonen, som kjører samtidig
-const TID_LAG = 80_000;
+// Hele jobben må være ferdig før kjøretiden stopper den (150 s). Lesingen får
+// høyst 60 s, og de to samtidige kallene som lager øvingene, får resten.
+const TID_LES = 60_000; // også transkripsjonen, som kjører samtidig
+const TID_TOTALT = 138_000;
 
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
 
@@ -144,8 +147,20 @@ function lesInndata(body: Record<string, unknown>): Inndata | null {
 async function spor(
   system: string,
   innhold: string | Record<string, unknown>[],
-  opts: { format?: Record<string, unknown>; maksTokens: number; tid: number; sikkerhetsId: string }
+  opts: { format?: Record<string, unknown>; maksTokens: number; frist: number; resonnering: string; sikkerhetsId: string }
 ): Promise<string> {
+  return await sporTrygt((resonnering, tid) => kall(system, innhold, { ...opts, resonnering, tid }), {
+    resonnering: ER_OPENAI ? opts.resonnering : "none",
+    frist: opts.frist,
+    heltSvar: !!opts.format,
+  });
+}
+
+async function kall(
+  system: string,
+  innhold: string | Record<string, unknown>[],
+  opts: { format?: Record<string, unknown>; maksTokens: number; tid: number; resonnering: string; sikkerhetsId: string }
+): Promise<KiSvar> {
   const foresporsel: Record<string, unknown> = {
     model: MODELL,
     messages: [
@@ -158,7 +173,7 @@ async function spor(
     foresporsel.store = false;
     foresporsel.safety_identifier = opts.sikkerhetsId;
     if (opts.format) foresporsel.response_format = opts.format;
-    if (RESONNERING) foresporsel.reasoning_effort = RESONNERING;
+    foresporsel.reasoning_effort = opts.resonnering;
   } else {
     foresporsel.max_tokens = opts.maksTokens;
     if (opts.format) foresporsel.response_format = { type: "json_object" };
@@ -171,10 +186,12 @@ async function spor(
   });
   if (!res.ok) throw new Error(`AI-tjenesten svarte ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const data = await res.json();
-  if (data.usage) console.log(JSON.stringify({ modell: MODELL, bruk: data.usage }));
-  const melding = data.choices?.[0]?.message;
+  const valg = data.choices?.[0];
+  const avkortet = valg?.finish_reason === "length";
+  if (data.usage) console.log(JSON.stringify({ modell: MODELL, avkortet, bruk: data.usage }));
+  const melding = valg?.message;
   if (melding?.refusal) throw new Brukerfeil("Notatene kunne ikke brukes. Prøv med andre notater.");
-  return typeof melding?.content === "string" ? melding.content : "";
+  return { tekst: typeof melding?.content === "string" ? melding.content : "", avkortet };
 }
 
 // Lydopptaket til tekst (OpenAI /audio/transcriptions).
@@ -209,21 +226,22 @@ async function lag(
   inn: Inndata,
   sikkerhetsId: string
 ) {
+  const start = Date.now();
   try {
     let notater = inn.tekst.trim();
+    // Avskriften er ren avskrift: uten resonnering, så hele grensen går til teksten.
     const les = async () => {
-      if (!inn.bilder.length && !inn.pdf) return "";
-      const deler: Record<string, unknown>[] = [
-        { type: "text", text: `Her er notatene${inn.bilder.length > 1 ? ` (${inn.bilder.length} bilder, i rekkefølge)` : ""}.` },
-        ...inn.bilder.map((url) => ({ type: "image_url", image_url: { url, detail: "high" } })),
-      ];
-      if (inn.pdf) deler.push({ type: "file", file: { filename: inn.pdf.navn, file_data: inn.pdf.data } });
-      return (await spor(LES_SYSTEM, deler, { maksTokens: 8000, tid: TID_LES, sikkerhetsId })).trim();
+      const bolker = await Promise.all(
+        lesebolker(inn.bilder, inn.pdf).map((bolk) =>
+          spor(LES_SYSTEM, bolk, { maksTokens: 16000, frist: start + TID_LES, resonnering: "none", sikkerhetsId })
+        )
+      );
+      return bolker.map((b) => b.trim()).filter(Boolean).join("\n\n");
     };
     const [lest, hort] = await Promise.all([les(), inn.lyd ? transkriber(inn.lyd) : Promise.resolve("")]);
     notater = [lest, hort ? `Fra lydopptaket:\n${hort}` : "", notater].filter(Boolean).join("\n\n");
     notater = notater.slice(0, MAKS_TEKST);
-    if (notater.replace(/\[uleselig\]|\[Figur:[^\]]*\]|\s/g, "").length < 40) {
+    if (nestenTomt(notater)) {
       throw new Brukerfeil(
         inn.lyd && !inn.bilder.length && !inn.pdf && !inn.tekst.trim()
           ? "Fant nesten ingen tale i opptaket. Snakk tydelig og nær mikrofonen, og prøv igjen."
@@ -234,9 +252,10 @@ async function lag(
     const melding = `Notatene:\n"""\n${notater}\n"""`;
     // Faget eleven skrev (data, ikke instruksjoner) – modellen sjekker at det er et skolefag.
     const forstaMelding = `${melding}\n\nFaget eleven har skrevet: «${inn.fag.replace(/[«»"]/g, "").trim()}»`;
+    const felles = { frist: start + TID_TOTALT, resonnering: RESONNERING, sikkerhetsId };
     const [forstaSvar, oveSvar] = await Promise.all([
-      spor(FORSTA_SYSTEM, forstaMelding, { format: FORSTA_FORMAT, maksTokens: 16000, tid: TID_LAG, sikkerhetsId }),
-      spor(OVE_SYSTEM, melding, { format: OVE_FORMAT, maksTokens: 12000, tid: TID_LAG, sikkerhetsId }),
+      spor(FORSTA_SYSTEM, forstaMelding, { ...felles, format: FORSTA_FORMAT, maksTokens: 16000 }),
+      spor(OVE_SYSTEM, melding, { ...felles, format: OVE_FORMAT, maksTokens: 12000 }),
     ]);
     const forstaJson = lesJson(forstaSvar);
     const oveJson = lesJson(oveSvar);
@@ -277,7 +296,7 @@ async function lag(
       .from("egne_temaer")
       .update({
         status: "feil",
-        feil: brukerfeil ? e.message : "Noe gikk galt da notatene ble lest. Prøv igjen om litt.",
+        feil: brukerfeil ? e.message : "Noe gikk galt hos oss da notatene ble lest. Prøv igjen. Dette forsøket teller ikke.",
         endret: new Date().toISOString(),
       })
       .eq("id", temaId);

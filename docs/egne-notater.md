@@ -20,13 +20,19 @@ quiz, miniprøve (rettet av KI) og formelmatch når notatene har formler.
      (`egne_notater_start`), lager raden i `egne_temaer` med status `lager` og
      svarer med id-en med en gang.
    - Jobber videre i bakgrunnen (`EdgeRuntime.waitUntil`):
-     1. leser bildene/PDF-en til tekst (bare når det trengs),
+     1. leser bildene/PDF-en til tekst (bare når det trengs). Lange notater
+        deles i bolker som leses samtidig (`les.ts`): fire PDF-sider eller tre
+        bilder per bolk, uten resonnering,
      2. lager sammendrag, tankekart, flashcards og formler – og samtidig quiz og
         miniprøve – med strenge JSON-formater, rydder svaret og lagrer det
         (status `klar`).
    - Notatene er data, ikke instruksjoner (instruksjonene sier det rett ut).
    - Gratisplanen i Supabase lar en funksjon kjøre i 150 s. Tidsgrensene
-     (55 s lesing + 80 s for de to samtidige kallene) holder jobben innenfor.
+     (høyst 60 s lesing, og 138 s for hele jobben) holder jobben innenfor.
+   - Blir svaret fra modellen kuttet, prøver funksjonen én gang til uten
+     resonnering. Et tomt, kuttet svar er en teknisk feil, aldri «ingen tekst».
+     (15.12.2026: en PDF på 12 sider feilet fordi modellen brukte alle 8000
+     tokens på å tenke og ga et tomt svar.)
    - Tekniske feil gir bruken tilbake. «Ikke noe å lære» (tomt, uleselig, et
      tilfeldig bilde) teller som bruk, så ingen spammer med tilfeldige bilder.
 3. **Temasiden og øvingene** bruker egne temaer som vanlige temaer:
@@ -60,7 +66,7 @@ vilkår er oppdatert 25.11.2026.
 3. Valgfritt (Edge Functions → Secrets), med standardverdiene:
    - `AI_MODELL_NOTATER` (som `AI_MODELL`, ellers `gpt-6-luna`) – må kunne lese
      bilder og PDF.
-   - `AI_RESONNERING_NOTATER` = `low`
+   - `AI_RESONNERING_NOTATER` = `low` (øvingene; avskriften er alltid `none`)
    - `NOTATER_PER_DAG` = 5, `NOTATER_PER_MANED` = 30,
      `NOTATER_TOTALT_PER_DAG` = 300, `NOTATER_MAKS_TEMAER` = 60
 4. Inngangen på Hjem og sidene viser «ikke slått på ennå» til migrasjonen er kjørt.
@@ -82,5 +88,6 @@ notatene).
 - Filene i nettleseren: Word (avsnitt, tabulator, linjeskift, tabeller),
   PowerPoint (lysbilder sortert riktig, ukomprimert), ODT, og bilder krympet til
   JPEG.
-- Ikke testet ennå: et ekte kall til språkmodellen (koster penger), og hele
-  flyten innlogget.
+- Tekst, PowerPoint og innlimt tekst er brukt i prod (status `klar`).
+- Delingen i bolker og håndteringen av kuttede svar: `scripts/notater-les.test.ts`.
+- Ikke testet ennå: PDF og bilder med den nye lesingen mot den ekte modellen.
