@@ -34,14 +34,13 @@ export async function hentProfil(): Promise<Profil | null> {
 }
 
 // Fornavnet står både i kontoen (user_metadata, som innloggingen og kontosiden
-// leser) og i profilen (som rangeringene og resten av appen leser).
+// leser) og i profilen (som rangeringene og resten av appen leser). Profilen
+// først: feiler den, er ingenting endret.
 export async function lagreNavn(brukerId: string, navn: string) {
-  const [konto, rad] = await Promise.all([
-    supabase.auth.updateUser({ data: { navn } }),
-    supabase.from("profiles").update({ navn }).eq("id", brukerId),
-  ]);
-  const feil = konto.error ?? rad.error;
-  if (feil) throw new Error(feil.message);
+  const rad = await supabase.from("profiles").update({ navn }).eq("id", brukerId);
+  if (rad.error) throw new Error(rad.error.message);
+  const konto = await supabase.auth.updateUser({ data: { navn } });
+  if (konto.error) throw new Error(konto.error.message);
 }
 
 export async function lagreTrinn(brukerId: string, trinn: string | null) {

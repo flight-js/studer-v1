@@ -12,21 +12,31 @@ const KODELENGDE = 6;
 const VENT_SEKUNDER = 60;
 
 /**
- * Andre steg i registrering, innlogging og glemt passord: brukeren taster inn
- * koden fra e-posten. verifyOtp() logger brukeren inn direkte i nettleseren,
- * så det trengs ingen lenke eller serverside.
+ * Andre steg i registrering, glemt passord og bytte av e-post: brukeren taster
+ * inn koden fra e-posten. verifyOtp() logger brukeren inn direkte i
+ * nettleseren, så det trengs ingen lenke eller serverside.
+ *
+ * Ved bytte av e-post sender Supabase én kode til hver adresse. Da gir den
+ * første koden ingen økt (ferdig er false), og siden ber om den andre.
  */
 export function Kodesteg({
   epost,
   type,
   tittel = "Sjekk e-posten din",
+  undertittel,
+  bunn,
+  sendNy,
   onBekreftet,
   onTilbake,
 }: {
   epost: string;
-  type: "signup" | "recovery";
+  type: "signup" | "recovery" | "email_change";
   tittel?: string;
-  onBekreftet: () => void;
+  undertittel?: React.ReactNode;
+  bunn?: React.ReactNode;
+  // Egen måte å sende koden på nytt (bytte av e-post). Gir feilen, eller null.
+  sendNy?: () => Promise<{ code?: string; message: string } | null>;
+  onBekreftet: (ferdig: boolean) => void;
   onTilbake: () => void;
 }) {
   const [kode, setKode] = useState("");
@@ -50,7 +60,7 @@ export function Kodesteg({
     setSjekker(true);
     setFeil(null);
     setMelding(null);
-    const { error } = await supabase.auth.verifyOtp({ email: epost, token: verdi, type });
+    const { data, error } = await supabase.auth.verifyOtp({ email: epost, token: verdi, type });
     setSjekker(false);
     sendt.current = false;
     if (error) {
@@ -58,18 +68,22 @@ export function Kodesteg({
       setKode("");
       return;
     }
-    onBekreftet();
+    onBekreftet(!!data.session);
   }
 
   async function sendPaNytt() {
     setFeil(null);
     setMelding(null);
     setSender(true);
-    const captchaToken = await robot.current?.hent();
-    const { error } =
-      type === "signup"
-        ? await supabase.auth.resend({ type: "signup", email: epost, options: { captchaToken } })
-        : await supabase.auth.resetPasswordForEmail(epost, { captchaToken });
+    let error: { code?: string; message: string } | null;
+    if (sendNy) error = await sendNy();
+    else {
+      const captchaToken = await robot.current?.hent();
+      ({ error } =
+        type === "signup"
+          ? await supabase.auth.resend({ type: "signup", email: epost, options: { captchaToken } })
+          : await supabase.auth.resetPasswordForEmail(epost, { captchaToken }));
+    }
     setSender(false);
     if (error) return setFeil(feilmelding(error));
     setMelding("Ny kode er sendt.");
@@ -79,21 +93,21 @@ export function Kodesteg({
   return (
     <AuthRamme
       tittel={tittel}
-      undertittel={
+      undertittel={undertittel ?? (
         <>
           Vi har sendt en kode på {KODELENGDE} sifre til{" "}
           <strong className="font-semibold text-background break-all">{epost}</strong>. Den er gyldig i
           10 minutter.
         </>
-      }
-      bunn={
+      )}
+      bunn={bunn ?? (
         <>
           Feil adresse?{" "}
           <button type="button" onClick={onTilbake} className={pultLenke}>
             Gå tilbake
           </button>
         </>
-      }
+      )}
     >
       <form
         onSubmit={(e) => {
@@ -154,7 +168,7 @@ export function Kodesteg({
           </div>
         </div>
         <Knapp laster={sjekker} deaktivert={kode.length < KODELENGDE}>{sjekker ? "Sjekker koden …" : "Bekreft"}</Knapp>
-        <Robotsjekk ref={robot} vedBehov />
+        {!sendNy && <Robotsjekk ref={robot} vedBehov />}
         <p className="text-sm text-background/60 text-center">
           Fikk du ingen kode? Sjekk søppelposten, eller{" "}
           {sender ? (

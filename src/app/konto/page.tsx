@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { AppBar } from "@/components/AppBar";
+import { Fornavnrad, radKnapp } from "@/components/Fornavnrad";
 import { ArrowRight, LogOut } from "@/components/icons";
 import { Konkurranseprofil, fornavnFra } from "@/components/konkurranse/Konkurranseprofil";
 import { Samlingen } from "@/components/konkurranse/Samlingen";
@@ -55,7 +56,15 @@ export default function KontoPage() {
           </div>
 
           <dl className="bg-surface border border-border rounded-2xl divide-y divide-border">
-            <Rad navn="E-post" verdi={bruker.email ?? "–"} />
+            <Rad navn="Fornavn">
+              <Fornavnrad brukerId={bruker.id} navn={profil?.navn ?? bruker.user_metadata?.navn ?? ""} />
+            </Rad>
+            <Rad navn="E-post">
+              <span className="min-w-0 break-all font-semibold">{bruker.email ?? "–"}</span>
+              <Link href="/ny-epost" aria-label="Bytt e-post" className={radKnapp}>
+                Bytt
+              </Link>
+            </Rad>
             <Rad
               navn="Medlem siden"
               verdi={new Date(bruker.created_at).toLocaleDateString("nb-NO", {
@@ -139,11 +148,14 @@ function abonnementTekst(p: Profil): string {
   return `${navn} – ${p.abonnement_avsluttes ? "avsluttes" : "fornyes"} ${datoTekst(p.abonnement_til)}`;
 }
 
-function Rad({ navn, verdi }: { navn: string; verdi: string }) {
+// Verdien som tekst, eller egne felt og knapper (children).
+function Rad({ navn, verdi, children }: { navn: string; verdi?: string; children?: React.ReactNode }) {
   return (
-    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 px-5 sm:px-6 py-4">
+    <div className="grid gap-1 px-5 py-4 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-4 sm:px-6">
       <dt className="text-sm text-muted">{navn}</dt>
-      <dd className="font-semibold break-all">{verdi}</dd>
+      <dd className="flex min-h-7 min-w-0 items-center justify-between gap-4">
+        {children ?? <span className="min-w-0 break-words font-semibold">{verdi}</span>}
+      </dd>
     </div>
   );
 }

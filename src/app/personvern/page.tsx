@@ -264,8 +264,8 @@ export default function Personvern() {
           <li>protestere mot behandling vi gjør på grunnlag av berettiget interesse, og be om begrenset behandling</li>
         </ul>
         <p>
-          Du sletter kontoen selv under <Link href="/konto">Min konto</Link>, nederst på siden. For alt annet, skriv til{" "}
-          {epost}. Vi svarer innen 30 dager.
+          Under <Link href="/konto">Min konto</Link> kan du selv endre fornavnet, bytte e-post og slette kontoen. For alt
+          annet, skriv til {epost}. Vi svarer innen 30 dager.
         </p>
         <p>
           Mener du at vi behandler opplysningene dine i strid med loven, kan du klage til{" "}

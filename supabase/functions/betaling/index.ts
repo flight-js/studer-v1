@@ -260,6 +260,13 @@ Deno.serve(async (req) => {
       }
     }
 
+    // Eleven har byttet e-post (/ny-epost): kvitteringene skal til den nye.
+    // Adressen kommer fra innloggingen, aldri fra forespørselen.
+    if (handling === "epost") {
+      if (kunde && typeof claims?.email === "string") await stripe.customers.update(kunde, { email: claims.email });
+      return svar(200, { ok: true });
+    }
+
     if (handling === "avslutt" || handling === "fortsett") {
       const abonnement = kunde ? await aktivtAbonnement(kunde) : null;
       if (!abonnement) return svar(404, { feil: "ingen-abonnement" });
