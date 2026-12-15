@@ -9,7 +9,7 @@
 
 // Nøkkelen er offentlig (site key). Den hemmelige ligger bare i Supabase.
 // Tom nøkkel: ingenting lastes fra Cloudflare, og skjemaene virker som før.
-export const TURNSTILE_NOKKEL = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "";
+export const TURNSTILE_NOKKEL = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "0x4AAAAAAGxMAIdgAYYP2gY9";
 
 const SKRIPT = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
 
