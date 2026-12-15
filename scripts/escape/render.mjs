@@ -31,10 +31,10 @@ async function oversikt(mappe) {
   const h = w * 23 / 36;
   const mal = { bredde: w, hoyde: h, steder: {}, dorer: {}, rom: {} };
   const klipp = [];
-  const gang = '<path d="M 112,64 H 255 V 173 H 111" fill="none" stroke-linejoin="round"'
+  const gang = '<path d="M 112,64 H 255 V 173 H 111" fill="none" stroke-linejoin="round"';
   const tre = kart === "huset";
   const kant = tre ? "#a25e31" : "#9c7239";
-  const gulv = tre ? "#72422b" : "#4f3a2e";;
+  const gulv = tre ? "#72422b" : "#4f3a2e";
   const bakgrunn = Buffer.from(`<svg width="${w}" height="${h}" viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg">
     ${gang} transform="translate(0 1.5)" stroke="#241a14" stroke-width="12"/>
     ${gang} stroke="${kant}" stroke-width="11"/>${gang} stroke="${gulv}" stroke-width="9"/>

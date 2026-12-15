@@ -59,11 +59,15 @@ function Foto({ mappe, id, bakgrunn, klar, feil }: {
   }, [aktiv, webp]);
 
   const liten = "(max-width: 480px), (max-height: 480px) and (max-width: 1023px)";
+  // På brede skjermer kan bildet fylle 828 CSS-piksler selv ved 1× skjermtetthet.
+  const bred = "(min-width: 1280px)";
   const kilde = (type: string) => `${sti}@1x.${type} 1x, ${sti}@2x.${type} 2x`;
   return (
     <picture hidden={bakgrunn} data-foto={id}>
       {!webp && <source type="image/avif" media={liten} srcSet={sti + "@1x.avif"} />}
+      {!webp && <source type="image/avif" media={bred} srcSet={sti + "@2x.avif"} />}
       {!webp && <source type="image/avif" srcSet={kilde("avif")} />}
+      <source type="image/webp" media={bred} srcSet={sti + "@2x.webp"} />
       <source type="image/webp" media="(min-width: 481px) and (min-height: 481px), (min-width: 1024px)" srcSet={kilde("webp")} />
       {/* WebKit kan starte en ekstra 2×-lasting før picture er montert hvis img har srcSet. */}
       <img alt="" className="absolute inset-0 h-full w-full" decoding="async" draggable={false}
