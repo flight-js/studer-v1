@@ -13,5 +13,6 @@
  "legge til 25 % moms": "t en prislapp ganget med 1,25 i kassa",
  "trekke fra 25 % moms": "t en prislapp delt på 1,25 uten moms",
  "rabatt på 30 %": "t en genser der alt ganges med 0,70",
+ "+10 % og så −10 %": "l en pris opp og ned, én prosent lavere",
  "prosent til promille": "s en prosent som ganges med ti"
 }
