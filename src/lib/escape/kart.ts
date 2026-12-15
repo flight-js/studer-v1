@@ -105,7 +105,71 @@ export const GRAV: Kart = {
   ],
 };
 
-export const KART: Record<string, Kart> = { grav: GRAV };
+// Rutene følger snittet i render.mjs. Kilder og rammefortellinger i docs/escape-kartforslag.md.
+function nyttKart(
+  id: KartId,
+  navn: string,
+  bestemt: string,
+  historie: string,
+  rom: [string, string, [string, string, string][]][],
+): Kart {
+  return {
+    id, navn, bestemt, historie,
+    ingress: `Legg begrepene på steder i ${bestemt}. Husk hvor de ligger for å komme deg ut.`,
+    omRom: rom.map((r) => r[1]),
+    utgang: { x: 16, y: 175 },
+    rom: rom.map(([navn, , plasser], i) => {
+      const x = i === 0 || i === 3 ? 16 : 194;
+      const y = i < 2 ? 14 : 128;
+      return {
+        nr: i + 1,
+        navn,
+        omrade: { x, y, b: 150, h: 88 },
+        dor: i === 2 ? { x: x + 75, y } : { x: i === 3 ? x + 150 : x, y: y + 44 },
+        steder: plasser.map(([navn, hvor, fakta], j) => ({
+          plass: j + 1, navn, hvor, fakta, x: x + 16 + j * 29, y: y + (j % 2 ? 57 : 32),
+        })),
+      };
+    }),
+  };
+}
+
+export const SALEN = nyttKart(
+  "salen", "Salen", "salen",
+  "Mona Lisa ble stjålet fra Louvre i 1911. Det tok over to år før maleriet kom til rette. Her kan du utforske en tenkt utstilling om tyveriet.",
+  [
+    ["Vestibylen", "Hent billetten og gå opp til portrettsalen.", [
+      ["billettluka", "i billettluka", "En buet messingluke med en blå billettrull."],
+      ["garderoben", "i garderoben", "En enslig rød regnfrakk på en krok."],
+      ["bysten", "ved bysten", "Et marmorhode på en grønn sokkel."],
+      ["trappa", "i trappa", "En bred steintrapp med et gyllent gelender."],
+      ["klokka", "under klokka", "Et rundt ur med svarte romertall."],
+    ]],
+    ["Portrettsalen", "Finn feltet der maleriet mangler.", [
+      ["fløyelstauet", "ved fløyelstauet", "To stolper med et rødt tau mellom."],
+      ["den tomme plassen", "på den tomme plassen", "Et lyst rektangel på den røde veggen."],
+      ["vaktstolen", "på vaktstolen", "En høy eikestol med en blå uniformslue."],
+      ["radioen", "ved radioen", "En bærbar radio på en smal hylle."],
+      ["avisa", "i avisa", "En oppslått avis fra 1911 i en glassmonter."],
+    ]],
+    ["Verkstedet", "Her kan du se hvordan en kopi blir til.", [
+      ["staffeliet", "på staffeliet", "En halvferdig kopi av et landskap."],
+      ["penselglasset", "i penselglasset", "Et glass med fem lange pensler."],
+      ["forstørrelsesglasset", "under forstørrelsesglasset", "En stor linse på en svingarm."],
+      ["gullbladene", "på gullbladene", "Et åpent hefte med flak av bladgull."],
+      ["rammestativet", "i rammestativet", "Tre utskårne rammer på høykant."],
+    ]],
+    ["Galleriet", "Se etter portrettet mellom de grønne gardinene og benken.", [
+      ["transportkassa", "i transportkassa", "En tom trekasse med fôr av filt."],
+      ["gardinen", "bak gardinen", "Et grønt silkeforheng med snor."],
+      ["Mona Lisa", "foran Mona Lisa", "En gjengivelse av portrettet i forgylt ramme."],
+      ["benken", "på benken", "En lang benk trukket i mørkt skinn."],
+      ["gjesteboka", "i gjesteboka", "Ei bok med et rødt lesebånd."],
+    ]],
+  ]
+);
+
+export const KART: Record<string, Kart> = { grav: GRAV, salen: SALEN };
 
 export const finnSted = (kart: Kart, rom: number, plass: number) =>
   kart.rom[rom - 1]?.steder.find((s) => s.plass === plass) ?? null;

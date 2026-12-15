@@ -210,7 +210,7 @@ def sett_opp():
     scene.camera = objekt("Kamera",bpy.data.cameras.new("Kamera"),null)
 
 
-def bilde(ut, navn, fra, til, linse, steder, dorer, ramme, prove=False, bredde=1920, fokus=0):
+def bilde(ut, navn, fra, til, linse, steder, dorer, ramme, prove=False, bredde=1920, fokus=0, kvalitet=None):
     o = scene.camera
     o.location = fra
     o.rotation_euler = (Vector(til)-Vector(fra)).to_track_quat("-Z","Y").to_euler()
@@ -222,8 +222,8 @@ def bilde(ut, navn, fra, til, linse, steder, dorer, ramme, prove=False, bredde=1
     w = round(bredde*.4) if prove else bredde
     h = 2*round(w*23/72)
     scene.render.resolution_x, scene.render.resolution_y = w,h
-    scene.cycles.samples = 16 if prove else (80 if bredde < 1900 else 128)
-    scene.cycles.adaptive_threshold = .095 if prove else (.029 if bredde < 1900 else .021)
+    scene.cycles.samples = 16 if prove else kvalitet or (80 if bredde < 1900 else 128)
+    scene.cycles.adaptive_threshold = .095 if prove else .048 if kvalitet else (.029 if bredde < 1900 else .021)
     bpy.context.view_layer.update()
 
     def proj(p):

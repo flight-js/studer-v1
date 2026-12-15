@@ -8,12 +8,12 @@ import sharp from "sharp";
 
 const rot = fileURLToPath(new URL("../../", import.meta.url));
 const [kart, ...valg] = process.argv.slice(2);
-if (kart !== "grav" || valg.some((v) => !["--prove", "--pakk"].includes(v))) {
-  throw new Error("Bruk npm run escape:render -- grav [--prove] [--pakk]");
+if (!["grav", "salen", "huset", "kaffebar"].includes(kart) || valg.some((v) => !["--prove", "--pakk"].includes(v))) {
+  throw new Error("Bruk npm run escape:render -- <kart> [--prove] [--pakk]");
 }
 
 const prove = valg.includes("--prove");
-const ra = resolve(rot, "escape-render", prove ? "prove" : kart);
+const ra = resolve(rot, "escape-render", prove ? "prove" : "", prove && kart === "grav" ? "" : kart);
 const ut = prove ? join(ra, "pakket") : join(rot, "public", "escape", kart);
 const lokal = join(process.env.USERPROFILE ?? "", "tools", "blender", "blender.exe");
 const blender = process.env.BLENDER_BIN || (existsSync(lokal) ? lokal : "blender");
@@ -23,11 +23,39 @@ const storrelser = [];
 const utsnitt = {};
 await mkdir(ut, { recursive: true });
 
+// Samme fire snitt som i spillet, satt sammen med korridorer i leseretning.
+// Steder, rammer og dørpunkter får nøyaktig samme transformasjon som pikslene.
+async function oversikt(mappe) {
+  await mkdir(mappe, { recursive: true });
+  const w = prove ? 720 : 1800;
+  const h = w * 23 / 36;
+  const mal = { bredde: w, hoyde: h, steder: {}, dorer: {}, rom: {} };
+  const klipp = [];
+  const gang = '<path d="M 112,64 H 255 V 173 H 111" fill="none" stroke-linejoin="round"';
+  const bakgrunn = Buffer.from(`<svg width="${w}" height="${h}" viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg">
+    ${gang} stroke="#3e291d" stroke-width="11"/>${gang} stroke="#976345" stroke-width="8"/>
+    ${gang} stroke="#f7c48a" stroke-dasharray="1 3" stroke-width="5"/></svg>`);
+  for (const [i, [x, y]] of [[0, 0], [.5, 0], [.5, .5], [0, .5]].entries()) {
+    const nr = i + 1;
+    const fil = join(ra, i ? String(nr) : "", "rom");
+    const data = JSON.parse(await readFile(fil + ".json", "utf8"));
+    const plasser = (p) => ({ x: x + p.x / 2, y: y + p.y / 2 });
+    for (const [j, p] of Object.entries(data.steder)) mal.steder[nr + "-" + j] = plasser(p);
+    mal.dorer[nr] = plasser(data.dorer.inngang);
+    mal.rom[nr] = [[0,0], [1,0], [1,1], [0,1]].map(([x,y]) => plasser({ x: .025 + .95*x, y: .04 + .92*y }));
+    const input = await sharp(fil + ".png").resize(w / 2, h / 2, { fit: "fill" }).png().toBuffer();
+    klipp.push({ input, left: w * x, top: h * y });
+  }
+  await sharp(bakgrunn).composite(klipp).png().toFile(join(mappe, "kart.png"));
+  await writeFile(join(mappe, "kart.json"), JSON.stringify(mal));
+}
+
 // Ett Blender-kall per rom holder minnet nede på mindre skjermkort.
 for (const rom of [1, 2, 3, 4, 0]) {
   const mappe = rom === 1 ? ra : join(ra, String(rom));
   const prefiks = rom > 1 ? "r" + rom + "-" : "";
-  if (!valg.includes("--pakk")) {
+  if (!rom && kart !== "grav") await oversikt(mappe);
+  else if (!valg.includes("--pakk")) {
     const args = ["-b", "--factory-startup", "--python-exit-code", "1",
       "-P", join(rot, "scripts", "escape", kart + ".py"), "--", "--ut", mappe, "--rom", String(rom)];
     if (prove) args.push("--prove");
@@ -37,7 +65,7 @@ for (const rom of [1, 2, 3, 4, 0]) {
   }
 
   const manifest = { kart, rom, bilder: {} };
-  const liste = rom === 0 ? ["kart"] : rom === 1 ? ["oversikt", ...visninger] : visninger;
+  const liste = rom === 0 ? ["kart"] : rom === 1 && kart === "grav" ? ["oversikt", ...visninger] : visninger;
   for (const navn of liste) {
     const fil = join(mappe, navn);
     const { bredde, hoyde, ...data } = JSON.parse(await readFile(fil + ".json", "utf8"));
@@ -65,7 +93,7 @@ for (const rom of [1, 2, 3, 4, 0]) {
       for (const format of ["avif", "webp"]) {
         const sti = prefiks + navn + "@" + tetthet + "x." + format;
         const kodet = format === "avif"
-          ? kilde.clone().avif({ quality: 55, effort: 5 })
+          ? kilde.clone().avif({ quality: 55, effort: kart === "grav" ? 5 : 3 })
           : kilde.clone().webp({ quality: 80, effort: 5, smartSubsample: true });
         const { size } = await kodet.toFile(join(ut, sti));
         variant[format] = { sti, byte: size };
@@ -78,7 +106,7 @@ for (const rom of [1, 2, 3, 4, 0]) {
     manifest.bilder[navn] = { ...data, varianter };
   }
 
-  const filnavn = ["oversikt","forkammeret","sidekammeret","gravkammeret","skattkammeret"][rom];
+  const filnavn = kart !== "grav" ? (rom ? "rom-" + rom : "oversikt") : ["oversikt","forkammeret","sidekammeret","gravkammeret","skattkammeret"][rom];
   await writeFile(join(ut, filnavn + ".json"), JSON.stringify(manifest, null, 2) + "\n");
 }
 await writeFile(join(ut, "kart.json"), JSON.stringify(utsnitt) + "\n");
