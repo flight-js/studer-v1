@@ -183,11 +183,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "kart@1x.avif",
-            "byte": 40401
+            "byte": 40568
           },
           "webp": {
             "sti": "kart@1x.webp",
-            "byte": 65592
+            "byte": 65788
           }
         },
         {
@@ -195,11 +195,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "kart@2x.avif",
-            "byte": 108491
+            "byte": 108831
           },
           "webp": {
             "sti": "kart@2x.webp",
-            "byte": 189170
+            "byte": 189774
           }
         }
       ]

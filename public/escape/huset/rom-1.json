@@ -41,11 +41,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "rom@1x.avif",
-            "byte": 29597
+            "byte": 29845
           },
           "webp": {
             "sti": "rom@1x.webp",
-            "byte": 49582
+            "byte": 49970
           }
         },
         {
@@ -53,11 +53,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "rom@2x.avif",
-            "byte": 79562
+            "byte": 79941
           },
           "webp": {
             "sti": "rom@2x.webp",
-            "byte": 134562
+            "byte": 138570
           }
         }
       ]
@@ -101,11 +101,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "mork@1x.avif",
-            "byte": 14886
+            "byte": 15091
           },
           "webp": {
             "sti": "mork@1x.webp",
-            "byte": 25962
+            "byte": 26250
           }
         },
         {
@@ -113,11 +113,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "mork@2x.avif",
-            "byte": 39200
+            "byte": 39587
           },
           "webp": {
             "sti": "mork@2x.webp",
-            "byte": 74234
+            "byte": 74586
           }
         }
       ]
@@ -161,11 +161,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "apen@1x.avif",
-            "byte": 29909
+            "byte": 30132
           },
           "webp": {
             "sti": "apen@1x.webp",
-            "byte": 50684
+            "byte": 51178
           }
         },
         {
@@ -173,11 +173,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "apen@2x.avif",
-            "byte": 80530
+            "byte": 80856
           },
           "webp": {
             "sti": "apen@2x.webp",
-            "byte": 136532
+            "byte": 137436
           }
         }
       ]
@@ -196,11 +196,11 @@
           "hoyde": 491,
           "avif": {
             "sti": "sted-1@1x.avif",
-            "byte": 28738
+            "byte": 28852
           },
           "webp": {
             "sti": "sted-1@1x.webp",
-            "byte": 47352
+            "byte": 47362
           }
         },
         {
@@ -208,11 +208,11 @@
           "hoyde": 818,
           "avif": {
             "sti": "sted-1@2x.avif",
-            "byte": 52973
+            "byte": 52945
           },
           "webp": {
             "sti": "sted-1@2x.webp",
-            "byte": 87792
+            "byte": 87736
           }
         }
       ]
@@ -231,11 +231,11 @@
           "hoyde": 491,
           "avif": {
             "sti": "sted-2@1x.avif",
-            "byte": 30771
+            "byte": 32828
           },
           "webp": {
             "sti": "sted-2@1x.webp",
-            "byte": 44878
+            "byte": 49234
           }
         },
         {
@@ -243,11 +243,11 @@
           "hoyde": 818,
           "avif": {
             "sti": "sted-2@2x.avif",
-            "byte": 58933
+            "byte": 61851
           },
           "webp": {
             "sti": "sted-2@2x.webp",
-            "byte": 85824
+            "byte": 90524
           }
         }
       ]
@@ -266,11 +266,11 @@
           "hoyde": 491,
           "avif": {
             "sti": "sted-3@1x.avif",
-            "byte": 33429
+            "byte": 33438
           },
           "webp": {
             "sti": "sted-3@1x.webp",
-            "byte": 54838
+            "byte": 54820
           }
         },
         {
@@ -278,11 +278,11 @@
           "hoyde": 818,
           "avif": {
             "sti": "sted-3@2x.avif",
-            "byte": 60580
+            "byte": 60560
           },
           "webp": {
             "sti": "sted-3@2x.webp",
-            "byte": 97814
+            "byte": 97784
           }
         }
       ]

@@ -26,11 +26,86 @@ def stovler(g):
         for i in range(8):b(a,(0,.129-i*.064,.008),(.206,.041,.016),svart)
 
 def vind(g):
-    jakke(g,lilla,.869)
+    nylon=mat("Plomme","8029b3",ru=.39,skala=17,dybde=.00042)
+    gront=mat("Silke","21c997",ru=.43)
+    ribb=mat("Ull","461066",ru=.71)
+    lyst=mat("Lin","fff8e1",ru=.51)
+    korall=mat("Silke","ff602d",ru=.44)
+    farger=[nylon,gront,lyst,korall,ribb]
+
+    # Hver rad angir høyde, halv bredde, dybde, senter, fall, folder og farge
+    # fram til neste rad. Stripene deler søm og hjørner med jakkestoffet.
+    def stoffdel(navn,rader,side=0):
+        n=80
+        punkter=[]
+        flater=[]
+        for j,(z,rx,ry,x,fall,fold,_) in enumerate(rader):
+            for i in range(n):
+                v=tau*i/n
+                t=sin(v)
+                brett=fold*(.62*sin(13*v+z*6)+.38*cos(9*v-z*7)+.28*sin(6*v+z*11))
+                if side:
+                    hoyde=z+fall*t*side+brett*.43
+                    y=-.036
+                else:
+                    hoyde=z+fall*abs(t)+brett*.48
+                    # Glidelåsen holder stoffet stramt langs midten.
+                    brett*=min(1,abs(t)*4)
+                    y=0
+                punkter.append((side*x+(rx+brett)*t,y-(ry+brett)*cos(v),hoyde))
+                if j:
+                    a,c=(j-1)*n+i,(j-1)*n+(i+1)%n
+                    flater.append((a,c,c+n,a+n))
+        flater.extend([tuple(reversed(range(n))),tuple(range(len(punkter)-n,len(punkter)))])
+        stoff=nett(navn,punkter,flater,nylon,g,glatt=True,sub=2)
+        for m in farger[1:]:
+            stoff.data.materials.append(m)
+        for flate in stoff.data.polygons:
+            flate.material_index=rader[flate.index//n][-1]
+
+    # Kort bol med strikk i livet, V-formet brystfelt og ståkrage.
+    bol=[
+        (1.021,.269,.131,0,.004,.004,4),(1.027,.28,.136,0,.004,.008,4),
+        (1.074,.281,.139,0,.005,.009,4),(1.081,.282,.14,0,.005,.009,0),
+        (1.098,.321,.164,0,.006,.033,0),(1.149,.335,.178,0,.008,.041,0),
+        (1.194,.312,.154,0,.015,.022,0),(1.285,.317,.167,0,.052,.025,0),
+        (1.394,.33,.168,0,.122,.017,3),(1.425,.337,.173,0,.122,.016,2),
+        (1.444,.339,.174,0,.122,.014,1),(1.535,.349,.176,0,.122,.019,2),
+        (1.544,.35,.177,0,.122,.019,0),(1.603,.376,.183,0,.101,.022,0),
+        (1.75,.397,.162,0,.036,.015,0),(1.826,.333,.142,0,.006,.009,0),
+        (1.877,.164,.122,0,0,.006,4),(1.886,.152,.124,0,0,.004,1),
+        (1.946,.146,.117,0,0,.005,4),(1.96,.153,.122,0,0,.003,4),
+        (1.967,.138,.111,0,0,.001,4),(1.898,.129,.104,0,0,.002,4)]
+    stoffdel("Vindjakke",bol)
     for q in [-1,1]:
-        for j in range(3):
-            st(g,(q*.297,-.084,1.832-j*.023),(q*.391,-.113,1.49-j*.025),.011,[lysgronn,krem,oransje][j])
-        b(g,(q*.149,-.139,1.526),(.273,.021,.067),lysgronn,.005,(0,-q*.227,0))
+        stoffdel("Erme",[
+            (1.023,.069,.073,.459,0,.004,4),(1.028,.077,.082,.459,0,.004,4),
+            (1.092,.078,.088,.454,0,.008,4),(1.099,.08,.09,.454,0,.009,0),
+            (1.122,.12,.122,.451,.006,.021,0),(1.183,.124,.131,.463,-.019,.025,0),
+            (1.205,.094,.112,.468,-.025,.014,0),(1.252,.127,.136,.47,-.032,.022,0),
+            (1.29,.107,.12,.457,.021,.017,0),(1.39,.126,.134,.454,.029,.015,0),
+            (1.454,.118,.121,.436,-.02,.012,3),(1.485,.119,.124,.432,-.02,.011,2),
+            (1.504,.12,.124,.428,-.02,.009,1),(1.595,.126,.136,.411,-.02,.012,2),
+            (1.604,.126,.136,.409,-.02,.012,0),(1.702,.131,.139,.385,-.036,.017,0),
+            (1.804,.123,.117,.333,-.027,.009,0),(1.852,.064,.065,.266,-.01,.003,0),
+            (1.862,.021,.044,.221,0,.002,0)],q)
+
+    # Tannet glidelås fra linningen til kragen.
+    bane=[(0,-rad[2]-.006,rad[0]) for rad in bol[:-2]]
+    l(g,bane,.017,ribb,myk=True)
+    l(g,[(0,y-.015,z) for _,y,z in bane],.005,lyst,myk=True)
+    for a,c in zip(bane,bane[1:]):
+        n=max(1,round((c[2]-a[2])/.012))
+        for i in range(n):
+            y=a[1]+(c[1]-a[1])*i/n
+            z=a[2]+(c[2]-a[2])*i/n
+            b(g,(0,y-.019,z),(.016,.005,.005),stal,.001)
+    b(g,(0,-.159,1.924),(.037,.025,.048),stal,.006)
+    ring(g,(0,-.181,1.878),.014,.035,.006,stal,front)
+    b(g,(0,-.191,1.824),(.023,.011,.067),korall,.004)
+    st(g,(0,.207,2.105),(0,-.062,2.105),.026,gull)
+    o(g,(0,-.062,2.105),(.043,)*3,gull)
+    l(g,[(0,0,1.91),(0,0,2.027),(-.035,0,2.113),(.016,0,2.144),(.051,0,2.097)],.009,stal,myk=True)
 
 def telefon(g):
     bord(g,h=.826,m=mork)
