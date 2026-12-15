@@ -272,7 +272,12 @@ def monter(g):
     for q in [-1,1]:
         b(g,(q*.598,0,1.182),(.021,.838,.024),gull)
         b(g,(0,q*.412,1.182),(1.217,.021,.024),gull)
-    b(g,(0,0,1.181),(1.21,.823,.008),glass)
+    # Lav refleksjon i utstillingsglasset, også når taklyset speiles i avisa.
+    belegg=glass.copy()
+    belegg.name="Antirefleksglass"
+    bsdf=belegg.node_tree.nodes.get("Principled BSDF")
+    bsdf.inputs["IOR"].default_value=1.0
+    b(g,(0,0,1.181),(1.21,.823,.008),belegg)
     b(g,(0,-.126,.964),(.308,.242,.008),trykk)
     tekst(g,"PARIS",0,-.098,.976,.063,papir,Z)
     tekst(g,"1911",0,-.168,.976,.053,papir,Z)

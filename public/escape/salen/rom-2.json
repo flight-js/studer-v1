@@ -41,11 +41,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "r2-rom@1x.avif",
-            "byte": 25412
+            "byte": 25439
           },
           "webp": {
             "sti": "r2-rom@1x.webp",
-            "byte": 42988
+            "byte": 42960
           }
         },
         {
@@ -53,11 +53,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "r2-rom@2x.avif",
-            "byte": 65367
+            "byte": 65557
           },
           "webp": {
             "sti": "r2-rom@2x.webp",
-            "byte": 115732
+            "byte": 115714
           }
         }
       ]
@@ -101,11 +101,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "r2-mork@1x.avif",
-            "byte": 12675
+            "byte": 12643
           },
           "webp": {
             "sti": "r2-mork@1x.webp",
-            "byte": 20590
+            "byte": 20774
           }
         },
         {
@@ -113,11 +113,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "r2-mork@2x.avif",
-            "byte": 29932
+            "byte": 30105
           },
           "webp": {
             "sti": "r2-mork@2x.webp",
-            "byte": 52840
+            "byte": 53262
           }
         }
       ]
@@ -161,11 +161,11 @@
           "hoyde": 483,
           "avif": {
             "sti": "r2-apen@1x.avif",
-            "byte": 25950
+            "byte": 26057
           },
           "webp": {
             "sti": "r2-apen@1x.webp",
-            "byte": 44316
+            "byte": 44592
           }
         },
         {
@@ -173,11 +173,11 @@
           "hoyde": 966,
           "avif": {
             "sti": "r2-apen@2x.avif",
-            "byte": 66943
+            "byte": 66984
           },
           "webp": {
             "sti": "r2-apen@2x.webp",
-            "byte": 119878
+            "byte": 119802
           }
         }
       ]
@@ -336,11 +336,11 @@
           "hoyde": 491,
           "avif": {
             "sti": "r2-sted-5@1x.avif",
-            "byte": 30725
+            "byte": 31928
           },
           "webp": {
             "sti": "r2-sted-5@1x.webp",
-            "byte": 56568
+            "byte": 60478
           }
         },
         {
@@ -348,11 +348,11 @@
           "hoyde": 818,
           "avif": {
             "sti": "r2-sted-5@2x.avif",
-            "byte": 60853
+            "byte": 62934
           },
           "webp": {
             "sti": "r2-sted-5@2x.webp",
-            "byte": 109614
+            "byte": 114382
           }
         }
       ]
