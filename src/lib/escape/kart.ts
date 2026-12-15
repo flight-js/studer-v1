@@ -169,7 +169,42 @@ export const SALEN = nyttKart(
   ]
 );
 
-export const KART: Record<string, Kart> = { grav: GRAV, salen: SALEN };
+export const HUSET = nyttKart(
+  "huset", "Huset i 1986", "huset",
+  "I 1979 kom den første Walkman-spilleren. Nå er det lørdag i 1986. I dette huset ligger et opptak fra sommerferien.",
+  [
+    ["Gangen", "Du kommer inn fra regnet. Se etter telefonen.", [
+      ["støvlene", "i støvlene", "To gule gummistøvler med våte såler."],
+      ["knaggen", "på knaggen", "En lilla vindjakke med striper."],
+      ["telefonen", "ved telefonen", "En grønn telefon med dreieskive."],
+      ["nøkkelskapet", "i nøkkelskapet", "Et lite skap med en ugle på døra."],
+      ["skolesekken", "i skolesekken", "En rød sekk med blanke spenner."],
+    ]],
+    ["Kjøkkenet", "Det lukter vafler på kjøkkenet.", [
+      ["kalenderen", "på kalenderen", "En veggkalender fra 1986."],
+      ["brødboksen", "i brødboksen", "En kremgul metallboks med rullelokk."],
+      ["vaffeljernet", "i vaffeljernet", "Et oppslått jern med fem hjerter."],
+      ["kjøkkenvekta", "på kjøkkenvekta", "En rund vekt med et grønt eple."],
+      ["matpakka", "i matpakka", "En pakke i papir med blå strikk."],
+    ]],
+    ["Stua", "Familien har satt fram lysbilder fra ferien.", [
+      ["bilderørs-TV-en", "på TV-en", "Et buet glass med et prøvebilde."],
+      ["platespilleren", "på platespilleren", "En svart plate med rød etikett."],
+      ["sofaen", "i sofaen", "En brun sofa med et heklet teppe."],
+      ["lysbildefremviseren", "ved lysbildefremviseren", "Et lite apparat med rundt magasin."],
+      ["lerretet", "på lerretet", "Et feriebilde av et rødt naust."],
+    ]],
+    ["Loftet", "Finn den gule kassetten og spilleren på loftet.", [
+      ["kofferten", "i kofferten", "En grønn reisekoffert med klistremerker."],
+      ["skiene", "mellom skiene", "To treski lent mot skråtaket."],
+      ["globusen", "på globusen", "En globus med lys inni."],
+      ["kassettstativet", "i kassettstativet", "Et stativ med én gul kassett."],
+      ["spilleren", "i spilleren", "En åpen kassettspiller med skumputer på hodetelefonene."],
+    ]],
+  ]
+);
+
+export const KART: Record<string, Kart> = { grav: GRAV, salen: SALEN, huset: HUSET };
 
 export const finnSted = (kart: Kart, rom: number, plass: number) =>
   kart.rom[rom - 1]?.steder.find((s) => s.plass === plass) ?? null;
