@@ -10,6 +10,7 @@
  "utbetaling": "f penger som renner ut til lønn og varer",
  "inngående likviditet": "t pengene i kassa første dag i måneden",
  "utgående likviditet": "s start pluss inn minus ut",
+ "kassakreditt": "t en konto som får lov å stupe",
  "kredittid": "t tretti dager fra kjøp til betaling",
  "avskrivninger i budsjett": "t et verditap uten at penger forsvinner",
  "lån i budsjett": "f et lån som fyller kassa, ikke overskuddet"
