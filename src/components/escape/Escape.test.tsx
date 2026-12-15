@@ -86,7 +86,9 @@ it("holder finalen lukket ved tapt kvittering og fryser klokka på servertiden",
 
 it("viser samme huskebilde under læring og etter at eleven har hentet fram svaret", async () => {
   const api = lagApi();
-  const bilde = /Trykk «Ord 0» og «Svar 0» inn i leirseglet/;
+  const bilde = "Bak gravdøra ligger det en lampe som lyser.";
+  const hent = vi.fn(async () => Response.json({ "ord 0": "t en lampe som lyser" }));
+  vi.stubGlobal("fetch", hent);
   vi.stubGlobal("localStorage", { getItem: () => "sett" });
   await act(async () => { render(<Escape api={api} {...tema} />); });
   await trykk("Gå inn i graven igjen");
@@ -101,6 +103,15 @@ it("viser samme huskebilde under læring og etter at eleven har hentet fram svar
   expect(screen.getByText(bilde)).toBeTruthy();
   await trykk("Husket det");
   expect(screen.queryByText(bilde)).toBeNull();
+});
+
+it("spiller videre uten huskebilde når fila mangler", async () => {
+  vi.stubGlobal("fetch", vi.fn(async () => { throw new Error("Ingen nett"); }));
+  vi.stubGlobal("localStorage", { getItem: () => "sett" });
+  await act(async () => { render(<Escape api={lagApi()} {...tema} />); });
+  await trykk("Gå inn i graven igjen");
+  expect(screen.getByText("Ord 0")).toBeTruthy();
+  expect(screen.queryByText("Huskebilde.")).toBeNull();
 });
 
 it("beholder hele repetisjonen og prøver på nytt med opprinnelig forfallsdato", async () => {
