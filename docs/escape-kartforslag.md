@@ -111,14 +111,36 @@ Et konkret motiv krever treff på både begrep og definisjon. Ellers kobles begr
 
 Kjør `npm run escape:render -- salen`, `npm run escape:render -- huset` eller `npm run escape:render -- kaffebar`. Blender bruker `scripts/escape/interior.py` og skriptet med kartets navn. Råbilder og prøver blir i `escape-render`. Se [oppsettet for Blender](escape-graven.md) og [kilden til portrettet](../ASSETS_LICENSES.md). Hvert kart har 33 motiver med to størrelser i AVIF og WebP. De 132 bildefilene og seks JSON-filene per kart er med i totalen.
 
-Målt lokalt i Chrome ved 390 × 844, pikseltetthet 3 og 4× CPU-struping. Én måling per kart med tom nettleserbuffer, ingen nettverksstruping, komprimert statisk eksport og lokalt prøve-API. Tiden går fra navigasjon til første rom etter to automatiske klikk uten lesepause. Overført innhold er summen av `encodedBodySize` for dokument og ressurser. Bildefrekvens er `requestAnimationFrame` i snitt over fem stopp, med 555 ms pause ved hvert stopp.
+Etter rettelsene av avisa, vindjakka og melkekanna er filstørrelsene slik. Totalt inkluderer begge bildeformatene, begge oppløsningene og JSON-filene. Spillet velger én variant per motiv.
 
-| Kart | Totalt, byte | Fram til rom 1, byte | Til rom 1 | Fra start av omvisning | Bilder/s |
-|---|---:|---:|---:|---:|---:|
-| Museet i Paris | 4 982 480 | 594 011 | 1 558 ms | 105 ms | 56 |
-| Huset i 1986 | 4 891 470 | 595 142 | 1 658 ms | 101 ms | 56 |
-| Kaffebaren | 4 902 811 | 594 824 | 1 675 ms | 126 ms | 50 |
+| Kart | AVIF, byte | WebP, byte | JSON, byte | Totalt, byte |
+|---|---:|---:|---:|---:|
+| Museet i Paris | 2 846 519 | 4 692 000 | 37 090 | 7 575 609 |
+| Huset i 1986 | 2 861 980 | 4 701 298 | 37 090 | 7 600 368 |
+| Kaffebaren | 2 795 904 | 4 473 336 | 37 116 | 7 306 356 |
 
-WebKit på Windows ved 390 × 844 lastet tidligere ti bildefiler i Huset. Etter endringen i `picture` lastet den fire. Overført innhold falt fra 1 010 735 til 646 910 byte. Første rom kom etter 1 710 ms. Snittet var 44 bilder/s i de fem stoppene med enklere bevegelser. Det var fortsatt enkeltintervaller rundt 120 ms ved bildebytter. Når to intervaller overstiger 45 ms under første visning eller overgang, går visningen over til direkte bytter. Redusert bevegelse gir direkte bytter fra start.
+### Lastetid og bildeflyt
 
-Faktisk minnebruk og bildefrekvens i Safari på en fysisk iPhone er ikke målt. Fire dekodede bilder på 756 × 483 med fire byte per piksel tar omkring 5,6 MiB. Nettleserbuffer, grafikkflater, dekoder og resten av appen kommer i tillegg. Sjekk både stående og liggende format på telefon før publisering.
+Én lokal kjøring per kart og nettleser ved 390 × 844 med pikseltetthet 3, tom buffer og uten nettverksstruping. Den statiske eksporten brukte lokale testdata på port 3002 og gzip for tekst. Eksterne forespørsler var blokkert. Første rom ble målt fra navigasjon gjennom to automatiske klikk uten lesepause, og separat fra start av omvisningen. Overførte byte er summen av `encodedBodySize` for dokument og ressurser fram til rommet ble vist.
+
+Bildeflyten er målt med `requestAnimationFrame` over de fem første stoppene med 555 ms pause ved hvert stopp. P95 er 95-persentilen for tid mellom bilder. Siste kolonne teller intervaller over 50 ms.
+
+#### Chrome med 4× CPU-struping og AVIF
+
+| Kart | Til rom 1, byte | Fra navigasjon | Fra start av omvisning | Bilder/s | P95 | Over 50 ms |
+|---|---:|---:|---:|---:|---:|---:|
+| Museet i Paris | 646 777 | 1 631 ms | 91 ms | 60 | 16,8 ms | 0 |
+| Huset i 1986 | 640 012 | 1 540 ms | 85 ms | 60 | 16,8 ms | 0 |
+| Kaffebaren | 639 680 | 1 531 ms | 83 ms | 60 | 16,8 ms | 0 |
+
+#### WebKit på Windows med WebP uten CPU-struping
+
+| Kart | Til rom 1, byte | Fra navigasjon | Fra start av omvisning | Bilder/s | P95 | Over 50 ms |
+|---|---:|---:|---:|---:|---:|---:|
+| Museet i Paris | 730 355 | 1 440 ms | 295 ms | 42 | 108 ms | 14 |
+| Huset i 1986 | 715 069 | 1 569 ms | 306 ms | 44 | 107 ms | 12 |
+| Kaffebaren | 712 343 | 1 461 ms | 297 ms | 42 | 108 ms | 15 |
+
+Begge nettleserne hentet fire små bildefiler fram til første rom. WebKit gikk over til direkte bytter etter to intervaller over 45 ms. Gjennomsnittet inkluderer lesepausene og skjuler dermed enkelte trege bytter.
+
+På liten mobil er rombildene 756 × 483 og nærbildene 768 × 491. Tre nærbilder og ett rom krever omtrent 5,71 MiB ved fire byte per piksel. Nettleserbuffer, grafikkflater, dekoder og resten av appen kommer i tillegg. Fra 1280 CSS-pikslers bredde velges de store variantene på henholdsvis 1512 × 966 og 1280 × 818. Flyt og minnebruk på fysisk iPhone i Safari gjenstår å måle.

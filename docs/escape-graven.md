@@ -19,25 +19,17 @@ Kjør `npm run escape:render -- grav` for hele kartet, eventuelt med `--prove` f
 
 ## Måling 15. desember 2026
 
-Det er 34 motiver i AVIF og WebP med to størrelser. De 136 bildefilene tar 2 732 755 byte i AVIF og 4 501 650 byte i WebP. Med seks JSON-filer er summen 7 273 490 byte. Hver besøkende trenger bare én variant per vist motiv. På skjermer til og med 480 CSS-piksler brukes den lille varianten. Maksimal bildestørrelse er 1512 × 966.
+De 34 motivene har to størrelser i både AVIF og WebP. De 136 bildefilene tar 3 766 732 byte i AVIF og 6 062 178 byte i WebP. Med seks JSON-filer er summen 9 868 008 byte.
 
-Testen brukte statisk Next-bygg med ekte spillkomponenter og lokal prøve-API på 127.0.0.1:3002. Ekstern trafikk ble blokkert. Tekst ble gzip-komprimert. Skjermen på 390 × 844 hadde pikseltetthet 3. Testen trykket gjennom introen uten lesetid. Første rom måles fra navigasjonsstart til dekoding og to tegningsrammer, inkludert to automatiserte knappetrykk. Byte er responsinnhold fra lokal server til dette tidspunktet. Det er ingen innlogging eller nettverksstruping.
+Målt med [samme oppsett som de tre andre kartene](escape-kartforslag.md#lastetid-og-bildeflyt) og én kjøring per miljø. Tiden gjelder første rom etter to automatiske klikk. Bildeflyten gjelder de fem stoppene i Forkammeret. P95 og antall intervaller over 50 ms er målt mellom tegningsrammer i nettleseren.
 
+| Miljø og skjerm | Til rom 1, byte | Fra navigasjon | Fra start av omvisning | Bilder/s | P95 | Over 50 ms |
+|---|---:|---:|---:|---:|---:|---:|
+| Chrome 4×, 390 × 844 | 626 270 | 1 593 ms | 93 ms | 60 | 16,8 ms | 0 |
+| Chrome, 1440 × 900 | 817 989 | 849 ms | 69 ms | 60 | 16,8 ms | 0 |
+| WebKit, 390 × 844 | 691 007 | 1 554 ms | 312 ms | 43 | 110 ms | 12 |
+| WebKit med redusert bevegelse, 844 × 390 | 691 007 | 1 527 ms | 300 ms | 44 | 65 ms | 11 |
 
-| Miljø | Kjøringer | Median til oversikt | Median til første rom | Byte til første rom |
-|---|---:|---:|---:|---:|
-| Chrome med 4× CPU-struping | 5 | 1 529 ms | 2 108 ms | 594 879 |
-| WebKit på Windows | 3 | 1 024 ms | 1 371 ms | 1 044 633 |
+WebKit gikk over til direkte bytter i stående format. Med redusert bevegelse brukes direkte bytter fra starten.
 
-Bildeflyt er målt med `requestAnimationFrame` over fem stopp i Forkammeret, med omtrent 370 ms på hvert sted etter innlasting. Ett gjennomløp per miljø. Dette måler tegningstakten i nettleseren, medregnet opphold og klikk. Det måler ikke antall bilder skjermpanelet faktisk viser.
-
-| Miljø | Skjerm | Bilder/s i snitt | 95-persentil per bilde | Bilder over 50 ms |
-|---|---|---:|---:|---:|
-| Chrome med 4× CPU-struping | 390 × 844 | 60 | 16,8 ms | 0 |
-| Chrome | 1440 × 900 | 60 | 16,8 ms | 0 |
-| WebKit på Windows | 390 × 844 | 35 | 121 ms | 11 |
-| WebKit med redusert bevegelse | 844 × 390 | 26 | 151 ms | 14 |
-
-Før tilpasningen lå stående WebKit på 10 bilder/s. Ved to intervaller over 45 ms i starten av kamerabevegelsen slås kamerakjøring og kortflyvning av i denne visningen. Denne tilpasningen slo inn på stående WebKit. Med redusert bevegelse brukes direkte bytter fra starten.
-
-På mobil er ett dekodet rom på 756 × 483 rundt 1,39 MiB med fire byte per piksel. Et nærbilde på 612 × 391 tar rundt 0,91 MiB. Under et bytte kan spillet ha to synlige bilder og maksimalt to forhåndslastede bilder. Det tilsvarer opptil 5,58 MiB i disse fire pikselflatene på liten mobil. Dekoder, grafikkflater, nettleserens mellomlager og resten av siden kommer i tillegg. Faktisk minnebruk og flyt på fysisk iPhone må fortsatt måles i Safari. Prøv særlig alle 20 stedene etter hverandre, raske bytter fra minikartet og gjentatte flukter.
+På mobil tar ett dekodet rom på 756 × 483 rundt 1,39 MiB ved fire byte per piksel. Et nærbilde på 768 × 491 tar rundt 1,44 MiB. Med to synlige bilder og to forhåndslastede bilder kan tre nærbilder og ett rom kreve omtrent 5,71 MiB. Dekoder, grafikkflater, nettleserens mellomlager og resten av siden kommer i tillegg. Flyt og minnebruk på fysisk iPhone må fortsatt måles i Safari. Prøv særlig alle 20 stedene etter hverandre, raske bytter fra minikartet og gjentatte flukter.
