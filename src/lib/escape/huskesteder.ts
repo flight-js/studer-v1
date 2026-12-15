@@ -10,7 +10,10 @@
 // Høyst fire ord i åpningen og åtte i motivet gir høyst tolv ord til sammen.
 
 export type Slag = "t" | "l" | "v" | "f" | "s" | "a";
-export type Motiv = [slag: Slag, tekst: string];
+
+// Koblingene ligger som «l en rev på jakt» i public/escape/husk/<fag>/<tema>.json,
+// med begrepet som nøkkel. Skriv og sjekk dem med npm run content:huske.
+export const huskenokkel = (begrep: string) => begrep.trim().toLowerCase().replace(/\s+/g, " ");
 
 // Rekkefølge: t, l, v, f, s. Nøkkelen er navnet på stedet i kart.ts.
 export const apninger: Record<string, [string, string, string, string, string]> = {
@@ -105,9 +108,11 @@ export const apninger: Record<string, [string, string, string, string, string]> 
 
 const plass: Record<Exclude<Slag, "a">, number> = { t: 0, l: 1, v: 2, f: 3, s: 4 };
 
-// Samme sted og samme motiv gir alltid samme setning. Holocaust, terror, overgrep
+// Samme sted og samme bilde gir alltid samme setning. Holocaust, terror, overgrep
 // og lignende kobles aldri til en gjenstand: da står bare det nøkterne bildet.
-export function huskesetning(sted: string, [slag, tekst]: Motiv): string | null {
+export function huskesetning(sted: string, kobling: string): string | null {
+  const slag = kobling[0] as Slag;
+  const tekst = kobling.slice(2);
   if (slag === "a") return `Se for deg ${tekst}.`;
   if (!Object.hasOwn(apninger, sted)) return null;
   return `${apninger[sted][plass[slag]]} ${tekst}.`;

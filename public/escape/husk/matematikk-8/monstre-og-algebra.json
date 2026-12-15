@@ -1,0 +1,18 @@
+{
+ "mønster": "s fliser som vokser etter samme regel",
+ "tallfølge": "l tall som hopper fire trinn hver gang",
+ "formel for et mønster": "t en maskin der plass n blir til tall",
+ "figurnummer n": "l en figur med startnummeret n på magen",
+ "trekanttall": "t ti bowlingkjegler stilt opp i trekant",
+ "variabel": "t en eske merket x med skiftende innhold",
+ "konstant": "t en stein som aldri endrer verdi",
+ "koeffisient": "l en femtener som går foran x",
+ "algebraisk uttrykk": "t tall, bokstaver og regnetegn i samme suppe",
+ "ledd": "t togvogner koblet sammen med pluss og minus",
+ "like ledd": "l seks a-er samlet i én gjeng",
+ "3x": "l et usynlig gangetegn mellom tre og x",
+ "gange ut en parentes": "l en treer som klemmer alle i parentesen",
+ "sette inn en verdi": "l en femmer som hopper inn i x-drakten",
+ "generalisere": "t en nøkkel som passer til alle låsene",
+ "kvadrat som multiplikasjon": "s et kvadrat med side x ganger x"
+}

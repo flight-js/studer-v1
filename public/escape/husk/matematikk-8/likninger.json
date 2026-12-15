@@ -1,0 +1,17 @@
+{
+ "likning": "t en vekt i balanse med x på",
+ "ukjent": "l en maskert x som skjuler tallet sitt",
+ "løsning": "l en x som tar av seg masken",
+ "balansemetoden": "t en vekt der begge skålene får det samme",
+ "legge til / trekke fra": "t like lodd på og av begge vektskåler",
+ "gange / dele": "t to vektskåler som dobles, men aldri nulles",
+ "flytte og bytte fortegn": "l en femmer som krysser likhetstegnet og blir minus",
+ "samle ledd": "l x-er til venstre og tall til høyre",
+ "sette prøve": "l en x som prøver nøkkelen i låsen",
+ "venstre side (vs)": "l en gjeng som bor til venstre for likhetstegnet",
+ "høyre side (hs)": "l en gjeng som bor til høyre for likhetstegnet",
+ "likninger med brøk": "l en fellesnevner som feier bort brøkstrekene",
+ "likninger med parentes": "l en parentes som sprenges før x løses",
+ "modellere med likning": "l en oversetter som gjør historien til x",
+ "vurdere løsningen": "l en kinovakt som nekter halve personer adgang"
+}

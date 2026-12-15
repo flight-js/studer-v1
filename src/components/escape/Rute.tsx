@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Close } from "@/components/icons";
 import { GRAV, storForbokstav, type Kart } from "@/lib/escape/kart";
 import { nokkel, type EscapeApi, type Rute as Rutedata, type Ruteresultat, type Ting } from "@/lib/escape/palass";
-import { Huskebilde } from "./Huskebilde";
+import { Huskebilde, useHuskekoblinger } from "./Huskebilde";
 import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // «Gå ruten»: repetisjonen av et huskepalass. Eleven går stedene i rekkefølge,
@@ -37,6 +37,7 @@ export function Rute({
   tilbake: string;
   kart?: Kart;
 }) {
+  const koblinger = useHuskekoblinger(temaId);
   const [fase, setFase] = useState<Fase>({ t: "laster" });
   const [rute, setRute] = useState<Rutedata | null>(null);
   const [i, setI] = useState(0);
@@ -180,7 +181,7 @@ export function Rute({
                       {t.begrep}
                     </span>
                     <span className="text-[15px] text-background/80">{t.betydning}</span>
-                    <Huskebilde sted={sted} ting={t} />
+                    <Huskebilde sted={sted} ting={t} koblinger={koblinger} />
                   </div>
                   <div className="grid grid-cols-2 gap-3">
                     <button

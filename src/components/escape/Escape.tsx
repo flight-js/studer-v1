@@ -10,7 +10,7 @@ import { GRAV, KART, finnSted, storForbokstav, type Kart } from "@/lib/escape/ka
 import { nokkel, type EscapeApi, type Palassinfo, type Resultat, type Start, type Ting } from "@/lib/escape/palass";
 import { stokk } from "@/lib/stokk";
 import { forsteBesok, Omvisning } from "./Omvisning";
-import { Huskebilde } from "./Huskebilde";
+import { Huskebilde, useHuskekoblinger, type Huskekoblinger } from "./Huskebilde";
 import { Plan, SCENE, type Stedstatus } from "./Plan";
 
 // Escape room: et huskepalass for temaet.
@@ -94,6 +94,7 @@ export function Escape({
   tilbake: string;
   kart?: Kart;
 }) {
+  const koblinger = useHuskekoblinger(temaId);
   const [fase, setFase] = useState<Fase>({ t: "intro" });
   const [info, setInfo] = useState<Palassinfo | null | undefined>(undefined);
   const [spill, setSpill] = useState<Start | null>(null);
@@ -399,6 +400,7 @@ export function Escape({
                 nr={fase.i + 1}
                 av={rom[fase.rom - 1].length}
                 forste={fase.rom === 1 && fase.i === 0}
+                koblinger={koblinger}
                 flyr={flyr}
                 kortRef={kortRef}
                 onLegg={() => void legg()}
@@ -739,11 +741,13 @@ function Lar({
   av,
   forste,
   flyr,
+  koblinger,
   kortRef,
   onLegg,
 }: {
   kart: Kart;
   ting: Ting;
+  koblinger: Huskekoblinger;
   nr: number;
   av: number;
   forste: boolean;
@@ -772,7 +776,7 @@ function Lar({
             {ting.begrep}
           </h2>
           <p className="text-[15px] leading-relaxed text-background/80">{ting.betydning}</p>
-          <Huskebilde sted={sted} ting={ting} />
+          <Huskebilde sted={sted} ting={ting} koblinger={koblinger} />
         </div>
       </div>
       <div className="flex flex-col items-start gap-2.5">
