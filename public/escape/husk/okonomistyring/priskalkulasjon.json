@@ -1,0 +1,17 @@
+{
+ "handelsbedrift": "l en butikk som kjøper inn og selger videre",
+ "inntakskost": "t en vare med frakt og toll i prisen",
+ "påslag": "t en ekstra krone lagt oppå kostnaden",
+ "påslagsprosent": "s tillegget som andel av innkjøpet",
+ "avanse": "s salgspris minus det varen kostet hjem",
+ "avanseprosent": "s fortjenesten som andel av salgsprisen",
+ "salgspris uten mva": "s innkjøp pluss tillegg",
+ "selvkostkalkyle": "t en vaffel med strøm og husleie i prisen",
+ "faste kostnader": "t en husleie selv når bakeriet er stengt",
+ "variable kostnader": "t en melpose som krymper for hver vaffel",
+ "bidragskalkyle": "l hver vaffel som legger en mynt til husleia",
+ "dekningsbidrag": "t penger igjen når melet er betalt",
+ "dekningsgrad": "s bidraget delt på salgsprisen",
+ "betalingsvilje": "l en kunde som løfter lommeboka til en grense",
+ "psykologisk pris": "t en prislapp som nesten når 200"
+}

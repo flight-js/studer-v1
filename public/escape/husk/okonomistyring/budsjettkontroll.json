@@ -1,0 +1,17 @@
+{
+ "budsjettkontroll": "l en sjef som holder planen mot fasiten",
+ "avvik": "s fasit minus plan",
+ "gunstig avvik": "f et grønt tall: bedre enn planen",
+ "ugunstig avvik": "f et rødt tall: dårligere enn planen",
+ "prosentvis avvik": "s avstanden delt på planen ganger hundre",
+ "avviksanalyse": "l en detektiv som leter etter forskjellens årsak",
+ "mengdeavvik": "s ekstra vafler ganger planlagt pris",
+ "prisavvik": "s ekstra kroner ganger solgte vafler",
+ "vesentlig avvik": "l en elefant i regnearket ingen kan overse",
+ "tilfeldig avvik": "f et strømbrudd som bare skjer én gang",
+ "varig avvik": "f en husleie som er høyere for godt",
+ "revidert budsjett": "t en plan med viskelær og nye tall",
+ "fleksibelt budsjett": "t et budsjett med strikk i livet",
+ "tiltak": "l en brannslukker mot røde tall",
+ "budsjettfeil": "t en plan som var feil fra første strek"
+}

@@ -1,0 +1,17 @@
+{
+ "bilag": "t en kvittering som bevis",
+ "salgsfaktura": "t en regning du sender til kunden",
+ "kjøpsfaktura": "t en regning som lander i din postkasse",
+ "konto": "t en skuff for hver type penger",
+ "ns 4102": "t et norsk skuffesystem med nummer på",
+ "kontoklasse 1": "t skuff én med bank, varer og kundepenger",
+ "kontoklasse 2": "t skuff to med lån og eiernes mynter",
+ "kontoklasse 3": "t skuff tre med penger fra salg",
+ "debet": "l en venstre hånd full av eiendeler",
+ "kredit": "l en høyre hånd full av gjeld og inntekt",
+ "dobbelt bokholderi": "t en huske der begge sider alltid er like",
+ "journal": "t en dagbok over pengene, dato for dato",
+ "hovedbok": "t en tykk bok med én side per skuff",
+ "saldobalanse": "t en vekt med alle kontoene i vater",
+ "kundefordring": "l en kunde som skylder deg penger"
+}
