@@ -163,14 +163,37 @@ def maskin(g):
 
 def kanne(g):
     disk(g)
-    p(g,(0,0,.978),[(0,.196),(.029,.247),(.461,.179),(.586,.229),(.592,.221),(.038,.201)],stal,40,2)
-    l(g,[(.185,0,1.495),(.411,0,1.488),(.391,0,1.219),(.212,0,1.134)],.033,stal,myk=True)
-    skive(g,0,0,1.474,.195,.054,hvit)
+    # Yttervegg, avrundet hellekant og innervegg er én sammenhengende flate.
+    # Trekk snittene gradvis ut mot venstre fra halsen til leppen.
+    snitt=[(0,.194,0),(.007,.228,0),(.038,.237,0),(.116,.235,0),
+           (.342,.201,0),(.441,.194,.08),(.506,.201,.33),
+           (.563,.219,.79),(.588,.227,.98),(.594,.228,1),
+           (.596,.223,1),(.592,.218,1),(.565,.211,.81),
+           (.506,.193,.33),(.441,.186,.08),(.342,.193,0),
+           (.116,.227,0),(.046,.227,0),(.018,.202,0)]
+    n=96
+    kropp=p(g,(0,0,.974),[(z,r) for z,r,_ in snitt],stal,n,2)
+    # Melkeoverflaten følger den samme utvidelsen ved tutens fot.
+    melk=p(g,(0,0,1.477),[(0,.196),(.018,.199)],hvit,n,0)
+
+    def form_tut(delmodell,i,utdrag,løft):
+        for j in range(n):
+            v=tau*j/n-pi-.16
+            tut=utdrag*max(0,cos(v))**24
+            punkt=delmodell.data.vertices[i*n+j].co
+            punkt.x-=.121*tut
+            punkt.y-=.022*tut
+            punkt.z+=løft*tut
+
+    for i,(_,_,utdrag) in enumerate(snitt):
+        form_tut(kropp,i,utdrag,.042)
+    form_tut(melk,0,.29,0)
+    form_tut(melk,1,.36,0)
+    l(g,[(.191,0,1.495),(.411,0,1.488),(.391,0,1.219),(.212,0,1.134)],.033,stal,myk=True)
     for i in range(85):
         v=rng.random()*tau
         r=rng.uniform(.025,.17)
-        o(g,(r*cos(v),r*sin(v),1.524),(rng.uniform(.009,.031),)*3,krem)
-    felt(g,[(-.228,1.563),(-.339,1.611),(-.184,1.394)],0,stal,stal)
+        o(g,(r*cos(v),r*sin(v),1.492),(rng.uniform(.004,.014),)*3,krem)
 
 def tarn(g):
     disk(g)
