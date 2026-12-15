@@ -30,6 +30,7 @@ export const FORDELER = [
   "Spør KI og «Forklar med AI» i alle temaer",
   "Øv med egne notater, bilder, dokumenter og lydopptak",
   "Studiemetodene Pomodoro, Blurting og Feynman, med KI-retting",
+  "Escape room med fire huskepalasser",
   "Repetisjon av hele faget før prøver og eksamen",
   "Tankekart for hvert tema",
   "50 % ekstra poeng til belønninger",

@@ -10,7 +10,7 @@ import {
   type StripeExpressCheckoutElement,
 } from "@stripe/stripe-js";
 import { AppBar } from "@/components/AppBar";
-import { ArrowRight, Chat, Check, Gave, Kamera, Lock, Lyn, Mindmap, Repeat, Stjerne, Timer } from "@/components/icons";
+import { ArrowRight, Chat, Check, Gave, Kamera, Lock, Lyn, Mindmap, Pyramide, Repeat, Stjerne, Timer } from "@/components/icons";
 import { Laster } from "@/components/Tilstand";
 import { useAuth } from "@/lib/auth";
 import { hentMinVennegave, losInnVennegave } from "@/lib/konkurranse";
@@ -716,6 +716,13 @@ const FUNKSJONER: { ikon: React.ReactNode; tittel: string; tekst: string; ny?: b
     farge: "bg-primary text-white",
   },
   {
+    ikon: <Pyramide size={20} />,
+    tittel: "Escape room",
+    tekst: "Velg ett av fire huskepalasser, legg begrepene på plass og husk hva som lå hvor for å komme deg ut.",
+    ny: true,
+    farge: "bg-natt text-lampe",
+  },
+  {
     ikon: <Timer size={20} />,
     tittel: "Miniprøver på tid",
     tekst: "Prøv deg som på en ekte prøve. Skriveoppgavene rettes av KI med tilbakemelding.",
@@ -785,6 +792,7 @@ const SAMMENLIGNING: [string, boolean][] = [
   ["Formelmatch, begrepmatch, poeng og konkurranser", true],
   ["Studiemetodene Pomodoro, Blurting og Feynman", false],
   ["Øv med egne notater, bilder og lydopptak", false],
+  ["Escape room med fire huskepalasser", false],
   ["Miniprøver med KI-retting", false],
   ["Spør KI og «Forklar med AI»", false],
   ["Repetisjon av hele faget og tankekart", false],

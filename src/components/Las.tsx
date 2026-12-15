@@ -157,7 +157,7 @@ export function PremiumTilbud({
   );
 }
 
-const LAAST = ["Miniprøver", "Spør AI", "Egne notater", "Studiemetoder", "Repetisjon av hele faget", "Tankekart"];
+const LAAST = ["Miniprøver", "Spør AI", "Egne notater", "Studiemetoder", "Escape room", "Repetisjon av hele faget", "Tankekart"];
 
 // Kortet på startsiden, i fagoversikten og i temaet, i gull. Vises bare for
 // innloggede uten Premium. På startsiden står elevens svakeste tema (quiz og
