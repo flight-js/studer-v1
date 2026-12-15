@@ -109,6 +109,8 @@ export function feilmelding(error: { code?: string; message: string }): string {
     case "over_email_send_rate_limit":
     case "over_request_rate_limit":
       return "For mange forsøk på kort tid. Vent litt og prøv igjen.";
+    case "captcha_failed":
+      return "Sikkerhetssjekken gikk ikke gjennom. Last siden på nytt og prøv igjen. Hjelper det ikke, slå av annonseblokkering eller prøv et annet nett.";
     case "signup_disabled":
       return "Registrering er stengt akkurat nå.";
   }

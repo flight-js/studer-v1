@@ -6,6 +6,7 @@ import { Suspense, useEffect, useRef, useState } from "react";
 import { AuthRamme, Felt, GoogleKnapp, Knapp, Melding, pultLenke, Skille, useNeste } from "@/components/AuthRamme";
 import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
+import { Robotsjekk, type Robot } from "@/components/Robotsjekk";
 import { feilmelding, useAuth } from "@/lib/auth";
 import { ALDERSGRENSE } from "@/lib/juridisk";
 import { huskInnlogging, supabase } from "@/lib/supabase";
@@ -28,6 +29,7 @@ function Registrer() {
   const [skjema, setSkjema] = useState({ navn: "", epost: "" });
   const [kodeTil, setKodeTil] = useState<string | null>(null);
   const [lengde, setLengde] = useState(0);
+  const robot = useRef<Robot>(null);
   // Settes før signUp, så en helt ny konto går til velkomststegene (trinn, skole
   // og preferanser) – også når innloggingen skjer før signUp har svart.
   const nyKonto = useRef(false);
@@ -54,7 +56,7 @@ function Registrer() {
     const { data, error } = await supabase.auth.signUp({
       email: epost,
       password: passord,
-      options: { data: { navn } },
+      options: { data: { navn }, captchaToken: await robot.current?.hent() },
     });
     setSender(false);
     if (error) {
@@ -120,6 +122,7 @@ function Registrer() {
           }
           required
         />
+        <Robotsjekk ref={robot} />
         <Knapp laster={sender}>{sender ? "Lager konto …" : "Lag konto"}</Knapp>
         <p className="text-xs text-background/55 leading-relaxed">
           Ved å lage konto, med Google eller e-post, bekrefter du at du er minst {ALDERSGRENSE} år og godtar{" "}

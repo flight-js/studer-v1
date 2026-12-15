@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AuthRamme, Knapp, Melding, pultLenke } from "@/components/AuthRamme";
+import { Robotsjekk, type Robot } from "@/components/Robotsjekk";
 import { feilmelding } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
 
@@ -33,7 +34,9 @@ export function Kodesteg({
   const [melding, setMelding] = useState<string | null>(null);
   const [sjekker, setSjekker] = useState(false);
   const [vent, setVent] = useState(VENT_SEKUNDER);
+  const [sender, setSender] = useState(false);
   const sendt = useRef(false);
+  const robot = useRef<Robot>(null);
 
   useEffect(() => {
     if (vent <= 0) return;
@@ -61,10 +64,13 @@ export function Kodesteg({
   async function sendPaNytt() {
     setFeil(null);
     setMelding(null);
+    setSender(true);
+    const captchaToken = await robot.current?.hent();
     const { error } =
       type === "signup"
-        ? await supabase.auth.resend({ type: "signup", email: epost })
-        : await supabase.auth.resetPasswordForEmail(epost);
+        ? await supabase.auth.resend({ type: "signup", email: epost, options: { captchaToken } })
+        : await supabase.auth.resetPasswordForEmail(epost, { captchaToken });
+    setSender(false);
     if (error) return setFeil(feilmelding(error));
     setMelding("Ny kode er sendt.");
     setVent(VENT_SEKUNDER);
@@ -148,9 +154,12 @@ export function Kodesteg({
           </div>
         </div>
         <Knapp laster={sjekker} deaktivert={kode.length < KODELENGDE}>{sjekker ? "Sjekker koden …" : "Bekreft"}</Knapp>
+        <Robotsjekk ref={robot} vedBehov />
         <p className="text-sm text-background/60 text-center">
           Fikk du ingen kode? Sjekk søppelposten, eller{" "}
-          {vent > 0 ? (
+          {sender ? (
+            <span>sender en ny …</span>
+          ) : vent > 0 ? (
             <span className="tabular-nums">send en ny om {vent} s.</span>
           ) : (
             <button type="button" onClick={sendPaNytt} className={pultLenke}>

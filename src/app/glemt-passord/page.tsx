@@ -2,9 +2,10 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { AuthRamme, Felt, Knapp, Melding, pultLenke } from "@/components/AuthRamme";
 import { Kodesteg } from "@/components/Kodesteg";
+import { Robotsjekk, type Robot } from "@/components/Robotsjekk";
 import { feilmelding } from "@/lib/auth";
 import { supabase } from "@/lib/supabase";
 
@@ -15,6 +16,7 @@ export default function GlemtPassordPage() {
   const [sender, setSender] = useState(false);
   const [epost, setEpost] = useState("");
   const [kodeTil, setKodeTil] = useState<string | null>(null);
+  const robot = useRef<Robot>(null);
 
   async function send(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -22,7 +24,8 @@ export default function GlemtPassordPage() {
     setEpost(adresse);
     setSender(true);
     setFeil(null);
-    const { error } = await supabase.auth.resetPasswordForEmail(adresse);
+    const captchaToken = await robot.current?.hent();
+    const { error } = await supabase.auth.resetPasswordForEmail(adresse, { captchaToken });
     setSender(false);
     if (error) setFeil(feilmelding(error));
     else setKodeTil(adresse);
@@ -52,6 +55,7 @@ export default function GlemtPassordPage() {
       <form onSubmit={send} className="flex flex-col gap-5">
         {feil && <Melding type="feil">{feil}</Melding>}
         <Felt label="E-post" name="epost" type="email" autoComplete="email" defaultValue={epost} required autoFocus />
+        <Robotsjekk ref={robot} />
         <Knapp laster={sender}>{sender ? "Sender …" : "Send kode"}</Knapp>
       </form>
     </AuthRamme>

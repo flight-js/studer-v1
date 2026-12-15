@@ -5,7 +5,7 @@ export const KONTAKT_EPOST = "kontakt@studer.no";
 
 // Endre når vilkårene eller personvernerklæringen endres.
 export const VILKAR_OPPDATERT = "9. desember 2026";
-export const PERSONVERN_OPPDATERT = "11. desember 2026";
+export const PERSONVERN_OPPDATERT = "15. desember 2026";
 
 export const ALDERSGRENSE = 13;
 

@@ -126,6 +126,12 @@ export default function Personvern() {
           interesse i å forbedre tjenesten.
         </p>
         <p>
+          <strong>Robotsjekk.</strong> Når du er på sidene for å lage konto, logge inn eller få nytt passord, sjekker
+          Cloudflare Turnstile at du ikke er en robot. Da behandles IP-adressen din og tekniske opplysninger om
+          nettleseren din. De brukes til å stoppe falske kontoer og annet misbruk, ikke til reklame. Grunnlaget er vår
+          berettigede interesse i å holde tjenesten trygg (artikkel 6 nr. 1 bokstav f).
+        </p>
+        <p>
           <strong>Tekniske data.</strong> IP-adresse, nettlesertype og tidspunkter lagres en kort tid i serverloggene
           til leverandørene våre, for drift og sikkerhet. Grunnlaget er vår berettigede interesse i å holde tjenesten
           trygg og i gang.
@@ -147,6 +153,14 @@ export default function Personvern() {
           <li>
             <strong>OpenAI</strong>: AI-hjelpen, rettingen av skriveoppgaver og lesingen av egne notater. OpenAI bruker ikke opplysningene til å
             trene modellene sine, og kan lagre dem i inntil 30 dager for å oppdage misbruk før de slettes.
+          </li>
+          <li>
+            <strong>Cloudflare</strong>: robotsjekken (Turnstile) når du lager konto, logger inn eller får nytt passord.
+            Cloudflare bruker også opplysningene til å gjøre robotsjekken bedre, og er da selv ansvarlig. Les mer i{" "}
+            <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener noreferrer">
+              Cloudflares personvernerklæring for Turnstile
+            </a>
+            .
           </li>
           <li>
             <strong>domene.no</strong>: e-posten vår, når du skriver til oss, og e-posten vi sender når noen gir en
@@ -172,7 +186,7 @@ export default function Personvern() {
 
       <Avsnitt nr={4} tittel="Overføring ut av EØS">
         <p>
-          Supabase, Vercel, OpenAI og Stripe er amerikanske selskaper, og opplysninger kan bli lagret eller behandlet i
+          Supabase, Vercel, OpenAI, Cloudflare og Stripe er amerikanske selskaper, og opplysninger kan bli lagret eller behandlet i
           USA. Overføringen skjer på grunnlag av EU-kommisjonens standard personvernbestemmelser (Standard Contractual
           Clauses) og/eller EU–US Data Privacy Framework, som skal sikre at opplysningene er like godt beskyttet som i
           Norge.

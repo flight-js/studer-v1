@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { AuthRamme, Felt, GoogleKnapp, Knapp, Melding, pultLenke, Skille, useNeste } from "@/components/AuthRamme";
 import { Check } from "@/components/icons";
 import { Kodesteg } from "@/components/Kodesteg";
+import { Robotsjekk, type Robot } from "@/components/Robotsjekk";
 import { feilmelding, useAuth } from "@/lib/auth";
 import { ALDERSGRENSE } from "@/lib/juridisk";
 import { huskInnlogging, supabase } from "@/lib/supabase";
@@ -27,6 +28,7 @@ function LoggInn() {
   const [epost, setEpost] = useState("");
   const [kodeTil, setKodeTil] = useState<string | null>(null);
   const [husk, setHusk] = useState(true);
+  const robot = useRef<Robot>(null);
 
   // Allerede innlogget (eller nettopp logget inn): videre dit man skulle.
   useEffect(() => {
@@ -45,10 +47,15 @@ function LoggInn() {
     const { error } = await supabase.auth.signInWithPassword({
       email: adresse,
       password: String(form.get("passord")),
+      options: { captchaToken: await robot.current?.hent() },
     });
     if (error?.code === "email_not_confirmed") {
       // Kontoen finnes, men er ikke bekreftet: send en ny kode og la brukeren taste den inn her.
-      const { error: sendFeil } = await supabase.auth.resend({ type: "signup", email: adresse });
+      const { error: sendFeil } = await supabase.auth.resend({
+        type: "signup",
+        email: adresse,
+        options: { captchaToken: await robot.current?.hent() },
+      });
       setSender(false);
       if (sendFeil) return setFeil(feilmelding(sendFeil));
       return setKodeTil(adresse);
@@ -124,6 +131,7 @@ function LoggInn() {
             Glemt passordet?
           </Link>
         </div>
+        <Robotsjekk ref={robot} />
         <Knapp laster={sender}>{sender ? "Logger inn …" : "Logg inn"}</Knapp>
       </form>
       </div>
