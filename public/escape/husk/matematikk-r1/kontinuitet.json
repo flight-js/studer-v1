@@ -1,0 +1,17 @@
+{
+ "kontinuerlig (intuitivt)": "s en blyantstrek uten å løfte blyanten",
+ "krav 1 for kontinuitet i a": "t en prikk som finnes på grafen",
+ "krav 2 for kontinuitet i a": "l to veier som møtes i samme punkt",
+ "krav 3 for kontinuitet i a": "t en bro der veien treffer brua nøyaktig",
+ "diskontinuitet": "t en vei med hull eller hopp i",
+ "sprang": "t et trappetrinn midt i grafen",
+ "delt definert funksjon": "t et lappeteppe av ulike formler",
+ "skjøt": "t en skjøt der to skinner møtes",
+ "kontinuerlige funksjonstyper": "l en glatt sklie av polynomer og logaritmer",
+ "deriverbar ⇒ kontinuerlig": "l en glatt vei som aldri har hull",
+ "|x| i x = 0": "s en spiss V i origo",
+ "skjæringssetningen": "l en dykker som må gjennom vannflaten",
+ "halveringsmetoden": "l en som gjetter tall: høyere, lavere",
+ "parkeringsavgift per påbegynt time": "t en parkeringsregning som hopper hver time",
+ "trinnskatt": "t en skattetrapp med dyrere trinn oppover"
+}

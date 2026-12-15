@@ -1,0 +1,17 @@
+{
+ "f′(x) > 0": "l en syklist på vei opp bakken",
+ "f′(x) < 0": "l en skiløper på vei nedover bakken",
+ "f′(a) = 0": "s en vannrett planke på toppen av grafen",
+ "fortegnslinje": "t en linje med hel strek og prikker",
+ "toppunkt": "l en sur munn med punkt øverst",
+ "bunnpunkt": "l en smilende munn med punkt nederst",
+ "terrassepunkt": "t en hvileplass midt i motbakken",
+ "f″(x) > 0": "s en smilende kurve med plusstegn",
+ "f″(x) < 0": "s en sur kurve med minustegn",
+ "vendepunkt": "t et rattutslag fra venstre- til høyresving",
+ "andrederiverttesten": "s en sur munn på toppen, glad i bunnen",
+ "globalt toppunkt": "t Galdhøpiggen på hele kartet",
+ "lukket intervall": "l en sauegjeter som sjekker begge gjerdestolper",
+ "f(x) = x³ − 3x": "s en berg-og-dal-kurve gjennom minus én og én",
+ "vendepunkt i en modell": "l en surfer på bølgens bratteste punkt"
+}
