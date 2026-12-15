@@ -135,7 +135,7 @@ function nyttKart(
 }
 
 export const SALEN = nyttKart(
-  "salen", "Salen", "salen",
+  "salen", "Museet i Paris", "museet",
   "Mona Lisa ble stjålet fra Louvre i 1911. Det tok over to år før maleriet kom til rette. Her kan du utforske en tenkt utstilling om tyveriet.",
   [
     ["Vestibylen", "Hent billetten og gå opp til portrettsalen.", [

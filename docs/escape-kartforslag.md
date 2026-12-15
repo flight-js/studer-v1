@@ -1,8 +1,8 @@
-# Salen, Huset i 1986 og Kaffebaren
+# Museet i Paris, Huset i 1986 og Kaffebaren
 
 Hver tabell leses ovenfra og ned gjennom fire rom. I hvert rom følger blikket fem tydelige silhuetter fra inngang til utgang. I finalen går eleven motsatt vei.
 
-## Salen · Det tomme feltet
+## Museet i Paris · Det tomme feltet
 
 Mona Lisa ble stjålet fra Louvre i 1911. Det tok over to år før maleriet kom til rette. [Louvre om maleriet](https://boutique.louvre.fr/en/products/400621-mona-lisa/).
 
@@ -97,7 +97,7 @@ Eieren må kjøre disse migrasjonene i rekkefølge før publisering. De legger b
 
 | Kart | SQL-fil i `supabase/migrations` | Merke |
 |---|---|---|
-| Salen | `20261215010000_escape_salen.sql` | Tyven |
+| Museet i Paris | `20261215010000_escape_salen.sql` | Tyven |
 | Huset i 1986 | `20261215020000_escape_huset.sql` | Tilbake til 1986 |
 | Kaffebaren | `20261215030000_escape_kaffebar.sql` | Morgenfugl |
 
@@ -109,7 +109,7 @@ Målt lokalt i Chrome ved 390 × 844, pikseltetthet 3 og 4× CPU-struping. Én m
 
 | Kart | Totalt, byte | Fram til rom 1, byte | Til rom 1 | Fra start av omvisning | Bilder/s |
 |---|---:|---:|---:|---:|---:|
-| Salen | 4 982 480 | 594 011 | 1 558 ms | 105 ms | 56 |
+| Museet i Paris | 4 982 480 | 594 011 | 1 558 ms | 105 ms | 56 |
 | Huset i 1986 | 4 891 470 | 595 142 | 1 658 ms | 101 ms | 56 |
 | Kaffebaren | 4 902 811 | 594 824 | 1 675 ms | 126 ms | 50 |
 

@@ -303,8 +303,8 @@ export function Escape({
   const iSpillet = fase.t !== "tur" && fase.t !== "intro" && fase.t !== "starter" && fase.t !== "ferdig";
   const romNavn = planRom ? kart.rom[planRom - 1].navn : kart.navn;
   const beskrivelse = planRom
-    ? `Plan over ${romNavn.toLowerCase()} i ${kart.navn.toLowerCase()}${etikett ? `. Fakkelen står ved ${etikett}.` : "."}`
-    : `Plan over ${kart.navn.toLowerCase()} med fire rom. ${apne} av 4 dører er åpne.`;
+    ? `Plan over ${romNavn.toLowerCase()} i ${kart.navn}${etikett ? `. Fakkelen står ved ${etikett}.` : "."}`
+    : `Plan over ${kart.navn} med fire rom. ${apne} av 4 dører er åpne.`;
 
   return (
     <div className="fs-natt flex-1 flex flex-col bg-natt text-background">
@@ -605,7 +605,7 @@ function Klokke({ startet, straffer, sluttid }: { startet: number; straffer: num
 
 const KARTVALG = [
   [KART.grav, "Graven", "merke-grav"],
-  [KART.salen, "Salen", "merke-tyven"],
+  [KART.salen, "Museet", "merke-tyven"],
   [KART.huset, "Huset", "merke-1986"],
   [KART.kaffebar, "Kaffebaren", "merke-gjest"],
 ] as const;
@@ -721,7 +721,7 @@ function Intro({
             modus="oversikt"
             apne={0}
             steder={kart.rom.flatMap((r) => r.steder.map((s) => ({ rom: r.nr, plass: s.plass })))}
-            beskrivelse={`Plan over ${kart.navn.toLowerCase()} med fire rom.`}
+            beskrivelse={`Plan over ${kart.navn} med fire rom.`}
           />
         </div>
       </div>

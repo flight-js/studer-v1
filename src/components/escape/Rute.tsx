@@ -129,7 +129,7 @@ export function Rute({
             beskrivelse={
               t && fase.t === "gar"
                 ? `Plan over ${kart.rom[t.rom - 1].navn.toLowerCase()}. Fakkelen står ved ${sted?.navn}.`
-                : `Plan over ${kart.navn.toLowerCase()}.`
+                : `Plan over ${kart.navn}.`
             }
           />
         </div>
