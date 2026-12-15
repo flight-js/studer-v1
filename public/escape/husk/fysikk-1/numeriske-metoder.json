@@ -1,0 +1,23 @@
+{
+ "numerisk metode": "l en vandrer som tar ett lite steg",
+ "eulers metode": "l en vandrer som regner ut neste skritt",
+ "tidssteg δt": "t et lite klokkehakk der alt står stille",
+ "ikke-konstant akselerasjon": "l en syklist som stadig får ny vind",
+ "luftmotstand kv²": "s en k ganger farten to ganger",
+ "luftmotstandskonstant k": "t en fallskjerm og en pil med ulikt tall",
+ "terminalfart": "l en fallskjermhopper med jevn toppfart",
+ "v_t = √(mg / k)": "s rota av mg delt på k",
+ "løkke (while)": "l en hund som løper rundt til du roper",
+ "mindre tidssteg": "s en kurve av små, korte streker",
+ "halvere δt": "t et tidssteg klippet i to som prøve",
+ "kontroll med k = 0": "t et program testet uten luft",
+ "a = σf / m": "s kraftsum delt på masse i hvert steg",
+ "plotte resultater": "s tre lister som blir til tre kurver",
+ "fallskjermhopper": "l en hopper som bråbremser når skjermen åpnes",
+ "kraftsum med luftmotstand": "s mg minus k ganger fart i andre",
+ "akselerasjon fra kraftsum": "s kraftsummen delt på massen",
+ "fart i eulers metode": "s gammel fart pluss litt akselerasjon",
+ "posisjon i eulers metode": "s gammel posisjon pluss litt fart",
+ "tid i eulers metode": "t en klokke som får ett hakk til",
+ "terminalfart med luftmotstand": "s rot av tyngden delt på k"
+}

@@ -1,0 +1,20 @@
+{
+ "uavhengig variabel": "l en forsker som skrur på én bryter",
+ "avhengig variabel": "t en måler som svinger når bryteren skrus",
+ "måleusikkerhet": "t en linjal med pluss-minus på kanten",
+ "tilfeldig feil": "l en bueskytter med spredte piler",
+ "systematisk feil": "t en badevekt som starter på to kilo",
+ "relativ usikkerhet": "s feilen delt på hele målingen",
+ "si-grunnenheter": "t en verktøykasse: linjal, lodd, klokke, strøm, termometer",
+ "newton (n)": "t et eple som akselererer et kilogram",
+ "joule (j)": "l en newton som går én meter",
+ "regresjon": "s en strek midt gjennom en prikkesverm",
+ "linearisere": "l en krokete kurve som bøyes til strek",
+ "modell": "t en leketøysversjon av hele virkeligheten",
+ "gyldighetsområde": "t et gjerde rundt x-ene som gir mening",
+ "standardform": "s 3,5 ganger ti i femte",
+ "strekning ved akselerasjon": "s en halv a ganger tiden to ganger",
+ "newtons andre lov": "s kraft er masse ganger akselerasjon",
+ "newtons grunnenheter": "s kilo og meter over sekund i andre",
+ "joules enhetssammenheng": "s newton og meter hånd i hånd"
+}
