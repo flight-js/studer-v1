@@ -1,3 +1,20 @@
 {
- "matematisk bevis": "t en lenke uten ett eneste svakt ledd"
+ "matematisk bevis": "t en lenke uten ett eneste svakt ledd",
+ "implikasjon p ⇒ q": "t en pil som bare peker én vei",
+ "ekvivalens p ⇔ q": "t en pil som peker begge veier",
+ "tilstrekkelig vilkår": "f regn: da blir bakken våt",
+ "nødvendig vilkår": "f en våt bakke: må til ved regn",
+ "direkte bevis": "l en vandrer fra fakta rett til målet",
+ "kontrapositivt bevis": "l en ikke våt bakke, altså ikke regn",
+ "motsigelsesbevis": "l en advokat som lar løgnen velte seg selv",
+ "moteksempel": "l én svart svane som velter påstanden",
+ "induksjonsbevis": "t en endeløs rekke dominobrikker som faller",
+ "induksjonsantakelse": "t en dominobrikke du antar at faller",
+ "partall og oddetall": "t sokker i par, og én til overs",
+ "√2 er irrasjonal": "s en brøk som aldri blir ferdig forkortet",
+ "euklids setning": "l en primtallsjeger som alltid finner ett til",
+ "sirkelargument": "l en hund som jager sin egen hale",
+ "sum av oddetall": "t et kvadrat bygd lag på lag av oddetall",
+ "kvadrat av sum": "s et kvadrat pluss to kanter og ett hjørne",
+ "oddetall med variabel": "s to k pluss én"
 }

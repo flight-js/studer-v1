@@ -1,0 +1,22 @@
+{
+ "følge": "l tall på rekke og rad med nummerlapp",
+ "rekke": "t tall limt sammen med plusstegn",
+ "sₙ": "s summen av de n første",
+ "σ": "t et skarpt E som legger alt sammen",
+ "aritmetisk rekke": "t en trapp med like høye trinn",
+ "aₙ i aritmetisk rekke": "s første ledd pluss n minus én hopp",
+ "sₙ i aritmetisk rekke": "s n ganger snittet av første og siste",
+ "geometrisk rekke": "t en snøball som ganges med samme tall",
+ "aₙ i geometrisk rekke": "s første ledd ganger k, n minus én ganger",
+ "sₙ i geometrisk rekke": "s første ledd ganger en brøk med k",
+ "konvergens": "l en padde som hopper halve avstanden til muren",
+ "konvergensbetingelse": "s k mellom minus én og én",
+ "sum av uendelig geometrisk rekke": "s første ledd delt på én minus k",
+ "divergens": "l en rekke som løper over alle grenser",
+ "harmonisk rekke": "l en snegle som likevel når uendelig",
+ "sum av 1 + 2 + … + n": "l unge Gauss som parer tallene",
+ "n-te ledd i aritmetisk rekke": "t en trappetur med like trinn til n",
+ "sum av aritmetisk rekke": "t et gjennomsnitt ganget med antall ledd",
+ "n-te ledd i geometrisk rekke": "s startledd ganger k opphøyd i resten",
+ "sum av geometrisk rekke": "s startledd, k i n-te minus én, delt"
+}

@@ -1,0 +1,23 @@
+{
+ "δx": "s b minus a delt på n",
+ "venstresum": "t stolper med venstre hjørne på grafen",
+ "høyresum": "t stolper med høyre hjørne på grafen",
+ "undersum": "t stolper som aldri stikker over grafen",
+ "oversum": "t stolper som alltid stikker over grafen",
+ "riemann-sum": "s høyde ganger bredde, lagt sammen",
+ "bestemt integral": "t uendelig mange papirtynne stolper",
+ "integrasjonsgrenser": "t to gjerdestolper på hver side av arealet",
+ "integraltegnet ∫": "t en utstrakt S for sum",
+ "areal med fortegn": "f areal under vann teller minus",
+ "∫ₐᵃ f(x) dx": "s et areal uten bredde blir null",
+ "bytte grenser": "s snudde grenser, snudd fortegn",
+ "enhet til integral": "s meter per sekund ganger sekund blir meter",
+ "integral av fart": "t et speedometer som blir til kilometer",
+ "integral av effekt": "t en strømmåler som teller kilowattimer",
+ "bredde på delintervall": "t én smal stolpe under grafen",
+ "integral av en sum": "s to areal lagt oppå hverandre",
+ "konstant faktor i integral": "s et tall løftet ut foran tegnet",
+ "integral med like grenser": "t en stolpe uten bredde",
+ "bytte av integrasjonsgrenser": "l en som går baklengs og får minus",
+ "sum av kvadrater": "t en pyramide bygd av kvadratiske lag"
+}

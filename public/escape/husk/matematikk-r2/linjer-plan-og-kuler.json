@@ -1,0 +1,20 @@
+{
+ "parameterframstilling av linje": "t en startplass og en pil ganger t",
+ "retningsvektor": "t en kompassnål langs linja",
+ "vindskjeve linjer": "f to flystriper i ulik høyde",
+ "normalvektor": "t en flaggstang midt på plenen",
+ "planlikning": "s normalens tall foran x, y og z",
+ "plan gjennom tre punkter": "t en krakk på tre bein",
+ "skjæring linje–plan": "t en pil som går gjennom papiret",
+ "skjæringslinje mellom plan": "t en bokrygg der to sider møtes",
+ "vinkel mellom plan": "t en bok åpnet i vinkel",
+ "avstand punkt–plan": "t et lodd fra taklampa til gulvet",
+ "avstand punkt–linje": "t et korteste tau bort til veien",
+ "kulelikning": "t en fotball med sentrum og radius",
+ "fullstendige kvadrater": "s kvadrater som avslører kulas midtpunkt",
+ "tangentplan til kule": "l en ball som hviler på gulvet",
+ "plan som skjærer kule": "t en appelsin skåret til rund skive",
+ "planlikning på koordinatform": "s ax, by og cz mot null",
+ "normalvektor fra tre punkter": "s kryssproduktet av to kanter",
+ "normalvektorens komponenter": "s a, b og c som flaggstang"
+}

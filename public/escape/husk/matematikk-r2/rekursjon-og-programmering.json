@@ -1,3 +1,19 @@
 {
+ "rekursiv formel": "l et ledd som spør ledd foran seg",
+ "eksplisitt formel": "l en snarvei rett til ledd n",
+ "startverdi": "t en første dominobrikke",
+ "fibonacci-følgen": "v en solsikke der to tall blir neste",
+ "det gylne snitt": "t et gulltall på 1,618",
+ "restgjeld rekursivt": "t et lån som vokser og krympes hver måned",
+ "diskret logistisk modell": "l kaniner med mindre og mindre plass",
+ "bæreevne k": "t et tjern med plass til bare hundre ørreter",
+ "for-løkke": "l en løper med nøyaktig hundre runder",
+ "while-løkke": "l en løper som fortsetter så lenge det regner",
+ "rekursiv funksjon": "t en russisk dukke som åpner seg selv",
+ "grunntilfelle": "t en innerste dukke som ikke kan åpnes",
+ "n!": "t en trapp av tall ned til én",
+ "memoisering": "t en lapp med svaret fra i går",
+ "liste i python": "t en handleliste av tall i hakeparentes",
+ "fibonacci-rekursjon": "s to forrige ledd lagt sammen",
  "nullfakultet": "t en tom hylle, ordnet på én måte"
 }

@@ -1,0 +1,17 @@
+{
+ "matematisk modell": "t en modelljernbane laget av formler",
+ "lineær modell": "v en plante med to centimeter ny hver uke",
+ "eksponentiell modell": "v en gjærdeig som vokser med fast prosent",
+ "logistisk modell": "l kaniner som vokser til buret er fullt",
+ "potensmodell": "s et tall ganger x i b-te",
+ "trigonometrisk modell": "f flo og fjære som en bølge",
+ "regresjon": "s en strek midt gjennom en prikkesverm",
+ "residual": "t en gummistrikk fra prikken til kurven",
+ "mønster i residualene": "t et smil av avvik som røper feil modell",
+ "forklaringsgrad r²": "t en karakter nær én for modellen",
+ "overtilpasning": "l en kurve som slanger seg innom alle prikker",
+ "interpolasjon": "l en gjetning mellom to kjente prikker",
+ "ekstrapolasjon": "l en gjetning langt utenfor siste prikk",
+ "bæreevne k": "t et tjern med plass til bare hundre ørreter",
+ "avkjøling": "f kaffe som nærmer seg romtemperatur"
+}
