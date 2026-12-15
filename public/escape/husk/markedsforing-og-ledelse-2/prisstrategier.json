@@ -1,7 +1,17 @@
 {
  "dekningsbidrag": "t penger igjen når melet er betalt",
  "priselastisitet": "t et strikk mellom pris og salg",
+ "elastisk etterspørsel": "l kunder som rømmer når prisen stiger",
  "uelastisk etterspørsel": "t bensin folk kjøper uansett pris",
+ "kostnadsbasert prising": "t en kostnad med fast glasur på toppen",
+ "konkurransebasert prising": "l en bensinstasjon som skjeler til naboen",
+ "verdibasert prising": "l en konsertbillett som koster det fansen tåler",
  "skumming": "t en ny konsoll som starter dyr og synker",
- "prisdifferensiering": "t kinobilletter: barn, honnør og mandag"
+ "penetrasjon": "t en ny brus til spottpris",
+ "prestisjepris": "t en klokke så dyr at den skinner",
+ "psykologisk pris": "t en prislapp som nesten når 200",
+ "prisdifferensiering": "t kinobilletter: barn, honnør og mandag",
+ "dynamisk prising": "t en flybillett som stiger mens du ser",
+ "bundling": "t burger, pommes og brus i én pris",
+ "freemium": "t et gratis spill med gullrustning til salgs"
 }
