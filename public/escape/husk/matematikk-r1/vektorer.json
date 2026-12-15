@@ -17,6 +17,7 @@
  "vektorsum på koordinatform": "s x-er for seg og y-er for seg",
  "vektordifferanse på koordinatform": "s x minus x og y minus y",
  "skalarmultiplikasjon av vektor": "s t som ganges inn i begge rutene",
+ "lengde av en vektor": "s pytagoras på en pil",
  "kriterium for parallelle vektorer": "s en pil som er t ganger den andre",
  "skalarprodukt med vinkel": "s lengde ganger lengde ganger cosinus"
 }

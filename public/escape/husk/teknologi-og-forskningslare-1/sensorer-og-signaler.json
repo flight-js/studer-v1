@@ -1,0 +1,17 @@
+{
+ "sensor": "l et elektronisk øye som ser lys og bevegelse",
+ "analogt signal": "f en jevn bølge som en gyngende sjø",
+ "digitalt signal": "s en lang rekke av ett-tall og nuller",
+ "ad-omformer": "l en tolk fra spenning til tall",
+ "10-biters ad-omformer": "t en linjal med 1024 hakk",
+ "omregning fra verdi til spenning": "s avlest tall ganger fem over 1023",
+ "oppløsning": "t en linjal med bittesmå streker",
+ "tmp36": "s minus en halv volt, så ganger hundre",
+ "ldr": "f et lys som åpner slusen for strømmen",
+ "spenningsdeler": "t to motstander som deler en brus",
+ "ultralydsensor": "l en flaggermus som hører ekko fra veggen",
+ "akselerometer": "l en mobil som kjenner at du faller",
+ "pir-sensor": "f et rødt øye som ser varme kropper",
+ "kalibrering": "t en vekt sjekket mot et kjent kilolodd",
+ "responstid": "l en treg sensor som våkner sist"
+}

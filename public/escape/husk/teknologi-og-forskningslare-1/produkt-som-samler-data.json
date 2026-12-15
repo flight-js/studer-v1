@@ -1,0 +1,17 @@
+{
+ "empiriske data": "t en notatbok full av ekte målinger",
+ "datalogger": "l en nattevakt som noterer hvert minutt",
+ "tidsstempel": "t et stempel med klokkeslett på hvert tall",
+ "sd-kort": "t et lite kort som husker alle tallene",
+ "målefrekvens": "f en metronom som bestemmer når det måles",
+ "tommelfingerregel for målefrekvens": "t to bilder per hjulrunde, minst",
+ "for høy målefrekvens": "f en kamerastrøm som tømmer batteriet",
+ "csv med enheter": "s tid og temperatur med enhet i toppen",
+ "prøvelogging": "l en generalprøve på ett minutt",
+ "kalibrert instrument": "t et fasit-termometer ved siden av",
+ "kabinett": "t en regnfrakk for elektronikken, med luftehull",
+ "feilmåling": "t et termometer som viser 900 grader inne",
+ "koblingsskjema": "s streker mellom batteri, motstand og lampe",
+ "co₂ i ppm": "f et gjespende klasserom med tusen på måleren",
+ "vurdering": "t en rapport med minus, pluss og neste gang"
+}
