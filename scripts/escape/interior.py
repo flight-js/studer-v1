@@ -38,8 +38,15 @@ sol = mat("Okergul","ffb315")
 gronn = mat("Smaragd","11765e",.1,.32)
 lysgronn = mat("Salvie","7baf91")
 lysende = mat("Lyspære","ffbd55",glod=9)
-glass = stoff("Glass",(.87,.94,1),ru=.12)
-glass.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = .94
+marmor = mat("Marmor","f1dfc4",.015,.275,7,.00016)
+sortstein = mat("Sort marmor","262430",.08,.31,11,.00012)
+gronnstein = mat("Grønn marmor","125c4b",.08,.26,11,.00019)
+panel = mat("Panel","cb905c",.015,.52,5,.0011)
+stamme = mat("Trestamme","713820",.025,.36,6,.0011)
+silke = mat("Silke","10634e",0,.58,18,.0009)
+skinn = mat("Skinn","73371f",.01,.45,18,.0007)
+glass = stoff("Glass",(.94,.98,1),ru=.025)
+glass.node_tree.nodes.get("Principled BSDF").inputs["Transmission Weight"].default_value = .995
 
 def gruppeved(g,x=0,y=0,z=0,v=0):
     return gruppe("Detalj",(x,y,z),v,g)
@@ -119,7 +126,7 @@ def skall(kart,nr,m):
             x1=max(x-dx/2,-4.419)
             x2=min(x+dx/2,4.419)
             if x1<x2:
-                f=(kalk if (i+j)%2 else (bla if museum else gronn)) if flis else (eik if hus else tre)
+                f=(marmor if (i+j)%2 else (sortstein if museum else gronnstein)) if flis else (eik if hus else tre)
                 b(None,((x1+x2)/2,1.423-j*dy,-.027),(x2-x1-.004,dy-.004,.052),f,.003)
     b(None,(0,1.528,1.371),(8.91,.209,2.744),m,.016)
     b(None,(-4.361,-.09,1.36),(.194,3.033,2.72),m,.013)
@@ -136,12 +143,25 @@ def skall(kart,nr,m):
         x=1.664*(j-2)
         if hus:
             for i in range(-5,6):
-                b(None,(x+i*.151,1.419,1.368),(.148,.034,2.458),m,.007)
+                b(None,(x+i*.151,1.419,1.368),(.148,.034,2.458),panel if m==eik else m,.007)
         else:
             ramme(None,x,1.387,1.636,1.547,1.589,listverk,.022)
             ramme(None,x,1.38,.437,1.542,.402,listverk,.021)
     for x in [-2.488,2.488]:
         lysekrone(x)
+    # Sidevegg og profiler langs brystpanelet.
+    for z,dy,d,ma in [(.626,.032,.027,tre),(.683,.057,.012,listverk),
+                      (2.479,.063,.029,tre),(2.516,.077,.008,listverk)]:
+        b(None,(0,1.405,z),(8.591,dy,d),ma)
+        b(None,(-4.253,-.058,z),(dy,2.872,d),ma)
+    if not hus:
+        for i in range(6):
+            x=(i-2.5)*1.664
+            for z in [.228,.642,.802,2.443]:
+                b(None,(x,1.336,z),(.131,.107,.041),listverk,.007)
+            b(None,(x,1.372,1.369),(.072,.083,2.164),mork,.005)
+            for q in [-1,1]:
+                b(None,(x+.026*q,1.324,1.609),(.007,.014,1.588),listverk)
     # Dørblad på høyre kortvegg. Lys i åpningen slås bare på ved opplåsing.
     g=gruppeved(None,4.268,-.043,0,-F)
     for q in [-1,1]:
@@ -177,10 +197,19 @@ def bygg(kart,vegger,rom):
         if i==5: dx=-.265
         kamera[i]=(x+w*dx,y-w*sqrt(1.5625-helling**2-dx**2),z+w*helling)
     feltlys=[]
+    # Lys gjennom et vindu på utsiden av snittet. Sprosser tegner lange skygger.
+    sollys=lys((-4.61,-5.85,5.21),535 if kart!="salen" else 409,(1,.862,.676),.44,(.263,.116,.618),.73)
+    feltlys.append(sollys)
+    for x in [-5.67,-4.67,-3.67,-2.67,-1.67,-.67,.33,1.33]:
+        sprosse=b(None,(x,-2.137,2.41),(.086,.071,4.85),mork)
+        sprosse.visible_camera=False
+    for z in [1.883,3.013]:
+        sprosse=b(None,(-1.924,-2.137,z),(8.583,.06,.072),mork)
+        sprosse.visible_camera=False
     for x in [-3.24,0,3.24]:
-        feltlys += [lys((x-.54,-1.568,3.295),85,(1,.81,.614),1.58,(x,.335,.755),1.017),
-                    lys((x+.76,1.105,2.45),34,(1,.601,.292),.541,(x,-.481,.841),.251)]
-    feltlys.append(lys((1.4,-3.1,3.8),119,(.472,.671,1),2.643,(1,.8,.816),1.298))
+        feltlys += [lys((x-.54,-1.568,3.295),61,(1,.87,.738),1.58,(x,.335,.755),1.017),
+                    lys((x+.76,1.105,2.45),27,(1,.642,.325),.541,(x,-.481,.841),.251)]
+    feltlys.append(lys((1.4,-3.1,3.8),145,(.53,.713,1),2.643,(1,.8,.816),1.298))
     lys((-.1,-1.246,2.418),17,(1,.561,.229),.478)
     gang=lys((4.387,-.065,1.48),49,(1,.687,.281),.177)
     utvid=b(None,(0,-2.951,-.061),(10,2.857,.096),tre,.009)
@@ -194,23 +223,50 @@ def bygg(kart,vegger,rom):
         s.bilde(v.ut,navn,kamera[i] if i else (-2.81,-14.74,9.611),steder[i] if i else (-.109,.021,1.18),
                 45 if i else 56,{i:steder[i]} if i else steder,
                 {} if i else {"inngang":(-4.21,0,.91),"utgang":(4.208,0,1.072)}, {},
-                v.prove,1296 if i else 1584,6.3 if i else 0,kvalitet=36)
+                v.prove,1296 if i else 1584,4.6 if i else 0,kvalitet=56)
 
-def jakke(g,m=rod,h=1.278):
-    st(g,(0,.207,2.04),(0,-.062,2.04),.026,gull)
-    o(g,(0,-.062,2.04),(.043,)*3,gull)
+ull=mat("Ull","b31b1a",0,.69,19,.00084)
+def jakke(g,m=ull,h=1.278):
+    st(g,(0,.207,2.105),(0,-.062,2.105),.026,gull)
+    o(g,(0,-.062,2.105),(.043,)*3,gull)
+    l(g,[(0,0,1.941),(0,0,2.027),(-.035,0,2.113),(.016,0,2.144),(.051,0,2.097)],.009,stal,myk=True)
+    l(g,[(-.338,0,1.783),(0,0,1.955),(.338,0,1.783)],.032,tre,myk=True)
     y=1.89-h
-    p(g,Z,[(y,.374,.162),(y+.075,.368,.164),(1.493,.267,.114),(1.819,.343,.144),
-           (1.899,.281,.127),(1.924,.108,.088)],m,32,2,form=.568)
+    # Snitt med vekslende inn- og utvendige folder fra linningen ned til falden.
+    flater=[]
+    punkter=[]
+    for j,(z,rx,ry,ampl) in enumerate([(y,.368,.167,.039),(y+.026,.37,.167,.038),
+        (y+.15,.346,.153,.029),(1.356,.256,.125,.012),(1.498,.268,.149,.006),
+        (1.752,.329,.157,.009),(1.839,.338,.137,.01),(1.89,.263,.116,.004),(1.937,.097,.081,0)]):
+        for i in range(80):
+            t=tau*i/80
+            f=ampl*(.63*sin(11*t+z)+.43*cos(8*t-z*1.8))
+            punkter.append(((rx+f)*cos(t),(ry+f)*sin(t),z+f*.53))
+            if j:
+                a,c=(j-1)*80+i,(j-1)*80+(i+1)%80
+                flater.append((a,c,c+80,a+80))
+    nett("Frakk",punkter,flater,m,g,glatt=True,sub=2)
     for q in [-1,1]:
-        p(g,Z,[(1.173,.081,.093,.436*q,-.04),(1.327,.096,.119,.414*q,-.032),
+        p(g,Z,[(1.066,.077,.093,.427*q,-.063),(1.122,.093,.105,.424*q,-.058),
+            (1.127,.097,.105,.417*q,-.067),(1.169,.075,.09,.419*q,-.044),
+            (1.251,.096,.105,.404*q,-.032),(1.39,.083,.119,.394*q,-.021),
+            (1.45,.102,.118,.401*q,-.031),(1.485,.084,.091,.39*q,-.022),
             (1.731,.107,.124,.342*q),(1.857,.115,.111,.291*q),(1.908,.024,.068,.185*q)],m,24,2)
-        felt(g,[(0,1.688),(.212*q,1.802),(.117*q,1.972)],-.151,m,gull)
-        b(g,(q*.181,-.142,1.269),(.173,.033,.058),m,.014,(0,-.26*q,0))
-    for i in range(6):
-        o(g,(0,-.157,1.623-i*.115),(.019,.014,.019),gull)
-    l(g,[(0,-.176,y+.016),(0,-.15,1.472),(0,-.152,1.733)],.008,gull,myk=True)
-    ring(g,(0,0,1.934),.141,.092,.031,m)
+        for z in [1.083,1.124]: ring(g,(q*.425,-.061,z),.086,.097,.005,vin)
+        o(g,(q*.433,-.165,1.102),(.015,.008,.015),bronse)
+        felt(g,[(0,1.594),(.221*q,1.793),(.164*q,1.817),(.194*q,1.86),(.119*q,1.963)],-.16,m,vin,.007)
+        l(g,[(.126*q,-.174,1.934),(.178*q,-.174,1.865),(.154*q,-.174,1.815)],.002,kalk)
+        b(g,(q*.173,-.132,1.252),(.156,.042,.072),m,.018,(0,-.36*q,0))
+        l(g,[(.108*q,-.154,1.192),(.238*q,-.154,1.241)],.006,vin)
+    for i in range(5):
+        o(g,(.03,-.166,1.594-i*.139),(.021,.012,.021),bronse)
+        o(g,(.03,-.176,1.598-i*.139),(.013,.007,.013),gull)
+    l(g,[(0,-.173,y+.016),(0,-.138,1.357),(0,-.163,1.604)],.009,vin,myk=True)
+    ring(g,(0,0,1.937),.138,.094,.026,m)
+    if h>1:
+        ring(g,(0,0,1.408),.287,.15,.027,m)
+        ramme(g,.017,-.184,1.407,.099,.069,gull,.009)
+        l(g,[(.061,-.183,1.405),(.112,-.185,1.318),(.131,-.178,1.092)],.023,m,myk=True)
 
 def avis(g,tittel="LE JOURNAL",dato="PARIS     1911"):
     b(g,(0,0,0),(1.036,.716,.01),papir)

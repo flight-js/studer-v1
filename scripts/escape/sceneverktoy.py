@@ -4,6 +4,7 @@ import math
 from pathlib import Path
 from math import sin, cos, pi, tau
 import bpy
+from overflater import overflate
 from mathutils import Vector
 from bpy_extras.object_utils import world_to_camera_view
 
@@ -52,17 +53,13 @@ def stoff(navn, lys, mork=None, metall=0, ru=.6, skala=5, dyp=.0006, korn=170, g
         return t.outputs["Fac"]
 
     grov, fin = stoy(skala, 6), stoy(korn, 3)
-    f = n.new("ShaderNodeValToRGB")
-    for e, p, c in zip(f.color_ramp.elements, (.30, .69), (mork, lys)):
-        e.position, e.color = p, (*c, 1)
-    l.new(grov, f.inputs[0])
-    l.new(f.outputs[0], b.inputs["Base Color"])
+    grov, fin, ruhet = overflate(m, navn, lys, mork, metall, ru, koord, grov, fin)
     variasjon = n.new("ShaderNodeMapRange")
     variasjon.inputs["From Min"].default_value = .25
     variasjon.inputs["From Max"].default_value = .75
     variasjon.inputs["To Min"].default_value = min(1, ru + .15)
     variasjon.inputs["To Max"].default_value = max(.08, ru - .09)
-    l.new(grov, variasjon.inputs[0])
+    l.new(ruhet, variasjon.inputs[0])
     l.new(variasjon.outputs[0], b.inputs["Roughness"])
     normal = None
     for kilde, dist in [(grov, dyp), (fin, min(.002, dyp * .27))]:
@@ -190,6 +187,8 @@ def sett_opp():
                 for d in prefs.devices:
                     d.use = d.type == typ
                 scene.cycles.device = "GPU"
+                if typ == "OPTIX":
+                    scene.cycles.denoiser = "OPTIX"
                 print("Cycles", typ, flush=True)
                 break
         except (TypeError, RuntimeError):
@@ -202,6 +201,7 @@ def sett_opp():
     scene.render.film_transparent = True
     scene.render.image_settings.file_format = "PNG"
     scene.render.image_settings.color_mode = "RGBA"
+    scene.render.image_settings.compression = 12
     scene.render.resolution_percentage = 100
     scene.view_settings.view_transform = "AgX"
     scene.view_settings.look = "AgX - Medium High Contrast"

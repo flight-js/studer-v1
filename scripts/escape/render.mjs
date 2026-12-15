@@ -31,10 +31,16 @@ async function oversikt(mappe) {
   const h = w * 23 / 36;
   const mal = { bredde: w, hoyde: h, steder: {}, dorer: {}, rom: {} };
   const klipp = [];
-  const gang = '<path d="M 112,64 H 255 V 173 H 111" fill="none" stroke-linejoin="round"';
+  const gang = '<path d="M 112,64 H 255 V 173 H 111" fill="none" stroke-linejoin="round"'
+  const tre = kart === "huset";
+  const kant = tre ? "#a25e31" : "#9c7239";
+  const gulv = tre ? "#72422b" : "#4f3a2e";;
   const bakgrunn = Buffer.from(`<svg width="${w}" height="${h}" viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg">
-    ${gang} stroke="#3e291d" stroke-width="11"/>${gang} stroke="#976345" stroke-width="8"/>
-    ${gang} stroke="#f7c48a" stroke-dasharray="1 3" stroke-width="5"/></svg>`);
+    ${gang} transform="translate(0 1.5)" stroke="#241a14" stroke-width="12"/>
+    ${gang} stroke="${kant}" stroke-width="11"/>${gang} stroke="${gulv}" stroke-width="9"/>
+    ${gang} stroke="#ebc592" stroke-dasharray=".65 3.35" stroke-opacity=".58" stroke-width="8"/>
+    ${gang} stroke="#201409" stroke-dasharray=".45 3.55" stroke-width="8"/>
+    ${gang} stroke="#ffdfa4" stroke-opacity=".13" stroke-width="5"/></svg>`);
   for (const [i, [x, y]] of [[0, 0], [.5, 0], [.5, .5], [0, .5]].entries()) {
     const nr = i + 1;
     const fil = join(ra, i ? String(nr) : "", "rom");
@@ -86,15 +92,16 @@ for (const rom of [1, 2, 3, 4, 0]) {
     )) throw new Error("En romramme går utenfor oversikten");
     const varianter = [];
     for (const tetthet of [1, 2]) {
-      const bredde = (prove ? width / 2 : sted ? 612 : 756) * tetthet;
+      // Nærbilder på mobil beholder fine streker og små trykte detaljer.
+      const bredde = prove ? width / 2 * tetthet : sted ? (tetthet === 1 ? 768 : 1280) : 756 * tetthet;
       const hoyde = Math.round(bredde * 23 / 36);
       const kilde = original.clone().resize(bredde, hoyde, { fit: "fill" });
       const variant = { bredde, hoyde };
       for (const format of ["avif", "webp"]) {
         const sti = prefiks + navn + "@" + tetthet + "x." + format;
         const kodet = format === "avif"
-          ? kilde.clone().avif({ quality: 55, effort: kart === "grav" ? 5 : 3 })
-          : kilde.clone().webp({ quality: 80, effort: 5, smartSubsample: true });
+          ? kilde.clone().avif({ quality: kart === "grav" ? 58 : 62, effort: 3 })
+          : kilde.clone().webp({ quality: kart === "grav" ? 82 : 85, effort: 4, smartSubsample: true });
         const { size } = await kodet.toFile(join(ut, sti));
         variant[format] = { sti, byte: size };
         sum[format] += size;
