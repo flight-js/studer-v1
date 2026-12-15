@@ -103,7 +103,11 @@ Eieren må kjøre disse migrasjonene i rekkefølge før publisering. De legger b
 
 ## Huskebilder på kortene
 
-Alle fire kart bruker `src/lib/escape/huskebilde.ts`. Ved plassering viser spillet en kort setning med en handling som passer til gjenstanden. I «Gå ruten» vises den først etter «Vis svaret». Dører og finale bruker fortsatt de opprinnelige begrepene og betydningene. Spillet lager teksten lokalt, uten nettverkskall eller endring av lagrede palasser.
+Alle fire kart viser et huskebilde: én setning på høyst tolv ord. Første halvdel er gjenstanden eleven står ved («I støvelen ligger det …»), andre halvdel er et bilde av betydningen som er skrevet for hånd til hvert kort og hver formel. Åpningene ligger i `src/lib/escape/huskesteder.ts` (80 steder), bildene i `public/escape/husk/<fag>/<tema>.json` (én fil per tema, rundt 0,5 kB komprimert). Fila hentes mens eleven ser introen. Mangler fila eller begrepet, vises kortet uten huskebilde, og spillet går som vanlig. Det brukes ingen KI.
+
+Samme sted og samme kort gir alltid samme setning. Alvorlige og hellige temaer har slaget `a` og kobles aldri til en gjenstand: da står det «Se for deg …». I «Gå ruten» vises bildet først etter «Vis svaret». Dører og finale bruker fortsatt de opprinnelige begrepene og betydningene, og lagrede palasser endres ikke.
+
+Kjør `npm run content:huske` når pensum eller bildene er endret. Den sier fra om kort uten bilde, setninger over tolv ord, like bilder i samme tema og bilder i bestemt form. `npm run content:huske -- liste <fag>` viser kortene med nummer, og `-- inn <fag>` tar imot nye bilder.
 
 Et konkret motiv krever treff på både begrep og definisjon. Ellers kobles begrepet til en kort oversettelse, et uttrykk eller et nøkkelord hentet fra definisjonen. Ved lange uttrykk eller manglende treff brukes selve begrepet. Legg til en scene i `scener` når et sted endrer navn. Testene dekker alle 80 stedene.
 

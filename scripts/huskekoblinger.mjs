@@ -68,7 +68,7 @@ function feilI(begrep, linje) {
   if (tekst !== tekst.trim() || /[.!]$/.test(tekst)) return "skal ikke slutte med punktum";
   if (/^(den|det|de) /i.test(tekst)) return "må stå i ubestemt form";
   // «… ligger det alle lovene» og «… løper det Luther» er ikke norsk. «viser …» og «Se for deg …» tåler det.
-  if (!"sa".includes(slag) && /^(alle|alt|hver|[A-ZÆØÅ][a-zæøå]+)\b/.test(tekst)) return "må stå i ubestemt form";
+  if (!"sa".includes(slag) && /^(alle|alt|hver|samme|bare|[A-ZÆØÅ][a-zæøå]+)\b/.test(tekst)) return "må stå i ubestemt form";
   if (ord(tekst) > MAKS_MOTIV) return `over ${MAKS_MOTIV} ord`;
   const n = huskenokkel(begrep);
   if (n.length > 3 && huskenokkel(tekst) === n) return "gjentar bare begrepet";
