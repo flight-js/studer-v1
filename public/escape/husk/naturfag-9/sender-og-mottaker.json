@@ -1,0 +1,17 @@
+{
+ "signal": "f et lysglimt fra fyret til skipet",
+ "sender": "l en fyrvokter som gjør ord til blink",
+ "mottaker": "l en leser som åpner brevet med navnet sitt",
+ "kanal": "t en ledning som bærer beskjeden over gata",
+ "infrarødt lys": "f usynlig lys fra en fjernkontroll",
+ "radiobølger": "f usynlige bølger som bærer wifi gjennom veggen",
+ "optisk fiber": "f lys som fyker gjennom en glasstråd",
+ "analogt signal": "f en jevn bølge som en gyngende sjø",
+ "digitalt signal": "s en lang rekke av ett-tall og nuller",
+ "sensor": "l en elektronisk nese som kjenner lys og varme",
+ "mikrokontroller": "t en bitte liten datamaskin som styrer en lampe",
+ "prototype": "t en papputgave av noe som skal bli stort",
+ "utviklingsprosess": "t et hjul: behov, plan, modell, test, forbedring",
+ "ekkolodd": "l en båt som roper ned og hører bunnen",
+ "støy": "f susing på linja som drukner beskjeden"
+}

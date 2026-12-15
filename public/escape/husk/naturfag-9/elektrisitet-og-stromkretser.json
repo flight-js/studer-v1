@@ -1,0 +1,17 @@
+{
+ "elektrisk ladning": "l to pluss som dytter hverandre bort",
+ "elektrisk strøm": "l elektroner som løper gjennom en ledning",
+ "leder": "t en kobbertråd som slipper alt gjennom",
+ "isolator": "t en gummihanske som stopper strømmen",
+ "lukket krets": "t en ring uten et eneste hull",
+ "spenning (u)": "t et batteri som dytter med ni volt",
+ "strømstyrke (i)": "l elektroner som telles i porten hvert sekund",
+ "resistans (r)": "t en trang tunnel full av motstand",
+ "ohms lov": "s U er lik R ganger I",
+ "seriekobling": "t julelys på én og samme ledning",
+ "parallellkobling": "t lamper på hver sin grein av ledningen",
+ "effekt (p)": "s U ganger I på siden av en vannkoker",
+ "elektromagnet": "t en spiker med spole som løfter binders",
+ "generator": "l en magnet som snurrer i en spole",
+ "jordfeilbryter": "l en vakt som bryter når strømmen lekker"
+}
