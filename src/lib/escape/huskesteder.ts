@@ -25,7 +25,7 @@ export const apninger: Record<string, [string, string, string, string, string]> 
   buene: ["Buen skyter ut", "Buen spennes av", "Rundt buen vokser det", "Fra buestrengen drypper det", "Buestrengen tegner"],
   brettspillet: ["På spillbrettet står det", "Over spillbrettet løper det", "Mellom spillbrikkene vokser det", "Over spillbrettet renner det", "Spillbrikkene danner"],
   alabastlampa: ["I alabastlampa ligger det", "Rundt alabastlampa danser det", "Fra alabastlampa vokser det", "Fra alabastlampa strømmer det", "Lampelyset tegner"],
-  "den gylne helligdommen": ["Bak gulldøra står det", "Bak gulldøra danser det", "Fra gulldøra vokser det", "Fra gulldøra strømmer det", "Gulldøra er gravert med"],
+  "den gylne helligdommen": ["I helligdommen står det", "Foran helligdommen danser det", "Fra helligdommen vokser det", "Fra helligdommen strømmer det", "Døra til helligdommen viser"],
   veggmaleriet: ["Figurene på veggen bærer", "På veggmaleriet danser det", "På veggmaleriet vokser det", "Fra veggmaleriet renner det", "Veggmaleriet viser"],
   sarkofagen: ["I sarkofagen ligger det", "Fra sarkofagen klatrer det", "Fra sarkofagen vokser det", "Fra sarkofagen siver det", "Sarkofaglokket er risset med"],
   gullmasken: ["Under gullmasken ligger det", "Gullmasken bæres av", "Fra gullmasken vokser det", "Fra gullmasken drypper det", "Gullmaskens øyne viser"],
@@ -60,7 +60,7 @@ export const apninger: Record<string, [string, string, string, string, string]> 
 
   // Huset i 1986
   støvlene: ["I støvelen ligger det", "Fra støvelen klatrer det", "Fra støvlene vokser det", "Fra støvlene renner det", "Støvelsålene stempler"],
-  knaggen: ["På knaggen henger det", "Vindjakka brukes av", "Fra jakkelomma vokser det", "Fra jakkeermet renner det", "Vindjakka er brodert med"],
+  knaggen: ["På knaggen henger det", "Den lilla jakka kler", "Fra jakkelomma vokser det", "Fra jakkeermet renner det", "Jakkeryggen er brodert med"],
   telefonen: ["På telefonrøret balanserer det", "I telefonen roper det", "Fra telefonrøret vokser det", "Fra telefonrøret strømmer det", "Dreieskiva viser"],
   nøkkelskapet: ["I nøkkelskapet henger det", "I nøkkelskapet bor det", "Fra nøkkelskapet vokser det", "Fra nøkkelskapet siver det", "Ugla på nøkkelskapet viser"],
   skolesekken: ["I skolesekken ligger det", "Fra skolesekken kryper det", "Fra skolesekken vokser det", "Fra skolesekken siver det", "Skolesekken er merket med"],
@@ -90,7 +90,7 @@ export const apninger: Record<string, [string, string, string, string, string]> 
   espressomaskinen: ["Espressomaskinen lager", "Espressomaskinen styres av", "Fra espressomaskinen vokser det", "Fra espressomaskinen damper det", "Måleren på espressomaskinen viser"],
   melkekanna: ["I melkekanna flyter det", "I melkeskummet bader det", "Fra melkekanna vokser det", "Fra melkekanna renner det", "Melkeskummet danner"],
   koppetårnet: ["På koppetårnet balanserer det", "På koppetårnet klatrer det", "Fra koppetårnet vokser det", "Over koppetårnet renner det", "Koppene er malt med"],
-  kassa: ["I kassaskuffen ligger det", "Bak kassa står det", "Fra kassaskuffen vokser det", "Fra kassaskuffen strømmer det", "Kvitteringen viser"],
+  kassa: ["I kassaskuffen ligger det", "Bak kassa står det", "Fra kassaskuffen vokser det", "Fra kassaskuffen strømmer det", "Tallvinduet på kassa viser"],
   melsekken: ["I melsekken ligger det", "I melsekken graver det", "Fra melsekken vokser det", "Fra melsekken drysser det", "Trespaden tegner"],
   eltebollen: ["I eltebollen ligger det", "Deigen eltes av", "Fra deigen vokser det", "I eltebollen bobler det", "Deigen former"],
   kjevla: ["Under kjevla ligger det", "Kjevla rulles av", "Bak kjevla vokser det", "Under kjevla renner det", "Kjevla preger"],
