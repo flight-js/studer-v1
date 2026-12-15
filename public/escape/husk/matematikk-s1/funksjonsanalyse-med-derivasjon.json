@@ -11,7 +11,7 @@
  "f(x) = x³ − 6x² + 9x + 1": "s en kurve opp til fem, ned til én",
  "f′(x) = 3(x − 1)(x − 3)": "s to nullpunkter: én og tre",
  "lukket intervall": "l en sauegjeter som sjekker begge gjerdestolper",
- "globalt maksimum": "t Galdhøpiggen på hele kartet",
+ "globalt maksimum": "t en Galdhøpigg, høyest på hele kartet",
  "ekstremalpunkt(f)": "t en GeoGebra-knapp som finner topper og bunner",
  "vendepunkt(f)": "t en GeoGebra-knapp som finner svingen i kurven"
 }

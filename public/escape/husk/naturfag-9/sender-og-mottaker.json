@@ -1,7 +1,7 @@
 {
  "signal": "f et lysglimt fra fyret til skipet",
  "sender": "l en fyrvokter som gjør ord til blink",
- "mottaker": "l en leser som åpner brevet med navnet sitt",
+ "mottaker": "t en parabol som fanger signalet",
  "kanal": "t en ledning som bærer beskjeden over gata",
  "infrarødt lys": "f usynlig lys fra en fjernkontroll",
  "radiobølger": "f usynlige bølger som bærer wifi gjennom veggen",

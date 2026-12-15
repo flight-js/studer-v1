@@ -4,7 +4,7 @@
  "randint(1, 6)": "t en digital terning fra én til seks",
  "random()": "t et desimaltall trukket mellom null og én",
  "random() < 0,3": "t et lykkehjul der tre av ti felt vinner",
- "teller": "l et tall på taket som teller kakestykker",
+ "teller": "t en klikketeller som øker med én",
  "antall forsøk": "l en løkke som løper ti tusen runder",
  "relativ frekvens i simulering": "s telleren delt på ti tusen forsøk",
  "anslag": "l en skytter som treffer nesten midt i blinken",

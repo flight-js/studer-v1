@@ -1,7 +1,7 @@
 {
  "stokastisk variabel": "t et tall klistret på hvert utfall",
  "sannsynlighetsfordeling": "t en tabell der alle P blir én",
- "forventningsverdi": "s håndfull ganger andelen røde",
+ "forventningsverdi": "t mange terningkast jevnet ut til ett tall",
  "e(x) for terning": "l en terning som lander på 3,5 i snitt",
  "varians": "s avstander fra midten ganget med seg selv",
  "standardavvik": "l en gjeng i ulik avstand fra midten",
