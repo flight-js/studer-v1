@@ -1,0 +1,17 @@
+{
+ "datasett": "t en kurv med høydene til hele klassen",
+ "frekvens": "l en gjøk som teller hvor ofte den roper",
+ "relativ frekvens": "s antall treff delt på antall forsøk",
+ "kumulativ frekvens": "v en stabel som vokser for hver gruppe",
+ "stolpediagram": "s søyler av ulik høyde side om side",
+ "sektordiagram": "t en kake delt etter prosent",
+ "linjediagram": "s prikker over år bundet sammen med strek",
+ "histogram": "s søyler som står tett i tett",
+ "populasjon": "l alle gjeddene i den samme innsjøen",
+ "utvalg": "t en smaksskje av hele gryta",
+ "representativt utvalg": "t en miniutgave av hele Norge",
+ "feilmargin": "t en usikkerhetssky rundt målingen",
+ "korrelasjon": "l to kurver som danser i takt",
+ "kausalitet": "l en dominobrikke som faktisk dytter den neste",
+ "tredje faktor": "f en varm sol bak både is og bading"
+}

@@ -1,0 +1,17 @@
+{
+ "sentralmål": "t tre kompass: gjennomsnitt, median og typetall",
+ "gjennomsnitt": "t alle bollene samlet og delt helt likt",
+ "median": "l en elev midt i en rekke etter høyde",
+ "typetall": "t en skostørrelse som nesten alle har",
+ "ekstreme verdier": "l en kjempe som drar opp snitthøyden",
+ "medianinntekt": "l en arbeider midt i lønnskøen",
+ "spredningsmål": "l et målebånd som viser hvor spredt flokken er",
+ "variasjonsbredde": "s største tall minus minste tall",
+ "nedre og øvre kvartil": "t to streker som avgrenser den midterste halvdelen",
+ "kvartilbredde": "t en boks rundt de midterste femti prosentene",
+ "standardavvik": "l en gjeng i ulik avstand fra midten",
+ "varians": "s avstander fra midten ganget med seg selv",
+ "klassemidtpunkt": "s en prikk midt i hvert intervall",
+ "stdav.p": "t en regnearkrute som måler spredning",
+ "modus": "t en regnearkrute som finner mest populære tall"
+}
