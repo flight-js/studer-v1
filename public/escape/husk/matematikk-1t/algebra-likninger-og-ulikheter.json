@@ -1,0 +1,18 @@
+{
+ "algebraisk uttrykk": "t tall, bokstaver og regnetegn i samme suppe",
+ "likning": "t en vekt i balanse med x på",
+ "identitet": "l et tvillingpar som er likt uansett x",
+ "funksjon": "t en automat som gir én brus per knapp",
+ "sette prøve": "l en x som prøver nøkkelen i låsen",
+ "brøklikning": "l en x i kjelleren som ganges opp",
+ "likningssett": "l to gåter som må løses samtidig",
+ "addisjonsmetoden": "l to likninger lagt sammen til y forsvinner",
+ "innsettingsmetoden": "l en y som byttes ut med x-drakten sin",
+ "grafisk løsning av likningssett": "s to linjer som møtes i svaret",
+ "parallelle linjer": "t to skispor side om side uten møte",
+ "ulikhet": "t en vippehuske med ulik vekt på sidene",
+ "snu ulikhetstegnet": "l en minus som snur ulikhetsgapet",
+ "løs(likning, x)": "l en digital elefant som finner x selv",
+ "uendelig mange løsninger": "s to streker tegnet nøyaktig oppå hverandre",
+ "kvadrat av en sum": "s et stort kvadrat med to like rektangler i"
+}

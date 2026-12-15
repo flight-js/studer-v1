@@ -1,0 +1,21 @@
+{
+ "hypotenus": "t en lang sklie overfor den rette vinkelen",
+ "sin v": "s motstående over den lengste sklia",
+ "cos v": "s hosliggende over den lengste sklia",
+ "tan v": "s motstående over hosliggende",
+ "tan⁻¹": "l en baklengs tangens som finner vinkelen",
+ "sin 30°": "t en halv kakebit i trettigradersvinkel",
+ "cos 30°": "s rot tre delt på to",
+ "sin 45° og cos 45°": "l to tvillinger med rot to over to",
+ "tan 45°": "t en bakke like høy som lang",
+ "enhetssirkelen": "t en ring med radius nøyaktig én",
+ "punkt på enhetssirkelen": "s cosinus bortover og sinus oppover",
+ "sin(180° − v)": "l en sinus som ser lik ut i speil",
+ "cos(180° − v)": "l en cosinus som blir negativ i speil",
+ "sin²v + cos²v": "s to kvadrater som alltid blir én",
+ "sin v = 0,5 for 0° < v < 180°": "l to vinkler med samme høyde: 30 og 150",
+ "tangens med sinus og cosinus": "s sinus på loftet, cosinus i kjelleren",
+ "sinus for supplementvinkel": "s sinus uendret på andre siden av 90",
+ "cosinus for supplementvinkel": "s cosinus med minus på andre siden av 90",
+ "trigonometrisk identitet": "s sinus og cosinus i andre som én"
+}
