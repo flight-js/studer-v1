@@ -1,6 +1,6 @@
 # Forkammeret i KV62
 
-Første godkjenningspunkt. Oversikten viser rom 1 med et utsnitt av trappen. Den skal utvides når resten av kartet er klart. Produksjonsspillet og «Gå ruten» bruker fortsatt SVG frem til neste etappe. Kartdata, poeng, tid og lagrede palasser er uendret.
+Første godkjenningspunkt, før integrasjonen. Se [hele graven](escape-graven.md) for dagens bilder, styring og målinger. Tallene nedenfor gjelder bare Forkammeret.
 
 ## Bygg lokalt
 
