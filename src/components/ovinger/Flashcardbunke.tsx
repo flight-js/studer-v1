@@ -69,7 +69,8 @@ export function Flashcardbunke({
 
   const answer = useCallback(
     (knowIt: boolean) => {
-      if (!minne) return;
+      // Tom nøkkel er et kort fra egne notater, ikke et kort som mangler.
+      if (minne === undefined) return;
       setFlipped(false);
 
       // Et kort eleven har gått tilbake til.
