@@ -114,14 +114,21 @@ export function Fokusfelt() {
     const malTekst = (r: DOMRect): Boks[] => {
       const blokk = seksjon.querySelector<HTMLElement>("[data-fokus-unnta]");
       if (!blokk) return [];
-      return Array.from(blokk.children).flatMap((barn) => {
+      // Overskriften måles ord for ord. Teksten kan være på vei inn (.fs-stig
+      // og .fs-folg); trekk fra det, så vi måler der den ender.
+      const deler = Array.from(blokk.children).flatMap((barn) => {
+        const ord = barn.querySelectorAll(".fs-stig > span > span");
+        return ord.length ? Array.from(ord) : [barn];
+      });
+      return deler.flatMap((del) => {
         const omraade = document.createRange();
-        omraade.selectNodeContents(barn);
+        omraade.selectNodeContents(del);
+        const forskjovet = new DOMMatrixReadOnly(getComputedStyle(del).transform).m42;
         return Array.from(omraade.getClientRects()).map((b) => ({
           l: b.left - r.left,
-          t: b.top - r.top,
+          t: b.top - r.top - forskjovet,
           r: b.right - r.left,
-          b: b.bottom - r.top,
+          b: b.bottom - r.top - forskjovet,
         }));
       });
     };
@@ -415,14 +422,8 @@ export function Fokusfelt() {
         .fromTo(
           lampe,
           { opacity: 0 },
-          {
-            keyframes: [
-              { opacity: 0.75, duration: 0.08 },
-              { opacity: 0.15, duration: 0.1 },
-              { opacity: 1, duration: 0.5, ease: "power2.out" },
-            ],
-          },
-          0.45,
+          { opacity: 1, duration: 1.8, ease: "sine.inOut" },
+          0.25,
         );
       intro.play();
     }

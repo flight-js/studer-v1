@@ -4,7 +4,10 @@ import { useEffect, useRef } from "react";
 
 // Bryter på natt-flatene: knapper på rekke der den kremhvite brikken glir til
 // den som er valgt. Knappene er like brede, så brikken bare flyttes (transform).
-// Til den er målt opp (og uten JavaScript) har den valgte knappen fargen selv.
+// Inni brikken ligger de samme ordene i mørkt, og de flyttes like langt motsatt
+// vei. Da står ordene stille mens brikken glir over dem, og skifter farge
+// akkurat der den er. Til den er målt opp (og uten JavaScript) har den valgte
+// knappen fargen selv.
 export function Bryter({
   navn,
   valg,
@@ -22,17 +25,22 @@ export function Bryter({
 }) {
   const rot = useRef<HTMLDivElement>(null);
   const brikke = useRef<HTMLSpanElement>(null);
+  const ordene = useRef<HTMLSpanElement>(null);
 
   useEffect(() => {
     const el = rot.current;
     const b = brikke.current;
-    if (!el || !b) return;
+    const o = ordene.current;
+    if (!el || !b || !o) return;
     const plasser = () => {
       const k = el.querySelectorAll<HTMLElement>("button")[valgt];
       if (!k?.offsetWidth) return;
       b.style.width = `${k.offsetWidth}px`;
       b.style.height = `${k.offsetHeight}px`;
       b.style.transform = `translate3d(${k.offsetLeft}px, ${k.offsetTop}px, 0)`;
+      o.style.width = `${el.clientWidth}px`;
+      o.style.height = `${el.clientHeight}px`;
+      o.style.transform = `translate3d(${-k.offsetLeft}px, ${-k.offsetTop}px, 0)`;
       // Overgangen slås på etter første plassering, så brikken ikke glir inn
       // fra hjørnet når siden åpnes.
       requestAnimationFrame(() => el.setAttribute("data-maalt", ""));
@@ -50,7 +58,6 @@ export function Bryter({
       aria-label={navn}
       className={`bryter relative isolate gap-1 p-1 rounded-2xl border border-natt-linje bg-natt-hevet ${className}`}
     >
-      <span ref={brikke} aria-hidden="true" className="bryter-brikke" />
       {valg.map((v, i) => (
         <button
           key={v.id}
@@ -62,6 +69,15 @@ export function Bryter({
           {v.navn}
         </button>
       ))}
+      <span ref={brikke} aria-hidden="true" className="bryter-brikke">
+        <span ref={ordene} className={`bryter-ord gap-1 p-1 ${className}`}>
+          {valg.map((v) => (
+            <span key={v.id} className={`flex items-center justify-center text-sm font-semibold whitespace-nowrap ${knapp}`}>
+              {v.navn}
+            </span>
+          ))}
+        </span>
+      </span>
     </div>
   );
 }

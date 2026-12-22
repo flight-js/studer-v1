@@ -32,13 +32,10 @@ export function Bevegelse() {
         gsap.ticker.lagSmoothing(0);
 
         gsap.utils.toArray<HTMLElement>("[data-ord]", rot).forEach((h) => {
-          gsap.from(h.querySelectorAll(".ord"), {
-            yPercent: 140,
-            duration: 1,
-            ease: "power4.out",
-            stagger: 0.05,
-            scrollTrigger: { trigger: h, start: "top 86%", once: true },
-          });
+          const inn = { trigger: h, start: "top 86%", once: true };
+          const ord = h.querySelectorAll(".ord");
+          gsap.from(ord, { y: "0.8em", duration: 1.5, ease: "expo.out", stagger: 0.055, scrollTrigger: inn });
+          gsap.from(ord, { opacity: 0, duration: 0.75, ease: "sine.inOut", stagger: 0.055, scrollTrigger: inn });
         });
 
         gsap.utils.toArray<HTMLElement>("[data-vis-gruppe]", rot).forEach((g) => {
@@ -55,31 +52,26 @@ export function Bevegelse() {
         // Lampelyset i avslutningen følger musa, litt etter.
         const cta = rot.querySelector<HTMLElement>("[data-lampelys]");
 
-        // Avslutningen speiler heroen: lampa skrus på med et blaff, og
-        // overskriften tennes ord for ord (CSS-animasjonen har ventet).
-        const slutt = cta?.querySelector<HTMLElement>(".fs-tennes");
+        // Avslutningen speiler heroen: lyset brer seg rolig bak overskriften
+        // mens ordene glir opp av mørket (CSS-animasjonen starter da).
+        const slutt = cta?.querySelector<HTMLElement>(".fs-stig");
         const lys = cta?.querySelector<HTMLElement>("[data-lys]");
-        if (slutt && lys) {
-          slutt.setAttribute("data-vent", "");
+        const glod = cta?.querySelector<HTMLElement>("[data-glod]");
+        if (cta && slutt && lys && glod) {
+          cta.setAttribute("data-vent", "");
           gsap.set(lys, { opacity: 0 });
+          gsap.set(glod, { scale: 0.72 });
           ScrollTrigger.create({
             trigger: slutt,
-            start: "top 68%",
+            start: "top 74%",
             once: true,
             onEnter: () => {
-              slutt.removeAttribute("data-vent");
-              gsap.to(lys, {
-                delay: 0.4,
-                keyframes: [
-                  { opacity: 0.8, duration: 0.08 },
-                  { opacity: 0.15, duration: 0.1 },
-                  { opacity: 1, duration: 0.8, ease: "power2.out" },
-                ],
-              });
+              cta.removeAttribute("data-vent");
+              gsap.to(lys, { opacity: 1, duration: 2.2, ease: "sine.inOut" });
+              gsap.to(glod, { scale: 1, duration: 2.8, ease: "power2.out" });
             },
           });
         }
-        const glod = cta?.querySelector<HTMLElement>("[data-glod]");
         let flyttGlod: ((e: PointerEvent) => void) | undefined;
         if (cta && glod) {
           const tilX = gsap.quickTo(glod, "x", { duration: 0.8, ease: "power3.out" });
@@ -110,7 +102,7 @@ export function Bevegelse() {
 
         return () => {
           if (cta && flyttGlod) cta.removeEventListener("pointermove", flyttGlod);
-          slutt?.removeAttribute("data-vent");
+          cta?.removeAttribute("data-vent");
           gsap.ticker.remove(raf);
           gsap.ticker.lagSmoothing(500, 33);
           l.destroy();

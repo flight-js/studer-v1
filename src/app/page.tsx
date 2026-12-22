@@ -116,25 +116,25 @@ function Markedsside() {
             <div data-fokus-unnta className="w-fit flex flex-col gap-5 sm:gap-7">
               <h1
                 id="hero-tittel"
-                className="fs-tennes font-semibold text-[clamp(46px,14.2vw,84px)] lg:text-[clamp(92px,8.4vw,128px)] leading-[0.94] tracking-[-0.04em]"
+                className="fs-stig font-semibold text-[clamp(46px,14.2vw,84px)] lg:text-[clamp(92px,8.4vw,128px)] leading-[0.94] tracking-[-0.04em]"
               >
                 {["Alt", "pensum."].map((o, i) => (
-                  <Tent key={o} i={i}>
+                  <Stig key={o} i={i}>
                     {o}
-                  </Tent>
+                  </Stig>
                 ))}
                 <br />
                 {["Ett", "tema", "om", "gangen."].map((o, i) => (
-                  <Tent key={o} i={i + 2}>
+                  <Stig key={o} i={i + 2}>
                     {o}
-                  </Tent>
+                  </Stig>
                 ))}
               </h1>
-              <p className="text-[17px] sm:text-xl leading-relaxed text-background/75 max-w-[44ch]">
+              <p className="fs-folg text-[17px] sm:text-xl leading-relaxed text-background/75 max-w-[44ch]">
                 Flashcards, quiz og miniprøver til alle temaene i {TELLING.fag} fag, fra 8.&nbsp;trinn til Vg3 og påbygg.
                 Ferdig laget etter læreplanen.
               </p>
-              <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-1">
+              <div className="fs-folg flex flex-wrap items-center gap-x-7 gap-y-4 mt-1" style={{ "--i": 1 } as React.CSSProperties}>
                 <Link href="/registrer" className={ctaGul}>
                   Kom i gang gratis
                   <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -238,18 +238,18 @@ function Markedsside() {
           <div data-dybde="inn" className="max-w-7xl mx-auto px-5 sm:px-8 py-28 lg:py-44 flex flex-col items-start gap-8">
             <h2
               id="slutt-tittel"
-              className="fs-tennes font-semibold text-[clamp(50px,14.2vw,84px)] lg:text-[clamp(92px,8.4vw,128px)] leading-[0.94] tracking-[-0.04em] max-w-[11ch]"
+              className="fs-stig font-semibold text-[clamp(50px,14.2vw,84px)] lg:text-[clamp(92px,8.4vw,128px)] leading-[0.94] tracking-[-0.04em] max-w-[11ch]"
             >
               {["Neste", "prøve", "kommer.", "Vær", "klar."].map((o, i) => (
-                <Tent key={o} i={i}>
+                <Stig key={o} i={i}>
                   {o}
-                </Tent>
+                </Stig>
               ))}
             </h2>
-            <p className="text-lg sm:text-xl leading-relaxed text-background/70 max-w-[40ch]">
+            <p className="fs-folg text-lg sm:text-xl leading-relaxed text-background/70 max-w-[40ch]">
               Lag en gratis konto, finn faget og start med ett tema.
             </p>
-            <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-2">
+            <div className="fs-folg flex flex-wrap items-center gap-x-7 gap-y-4 mt-2" style={{ "--i": 1 } as React.CSSProperties}>
               <Link href="/registrer" className={ctaGul}>
                 Kom i gang gratis
                 <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -280,12 +280,14 @@ function Markedsside() {
   );
 }
 
-// Ett ord i overskriften i heroen og avslutningen; --i gir rekkefølgen de
-// tennes i (.fs-tennes).
-function Tent({ i, children }: { i: number; children: string }) {
+// Ett ord i overskriften i heroen og avslutningen: en maske, og ordet som glir
+// opp i den (.fs-stig). --i gir rekkefølgen.
+function Stig({ i, children }: { i: number; children: string }) {
   return (
     <>
-      <span style={{ "--i": i } as React.CSSProperties}>{children}</span>{" "}
+      <span>
+        <span style={{ "--i": i } as React.CSSProperties}>{children}</span>
+      </span>{" "}
     </>
   );
 }
