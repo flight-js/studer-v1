@@ -1,6 +1,6 @@
 # Fremdrift: studieinnhold
 
-Status for arbeidet med å lage innhold til alle 83 fag (8. trinn–Vg3), og hvordan man fortsetter.
+Status for arbeidet med å lage innhold til alle 88 fag (84 på 8. trinn–Vg3 og 4 på påbygg), og hvordan man fortsetter.
 
 ## Ferdig (lastet inn i Supabase, publisert som utkast)
 
@@ -66,7 +66,7 @@ Hele Vg1 er ferdig.
 
 Hele Vg2 er ferdig.
 
-Hele Vg3 er ferdig. **Alle 83 fag har innhold.**
+Hele Vg3 er ferdig. **Alle 88 fag har innhold**, medregnet påbygg og økonomistyring (egne avsnitt under).
 
 **Fremmedspråk nivå I (FSP01-04 KV965)**, samme slugs for tysk, fransk og spansk (`_fag.json` er laget). Forklaringer på norsk, eksempler og flashcard-termer på målspråket:
 
@@ -164,17 +164,17 @@ Temaer med formler har feltet `formler` (venstre, høyre og navn), som brukes i 
 - Temasiden viser formelmatch når minst tre formler har ulik venstreside (`antall_formler`). Det gjelder 85 temaer.
 - Nytt fag med formler: kjør `content:formler`, se gjennom lista, og kjør så `content:import`.
 
-## Økonomistyring (november 2026, utkast)
+## Økonomistyring (november 2026)
 
 Programfaget **økonomistyring** (Vg2) manglet. I LK20 ligger det under *Læreplan i næringslivsøkonomi* (NOK02-04, gjeldende versjon), kompetansemålsett KV1002 (12 mål). Det andre settet i samme plan, KV1003 «økonomi og ledelse», er ikke laget.
 
-Ferdig på branchen `utkast-november` (ikke lastet inn i Supabase):
+Ferdig og lastet inn i Supabase, med repetisjonstema:
 
 - `katalog.json` og `vg2/okonomistyring/_fag.json` med korte etiketter på målene
 - 12 temaer etter malen (sammendrag, 15 flashcards, 10 quiz, tankekart, miniprøve med 15 spørsmål og 6 skriveoppgaver skrevet for hånd), validert med 0 feil og balansert med `balanser.mjs`
 - tre temaer har status «sjekkes» med merknad: revisjonsgrenser (02), mva-satser og registreringsgrense (04) og ulike definisjoner av nøkkeltall i lærebøkene (07)
 
-Gjenstår før publisering:
+Rekkefølgen for et nytt fag, med økonomistyring som eksempel:
 
 ```bash
 npm run content:repetisjon -- okonomistyring     # «Repetisjon av hele faget» (bruker AI_API_KEY)

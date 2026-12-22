@@ -1,8 +1,11 @@
-# Konkurranse på Studer (utkast, november 2026)
+# Konkurranse på Studer
 
 Poeng for øving, rangeringer (elever, skoler og formelmatch-tider) og
-belønninger som kan løses inn hos partnere. Bygd som utkast på branchen
-`utkast-november` – ingenting er kjørt mot produksjonsdatabasen.
+belønninger som kan løses inn hos partnere.
+
+**Status 22.12.2026:** Databasen, serverfunksjonene og sidene er live på studer.no.
+Dokumentet ble skrevet før lanseringen. Det som står om
+eksempeldata uten migrasjonen og «Lansering, steg for steg», er historikk.
 
 ## Bakgrunn: hva konkurrentene gjør
 
@@ -60,7 +63,7 @@ Poengene tildeles i `gi_poeng()`, som bare kalles av `lagre_resultat()` og
 
 | Del | Filer |
 | --- | --- |
-| Database | `supabase/migrations/20261109120000_konkurranse.sql` (ikke kjørt) |
+| Database | `supabase/migrations/20261109120000_konkurranse.sql` (kjørt) |
 | Skoler fra NSR | `scripts/hent-skoler.mjs` (`npm run skoler`) → `public/skoler.json` (søket) og `supabase/skoler.sql` (tabellen) – se «Skolelista» under |
 | Typer | `src/lib/database.types.ts` (lagt inn for hånd – generer på nytt etter migrasjonen) |
 | Bibliotek | `src/lib/konkurranse.ts` – med eksempeldata når migrasjonen ikke er kjørt |

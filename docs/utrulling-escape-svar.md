@@ -1,5 +1,7 @@
 # Utrulling: escape room med svarkontroll på serveren
 
+**Status 22.12.2026:** Utrullingen er gjort. `svar_escape` og `lagre_palassrute` finnes i prod, og klienten er live. Ikke kjør stegene på nytt.
+
 Skrevet 14.12.2026. Gjelder migrasjonen `supabase/migrations/20261214180000_escape_svar.sql`, reparasjonen `scripts/sql/reparer-tegnkoding.sql` og klienten på `utkast-november`.
 
 ## Utgangspunktet i prod (sjekket med lesespørringer 14.12)

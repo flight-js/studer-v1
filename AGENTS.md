@@ -14,36 +14,49 @@ Gjelder alle agenter som jobber her. Claude leser denne fila via `CLAUDE.md`, og
 
 ## Hva Studer er
 
-Studer (studer.no) er en norsk øvingsapp for elever på 8.–10. trinn og videregående. Den har 83 fag og rundt 800 temaer etter LK20. Per tema finnes:
+Studer (studer.no) er en norsk øvingsapp for elever på 8.–10. trinn, videregående og påbygg. Den har 88 fag og 810 temaer etter LK20, og ett repetisjonstema per fag i tillegg. Fagene står i `content/katalog.json`. De fleste elevene bruker iPhone, så test mobil og Safari først. Studer har:
 
 - flashcards, quiz og sammendrag
 - miniprøve med skriveoppgaver som rettes av KI
 - formelmatch og begrepmatch
 - tankekart
-- escape room: et huskepalass i Faraoens grav
+- escape room: huskepalasser i fire kart (Faraoens grav, Museet i Paris, Huset i 1986 og Kaffebaren)
 - repetisjon av hele faget
 - «Øv med egne notater»
 - studiemetoder (Pomodoro, Blurting, Feynman)
 - konkurranse med poeng, rangeringer og merker
 
-Gratisplanen gir øving. Premium (Stripe) gir miniprøve, KI-hjelp og mer.
+Gratisplanen gir øving. Premium (Stripe) gir blant annet miniprøve, KI-hjelp, tankekart, egne notater, studiemetoder og escape room. Reglene står i `docs/gratisplan.md`.
 
 ## Stack og repo
 
 - Next.js 16.3.6 med `output: export` (statisk side), React 19.2, Tailwind 4.3, GSAP og Lenis.
 - Supabase:
   - Postgres med RLS. Elevene leser bare egne rader, og all skriving går gjennom `security definer`-funksjoner.
-  - Edge-funksjoner i Deno ligger i `supabase/functions`.
-  - Migrasjonene ligger i `supabase/migrations`.
+  - Edge-funksjoner i Deno ligger i `supabase/functions`. De deployes for seg og følger ikke med når `main` pushes.
+  - Migrasjonene ligger i `supabase/migrations`. Eieren kjører dem i SQL Editor, så historikken i Supabase stopper ved `20260930201321` selv om de senere er kjørt. Sjekk om tabellen eller funksjonen finnes i stedet for å stole på historikken, og ikke bruk `supabase db push`.
+  - Appen går mot prod også lokalt (`src/lib/supabase.ts`). En innlogget test skriver derfor ekte rader.
+- KI-en i appen er OpenAI (`gpt-6-luna` som standard), ikke Claude. Instruksjonene ligger i `prompt.ts` i hver Edge-funksjon.
 - Vercel deployer fra `main`.
-- Arbeidsgrenen er `utkast-november` i worktreen `studer-ui-utkast`, og den pushes som `utkast-november:main`.
 - Innhold ligger som JSON per tema i `content/<trinn>/<fag>/`. Skriptene i `scripts/` sjekker innholdet og lager det.
-- Windows 10, Node 26, PowerShell og Git Bash.
-- Det finnes ingen automatiske tester ennå. Sjekkene er:
-  - `npx tsc --noEmit`
+- Sjekkene er:
+  - `npx tsc --noEmit` (kjør `npx next typegen` først i en fersk klone, ellers mangler `LayoutProps`)
   - `npx eslint <filer>`
+  - `npm test` (Vitest, `*.test.ts` og `*.test.tsx` ved siden av koden)
+  - `npm run test:sql` når du endrer migrasjoner (lokal PGlite, rører aldri prod)
+  - `npm run content:check` når du endrer innhold
   - `npm run build`
-  - `npm run content:check`
+
+## Hvor du jobber
+
+**På eierens PC** (Windows 10, Node 26, PowerShell og Git Bash): Arbeidsgrenen er `utkast-november` i worktreen `studer-ui-utkast`, og den pushes som `utkast-november:main`.
+
+**I en skyøkt** (Claude Code på nett eller mobil, Linux):
+- Worktreene, `utkast-november` og `.env.local` finnes ikke her. Start fra `main`, og jobb på grenen økten har fått.
+- Kjør `npm ci` først.
+- Push arbeidsgrenen når du er ferdig, for containeren blir slettet. `main` krever fortsatt et ja fra eieren.
+- Upushet arbeid på PC-en er usynlig herfra. Minn eieren på å hente endringene inn i `utkast-november` før arbeidet fortsetter der.
+- Eieren følger ofte med fra mobilen. Vis endringer i grensesnittet med skjermbilder i mobilbredde.
 
 ## Kodestil
 
@@ -53,7 +66,7 @@ Gratisplanen gir øving. Premium (Stripe) gir miniprøve, KI-hjelp og mer.
   - `natt`, `natt-hevet`, `natt-linje`, `lampe`, `merke`, `pa-merke`
   - `.fs-natt` gir mørke flater med lys tekst
   - hovedknapper har `trykk trykk-gul bg-merke text-pa-merke hover:bg-merke-dark`
-- `globals.css` har CRLF-linjeskift. Behold dem.
+- Git lagrer alle tekstfiler med LF, men på Windows kan arbeidskopien ha CRLF (blant annet `globals.css`). Behold linjeskiftene fila har der du jobber.
 - Lys og mørk modus styres av `data-tema` på `<html>`. Ikke bruk `light-dark()` i CSS.
 - Bevegelse (flytting, skalering, rotasjon) skjer med `transform`, aldri med `width`, `height`, `top`, `left` eller `margin`. Unntak: trekkspill (`::details-content`) kan animere høyden.
 - Dette er også lov, og er en del av Studers uttrykk. Ikke bytt dem ut med toninger: fargeoverganger på hover og fokus, skyggen i trykkeffekten (`.trykk`), `stroke-dashoffset`/`stroke-dasharray` som tegner opp små SVG-er (ringer, kvister, escape-ruta, katana-glansen), `clip-path`, `background-size` i merkepennen og `filter` på små elementer (regnbueflammen).
@@ -75,7 +88,7 @@ Gratisplanen gir øving. Premium (Stripe) gir miniprøve, KI-hjelp og mer.
    - `begreper-*.sql` og `begreper-sammenligning.html`
    - midlertidige testsider i `src/app/zz-*`
 4. **Hemmeligheter:** aldri skriv ut, logg, commit eller be om nøkler. Eieren legger dem inn selv.
-5. **Ingen betalte API-kall** (KI, bilde, 3D) uten at eieren har sagt ja først.
+5. **Ingen betalte API-kall** (KI, bilde, 3D) uten at eieren har sagt ja først. Det gjelder også `npm run ai:*` og `content:skriv`, `content:repetisjon`, `content:formler`, `content:begreper`, `content:alternativer` og `content:niva`, som bruker `AI_API_KEY`.
 6. **Ærlig innhold:**
    - Ingen falsk hastverk og ingen udokumenterte påstander om karakterer eller resultater.
    - Ikke skriv at elever kan kjøpe de eksklusive tingene (Sakura, katana, Studer-teamet).
@@ -91,7 +104,7 @@ Oppgavene deles etter hva som passer hvor.
 
 **Codex tar** avgrensede oppgaver som kan sjekkes med kommandoer og kan gå i bakgrunnen:
 - tester (Vitest for ren logikk i `src/lib`)
-- SQL-tester mot migrasjonene i en lokal database, aldri prod. Viktigst er RLS, `gi_poeng` og funksjonene til escape room.
+- SQL-tester mot migrasjonene i en lokal database (`scripts/sql`), aldri prod. Viktigst er RLS, `gi_poeng` og funksjonene til escape room.
 - kodegjennomgang av commitene til Claude, der målet er å finne bugs, ikke å rette på stilen
 - ytelse: buntstørrelse, re-rendringer og bilder, målt før og etter
 - mekaniske sveip over mange filer: typer, død kode og tilgjengelighetsfeil
@@ -103,7 +116,7 @@ Oppgavene deles etter hva som passer hvor.
 - faglig innhold og tekster til elevene
 - commit og push til `main` sammen med eieren
 
-## Slik unngår vi å tråkke på hverandre
+## Slik unngår vi å tråkke på hverandre (på PC-en)
 
 1. **Codex jobber i sin egen worktree ved siden av `studer-ui-utkast`.** Opprett den slik, og kjør `npm ci` i den nye mappa:
    ```
