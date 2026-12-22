@@ -819,10 +819,197 @@ html:not(.har-okt):has([data-forside]) body {
   outline-color: var(--primary);
 }
 
-/* Stegene i «Slik funker det»: de som ikke er i fokus, dempes – bare når
-   JavaScript styrer dem, ellers står alle like tydelig. */
-[data-klar] .fs-steg:not([data-aktiv]) {
-  opacity: 0.38;
+/* «Finn faget ditt» (components/forside/Fagfinner.tsx): på smale skjermer
+   zoomer kartet inn på trinnet, så radene tones ut mot kantene. */
+@media (max-width: 1023px) {
+  .fs-kart {
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 24px, #000 calc(100% - 24px), transparent),
+      linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to bottom, transparent, #000 24px, #000 calc(100% - 24px), transparent),
+      linear-gradient(to right, transparent, #000 9%, #000 91%, transparent);
+    mask-composite: intersect;
+  }
+}
+
+/* «Prøv en øving» (components/forside/Ovingsformer.tsx): knapper på smale
+   skjermer, store ord med merkepenn over det valgte på store. */
+.fane {
+  min-height: 2.75rem;
+  padding: 0 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--border-strong);
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  transition-property: color, background-color, border-color, scale;
+  transition-duration: 200ms;
+}
+.fane:active {
+  scale: 0.97;
+}
+.fane[aria-selected="true"] {
+  background: var(--foreground);
+  border-color: var(--foreground);
+  color: var(--background);
+}
+@media (min-width: 1024px) {
+  .fane,
+  .fane[aria-selected="true"] {
+    padding: 0.1em 0;
+    border: 0;
+    background: none;
+    color: var(--faint);
+    font-family: var(--font-display);
+    font-size: clamp(2.75rem, 4vw, 3.5rem);
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+  }
+  .fane:hover,
+  .fane[aria-selected="true"] {
+    color: var(--foreground);
+  }
+  .fane-navn {
+    padding-inline: 0.08em;
+    margin-inline: -0.08em;
+    background: linear-gradient(var(--merke), var(--merke)) no-repeat 0 82% / 0% 0.38em;
+    transition: background-size 480ms var(--ease-out-soft);
+  }
+  .fane[aria-selected="true"] .fane-navn {
+    background-size: 100% 0.38em;
+  }
+  :root[data-tema="mork"] .fane-navn {
+    background-image: linear-gradient(rgba(246, 224, 94, 0.32), rgba(246, 224, 94, 0.32));
+  }
+}
+
+/* Kortet er like høyt for alle øvingene på store skjermer, og innholdet står
+   midt i det. */
+@media (min-width: 1024px) {
+  .ov-panel,
+  .ov-panel > div {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .ov-panel > div > :nth-child(2) {
+    margin-top: auto;
+  }
+  .ov-panel > div::after {
+    content: "";
+    margin-top: auto;
+  }
+}
+
+/* «Øving som faktisk virker» (components/forside/Forskning.tsx): ord som blir
+   glemt, og merkepennen under det høyeste tallet. */
+.glemt-ord {
+  display: inline-block;
+  transition:
+    opacity 800ms var(--ease-out-soft),
+    transform 800ms var(--ease-out-soft);
+}
+.glemt-ord[data-borte] {
+  opacity: 0.1;
+  transform: translateY(calc(0.1em + var(--fall) * 0.035em)) rotate(calc((var(--fall) - 3) * 0.7deg));
+}
+.fs-strek {
+  padding-inline: 0.06em;
+  margin-inline: -0.06em;
+  background: linear-gradient(var(--merke), var(--merke)) no-repeat 0 84% / 0% 0.36em;
+  transition: background-size 700ms var(--ease-out-soft);
+}
+.fs-strek[data-ferdig] {
+  background-size: 100% 0.36em;
+}
+
+/* Fagene til trinnet man velger (components/forside/Fagfinner.tsx). Hele lista
+   er ett lag: opptil 24 rader hver for seg hakker på eldre mobiler. */
+.fag-inn {
+  animation: fag-inn 520ms var(--ease-out-soft) both;
+}
+@keyframes fag-inn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fag-inn {
+    animation: none;
+  }
+}
+
+/* Bryteren på natt-flatene (components/forside/Bryter.tsx) */
+.bryter-brikke {
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  border-radius: 0.75rem;
+  background: var(--background);
+  visibility: hidden;
+}
+.bryter[data-maalt] .bryter-brikke {
+  visibility: visible;
+  transition: transform 460ms var(--ease-out-soft);
+}
+.bryter-knapp {
+  color: color-mix(in oklab, var(--background) 72%, transparent);
+  transition: color 260ms var(--ease-out-soft), scale 160ms var(--ease-out-soft);
+}
+.bryter-knapp:hover {
+  color: var(--background);
+}
+.bryter-knapp:active {
+  scale: 0.96;
+}
+.bryter-knapp[aria-pressed="true"] {
+  background: var(--background);
+  color: var(--pa-merke);
+}
+.bryter[data-maalt] .bryter-knapp[aria-pressed="true"] {
+  background: transparent;
+}
+
+/* Prisen bytter siffer for siffer (components/forside/Priser.tsx). */
+.siffer-maske {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding: 0.12em 0.03em;
+  margin: -0.12em -0.03em;
+}
+.siffer {
+  display: inline-block;
+  animation: siffer-inn 520ms var(--ease-out-soft) both;
+}
+@keyframes siffer-inn {
+  from {
+    transform: translateY(115%);
+  }
+}
+:root[data-tema="mork"] .fs-strek {
+  background-image: linear-gradient(rgba(246, 224, 94, 0.32), rgba(246, 224, 94, 0.32));
+}
+
+/* Overskriften i heroen tennes ord for ord når lampa skrus på. Ordene kan
+   leses hele tiden, og alt er ren CSS, så den venter ikke på JavaScript. */
+.fs-tennes > span {
+  animation: fs-tennes 1100ms var(--ease-out-soft) both;
+  animation-delay: calc(560ms + var(--i) * 110ms);
+}
+/* Avslutningen: Bevegelse.tsx holder ordene mørke til man er fremme. */
+.fs-tennes[data-vent] > span {
+  animation-play-state: paused;
+}
+@keyframes fs-tennes {
+  from {
+    color: rgba(247, 244, 238, 0.42);
+  }
+  35% {
+    color: var(--lampe);
+  }
 }
 
 /* Overskrifter som kommer inn ord for ord. Hele teksten ligger i en sr-only-
@@ -879,10 +1066,10 @@ html.fs-intro .ff-intro {
 @media (min-width: 1024px) {
   .ff-felt {
     -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 110px),
-      radial-gradient(ellipse 62% 64% at 0% 100%, rgba(0, 0, 0, 0.08) 45%, #000 100%);
+      radial-gradient(ellipse 92% 78% at 0% 100%, rgba(0, 0, 0, 0.03) 78%, #000 108%);
     -webkit-mask-composite: source-in;
     mask-image: linear-gradient(to bottom, transparent 0, #000 110px),
-      radial-gradient(ellipse 62% 64% at 0% 100%, rgba(0, 0, 0, 0.08) 45%, #000 100%);
+      radial-gradient(ellipse 92% 78% at 0% 100%, rgba(0, 0, 0, 0.03) 78%, #000 108%);
     mask-composite: intersect;
   }
 }
@@ -1854,79 +2041,7 @@ html:root[data-premium="sakura"] [data-flate="dag"]:not(.fs-meny),
   transform: rotateY(180deg);
 }
 
-/* «Øving som faktisk virker» på forsiden (components/forside/Forskning.tsx).
-   Lesemetodene: svake brikker på natt-flaten, og de to som fikk toppkarakter i
-   merkepenn-gult (data-lys). Lampa ligger bak brikkene og skinner gjennom dem. */
-.metode {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 0.6rem;
-  min-height: 5.75rem;
-  padding: 0.8rem 0.85rem;
-  border-radius: 0.9rem;
-  border: 1px solid var(--natt-linje);
-  background: color-mix(in oklab, var(--background) 3%, transparent);
-  color: color-mix(in oklab, var(--background) 62%, transparent);
-  transition-property: background-color, border-color, color;
-  transition-duration: 500ms;
-  transition-timing-function: var(--ease-out-soft);
-}
-.metode-navn {
-  font-size: 0.875rem;
-  font-weight: 600;
-  line-height: 1.2;
-}
-.metode-nytte {
-  font-size: 0.75rem;
-  color: color-mix(in oklab, var(--background) 42%, transparent);
-  transition: color 500ms var(--ease-out-soft);
-}
-.metode[data-lys] {
-  background: var(--merke);
-  border-color: var(--merke);
-  color: var(--pa-merke);
-}
-.metode[data-lys] .metode-nytte {
-  color: color-mix(in oklab, var(--pa-merke) 72%, transparent);
-}
-.metode-lampe {
-  position: absolute;
-  left: 0;
-  top: 0;
-  z-index: -1;
-  width: 280px;
-  height: 280px;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, rgb(var(--lampe-rgb) / 0.42), rgb(var(--lampe-rgb) / 0.12) 55%, transparent);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-/* Telleverkene: hvert siffer er en kolonne med to runder 0–9 som ruller. Uten
-   JavaScript står båndet allerede på riktig siffer (inline transform). */
-.teller {
-  display: inline-flex;
-  font-variant-numeric: lining-nums tabular-nums;
-}
-.teller-kolonne {
-  display: inline-block;
-  height: 1.1em;
-  overflow: hidden;
-}
-.teller-band {
-  display: flex;
-  flex-direction: column;
-}
-.teller-band > span,
-.teller-skille {
-  display: block;
-  height: 1.1em;
-  line-height: 1.1em;
-}
-
-/* Premiehylla på forsiden (components/forside/Premier.tsx). Låste kort er
+/* Premiehylla (components/forside/Premier.tsx), som ikke vises på forsiden nå. Låste kort er
    grå og dempet; når poengtelleren passerer prisen, får kortet farge, en liten
    sprett og gul prislapp (data-apen). */
 .premie {

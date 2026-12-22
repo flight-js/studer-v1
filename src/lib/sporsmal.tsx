@@ -262,7 +262,7 @@ export const SPORSMAL: { tittel: string; liste: Sporsmal[] }[] = [
 
 const ALLE = SPORSMAL.flatMap((g) => g.liste);
 
-// Det folk lurer på før de prøver.
-export const FORSIDE_SPORSMAL = ["pris", "premium", "proveperiode", "laereplan", "under-18", "mobil"].map(
+// Det folk lurer på før de prøver. Pris og Premium står i prisseksjonen rett over.
+export const FORSIDE_SPORSMAL = ["proveperiode", "laereplan", "under-18", "mobil"].map(
   (id) => ALLE.find((s) => s.id === id)!,
 );

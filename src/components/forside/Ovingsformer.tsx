@@ -1,97 +1,173 @@
 "use client";
 
 import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useEffect, useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { Check, Close, Repeat } from "@/components/icons";
 import { PremiumMerke } from "@/components/Las";
 import { Formeltekst } from "@/components/ovinger/Formelmatch";
 import { EKSEMPEL } from "@/lib/forsidedata";
 import { stokk } from "@/lib/stokk";
 
-gsap.registerPlugin(ScrollTrigger);
-
-// Øvingsformene på forsiden, vist med eksempeltemaet fra «Slik funker det».
+// «Prøv en øving» på forsiden: ett kort med fem faner i stedet for fem kort
+// under hverandre. Bytter man fane, legges et nytt kort øverst i bunken.
 // Flashcardet, quizen og formelmatchen er ekte og kan prøves; miniprøven og
-// AI-hjelpen er eksempler (tydelig merket) som spilles av når de kommer inn i
-// bildet.
+// AI-hjelpen er eksempler (tydelig merket). Alt er fra samme tema.
 
 const tema = `${EKSEMPEL.fag} · ${EKSEMPEL.tema}`;
 
+type Form = { id: string; navn: string; tekst: string; premium?: boolean; Demo: React.ComponentType<{ aktiv: boolean }> };
+const FORMER: Form[] = [
+  {
+    id: "flashcards",
+    navn: "Flashcards",
+    tekst: "Snu kortet og svar ærlig. De du ikke kan, kommer tilbake.",
+    Demo: Flashcard,
+  },
+  {
+    id: "quiz",
+    navn: "Quiz",
+    tekst: "Flervalg med en forklaring på hvert svar, så du skjønner hvorfor.",
+    Demo: Quiz,
+  },
+  {
+    id: "miniprove",
+    navn: "Miniprøve",
+    tekst: "Skriv svarene selv, på tid. KI retter mot fasiten, og delvis riktig gir halvt poeng.",
+    premium: true,
+    Demo: Miniprove,
+  },
+  {
+    id: "formelmatch",
+    navn: "Formelmatch",
+    tekst: "Koble formlene sammen så fort du klarer. Finnes i temaer med formler.",
+    Demo: Formelmatch,
+  },
+  {
+    id: "ai-hjelp",
+    navn: "AI-hjelp",
+    tekst: "Spør når noe er uklart. Svarene holder seg til pensumet i faget du øver på.",
+    premium: true,
+    Demo: AiHjelp,
+  },
+];
+
 export function Ovingsformer() {
-  const rot = useRef<HTMLDivElement>(null);
+  const [valgt, setValgt] = useState(0);
+  const kort = useRef<HTMLDivElement>(null);
+  const bunke = useRef<HTMLDivElement>(null);
+  const kastet = useRef<HTMLDivElement>(null);
+  const faner = useRef<(HTMLButtonElement | null)[]>([]);
+  const form = FORMER[valgt];
 
-  useEffect(() => {
-    const el = rot.current;
-    if (!el) return;
-    const mm = gsap.matchMedia();
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      gsap.utils.toArray<HTMLElement>("[data-demo]", el).forEach((demo) => {
-        gsap.from(demo, {
-          y: 40,
-          autoAlpha: 0,
-          duration: 1,
-          ease: "power3.out",
-          scrollTrigger: { trigger: demo, start: "top 85%", once: true },
-        });
-      });
-    }, el);
-    return () => mm.revert();
-  }, []);
+  // Som en kortstokk: kortet man var på, kastes av bunken, det nye kommer opp
+  // under det, og innholdet faller på plass. Kortet som kastes, er en kopi uten
+  // id-er, så skjermlesere og tastatur bare finner det nye.
+  const velg = (i: number) => {
+    if (i === valgt) return;
+    const flate = kort.current;
+    const ut = kastet.current;
+    if (!flate || !ut || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return setValgt(i);
+    const vei = i > valgt ? 1 : -1;
+    ut.replaceChildren();
+    const gammelt = flate.cloneNode(true) as HTMLElement;
+    gammelt.removeAttribute("style");
+    gammelt.querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
+    ut.append(gammelt);
+    flushSync(() => setValgt(i));
+
+    gsap
+      .timeline({ onComplete: () => gammelt.remove() })
+      .to(gammelt, { xPercent: -58 * vei, y: 36, rotation: -11 * vei, duration: 0.6, ease: "power2.out" }, 0)
+      .to(gammelt, { autoAlpha: 0, duration: 0.28, ease: "power1.in" }, 0.16);
+    gsap.fromTo(
+      flate,
+      { y: 34, rotation: 1.5, scale: 0.965 },
+      { y: 0, rotation: 0, scale: 1, duration: 0.75, ease: "back.out(1.5)", overwrite: true, clearProps: "transform" },
+    );
+    gsap.fromTo(
+      bunke.current?.children ?? [],
+      { rotation: (n) => (n ? -3.6 : 4.4) * vei, y: 14 },
+      { rotation: (n) => (n ? -1 : 1.5), y: 0, duration: 0.9, ease: "back.out(1.8)", overwrite: true },
+    );
+    gsap.fromTo(
+      flate.querySelectorAll("[role=tabpanel]:not([hidden]) > * > *"),
+      { y: 18, autoAlpha: 0 },
+      { y: 0, autoAlpha: 1, duration: 0.55, ease: "power3.out", stagger: 0.06, delay: 0.1, overwrite: true, clearProps: "all" },
+    );
+  };
+
+  // Piltaster, Home og End flytter mellom fanene, som i andre fanelister.
+  const onTast = (e: React.KeyboardEvent) => {
+    const siste = FORMER.length - 1;
+    const ny = {
+      ArrowDown: valgt === siste ? 0 : valgt + 1,
+      ArrowRight: valgt === siste ? 0 : valgt + 1,
+      ArrowUp: valgt === 0 ? siste : valgt - 1,
+      ArrowLeft: valgt === 0 ? siste : valgt - 1,
+      Home: 0,
+      End: siste,
+    }[e.key];
+    if (ny === undefined) return;
+    e.preventDefault();
+    velg(ny);
+    faner.current[ny]?.focus();
+  };
 
   return (
-    <div ref={rot} className="flex flex-col">
-      <Rad nr={1} tittel="Flashcards" tekst="Begreper, formler og definisjoner. Snu kortet, svar ærlig, og de du ikke kan, kommer tilbake.">
-        <Flashcard />
-      </Rad>
-      <Rad nr={2} tittel="Quiz" tekst="Flervalg med en forklaring på hvert svar, så du skjønner hvorfor – ikke bare hva som var riktig.">
-        <Quiz />
-      </Rad>
-      <Rad
-        nr={3}
-        tittel="Miniprøver"
-        tekst="Skriv svarene selv, på tid. KI retter mot fasiten, og delvis riktig gir halvt poeng."
-        premium
-      >
-        <Miniprove />
-      </Rad>
-      <Rad nr={4} tittel="Formelmatch" tekst="Koble formlene sammen så fort du klarer. Feil par koster ett sekund, og etterpå kan du øve på de du bommet på. Finnes i temaer med formler.">
-        <Formelmatch />
-      </Rad>
-      <Rad nr={5} tittel="AI-hjelp" tekst="Spør når noe er uklart. Svarene holder seg til pensumet i faget du øver på." premium>
-        <AiHjelp />
-      </Rad>
+    <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-6 items-start">
+      <div className="flex flex-col gap-5 lg:gap-9">
+        <div
+          role="tablist"
+          aria-label="Øvinger"
+          onKeyDown={onTast}
+          className="flex flex-wrap gap-2 lg:flex-col lg:items-start lg:gap-1"
+        >
+          {FORMER.map((f, i) => (
+            <button
+              key={f.id}
+              ref={(el) => {
+                faner.current[i] = el;
+              }}
+              type="button"
+              role="tab"
+              id={`fane-${f.id}`}
+              aria-controls={`panel-${f.id}`}
+              aria-selected={i === valgt}
+              tabIndex={i === valgt ? 0 : -1}
+              onClick={() => velg(i)}
+              className="fane"
+            >
+              <span className="fane-navn">{f.navn}</span>
+            </button>
+          ))}
+        </div>
+        <p key={form.id} className="rise-rask text-lg leading-relaxed text-ink-soft max-w-[36ch] lg:min-h-[7rem]">
+          {form.tekst}
+          {form.premium && (
+            <>
+              {" "}
+              <PremiumMerke className="align-[0.1em]" />
+            </>
+          )}
+        </p>
+      </div>
+
+      <div className="relative isolate">
+        <div ref={bunke} aria-hidden="true">
+          <span className="absolute inset-0 -z-10 rounded-3xl border border-border bg-surface/70 rotate-[1.5deg]" />
+          <span className="absolute inset-0 -z-10 rounded-3xl border border-border bg-surface/85 -rotate-1" />
+        </div>
+        <div ref={kort} className="rounded-3xl bg-surface border border-border p-5 sm:p-8 shadow-card lg:min-h-[31rem] lg:flex">
+          {FORMER.map(({ id, Demo }, i) => (
+            <div key={id} role="tabpanel" id={`panel-${id}`} aria-labelledby={`fane-${id}`} hidden={i !== valgt} className="ov-panel">
+              <Demo aktiv={i === valgt} />
+            </div>
+          ))}
+        </div>
+        <div ref={kastet} aria-hidden="true" inert className="absolute inset-x-0 top-0 z-10 pointer-events-none" />
+      </div>
     </div>
-  );
-}
-
-function Rad({
-  nr,
-  tittel,
-  tekst,
-  premium,
-  children,
-}: {
-  nr: number;
-  tittel: string;
-  tekst: string;
-  premium?: boolean;
-  children: React.ReactNode;
-}) {
-  return (
-    <article className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 lg:gap-16 py-14 lg:py-20 border-t border-border">
-      <div className="flex flex-col gap-4 lg:pt-4">
-        <span className="flex items-center gap-3 text-sm font-medium tabular-nums text-muted">
-          0{nr}
-          {premium && <PremiumMerke />}
-        </span>
-        <h3 className="text-5xl lg:text-6xl font-semibold tracking-[-0.025em] leading-[0.98]">{tittel}</h3>
-        <p className="text-lg leading-relaxed text-ink-soft max-w-[36ch]">{tekst}</p>
-      </div>
-      <div data-demo className="rounded-3xl bg-surface border border-border p-5 sm:p-8 shadow-card">
-        {children}
-      </div>
-    </article>
   );
 }
 
@@ -120,7 +196,32 @@ function Flashcard() {
   const [svar, setSvar] = useState<Svar | null>(null);
   const [trykk, setTrykk] = useState(0);
   const knapper = useRef<Record<Svar, HTMLButtonElement | null>>({ kan: null, kanIkke: null });
+  const scene = useRef<HTMLButtonElement>(null);
   const { term, def } = EKSEMPEL.flashcard;
+
+  // Første gang kortet er i bildet, løfter det så vidt på seg for å vise at
+  // det kan snus.
+  useEffect(() => {
+    const el = scene.current;
+    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let vipp: gsap.core.Timeline | undefined;
+    const io = new IntersectionObserver(
+      ([inn]) => {
+        if (!inn.isIntersecting) return;
+        io.disconnect();
+        vipp = gsap
+          .timeline({ delay: 0.5 })
+          .to(el, { rotationY: -24, y: -6, transformPerspective: 1200, duration: 0.45, ease: "power2.out" })
+          .to(el, { rotationY: 0, y: 0, duration: 0.9, ease: "elastic.out(1, 0.55)", clearProps: "transform" });
+      },
+      { threshold: 0.8 },
+    );
+    io.observe(el);
+    return () => {
+      io.disconnect();
+      vipp?.kill();
+    };
+  }, []);
 
   const snu = () => {
     setSnudd((s) => !s);
@@ -153,13 +254,14 @@ function Flashcard() {
     <div>
       <Demohode merke="Prøv selv" />
       <button
+        ref={scene}
         type="button"
         onClick={snu}
         aria-pressed={snudd}
         aria-label={snudd ? `${term}: ${def}. Trykk for å snu tilbake.` : `Flashcard: ${term}. Trykk for å snu.`}
         className="flip-scene block w-full text-left rounded-2xl"
       >
-        <div className="flip-card relative h-56 sm:h-64" data-flipped={snudd}>
+        <div className="flip-card relative h-56 sm:h-64 lg:h-[17rem]" data-flipped={snudd}>
           <div className="flip-face absolute inset-0 rounded-2xl bg-background border border-border flex flex-col items-center justify-center gap-2 text-center px-6">
             <span className="text-xs font-medium text-faint">Begrep</span>
             <span className="font-display text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">{term}</span>
@@ -246,7 +348,7 @@ function Quiz() {
               type="button"
               aria-disabled={svart || undefined}
               onClick={() => !svart && setValgt(i)}
-              className={`flex items-center justify-between gap-3 rounded-xl border px-4 py-3.5 text-left text-[15px] transition-[background-color,border-color,color,translate,scale] duration-200 ${
+              className={`flex items-center justify-between gap-3 rounded-xl border px-4 py-3.5 lg:py-5 text-left text-[15px] transition-[background-color,border-color,color,translate,scale] duration-200 ${
                 tilstand === "riktig"
                   ? "border-success bg-success-tint text-success-ink font-semibold"
                   : tilstand === "feil"
@@ -307,9 +409,27 @@ function useNedtelling(start: number) {
   return { ref, tid: `${Math.floor(igjen / 60)}:${String(igjen % 60).padStart(2, "0")}` };
 }
 
-function Miniprove() {
+const SVAR = "Det er en protolyse fordi HCl gir fra seg et proton til vannet, så det blir H₃O⁺ og Cl⁻.";
+
+function Miniprove({ aktiv }: { aktiv: boolean }) {
   const oppgave = EKSEMPEL.skriveoppgave;
   const { ref, tid } = useNedtelling(EKSEMPEL.minutter * 60 - 7 * 60 - 18);
+  // Første gang fanen åpnes: svaret skrives ord for ord, så retter KI det.
+  const spilt = useRef(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || !aktiv || spilt.current) return;
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap
+        .timeline({ delay: 0.65, onComplete: () => (spilt.current = true) })
+        .from("[data-svarord]", { opacity: 0, duration: 0.08, stagger: 0.07, ease: "none" })
+        .from("[data-retting]", { opacity: 0.25, duration: 0.4 }, "+=0.25")
+        .from("[data-krav]", { x: -10, autoAlpha: 0, duration: 0.45, ease: "power3.out", stagger: 0.4 }, "<0.1")
+        .from("[data-poeng]", { scale: 0, rotation: -14, duration: 0.6, ease: "back.out(2.6)" }, "-=0.05");
+    }, el);
+    return () => mm.revert();
+  }, [aktiv, ref]);
   return (
     <div ref={ref}>
       <Demohode merke="Eksempel" />
@@ -323,20 +443,24 @@ function Miniprove() {
       <div className="mt-4 rounded-xl bg-background border border-border px-4 py-3.5">
         <span className="text-xs font-medium text-faint">Eksempel på svar</span>
         <p className="mt-1 text-[15px] leading-relaxed text-ink-soft">
-          Det er en protolyse fordi HCl gir fra seg et proton til vannet, så det blir H₃O⁺ og Cl⁻.
+          {SVAR.split(" ").map((o, i) => (
+            <span key={i} data-svarord>
+              {o}{" "}
+            </span>
+          ))}
         </p>
       </div>
-      <div className="mt-3 rounded-xl border border-border px-4 py-3.5">
+      <div data-retting className="mt-3 rounded-xl border border-border px-4 py-3.5">
         <div className="flex items-center justify-between">
           <span className="text-xs font-medium text-muted">Rettet av KI</span>
-          <span className="rounded-md bg-merke px-2 py-0.5 text-sm font-semibold text-pa-merke tabular-nums">½ poeng</span>
+          <span data-poeng className="rounded-md bg-merke px-2 py-0.5 text-sm font-semibold text-pa-merke tabular-nums">½ poeng</span>
         </div>
         <ul className="mt-2.5 flex flex-col gap-2 text-sm">
-          <li className="flex gap-2.5 text-success-ink">
+          <li data-krav className="flex gap-2.5 text-success-ink">
             <Check size={16} className="shrink-0 mt-0.5" />
             {oppgave.kriterier[0]}
           </li>
-          <li className="flex gap-2.5 text-ink-soft">
+          <li data-krav className="flex gap-2.5 text-ink-soft">
             <Close size={16} className="shrink-0 mt-0.5 text-danger" />
             <span>
               {oppgave.kriterier[1]}{" "}
@@ -349,21 +473,23 @@ function Miniprove() {
   );
 }
 
-function AiHjelp() {
+function AiHjelp({ aktiv }: { aktiv: boolean }) {
   const rot = useRef<HTMLDivElement>(null);
+  // Samtalen spilles av første gang fanen åpnes.
+  const spilt = useRef(false);
   useEffect(() => {
     const el = rot.current;
-    if (!el) return;
+    if (!el || !aktiv || spilt.current) return;
     const mm = gsap.matchMedia();
     mm.add("(prefers-reduced-motion: no-preference)", () => {
-      const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 75%", once: true } });
+      const tl = gsap.timeline({ delay: 0.35, onComplete: () => (spilt.current = true) });
       tl.from("[data-sporsmal]", { y: 12, autoAlpha: 0, duration: 0.5, ease: "power3.out" })
         .fromTo("[data-skriver]", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2 }, "+=0.25")
         .to("[data-skriver]", { autoAlpha: 0, duration: 0.2 }, "+=0.9")
         .from("[data-svar]", { y: 12, autoAlpha: 0, duration: 0.6, ease: "power3.out" }, "<");
     }, el);
     return () => mm.revert();
-  }, []);
+  }, [aktiv]);
 
   return (
     <div ref={rot}>

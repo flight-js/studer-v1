@@ -4,24 +4,22 @@ import { Bunnlenker } from "@/components/Bunnlenker";
 import { Logo } from "@/components/Logo";
 import { ForsideMeny, Startside } from "@/components/Forside";
 import { Bevegelse } from "@/components/forside/Bevegelse";
-import { Fagkatalog } from "@/components/forside/Fagkatalog";
+import { Fagfinner } from "@/components/forside/Fagfinner";
 import { Fokusfelt } from "@/components/forside/Fokusfelt";
 import { Forskning } from "@/components/forside/Forskning";
 import { Ordtittel } from "@/components/forside/Ordtittel";
 import { Ovingsformer } from "@/components/forside/Ovingsformer";
-import { Pensumkart } from "@/components/forside/Pensumkart";
-import { Premier } from "@/components/forside/Premier";
+import { Priser } from "@/components/forside/Priser";
 import { Sporsmalliste } from "@/components/Sporsmal";
-import { ArrowRight, Check } from "@/components/icons";
-import { EKSEMPEL, TELLING } from "@/lib/forsidedata";
+import { ArrowRight } from "@/components/icons";
+import { TELLING } from "@/lib/forsidedata";
 import { DRIVER, SKOLE } from "@/lib/juridisk";
-import { ARLIG_SPARING, FORDELER, GRATIS_FORDELER, PRIS, PROVEDAGER, type Plan as Abonnement } from "@/lib/priser";
 import { BESKRIVELSE, DELING, NAVN, NETTSTED, SOSIALE_MEDIER, TITTEL } from "@/lib/seo";
 import { FORSIDE_SPORSMAL } from "@/lib/sporsmal";
 
-// Forsiden for utloggede. Den går fra natt (leselampa, hele pensum som prikker,
-// forskningen bak og premiene) til dag (øvingsformene, fagene, prisen og spørsmål og
-// svar) og tilbake til natt.
+// Forsiden for utloggede. Leselampa viser én ting om gangen: hver seksjon har
+// én idé man kan ta på. Den går fra natt (lampa og fagene som prikker) til dag
+// (øvingene, forskningen, prisen og spørsmål) og tilbake til natt.
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -74,7 +72,9 @@ export default function Home() {
 }
 
 const ctaGul =
-  "group inline-flex items-center justify-center gap-2 rounded-xl bg-merke text-pa-merke font-semibold transition-[background-color,translate,scale,box-shadow] duration-200 hover:bg-merke-dark hover:shadow-[0_14px_36px_-14px_rgba(246,224,94,0.6)] active:scale-[0.98]";
+  "group trykk trykk-gul inline-flex items-center justify-center gap-2 rounded-xl px-6.5 py-4 text-base font-semibold bg-merke text-pa-merke hover:bg-merke-dark";
+const lenkeNatt =
+  "font-semibold underline decoration-background/30 decoration-2 underline-offset-[6px] hover:decoration-merke transition-colors duration-200";
 const menyLenke =
   "fs-menylenke px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-colors duration-200";
 const menyKnapp =
@@ -92,11 +92,11 @@ function Markedsside() {
             <Logo className="text-[26px]" />
           </Link>
           <nav aria-label="Hovedmeny" className="flex items-center gap-1 sm:gap-2">
-            <a href="#slik" className={`${menyLenke} hidden md:inline-flex`}>
-              Slik funker det
-            </a>
             <a href="#fag" className={`${menyLenke} hidden md:inline-flex`}>
               Fag
+            </a>
+            <a href="#slik" className={`${menyLenke} hidden md:inline-flex`}>
+              Prøv en øving
             </a>
             <a href="#priser" className={`${menyLenke} hidden md:inline-flex`}>
               Priser
@@ -111,186 +111,115 @@ function Markedsside() {
         <section aria-labelledby="hero-tittel" className="fs-natt relative isolate overflow-hidden bg-natt">
           <Fokusfelt />
           {/* På mobil og nettbrett står ordene over teksten: pt holder av plass
-              til lampa, så teksten aldri går lenger opp enn 46 % av skjermen. */}
-          <div className="relative z-10 max-w-7xl mx-auto min-h-[max(100svh,640px)] px-5 sm:px-8 pt-[max(46svh,300px)] lg:pt-0 flex flex-col justify-end pb-12 sm:pb-16 lg:pb-20">
-            <div data-fokus-unnta className="max-w-[48rem] flex flex-col gap-5 sm:gap-6">
-              <p className="text-sm font-medium text-background/65">For 8.&nbsp;trinn til Vg3 og påbygg · etter LK20</p>
+              til lampa, så teksten aldri går lenger opp enn 36 % av skjermen. */}
+          <div data-dybde="ut" className="relative z-10 max-w-7xl mx-auto min-h-[max(100svh,640px)] px-5 sm:px-8 pt-[max(36svh,210px)] lg:pt-0 flex flex-col justify-end pb-10 sm:pb-16 lg:pb-20">
+            <div data-fokus-unnta className="w-fit flex flex-col gap-5 sm:gap-7">
               <h1
                 id="hero-tittel"
-                className="font-semibold text-[46px] leading-[0.96] sm:text-7xl lg:text-[96px] tracking-[-0.035em]"
+                className="fs-tennes font-semibold text-[clamp(46px,14.2vw,84px)] lg:text-[clamp(92px,8.4vw,128px)] leading-[0.94] tracking-[-0.04em]"
               >
-                Alt pensum.
+                {["Alt", "pensum."].map((o, i) => (
+                  <Tent key={o} i={i}>
+                    {o}
+                  </Tent>
+                ))}
                 <br />
-                Ett tema om gangen.
+                {["Ett", "tema", "om", "gangen."].map((o, i) => (
+                  <Tent key={o} i={i + 2}>
+                    {o}
+                  </Tent>
+                ))}
               </h1>
-              <p className="text-[17px] sm:text-xl leading-relaxed text-background/75 max-w-[40ch]">
-                Flashcards, quiz og miniprøver til hvert tema i hvert fag. Ferdig laget etter
-                læreplanen, så du kan bruke tiden på å øve.
+              <p className="text-[17px] sm:text-xl leading-relaxed text-background/75 max-w-[44ch]">
+                Flashcards, quiz og miniprøver til alle temaene i {TELLING.fag} fag, fra 8.&nbsp;trinn til Vg3 og påbygg.
+                Ferdig laget etter læreplanen.
               </p>
-              <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-2">
-                <Link href="/registrer" className={`${ctaGul} px-6.5 py-4 text-base`}>
+              <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-1">
+                <Link href="/registrer" className={ctaGul}>
                   Kom i gang gratis
                   <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
                 </Link>
-                <a
-                  href="#slik"
-                  className="text-base font-semibold underline decoration-background/30 decoration-2 underline-offset-[6px] hover:decoration-merke transition-colors duration-200"
-                >
-                  Se hvordan det funker
+                <a href="#slik" className={`${lenkeNatt} text-base`}>
+                  Prøv en øving først
                 </a>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Slik funker det: hele pensum som prikker */}
-        <section id="slik" aria-labelledby="slik-tittel" className="fs-natt relative bg-natt border-t border-natt-linje">
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-24 lg:pt-36 pb-16 lg:pb-24">
-            <div className="grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-x-16 gap-y-6 items-end pb-8 lg:pb-10">
-              <Ordtittel id="slik-tittel" className={tittel}>
-                Hele pensum, prikk for prikk.
+        {/* Finn faget ditt: hele pensum som prikker, og fagene i trinnet man velger */}
+        <section id="fag" aria-labelledby="fag-tittel" className="fs-natt relative overflow-hidden bg-natt border-t border-natt-linje">
+          <div data-dybde="ut" className="max-w-7xl mx-auto px-5 sm:px-8 pt-20 lg:pt-32 pb-24 lg:pb-32">
+            <div className="flex flex-col gap-5 pb-8 lg:pb-10">
+              <Ordtittel id="fag-tittel" className={tittel}>
+                Finn faget ditt.
               </Ordtittel>
-              <p className="text-lg leading-relaxed text-background/70 max-w-[38ch]">
-                Hver prikk er ett tema i Studer – {TELLING.temaer} til sammen. Slik finner du fram til
-                det du skal øve på.
+              <p className="text-lg leading-relaxed text-background/70 max-w-[44ch]">
+                Hver prikk er ett tema i Studer, {TELLING.temaer} til sammen. Velg trinnet ditt.
               </p>
             </div>
-            <Pensumkart />
+            <Fagfinner />
           </div>
         </section>
 
-        {/* Hvorfor det virker: forskningen bak, og hvor mye det er å øve på */}
-        <section id="forskning" aria-labelledby="forskning-tittel" className="fs-natt relative bg-natt border-t border-natt-linje">
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-24 lg:pt-36 pb-24 lg:pb-36">
-            <div className="grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-x-16 gap-y-6 items-end pb-12 lg:pb-16">
-              <Ordtittel id="forskning-tittel" className={tittel}>
-                Øving som faktisk virker.
-              </Ordtittel>
-              <p className="text-lg leading-relaxed text-background/70 max-w-[40ch]">
-                Studer er bygd på de to metodene forskningen gir best karakter. Flashcards, quiz og miniprøver tester
-                deg, og repetisjonen sprer øvingen utover.
-              </p>
-            </div>
-            <Forskning />
-          </div>
-        </section>
-
-        {/* Premiene: poeng for øving, byttes i ting i appen og gratis tid */}
-        <section id="premier" aria-labelledby="premie-tittel" className="fs-natt relative bg-natt border-t border-natt-linje">
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 pt-24 lg:pt-36 pb-24 lg:pb-36">
-            <div className="grid lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] gap-x-16 gap-y-6 items-end pb-10 lg:pb-14">
-              <Ordtittel id="premie-tittel" className={tittel}>
-                Øv deg til premier.
-              </Ordtittel>
-              <p className="text-lg leading-relaxed text-background/70 max-w-[40ch]">
-                Quiz, miniprøver og formelmatch gir poeng – mer jo bedre det går. Øver du hver dag, blir det rundt
-                50–150 poeng om dagen. Bytt dem i ting som gjør Studer til ditt eget, eller i gratis tid.
-              </p>
-            </div>
-            <Premier />
-          </div>
-        </section>
-
-        {/* Dag: øvingsformene, fagene, prisen og spørsmål og svar */}
-        <div data-flate="dag" className="bg-background text-foreground">
-          <section aria-labelledby="ov-tittel" className="max-w-7xl mx-auto px-5 sm:px-8 pt-24 lg:pt-36 pb-16">
-            <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-6 items-end mb-12 lg:mb-16">
+        {/* Dag: øvingene, forskningen, prisen og spørsmål og svar */}
+        <div data-flate="dag" className="relative bg-background text-foreground overflow-x-clip rounded-[1.75rem] lg:rounded-[3rem]">
+          <section id="slik" aria-labelledby="ov-tittel" className="max-w-7xl mx-auto px-5 sm:px-8 pt-20 lg:pt-32 pb-20 lg:pb-32">
+            <div className="flex flex-col gap-5 mb-8 lg:mb-14">
               <Ordtittel id="ov-tittel" className={tittel}>
-                Fem måter å øve på.
+                Prøv en øving.
               </Ordtittel>
-              <p className="text-lg leading-relaxed text-ink-soft max-w-[42ch]">
-                Samme tema, fem vinkler. Bytt når det begynner å gå på autopilot. Eksemplene er fra{" "}
-                {EKSEMPEL.tema} i {EKSEMPEL.fag}.
+              <p className="text-lg leading-relaxed text-ink-soft max-w-[44ch]">
+                Samme tema, fem vinkler. Bytt når det begynner å gå på autopilot.
               </p>
             </div>
             <Ovingsformer />
-            <p className="border-t border-border pt-8 text-lg text-ink-soft">
-              Hvert tema har også et sammendrag, så du kan lese deg opp før du øver, og med Premium et tankekart. Og repetisjonen husker hvert kort og spørsmål, og tar dem fram igjen når det er på tide.
+            <p className="mt-12 lg:mt-16 text-lg leading-relaxed text-ink-soft max-w-[62ch]">
+              Alle temaene har også et sammendrag. Studer husker det du bommer på og tar det fram igjen, og poengene du
+              samler, kan du bytte i merker, fargetemaer og en ekstra uke med Premium.
             </p>
           </section>
 
-          <section id="fag" aria-labelledby="fag-tittel" className="bg-sunken/70 border-y border-border">
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-32">
-              <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-6 items-end">
-                <Ordtittel id="fag-tittel" className={tittel}>
-                  {`${TELLING.fag} fag, fra 8. trinn til Vg3 og påbygg.`}
+          <section id="forskning" aria-labelledby="forskning-tittel" className="bg-sunken/70 border-y border-border">
+            <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-32">
+              <div className="flex flex-col gap-5 mb-10 lg:mb-14">
+                <Ordtittel id="forskning-tittel" className={tittel}>
+                  Øving som faktisk virker.
                 </Ordtittel>
-                <p className="text-lg leading-relaxed text-ink-soft max-w-[42ch]">
-                  Fellesfag og studieforberedende programfag, og fellesfagene på påbygg. Mangler faget ditt?{" "}
-                  <Link
-                    href="/forslag"
-                    className="font-semibold text-foreground underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground"
-                  >
-                    Send oss et forslag
-                  </Link>
-                  .
+                <p className="text-lg leading-relaxed text-ink-soft max-w-[50ch]">
+                  Noen studenter leste en tekst om igjen. Andre testet seg selv, slik du gjør med flashcards, quiz og
+                  miniprøver. Se hva som var igjen en uke senere.
                 </p>
               </div>
-              <Fagkatalog />
+              <Forskning />
             </div>
           </section>
 
-          <section id="priser" aria-labelledby="pris-tittel" className="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-36 w-full">
-            <div className="grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-6 items-end mb-12 lg:mb-16">
+          <section id="priser" aria-labelledby="pris-tittel" className="max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-32 w-full">
+            <div className="flex flex-col gap-5 mb-10 lg:mb-14">
               <Ordtittel id="pris-tittel" className={tittel}>
                 Gratis å øve.
               </Ordtittel>
-              <p className="text-lg leading-relaxed text-ink-soft max-w-[44ch]">
-                Flashcards, quiz og sammendrag er gratis i alle fag og alle trinn, og formelmatch der det er formler. Med Premium får du
-                miniprøver der KI retter skriveoppgavene dine, og hjelp når du står fast. De første {PROVEDAGER} dagene
-                med Premium er gratis.
+              <p className="text-lg leading-relaxed text-ink-soft max-w-[46ch]">
+                Med Premium retter KI skriveoppgavene dine og hjelper deg når du står fast.
               </p>
             </div>
-            <div data-vis-gruppe className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              <Plan
-                name="Gratis"
-                price={0}
-                sub="For alltid, uten kort"
-                fordeler={GRATIS_FORDELER}
-                cta="Lag gratis konto"
-                href="/registrer"
-                className="sm:col-span-2 lg:col-span-1"
-              />
-              <Plan
-                name="Premium månedlig"
-                price={PRIS.maned}
-                unit="/ mnd"
-                sub="Betal måned for måned"
-                topp={`Første ${PROVEDAGER} dager gratis`}
-                fordeler={FORDELER}
-                cta="Prøv Premium månedlig"
-                href={`/abonnement?plan=${"maned" satisfies Abonnement}`}
-              />
-              <Plan
-                name="Premium årlig"
-                price={PRIS.ar}
-                unit="/ år"
-                sub={`Rundt ${Math.round(PRIS.ar / 12)} kr i måneden`}
-                note={`Spar ${ARLIG_SPARING} kr`}
-                topp={`Første ${PROVEDAGER} dager gratis`}
-                fordeler={FORDELER}
-                cta="Prøv Premium årlig"
-                href={`/abonnement?plan=${"ar" satisfies Abonnement}`}
-                featured
-              />
-            </div>
+            <Priser />
           </section>
 
           <section id="sporsmal" aria-labelledby="sporsmal-tittel" className="border-t border-border">
-            <div className="max-w-7xl mx-auto px-5 sm:px-8 py-24 lg:py-36 grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-10 items-start">
-              <div className="flex flex-col gap-5 lg:sticky lg:top-28">
+            <div className="max-w-7xl mx-auto px-5 sm:px-8 py-20 lg:py-28 grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-x-16 gap-y-8 items-start">
+              <div className="flex flex-col gap-5">
                 <Ordtittel id="sporsmal-tittel" className={tittel}>
-                  Spørsmål og svar.
+                  Lurer du på noe?
                 </Ordtittel>
-                <p className="text-lg leading-relaxed text-ink-soft max-w-[36ch]">
-                  Det folk lurer på før de prøver.{" "}
+                <p className="text-lg">
                   <Link
                     href="/hjelp"
-                    className="font-semibold text-foreground underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground"
+                    className="font-semibold text-foreground underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground transition-colors duration-200"
                   >
                     Se alle spørsmålene
                   </Link>
-                  .
                 </p>
               </div>
               <Sporsmalliste liste={FORSIDE_SPORSMAL} vis />
@@ -300,31 +229,32 @@ function Markedsside() {
 
         {/* Natt igjen: avslutning */}
         <section data-lampelys aria-labelledby="slutt-tittel" className="fs-natt relative isolate overflow-hidden bg-natt">
-          <div
-            data-glod
-            aria-hidden="true"
-            className="pointer-events-none absolute left-1/2 top-1/2 -z-10 size-[min(960px,130vw)] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle_closest-side,rgba(255,217,140,0.15),rgba(255,217,140,0.045)_55%,transparent)]"
-          />
-          <div className="max-w-7xl mx-auto px-5 sm:px-8 py-28 lg:py-44 flex flex-col items-start gap-8">
-            <Ordtittel
+          <div data-lys aria-hidden="true" className="pointer-events-none absolute left-1/2 top-1/2 -z-10 size-[min(960px,130vw)] -translate-x-1/2 -translate-y-1/2">
+            <div
+              data-glod
+              className="size-full rounded-full bg-[radial-gradient(circle_closest-side,rgba(255,217,140,0.2),rgba(255,217,140,0.06)_55%,transparent)]"
+            />
+          </div>
+          <div data-dybde="inn" className="max-w-7xl mx-auto px-5 sm:px-8 py-28 lg:py-44 flex flex-col items-start gap-8">
+            <h2
               id="slutt-tittel"
-              className="font-semibold text-[52px] leading-[0.94] sm:text-7xl lg:text-[112px] tracking-[-0.04em] max-w-[11ch]"
+              className="fs-tennes font-semibold text-[clamp(50px,14.2vw,84px)] lg:text-[clamp(92px,8.4vw,128px)] leading-[0.94] tracking-[-0.04em] max-w-[11ch]"
             >
-              Neste prøve kommer. Vær klar.
-            </Ordtittel>
+              {["Neste", "prøve", "kommer.", "Vær", "klar."].map((o, i) => (
+                <Tent key={o} i={i}>
+                  {o}
+                </Tent>
+              ))}
+            </h2>
             <p className="text-lg sm:text-xl leading-relaxed text-background/70 max-w-[40ch]">
-              Lag en gratis konto og øv i alle fag. Vil du ha KI-retting og AI-hjelp, kan du prøve Premium gratis i{" "}
-              {PROVEDAGER} dager.
+              Lag en gratis konto, finn faget og start med ett tema.
             </p>
             <div className="flex flex-wrap items-center gap-x-7 gap-y-4 mt-2">
-              <Link href="/registrer" className={`${ctaGul} px-6.5 py-4 text-base`}>
+              <Link href="/registrer" className={ctaGul}>
                 Kom i gang gratis
                 <ArrowRight size={18} className="transition-transform duration-200 group-hover:translate-x-0.5" />
               </Link>
-              <Link
-                href="/logg-inn"
-                className="text-base font-semibold underline decoration-background/30 decoration-2 underline-offset-[6px] hover:decoration-merke transition-colors duration-200"
-              >
+              <Link href="/logg-inn" className={`${lenkeNatt} text-base`}>
                 Har du konto? Logg inn
               </Link>
             </div>
@@ -350,82 +280,12 @@ function Markedsside() {
   );
 }
 
-// Ett plankort i prisseksjonen. Premium-kortene har «topp» (prøveperioden) og
-// sier at alt i Gratis er med.
-function Plan({
-  name,
-  price,
-  unit,
-  sub,
-  note,
-  topp,
-  fordeler,
-  cta,
-  href,
-  featured,
-  className = "",
-}: {
-  name: string;
-  price: number;
-  unit?: string;
-  sub: string;
-  note?: string;
-  topp?: string;
-  fordeler: string[];
-  cta: string;
-  href: string;
-  featured?: boolean;
-  className?: string;
-}) {
+// Ett ord i overskriften i heroen og avslutningen; --i gir rekkefølgen de
+// tennes i (.fs-tennes).
+function Tent({ i, children }: { i: number; children: string }) {
   return (
-    <div
-      data-vis
-      className={`rounded-3xl p-7 sm:p-8 flex flex-col gap-6 ${className} ${
-        featured ? "fs-natt bg-natt text-background shadow-lift" : "bg-surface border border-border"
-      }`}
-    >
-      <div className="flex items-center justify-between h-7">
-        <span className={`text-sm font-semibold ${featured ? "text-background/70" : "text-muted"}`}>{name}</span>
-        {note && (
-          <span className="text-xs font-semibold bg-merke text-pa-merke px-2.5 py-1 rounded-md">{note}</span>
-        )}
-      </div>
-      <div className="flex flex-col gap-1">
-        <div className="flex items-baseline gap-1.5">
-          <span className="font-display text-5xl font-semibold tabular-nums tracking-[-0.02em]">{price} kr</span>
-          {unit && <span className={`text-sm ${featured ? "text-background/60" : "text-muted"}`}>{unit}</span>}
-        </div>
-        <span className={`text-sm ${featured ? "text-background/60" : "text-muted"}`}>{sub}</span>
-      </div>
-      <ul className={`flex flex-col gap-3 text-sm ${featured ? "text-background/80" : "text-ink-soft"}`}>
-        {topp && (
-          <li className={`flex items-start gap-2.5 font-semibold ${featured ? "text-merke" : "text-foreground"}`}>
-            <Check size={16} className="shrink-0 mt-0.5" />
-            {topp}
-          </li>
-        )}
-        {topp && (
-          <li className={`pt-1 text-xs font-semibold ${featured ? "text-background/55" : "text-muted"}`}>
-            Alt i Gratis, og:
-          </li>
-        )}
-        {fordeler.map((f) => (
-          <li key={f} className="flex items-start gap-2.5">
-            <Check size={16} className={`shrink-0 mt-0.5 ${featured ? "text-background/50" : "text-faint"}`} />
-            {f}
-          </li>
-        ))}
-      </ul>
-      <Link
-        href={href}
-        className={`mt-auto text-center px-4 py-3.5 rounded-xl text-sm font-semibold transition-[background-color,translate,scale,border-color] duration-200 active:scale-[0.98] ${
-          featured
-            ? "bg-merke text-pa-merke hover:bg-merke-dark"
-            : "bg-foreground text-background hover:bg-black"
-        }`}
-      >
-        {cta}
-      </Link>
-    </div>
+    <>
+      <span style={{ "--i": i } as React.CSSProperties}>{children}</span>{" "}
+    </>
   );
 }

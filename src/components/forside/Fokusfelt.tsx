@@ -21,10 +21,7 @@ import { BEGREPER } from "@/lib/forsidedata";
 
 const BEGREPENE = BEGREPER.slice(0, 120);
 const FREMMEDE = new Set(["Engelsk", "Engelsk fordypning", "Tysk", "Fransk", "Spansk", "Kinesisk"]);
-const START = Math.max(
-  0,
-  BEGREPENE.findIndex((b) => b.term === "Folkesuverenitet"),
-);
+const START = 0; // begrepet notatet er fylt med før noe er valgt
 
 // lysbar: lampa kan stå her (synlig, og ikke over teksten). ok: i tillegg er
 // det plass til definisjonen. Når lampa går av seg selv, viser den ingen
@@ -77,10 +74,11 @@ export function Fokusfelt() {
     const el = rot.current;
     const felt = el?.querySelector<HTMLElement>(".ff-felt");
     const lampe = el?.querySelector<HTMLElement>(".ff-lampe");
+    const innhold = el?.querySelector<HTMLElement>(".ff-innhold");
     const notat = el?.querySelector<HTMLElement>(".ff-notat");
     const notatKort = el?.querySelector<HTMLElement>(".ff-notat-kort");
     const seksjon = el?.closest("section");
-    if (!el || !felt || !lampe || !notat || !notatKort || !seksjon) return;
+    if (!el || !felt || !lampe || !innhold || !notat || !notatKort || !seksjon) return;
 
     const roligMedium = window.matchMedia("(prefers-reduced-motion: reduce)");
     const rolig = () => roligMedium.matches;
@@ -196,9 +194,13 @@ export function Fokusfelt() {
         const synlig =
           bredde < 1024
             ? p.bunn < grense
-            : (p.x / bredde / 0.62) ** 2 + ((hoyde - p.y) / hoyde / 0.64) ** 2 > 0.75;
+            : (p.x / bredde / 0.92) ** 2 + ((hoyde - p.y) / hoyde / 0.78) ** 2 > 0.94;
+        // Det er flere ord enn det er plass til: de som havner under kanten av
+        // flaten, regnes ikke med, ellers går lampa ut av bildet.
+        const iFlaten = p.bunn < hoyde;
         const lysbar =
           synlig &&
+          iFlaten &&
           p.topp > ovreKant(bredde) &&
           p.x > radius * 0.45 &&
           p.x < bredde - radius * 0.45 &&
@@ -211,15 +213,19 @@ export function Fokusfelt() {
         const svakt =
           bredde < 1024
             ? p.bunn < grense
-            : (p.x / bredde / 0.62) ** 2 + ((hoyde - p.y) / hoyde / 0.64) ** 2 > 0.45;
-        const pekbar = svakt && p.topp > MENY_H && dekket < 0.2;
+            : (p.x / bredde / 0.92) ** 2 + ((hoyde - p.y) / hoyde / 0.78) ** 2 > 0.78;
+        const pekbar = svakt && iFlaten && p.topp > MENY_H && dekket < 0.2;
         return { ...p, lysbar, ok, pekbar };
       });
     };
 
+    // Rett på transform, ikke via CSS-variabler: de arves, så nettleseren
+    // måtte regnet ut stilen til hvert eneste ord på nytt for hvert bilde.
     const skrivLys = () => {
-      lampe.style.setProperty("--lx", `${lys.x.toFixed(1)}px`);
-      lampe.style.setProperty("--ly", `${lys.y.toFixed(1)}px`);
+      const x = lys.x - radius;
+      const y = lys.y - radius;
+      lampe.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, 0)`;
+      innhold.style.transform = `translate3d(${(-x).toFixed(1)}px, ${(-y).toFixed(1)}px, 0)`;
     };
 
     // Notatet plasseres av oss; GSAP animerer bare kortet inni.
@@ -379,21 +385,18 @@ export function Fokusfelt() {
       tilbake = gsap.delayedCall(sekunder, () => startAuto(0.4));
     };
 
-    // Plasser lampa på startbegrepet før den skrus på.
+    // Plasser lampa før den skrus på.
     const plasserStart = () => {
-      // Startbegrepet hvis det ligger fritt, ellers det som ligger nærmest
-      // øvre høyre del av pulten.
-      let start = punkter[START]?.lysbar ? START : -1;
-      if (start < 0) {
-        let best = Infinity;
-        punkter.forEach((p, i) => {
-          const d = (p.x - bredde * 0.68) ** 2 + (p.y - hoyde * 0.3) ** 2;
-          if (p.lysbar && d < best) {
-            best = d;
-            start = i;
-          }
-        });
-      }
+      // Ordet som ligger nærmest øvre høyre del av pulten.
+      let start = -1;
+      let best = Infinity;
+      punkter.forEach((p, i) => {
+        const d = (p.x - bredde * 0.68) ** 2 + (p.y - hoyde * 0.3) ** 2;
+        if (p.lysbar && d < best) {
+          best = d;
+          start = i;
+        }
+      });
       if (start < 0) return;
       lys.x = maal.x = punkter[start].x;
       lys.y = maal.y = punkter[start].y;
@@ -581,13 +584,7 @@ export function Fokusfelt() {
       </div>
 
       <div className="absolute z-20 right-4 top-[76px] lg:top-auto lg:right-8 lg:bottom-8 flex items-center gap-4">
-        <span className="hidden lg:block text-sm text-background/55">
-          Ekte begreper fra Studer · klikk på et ord for forklaringen
-        </span>
-        {/* Bakgrunn, fordi lampa kan lyse opp ordene rett bak hintet. */}
-        <span className="lg:hidden rounded-full bg-natt/70 backdrop-blur-sm px-3 py-1.5 text-[13px] text-background/60">
-          Trykk på et ord
-        </span>
+        <span className="hidden lg:block rounded-full bg-natt/80 px-3 py-1.5 text-sm text-background/60">Klikk på et ord for forklaringen</span>
         <button
           type="button"
           className="ff-bytt inline-flex items-center gap-2 rounded-full border border-natt-linje bg-natt/70 backdrop-blur-sm px-3.5 py-2 text-sm font-medium text-background/80 transition-colors duration-200 hover:text-background hover:border-background/40 active:scale-[0.98]"

@@ -115,7 +115,7 @@ export const finnFag = (fagId: string) => alleFag().find((f) => f.id === fagId) 
 export const fagSti = (fagId: string) => `/pensum/${fagId}`;
 export const temaSti = (fagId: string, temaId: string) => `/pensum/${fagId}/${temaId}`;
 
-// Samme sted i appen (som temaHref og Fagkatalog). lib/pensum.ts importeres
+// Samme sted i appen (som temaHref og Fagfinner). lib/pensum.ts importeres
 // ikke her, siden den henter fra Supabase i nettleseren.
 export const appTema = (fagId: string, temaId: string) =>
   `/tema?fag=${encodeURIComponent(fagId)}&tema=${encodeURIComponent(temaId)}`;

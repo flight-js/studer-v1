@@ -8,8 +8,8 @@ import { useEffect } from "react";
 gsap.registerPlugin(ScrollTrigger);
 
 // Bevegelsene som går over hele forsiden: myk rulling (Lenis – den eneste
-// rullemotoren), overskrifter ord for ord, innslide av grupper, menyfargen og
-// lampelyset i avslutningen. Med «redusert bevegelse» står alt i sluttilstand
+// rullemotoren), overskrifter ord for ord, innslide av grupper, dybden mellom
+// flatene, menyfargen og lampelyset i avslutningen. Med «redusert bevegelse» står alt i sluttilstand
 // og rullingen er nettleserens egen. Heroen og grafikken styrer seg selv.
 
 export function Bevegelse() {
@@ -19,6 +19,8 @@ export function Bevegelse() {
     if (!rot || !meny) return;
     const mm = gsap.matchMedia();
     let lenis: Lenis | null = null;
+    const settTopp = (y: number) => (meny.dataset.topp = String(y < 12));
+    const etterMaling = () => settTopp(window.scrollY);
 
     const ctx = gsap.context(() => {
       mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -52,6 +54,31 @@ export function Bevegelse() {
 
         // Lampelyset i avslutningen følger musa, litt etter.
         const cta = rot.querySelector<HTMLElement>("[data-lampelys]");
+
+        // Avslutningen speiler heroen: lampa skrus på med et blaff, og
+        // overskriften tennes ord for ord (CSS-animasjonen har ventet).
+        const slutt = cta?.querySelector<HTMLElement>(".fs-tennes");
+        const lys = cta?.querySelector<HTMLElement>("[data-lys]");
+        if (slutt && lys) {
+          slutt.setAttribute("data-vent", "");
+          gsap.set(lys, { opacity: 0 });
+          ScrollTrigger.create({
+            trigger: slutt,
+            start: "top 68%",
+            once: true,
+            onEnter: () => {
+              slutt.removeAttribute("data-vent");
+              gsap.to(lys, {
+                delay: 0.4,
+                keyframes: [
+                  { opacity: 0.8, duration: 0.08 },
+                  { opacity: 0.15, duration: 0.1 },
+                  { opacity: 1, duration: 0.8, ease: "power2.out" },
+                ],
+              });
+            },
+          });
+        }
         const glod = cta?.querySelector<HTMLElement>("[data-glod]");
         let flyttGlod: ((e: PointerEvent) => void) | undefined;
         if (cta && glod) {
@@ -83,6 +110,7 @@ export function Bevegelse() {
 
         return () => {
           if (cta && flyttGlod) cta.removeEventListener("pointermove", flyttGlod);
+          slutt?.removeAttribute("data-vent");
           gsap.ticker.remove(raf);
           gsap.ticker.lagSmoothing(500, 33);
           l.destroy();
@@ -90,10 +118,34 @@ export function Bevegelse() {
         };
       });
 
+      // Dybde mellom flatene på store skjermer: heroen og fagene ruller litt
+      // saktere mens neste flate legger seg over, og avslutningen kommer fram
+      // under det lyse arket. På mobil ruller alt likt, så det går jevnt der.
+      mm.add("(prefers-reduced-motion: no-preference) and (min-width: 1024px)", () => {
+        gsap.utils.toArray<HTMLElement>("[data-dybde]", rot).forEach((el) => {
+          const inn = el.dataset.dybde === "inn";
+          gsap.fromTo(
+            el,
+            { y: inn ? -150 : 0 },
+            {
+              y: inn ? 0 : 150,
+              ease: "none",
+              scrollTrigger: {
+                trigger: el.parentElement,
+                start: inn ? "top bottom" : "bottom bottom",
+                end: inn ? "top 20%" : "bottom top",
+                scrub: true,
+              },
+            },
+          );
+        });
+      });
+
       // Menyen: gjennomsiktig helt øverst, ellers farget etter flaten under.
-      const settTopp = (y: number) => (meny.dataset.topp = String(y < 12));
       ScrollTrigger.create({ start: 0, end: "max", onUpdate: (st) => settTopp(st.scroll()) });
       settTopp(window.scrollY);
+      // Under en ommåling står siden et øyeblikk øverst: sett menyen riktig igjen.
+      ScrollTrigger.addEventListener("refresh", etterMaling);
       gsap.utils.toArray<HTMLElement>("[data-flate='dag']", rot).forEach((flate) => {
         ScrollTrigger.create({
           trigger: flate,
@@ -122,8 +174,21 @@ export function Bevegelse() {
     const oppdater = () => ScrollTrigger.refresh();
     document.fonts?.ready.then(oppdater);
     window.addEventListener("load", oppdater);
+    // Fagene, øvingene og svarene endrer høyden på siden: mål på nytt, så det
+    // som ligger lenger ned, starter på riktig sted. Først når animasjonen som
+    // endret høyden, er ferdig (den lengste varer ett sekund).
+    let vent: number | undefined;
+    const ro = new ResizeObserver(() => {
+      window.clearTimeout(vent);
+      // true: vent til rullingen har stoppet, så den ikke rykker.
+      vent = window.setTimeout(() => ScrollTrigger.refresh(true), 1100);
+    });
+    ro.observe(rot);
 
     return () => {
+      ScrollTrigger.removeEventListener("refresh", etterMaling);
+      ro.disconnect();
+      window.clearTimeout(vent);
       document.removeEventListener("click", onKlikk);
       window.removeEventListener("load", oppdater);
       ctx.revert();
