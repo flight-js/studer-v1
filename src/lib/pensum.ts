@@ -29,6 +29,9 @@ export type TemaKort = {
   status: string;
 };
 
+// Et tema slik det står i fagoversikten: bare det som trengs for å liste det.
+export type TemaIFag = Pick<TemaKort, "id" | "slug" | "navn">;
+
 export type TemaDetaljer = TemaKort & {
   fagId: string;
   fagNavn: string;
@@ -115,6 +118,17 @@ export async function hentTemaer(fagId: string): Promise<TemaKort[]> {
       .eq("fag_id", fagId)
       .order("sortering")
   );
+}
+
+// Temaene i alle fagene på et trinn, per fag. Hentes samlet, så et fag åpnes med
+// en gang når eleven trykker på det.
+export async function hentTrinnTemaer(fagIder: string[]): Promise<Record<string, TemaIFag[]>> {
+  const rader = sjekk(
+    await supabase.from("temaer").select("id, slug, navn, fag_id").in("fag_id", fagIder).order("sortering")
+  );
+  const ut: Record<string, TemaIFag[]> = {};
+  for (const { fag_id, ...tema } of rader) (ut[fag_id] ??= []).push(tema);
+  return ut;
 }
 
 export async function hentTema(id: string): Promise<TemaDetaljer> {
@@ -278,6 +292,25 @@ export async function hentFremdrift(temaIder: string[]): Promise<Record<string, 
       .select("tema_id, aktivitet, beste, av, sist_ovd")
       .in("tema_id", vanlige)
   );
+  return leggTil(ut, rader);
+}
+
+// Fremdriften i alle fagene på et trinn. Filtrerer på faget og ikke på temaene,
+// for et trinn kan ha flere hundre temaer – for mange til å stå i adressen.
+export async function hentTrinnFremdrift(fagIder: string[]): Promise<Record<string, Fremdrift>> {
+  const rader = sjekk(
+    await supabase
+      .from("fremdrift")
+      .select("tema_id, aktivitet, beste, av, sist_ovd, temaer!inner(fag_id)")
+      .in("temaer.fag_id", fagIder)
+  );
+  return leggTil({}, rader);
+}
+
+function leggTil(
+  ut: Record<string, Fremdrift>,
+  rader: { tema_id: string; aktivitet: string; beste: number; av: number; sist_ovd: string }[]
+) {
   for (const r of rader) {
     (ut[r.tema_id] ??= {})[r.aktivitet as Aktivitet] = { beste: r.beste, av: r.av, sistOvd: r.sist_ovd };
   }

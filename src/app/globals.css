@@ -1048,6 +1048,81 @@ html:not(.har-okt):has([data-forside]) body {
   color: color-mix(in oklab, var(--background) 72%, transparent);
 }
 
+/* Bryteren på vanlige sider: mørk brikke, som profilknappen i topplinja. */
+.bryter-dag .bryter-brikke {
+  background: var(--foreground);
+  color: var(--background);
+}
+.bryter-dag .bryter-knapp,
+.bryter-dag[data-maalt] .bryter-knapp[aria-pressed="true"] {
+  color: var(--ink-soft);
+}
+.bryter-dag .bryter-knapp:hover {
+  color: var(--foreground);
+}
+.bryter-dag:not([data-maalt]) .bryter-knapp[aria-pressed="true"] {
+  background: var(--foreground);
+  color: var(--background);
+}
+
+/* Fagsiden (app/fag). Én prikk per tema: --p er hvor mye av den som er fylt. */
+.fv-prikk {
+  display: block;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 var(--strek, 1.25px) var(--ring, color-mix(in oklab, var(--foreground) 32%, transparent));
+  background: linear-gradient(to top, var(--primary) calc(var(--p) * 100%), transparent 0);
+}
+.fv-prikkrad {
+  display: grid;
+  grid-template-columns: repeat(var(--smal), auto);
+  justify-content: start;
+  gap: 4.5px;
+}
+@media (min-width: 640px) {
+  .fv-prikkrad {
+    grid-template-columns: repeat(var(--bred), auto);
+  }
+}
+@media (max-width: 389px) {
+  .fv-prikkrad {
+    gap: 3px;
+  }
+  .fv-prikkrad .fv-prikk {
+    width: 8px;
+    height: 8px;
+  }
+}
+.fv-prikk-stor {
+  --strek: 1.75px;
+  width: 18px;
+  height: 18px;
+}
+.fv-prikk[data-begynt] {
+  --ring: var(--primary);
+}
+/* Rutene og radene kommer etter hverandre, men aldri så sent at man må vente. */
+.fv-inn {
+  animation: fv-inn 620ms cubic-bezier(0.19, 1, 0.22, 1) both;
+  animation-delay: calc(min(var(--i, 0), 14) * 26ms);
+}
+@keyframes fv-inn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0);
+  }
+}
+.fv-ro .fv-inn {
+  animation: none;
+}
+/* På mobil finnes ikke hover, så merkestreken kommer når man trykker. */
+.fv-rute:active .fs-merk {
+  background-size: 100% 0.42em;
+  transition-duration: 140ms;
+}
+
 /* Prisen bytter siffer for siffer (components/forside/Priser.tsx). */
 .siffer-maske {
   display: inline-block;

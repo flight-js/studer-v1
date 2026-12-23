@@ -2,8 +2,8 @@
 
 import { useEffect, useRef } from "react";
 
-// Bryter på natt-flatene: knapper på rekke der den kremhvite brikken glir til
-// den som er valgt. Knappene er like brede, så brikken bare flyttes (transform).
+// Bryter: knapper på rekke der brikken glir til den som er valgt. På natt-flatene
+// er brikken kremhvit, og med flate="dag" (sidene i appen) er den mørk. Knappene er like brede, så brikken bare flyttes (transform).
 // Inni brikken ligger de samme ordene i mørkt, og de flyttes like langt motsatt
 // vei. Da står ordene stille mens brikken glir over dem, og skifter farge
 // akkurat der den er. Til den er målt opp (og uten JavaScript) har den valgte
@@ -13,6 +13,7 @@ export function Bryter({
   valg,
   valgt,
   velg,
+  flate = "natt",
   className = "",
   knapp = "",
 }: {
@@ -20,6 +21,7 @@ export function Bryter({
   valg: { id: string; navn: string }[];
   valgt: number;
   velg: (i: number) => void;
+  flate?: "natt" | "dag";
   className?: string;
   knapp?: string;
 }) {
@@ -56,7 +58,9 @@ export function Bryter({
       ref={rot}
       role="group"
       aria-label={navn}
-      className={`bryter relative isolate gap-1 p-1 rounded-2xl border border-natt-linje bg-natt-hevet ${className}`}
+      className={`bryter relative isolate gap-1 p-1 rounded-2xl ${
+        flate === "dag" ? "bryter-dag bg-sunken" : "border border-natt-linje bg-natt-hevet"
+      } ${className}`}
     >
       {valg.map((v, i) => (
         <button

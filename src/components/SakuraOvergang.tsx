@@ -121,7 +121,8 @@ export function SakuraOvergang() {
       if (document.documentElement.dataset.premium !== "sakura") return;
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
       const a = e.target instanceof Element ? e.target.closest("a[href]") : null;
-      if (!(a instanceof HTMLAnchorElement) || a.closest("header")) return;
+      // data-innad: lenker som bytter visning på samme side (app/fag).
+      if (!(a instanceof HTMLAnchorElement) || a.closest("header, [data-innad]")) return;
       if ((a.target && a.target !== "_self") || a.hasAttribute("download")) return;
       const url = new URL(a.href);
       if (url.origin !== location.origin || !RUTER.test(url.pathname)) return;

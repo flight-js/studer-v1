@@ -1,23 +1,19 @@
 "use client";
 
-import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useRef } from "react";
+import { useSearchParams } from "next/navigation";
+import { Fragment, Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { AppBar } from "@/components/AppBar";
+import { Fagregister, type Oppslag } from "@/components/fag/Fagregister";
+import { Fagside } from "@/components/fag/Fagside";
+import { fly, maal, type Overgang } from "@/components/fag/flytt";
+import { Bryter } from "@/components/forside/Bryter";
 import { Logo } from "@/components/Logo";
-import { ArrowUp, ChevronRight, Repeat } from "@/components/icons";
 import { Premiumkort } from "@/components/Las";
 import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
-import { useAuth } from "@/lib/auth";
-import {
-  hentFremdrift,
-  hentKatalog,
-  hentTemaer,
-  prosentGjennomgatt,
-  REPETISJON,
-  temaHref,
-} from "@/lib/pensum";
+import { useAuth, useTilgang } from "@/lib/auth";
+import { status } from "@/lib/fagvalg";
+import { hentKatalog, hentTrinnFremdrift, hentTrinnTemaer, prosentGjennomgatt } from "@/lib/pensum";
 import { TIPS } from "@/lib/tips";
 import { useHent } from "@/lib/useHent";
 
@@ -32,54 +28,117 @@ export default function FagvalgPage() {
   );
 }
 
-function blaInn(el: HTMLElement | null) {
-  el?.scrollIntoView({
-    behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
-    block: "start",
-  });
-}
+const adresse = (trinnId: string, fagId?: string) =>
+  `/fag?trinn=${encodeURIComponent(trinnId)}${fagId ? `&fag=${encodeURIComponent(fagId)}` : ""}`;
+
+// Hvor langt ned i fagene eleven var, per trinn, så man kommer tilbake til samme sted.
+const rullet = new Map<string, number>();
+// Overskriften kommer ord for ord bare første gang siden åpnes, så den ikke
+// forsinker dem som er innom hver dag.
+let hilst = false;
+
+// Hvordan visningen kommer inn: «inn» = rutene og radene etter hverandre, «fly» =
+// navnet og prikkene flyr mellom faget og registeret, «ro» = står der med en gang
+// (tilbake med sveip eller nettleserknappen, som har sin egen animasjon).
+type Ankomst = "inn" | "fly" | "ro";
 
 function Fagvalg() {
-  const router = useRouter();
   const params = useSearchParams();
-  const { bruker, laster } = useAuth();
+  const { bruker, laster, profil } = useAuth();
+  const tilgang = useTilgang();
   // Antall temaer er bare synlig for innloggede, så katalogen hentes per bruker.
   const katalog = useHent(bruker ? `katalog:${bruker.id}` : null, hentKatalog);
 
   const alleTrinn = katalog.data ?? [];
   // Uten trinn i adressen er ingenting valgt – eleven velger selv.
   const trinn = alleTrinn.find((t) => t.id === params.get("trinn"));
-  const fag =
-    trinn?.fag.find((f) => f.id === params.get("fag")) ??
-    trinn?.fag.find((f) => f.antallTemaer > 0) ??
-    trinn?.fag[0];
+  const fag = trinn?.fag.find((f) => f.id === params.get("fag"));
 
-  const temaer = useHent(fag ? `temaer:${fag.id}` : null, () => hentTemaer(fag!.id));
-  const temaIder = temaer.data?.map((t) => t.id) ?? [];
-  const fremdrift = useHent(
-    bruker && temaer.data ? `fremdrift:${fag!.id}:${bruker.id}` : null,
-    () => hentFremdrift(temaIder)
-  );
+  const fagIder = trinn?.fag.map((f) => f.id) ?? [];
+  const nokkel = bruker && trinn ? `${trinn.id}:${bruker.id}` : null;
+  const temaer = useHent(nokkel && `trinntemaer:${nokkel}`, () => hentTrinnTemaer(fagIder));
+  const fremdrift = useHent(nokkel && `trinnfremdrift:${nokkel}`, () => hentTrinnFremdrift(fagIder));
 
-  const velg = (trinnId: string, fagId?: string) =>
-    router.replace(`/fag?trinn=${trinnId}${fagId ? `&fag=${fagId}` : ""}`, { scroll: false });
-
-  // Når eleven velger et fag, blar siden ned til temaene. Det gjelder også når
-  // man kommer hit med et fag i adressen (fra startsiden eller tilbake fra et tema).
-  const temaSeksjon = useRef<HTMLElement>(null);
-  const blaTil = useRef<string | null>(params.get("fag"));
+  const visning = useRef<HTMLDivElement>(null);
+  const overgang = useRef<Overgang | null>(null);
+  const forrige = useRef<string | null>(null);
+  const [ankomst, setAnkomst] = useState<Ankomst>("inn");
+  const [hils, setHils] = useState(() => !hilst);
+  useEffect(() => {
+    hilst = true;
+    // Se apneFag: gjelder bare registeret, ikke sidene man går videre til herfra.
+    return () => {
+      window.history.scrollRestoration = "auto";
+    };
+  }, []);
 
   useEffect(() => {
-    if (!fag || fag.id !== blaTil.current) return;
-    blaTil.current = null;
-    blaInn(temaSeksjon.current);
-  }, [fag]);
+    const onPop = () => {
+      if (overgang.current) return;
+      setAnkomst("ro");
+      setHils(false);
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
 
-  const velgFag = (trinnId: string, fagId: string) => {
-    if (fagId === fag?.id) return blaInn(temaSeksjon.current);
-    blaTil.current = fagId;
-    velg(trinnId, fagId);
+  const velgTrinn = (id: string) => {
+    setAnkomst("inn");
+    window.history.replaceState(null, "", adresse(id));
   };
+
+  const apneFag = (fagId: string, el: HTMLElement) => {
+    if (!trinn) return;
+    overgang.current = maal(fagId, el);
+    rullet.set(trinn.id, window.scrollY);
+    setAnkomst("fly");
+    setHils(false);
+    // Vi ruller selv når man kommer tilbake. Ellers hopper nettleseren før fagene er tegnet.
+    window.history.scrollRestoration = "manual";
+    window.history.pushState({ fraRegisteret: true }, "", adresse(trinn.id, fagId));
+    window.history.scrollRestoration = "auto";
+  };
+
+  const tilRegisteret = () => {
+    if (!trinn || !fag) return;
+    overgang.current = maal(fag.id, visning.current);
+    setAnkomst("fly");
+    // Samme vei tilbake som med sveip når man kom fra registeret. Ellers (fra
+    // startsiden eller et tema) byttes faget ut, så «tilbake» ikke går i ring.
+    if (window.history.state?.fraRegisteret) window.history.back();
+    else window.history.replaceState(null, "", adresse(trinn.id));
+  };
+
+  // Etter et bytte mellom registeret og et fag: riktig plass på siden, fokus der
+  // eleven er, og så flyr navnet og prikkene dit de skal.
+  const sted = trinn ? `${trinn.id}/${fag?.id ?? ""}` : null;
+  useLayoutEffect(() => {
+    const fra = forrige.current;
+    forrige.current = sted;
+    const el = visning.current;
+    const flyr = overgang.current;
+    overgang.current = null;
+    if (!el || !sted || !fra || !trinn) return;
+
+    if (fag) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+      el.querySelector<HTMLElement>("h1")?.focus({ preventScroll: true });
+      if (flyr) fly(el, flyr);
+      return;
+    }
+    const [fraTrinn, fraFag] = fra.split("/");
+    if (!fraFag || fraTrinn !== trinn.id) return;
+    const rute = el.querySelector<HTMLElement>(`[data-rute="${CSS.escape(fraFag)}"]`);
+    const y = rullet.get(trinn.id);
+    if (y != null) window.scrollTo({ top: y, behavior: "instant" });
+    const b = rute?.getBoundingClientRect();
+    if (b && (b.top < 64 || b.bottom > window.innerHeight)) rute?.scrollIntoView({ block: "center", behavior: "instant" });
+    rute?.querySelector("a")?.focus({ preventScroll: true });
+    if (rute && flyr) {
+      const andre = Array.from(el.querySelectorAll("[data-topp], [data-rute]")).filter((x) => x !== rute);
+      fly(rute, flyr, [...andre, ...rute.querySelectorAll("[data-tekst]")]);
+    }
+  }, [sted, trinn, fag]);
 
   if (!laster && !bruker) {
     return (
@@ -92,176 +151,104 @@ function Fagvalg() {
   if (katalog.feil) return <Feil tekst="Fikk ikke hentet fagene. Sjekk nettet og prøv igjen." href="/" lenketekst="Til forsiden" />;
   if (!katalog.data) return <Laster tekst="Henter fag" />;
 
+  const oppslag: Oppslag[] = trinn
+    ? trinn.fag.map((f) => {
+        const egne = temaer.data?.[f.id] ?? [];
+        const { iGang } = status(egne, fremdrift.data);
+        return {
+          id: f.id,
+          href: adresse(trinn.id, f.id),
+          navn: f.navn,
+          prikker: Array.from({ length: f.antallTemaer }, (_, i) =>
+            egne[i] ? prosentGjennomgatt(fremdrift.data?.[egne[i].id]) : 0
+          ),
+          tekst: !f.antallTemaer ? "Kommer snart" : `${f.antallTemaer} temaer${iGang ? `, ${iGang} i gang` : ""}`,
+        };
+      })
+    : alleTrinn.map((t) => ({
+        id: t.id,
+        href: adresse(t.id),
+        navn: t.navn,
+        prikker: [],
+        tekst: `${t.fag.length} fag${t.id === profil?.trinn ? ", ditt trinn" : ""}`,
+      }));
+
   return (
     <main
       id="innhold"
-      className="px-5 sm:px-8 pt-10 pb-20 flex flex-col gap-10 max-w-5xl w-full mx-auto"
+      className={`px-5 sm:px-8 pt-8 sm:pt-12 pb-24 flex flex-col gap-16 max-w-5xl w-full mx-auto ${ankomst === "ro" ? "fv-ro" : ""}`}
     >
       {bruker && <Tips tips={TIPS.fag} flytende />}
-      <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">
-        Hva vil du øve på?
-      </h1>
 
-      <Premiumkort neste={trinn ? `/fag?trinn=${trinn.id}${fag ? `&fag=${fag.id}` : ""}` : "/fag"} />
-
-      <section aria-labelledby="trinn-label" className="flex flex-col gap-3.5">
-        <h2 id="trinn-label" className="font-body text-sm font-medium text-muted">
-          Trinn
-        </h2>
-        <div
-          role="radiogroup"
-          aria-labelledby="trinn-label"
-          className="grid grid-cols-4 sm:flex gap-1 p-1 bg-sunken rounded-2xl w-full sm:w-fit"
-        >
-          {alleTrinn.map((t) => {
-            const active = t.id === trinn?.id;
-            return (
-              <button
-                key={t.id}
-                role="radio"
-                aria-checked={active}
-                onClick={() => velg(t.id)}
-                className={`px-1.5 sm:px-5 py-2.5 rounded-xl text-sm font-semibold whitespace-nowrap transition-[background-color,color,box-shadow] duration-200 ${
-                  active
-                    ? "bg-surface text-foreground shadow-[0_1px_3px_rgba(60,48,30,0.12)]"
-                    : "text-muted hover:text-foreground"
-                }`}
-              >
-                {t.navn}
-              </button>
-            );
-          })}
-        </div>
-      </section>
-
-      {!trinn ? (
-        <section
-          aria-live="polite"
-          className="flex flex-col items-center text-center gap-4 rounded-3xl border border-dashed border-border-strong bg-surface/60 px-6 py-14 sm:py-20 rise"
-        >
-          <span className="w-11 h-11 rounded-xl bg-primary-tint text-primary flex items-center justify-center" aria-hidden="true">
-            <ArrowUp size={22} />
-          </span>
-          <p className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.02em] leading-tight max-w-[18ch]">
-            Velg et trinn for å se fagene
-          </p>
-          <p className="text-ink-soft max-w-[40ch]">
-            Trykk på trinnet du går på, så får du opp alle fagene og temaene der.
-          </p>
-        </section>
-      ) : (
-        <>
-          <section aria-labelledby="fag-label" className="flex flex-col gap-3.5">
-            <h2 id="fag-label" className="font-body text-sm font-medium text-muted">
-              Fag på {trinn.navn}
-            </h2>
-            <div
-              key={trinn.id}
-              role="radiogroup"
-              aria-labelledby="fag-label"
-              className="grid grid-cols-2 sm:grid-cols-3 gap-3 rise"
-            >
-              {trinn.fag.map((f) => {
-                const active = f.id === fag?.id;
-                return (
-                  <button
-                    key={f.id}
-                    role="radio"
-                    aria-checked={active}
-                    onClick={() => velgFag(trinn.id, f.id)}
-                    className={`group flex flex-col gap-3 text-left rounded-2xl p-4.5 sm:p-5 border transition-[border-color,background-color,translate,scale] duration-200 active:scale-[0.99] ${
-                      active
-                        ? "bg-primary-tint border-primary"
-                        : "bg-surface border-border hover:border-border-strong"
-                    }`}
-                  >
-                    <span className="text-base font-semibold leading-snug hyphens-auto" lang="nb">
-                      {f.navn}
-                    </span>
-                    <span
-                      className={`text-sm tabular-nums ${
-                        active ? "text-primary-dark" : f.antallTemaer ? "text-muted" : "text-faint"
-                      }`}
-                    >
-                      {f.antallTemaer ? `${f.antallTemaer} temaer` : "Kommer snart"}
-                    </span>
-                  </button>
-                );
-              })}
+      <div ref={visning} key={fag?.id ?? "registeret"}>
+        {trinn && fag ? (
+          <Fagside
+            fag={fag}
+            trinnNavn={trinn.navn}
+            tilbakeHref={adresse(trinn.id)}
+            tilbake={tilRegisteret}
+            temaer={temaer.data ? (temaer.data[fag.id] ?? []) : undefined}
+            fremdrift={fremdrift.data}
+            feil={!!temaer.feil}
+            flyr={ankomst === "fly"}
+            visPremium={!tilgang.laster && !tilgang.premium}
+          />
+        ) : (
+          <div className="flex flex-col gap-9 sm:gap-12">
+            <div data-topp className="flex flex-col gap-6 sm:gap-8">
+              <Overskrift animert={hils} />
+              {trinn ? (
+                <Bryter
+                  navn="Velg trinn"
+                  flate="dag"
+                  valg={alleTrinn}
+                  valgt={alleTrinn.indexOf(trinn)}
+                  velg={(i) => velgTrinn(alleTrinn[i].id)}
+                  className="grid grid-cols-4 sm:inline-grid sm:grid-cols-7 sm:self-start"
+                  knapp="min-h-11 px-2 sm:px-5"
+                />
+              ) : (
+                <p className="text-lg text-ink-soft">Velg trinnet ditt, så får du opp fagene.</p>
+              )}
             </div>
-          </section>
+            <Fagregister
+              key={trinn?.id ?? "trinn"}
+              navn={trinn ? `Fag på ${trinn.navn}` : "Trinn"}
+              oppslag={oppslag}
+              stor={!trinn}
+              stig={ankomst !== "fly"}
+              velg={trinn ? apneFag : velgTrinn}
+            />
+          </div>
+        )}
+      </div>
 
-          {/* Minst én skjermhøyde, så siden alltid kan bla temaene helt opp – også
-              mens de hentes, og når faget har få temaer. */}
-          {fag && (
-            <section
-              ref={temaSeksjon}
-              aria-labelledby="tema-label"
-              className="flex flex-col gap-3.5 scroll-mt-24 min-h-[calc(100dvh-6rem)]"
-            >
-              <h2 id="tema-label" className="font-body text-sm font-medium text-muted">
-                Temaer i {fag.navn}
-              </h2>
-              <div key={fag.id} className="flex flex-col rise">
-                {temaer.laster ? (
-                  <div className="h-40 bg-surface/60 border border-border rounded-2xl animate-pulse" />
-                ) : temaer.feil ? (
-                  <p className="text-danger-ink">Fikk ikke hentet temaene. Prøv igjen.</p>
-                ) : !temaer.data?.length ? (
-                  <div className="flex flex-col gap-1 bg-surface border border-dashed border-border-strong rounded-2xl px-6 py-8 text-center">
-                    <span className="font-semibold">Temaene i {fag.navn} er under arbeid</span>
-                    <span className="text-sm text-muted">De kommer hit så snart de er klare.</span>
-                  </div>
-                ) : (
-                  <ol className="bg-surface border border-border rounded-2xl divide-y divide-border overflow-hidden">
-                    {temaer.data.map((t, i) => {
-                      const pst = prosentGjennomgatt(fremdrift.data?.[t.id]);
-                      const repetisjon = t.slug === REPETISJON;
-                      return (
-                        <li key={t.id}>
-                          <Link
-                            href={temaHref("/tema", t.id)}
-                            className={`group flex items-center gap-4 px-5 sm:px-6 py-4.5 hover:bg-primary-tint/60 transition-colors duration-200 ${
-                              repetisjon ? "bg-primary-tint/35" : ""
-                            }`}
-                          >
-                            <span className="w-6 shrink-0 text-sm font-semibold text-faint tabular-nums">
-                              {repetisjon ? <Repeat size={18} className="text-primary" /> : i + 1}
-                            </span>
-                            <span className="flex-1 min-w-0 flex flex-col gap-1.5">
-                              <span className="font-semibold">{t.navn}</span>
-                              {repetisjon && (
-                                <span className="text-sm text-muted">Det viktigste fra alle temaene, før tentamen og eksamen</span>
-                              )}
-                              {bruker && fremdrift.data && (
-                                <span className="flex items-center gap-3">
-                                  <span className="h-1.5 w-24 bg-sunken rounded-full overflow-hidden">
-                                    <span
-                                      className="block h-full bg-primary rounded-full"
-                                      style={{ width: `${pst}%` }}
-                                    />
-                                  </span>
-                                  <span className="text-xs text-muted tabular-nums">
-                                    {pst ? `${pst} % gjennomgått` : "Ikke startet"}
-                                  </span>
-                                </span>
-                              )}
-                            </span>
-                            <ChevronRight
-                              size={20}
-                              className="shrink-0 text-muted transition-transform duration-200 group-hover:translate-x-0.5 group-hover:text-primary"
-                            />
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ol>
-                )}
-              </div>
-            </section>
-          )}
-        </>
-      )}
+      <Premiumkort neste={trinn ? adresse(trinn.id, fag?.id) : "/fag"} />
     </main>
+  );
+}
+
+const TITTEL = ["Hva", "vil", "du", "øve", "på?"];
+
+function Overskrift({ animert }: { animert: boolean }) {
+  return (
+    <h1 className="text-[clamp(46px,14.4vw,88px)] font-semibold leading-[0.95] tracking-[-0.04em] text-balance">
+      {animert ? (
+        <>
+          <span className="sr-only">{TITTEL.join(" ")}</span>
+          <span aria-hidden="true" className="fs-stig">
+            {TITTEL.map((ord, i) => (
+              <Fragment key={ord}>
+                <span>
+                  <span style={{ "--i": i } as React.CSSProperties}>{ord}</span>
+                </span>{" "}
+              </Fragment>
+            ))}
+          </span>
+        </>
+      ) : (
+        TITTEL.join(" ")
+      )}
+    </h1>
   );
 }
