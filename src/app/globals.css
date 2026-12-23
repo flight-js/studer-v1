@@ -842,8 +842,12 @@ html:not(.har-okt):has([data-forside]) body {
   color: var(--ink-soft);
   font-size: 0.9375rem;
   font-weight: 600;
-  transition-property: color, background-color, border-color, scale;
-  transition-duration: 200ms;
+  /* Teksten skifter farge midt i flatens skifte, så den alltid kan leses. */
+  transition:
+    background-color 220ms linear,
+    border-color 220ms linear,
+    color 60ms linear 80ms,
+    scale 200ms var(--ease-out-soft);
 }
 .fane:active {
   scale: 0.97;
@@ -864,6 +868,9 @@ html:not(.har-okt):has([data-forside]) body {
     font-size: clamp(2.75rem, 4vw, 3.5rem);
     line-height: 1.12;
     letter-spacing: -0.03em;
+    transition:
+      color 320ms ease-out,
+      scale 200ms var(--ease-out-soft);
   }
   .fane:hover,
   .fane[aria-selected="true"] {
@@ -883,22 +890,81 @@ html:not(.har-okt):has([data-forside]) body {
   }
 }
 
-/* Kortet er like høyt for alle øvingene på store skjermer, og innholdet står
-   midt i det. */
+/* «Prøv en øving» (components/forside/Ovingsformer.tsx). Alle øvingene ligger i
+   samme rute, så kortet er like høyt hele tiden. Den nye skyves inn over den
+   gamle, som trekker seg litt unna: sidelengs på mobil og opp/ned på store
+   skjermer, samme vei som fanene ligger. Den som skal bort, holder seg synlig
+   til bevegelsen er ferdig. */
+.ov-kort {
+  display: grid;
+  overflow: hidden;
+  isolation: isolate;
+}
+.ov-panel {
+  --ut: translate3d(100%, 0, 0);
+  --under: translate3d(-24%, 0, 0);
+  grid-area: 1 / 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  visibility: hidden;
+  transition:
+    transform 620ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 420ms ease-out,
+    visibility 0s linear 620ms;
+}
+.ov-panel[data-plass="na"] {
+  visibility: visible;
+  transition-delay: 0s;
+}
+.ov-panel[data-plass="etter"] {
+  transform: var(--ut);
+}
+.ov-panel[data-plass="for"] {
+  transform: var(--under);
+  opacity: 0;
+}
 @media (min-width: 1024px) {
-  .ov-panel,
-  .ov-panel > div {
-    display: flex;
-    flex-direction: column;
-    flex: 1;
+  .ov-panel {
+    --ut: translate3d(0, 100%, 0);
+    --under: translate3d(0, -24%, 0);
   }
-  .ov-panel > div > :nth-child(2) {
-    margin-top: auto;
-  }
-  .ov-panel > div::after {
-    content: "";
-    margin-top: auto;
-  }
+}
+/* Innholdet står midt i kortet, under linja med tema og merke. */
+.ov-panel > div {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.ov-panel > div > :nth-child(2) {
+  margin-top: auto;
+}
+.ov-panel > div::after {
+  content: "";
+  margin-top: auto;
+}
+.ov-ark {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  transition: transform 900ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+.ov-tekst {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 180ms ease-out,
+    visibility 0s linear 180ms;
+}
+.ov-tekst[data-valgt] {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 420ms ease-out 140ms,
+    visibility 0s;
 }
 
 /* «Øving som faktisk virker» (components/forside/Forskning.tsx): ord som blir

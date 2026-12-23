@@ -1,8 +1,7 @@
 "use client";
 
 import { gsap } from "gsap";
-import { useEffect, useRef, useState } from "react";
-import { flushSync } from "react-dom";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Check, Close, Repeat } from "@/components/icons";
 import { PremiumMerke } from "@/components/Las";
 import { Formeltekst } from "@/components/ovinger/Formelmatch";
@@ -10,7 +9,7 @@ import { EKSEMPEL } from "@/lib/forsidedata";
 import { stokk } from "@/lib/stokk";
 
 // «Prøv en øving» på forsiden: ett kort med fem faner i stedet for fem kort
-// under hverandre. Bytter man fane, legges et nytt kort øverst i bunken.
+// under hverandre. Bytter man fane, skyves den nye øvingen inn over den gamle.
 // Flashcardet, quizen og formelmatchen er ekte og kan prøves; miniprøven og
 // AI-hjelpen er eksempler (tydelig merket). Alt er fra samme tema.
 
@@ -52,50 +51,23 @@ const FORMER: Form[] = [
   },
 ];
 
+// Hvor mye de to arkene bak kortet er skjeve for hver øving. De glir til en ny
+// stilling når man bytter, som en bunke man blar i.
+const SKJEVT = [
+  [1.5, -1],
+  [2.3, -0.5],
+  [0.9, -1.8],
+  [2, -0.9],
+  [1.2, -1.5],
+];
+
+// Alle øvingene ligger i samme rute, så kortet er like høyt hele tiden og
+// ingenting på siden flytter seg når man bytter. Selve byttet er CSS-overganger
+// (.ov-panel i globals.css): bare transform og opacity, og de fortsetter mykt
+// fra der de er hvis man bytter igjen midt i.
 export function Ovingsformer() {
   const [valgt, setValgt] = useState(0);
-  const kort = useRef<HTMLDivElement>(null);
-  const bunke = useRef<HTMLDivElement>(null);
-  const kastet = useRef<HTMLDivElement>(null);
   const faner = useRef<(HTMLButtonElement | null)[]>([]);
-  const form = FORMER[valgt];
-
-  // Som en kortstokk: kortet man var på, kastes av bunken, det nye kommer opp
-  // under det, og innholdet faller på plass. Kortet som kastes, er en kopi uten
-  // id-er, så skjermlesere og tastatur bare finner det nye.
-  const velg = (i: number) => {
-    if (i === valgt) return;
-    const flate = kort.current;
-    const ut = kastet.current;
-    if (!flate || !ut || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return setValgt(i);
-    const vei = i > valgt ? 1 : -1;
-    ut.replaceChildren();
-    const gammelt = flate.cloneNode(true) as HTMLElement;
-    gammelt.removeAttribute("style");
-    gammelt.querySelectorAll("[id]").forEach((el) => el.removeAttribute("id"));
-    ut.append(gammelt);
-    flushSync(() => setValgt(i));
-
-    gsap
-      .timeline({ onComplete: () => gammelt.remove() })
-      .to(gammelt, { xPercent: -58 * vei, y: 36, rotation: -11 * vei, duration: 0.6, ease: "power2.out" }, 0)
-      .to(gammelt, { autoAlpha: 0, duration: 0.28, ease: "power1.in" }, 0.16);
-    gsap.fromTo(
-      flate,
-      { y: 34, rotation: 1.5, scale: 0.965 },
-      { y: 0, rotation: 0, scale: 1, duration: 0.75, ease: "back.out(1.5)", overwrite: true, clearProps: "transform" },
-    );
-    gsap.fromTo(
-      bunke.current?.children ?? [],
-      { rotation: (n) => (n ? -3.6 : 4.4) * vei, y: 14 },
-      { rotation: (n) => (n ? -1 : 1.5), y: 0, duration: 0.9, ease: "back.out(1.8)", overwrite: true },
-    );
-    gsap.fromTo(
-      flate.querySelectorAll("[role=tabpanel]:not([hidden]) > * > *"),
-      { y: 18, autoAlpha: 0 },
-      { y: 0, autoAlpha: 1, duration: 0.55, ease: "power3.out", stagger: 0.06, delay: 0.1, overwrite: true, clearProps: "all" },
-    );
-  };
 
   // Piltaster, Home og End flytter mellom fanene, som i andre fanelister.
   const onTast = (e: React.KeyboardEvent) => {
@@ -110,7 +82,7 @@ export function Ovingsformer() {
     }[e.key];
     if (ny === undefined) return;
     e.preventDefault();
-    velg(ny);
+    setValgt(ny);
     faner.current[ny]?.focus();
   };
 
@@ -135,40 +107,76 @@ export function Ovingsformer() {
               aria-controls={`panel-${f.id}`}
               aria-selected={i === valgt}
               tabIndex={i === valgt ? 0 : -1}
-              onClick={() => velg(i)}
+              onClick={() => setValgt(i)}
               className="fane"
             >
               <span className="fane-navn">{f.navn}</span>
             </button>
           ))}
         </div>
-        <p key={form.id} className="rise-rask text-lg leading-relaxed text-ink-soft max-w-[36ch] lg:min-h-[7rem]">
-          {form.tekst}
-          {form.premium && (
-            <>
-              {" "}
-              <PremiumMerke className="align-[0.1em]" />
-            </>
-          )}
-        </p>
+        <div className="grid max-w-[36ch] lg:min-h-[7rem]">
+          {FORMER.map((f, i) => (
+            <p key={f.id} data-valgt={i === valgt || undefined} className="ov-tekst text-lg leading-relaxed text-ink-soft">
+              {f.tekst}
+              {f.premium && (
+                <>
+                  {" "}
+                  <PremiumMerke className="align-[0.1em]" />
+                </>
+              )}
+            </p>
+          ))}
+        </div>
       </div>
 
       <div className="relative isolate">
-        <div ref={bunke} aria-hidden="true">
-          <span className="absolute inset-0 -z-10 rounded-3xl border border-border bg-surface/70 rotate-[1.5deg]" />
-          <span className="absolute inset-0 -z-10 rounded-3xl border border-border bg-surface/85 -rotate-1" />
+        <div aria-hidden="true">
+          <span
+            className="ov-ark bg-surface/70"
+            style={{ transform: `rotate(${SKJEVT[valgt][0]}deg)` }}
+          />
+          <span
+            className="ov-ark bg-surface/85"
+            style={{ transform: `rotate(${SKJEVT[valgt][1]}deg)` }}
+          />
         </div>
-        <div ref={kort} className="rounded-3xl bg-surface border border-border p-5 sm:p-8 shadow-card lg:min-h-[31rem] lg:flex">
+        <div className="ov-kort rounded-3xl bg-surface border border-border shadow-card lg:min-h-[31rem]">
           {FORMER.map(({ id, Demo }, i) => (
-            <div key={id} role="tabpanel" id={`panel-${id}`} aria-labelledby={`fane-${id}`} hidden={i !== valgt} className="ov-panel">
+            <div
+              key={id}
+              role="tabpanel"
+              id={`panel-${id}`}
+              aria-labelledby={`fane-${id}`}
+              data-plass={i === valgt ? "na" : i < valgt ? "for" : "etter"}
+              className="ov-panel bg-surface p-5 sm:p-8"
+            >
               <Demo aktiv={i === valgt} />
             </div>
           ))}
         </div>
-        <div ref={kastet} aria-hidden="true" inert className="absolute inset-x-0 top-0 z-10 pointer-events-none" />
       </div>
     </div>
   );
+}
+
+// Spiller en liten tidslinje første gang øvingen åpnes. Den får gå ferdig selv
+// om man bytter videre, så ingenting spretter til sluttstillingen på vei ut.
+function useForsteGang(
+  ref: React.RefObject<HTMLElement | null>,
+  aktiv: boolean,
+  spill: (tl: gsap.core.Timeline) => void,
+  forst: number,
+) {
+  const tl = useRef<gsap.core.Timeline | null>(null);
+  useLayoutEffect(() => {
+    const el = ref.current;
+    if (!el || !aktiv || tl.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    gsap.context(() => {
+      tl.current = gsap.timeline({ delay: forst });
+      spill(tl.current);
+    }, el);
+  }, [aktiv, ref, spill, forst]);
+  useEffect(() => () => void tl.current?.revert(), []);
 }
 
 function Demohode({ merke }: { merke?: string }) {
@@ -259,9 +267,9 @@ function Flashcard() {
         onClick={snu}
         aria-pressed={snudd}
         aria-label={snudd ? `${term}: ${def}. Trykk for å snu tilbake.` : `Flashcard: ${term}. Trykk for å snu.`}
-        className="flip-scene block w-full text-left rounded-2xl"
+        className="flip-scene flex-1 flex w-full text-left rounded-2xl"
       >
-        <div className="flip-card relative h-56 sm:h-64 lg:h-[17rem]" data-flipped={snudd}>
+        <div className="flip-card relative w-full min-h-56 sm:min-h-64" data-flipped={snudd}>
           <div className="flip-face absolute inset-0 rounded-2xl bg-background border border-border flex flex-col items-center justify-center gap-2 text-center px-6">
             <span className="text-xs font-medium text-faint">Begrep</span>
             <span className="font-display text-4xl sm:text-5xl font-semibold tracking-[-0.02em]">{term}</span>
@@ -365,36 +373,46 @@ function Quiz() {
           );
         })}
       </div>
-      <div aria-live="polite" className="min-h-0">
-        {svart && (
-          <div className="mt-4 flex flex-col sm:flex-row sm:items-end gap-3 justify-between rise-rask">
-            <p className="text-[15px] leading-relaxed text-ink-soft max-w-[52ch]">
-              <span className="font-semibold text-foreground">
-                {valgt === correct ? "Riktig. " : "Ikke helt. "}
-              </span>
-              {explain}
-            </p>
-            <button
-              type="button"
-              onClick={() => setValgt(null)}
-              className="shrink-0 text-sm font-semibold underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground"
-            >
-              Prøv igjen
-            </button>
-          </div>
-        )}
+      {/* Forklaringen har plassen sin fra før, så spørsmålet står stille når man svarer. */}
+      <div className="grid mt-4">
+        <div aria-hidden="true" className="invisible [grid-area:1/1] flex flex-col sm:flex-row gap-3 text-[15px] leading-relaxed">
+          <p className="max-w-[52ch]">
+            <span className="font-semibold">Ikke helt. </span>
+            {explain}
+          </p>
+          <span className="shrink-0 text-sm font-semibold">Prøv igjen</span>
+        </div>
+        <div aria-live="polite" className="[grid-area:1/1]">
+          {svart && (
+            <div className="flex flex-col sm:flex-row sm:items-end gap-3 justify-between rise-rask">
+              <p className="text-[15px] leading-relaxed text-ink-soft max-w-[52ch]">
+                <span className="font-semibold text-foreground">
+                  {valgt === correct ? "Riktig. " : "Ikke helt. "}
+                </span>
+                {explain}
+              </p>
+              <button
+                type="button"
+                onClick={() => setValgt(null)}
+                className="shrink-0 text-sm font-semibold underline decoration-border-strong decoration-2 underline-offset-4 hover:decoration-foreground"
+              >
+                Prøv igjen
+              </button>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );
 }
 
-// Teller ned mens prøven er i bildet.
-function useNedtelling(start: number) {
+// Teller ned mens prøven er valgt og i bildet.
+function useNedtelling(start: number, aktiv: boolean) {
   const ref = useRef<HTMLDivElement>(null);
   const [igjen, setIgjen] = useState(start);
   useEffect(() => {
     const el = ref.current;
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!el || !aktiv || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let id: number | undefined;
     const io = new IntersectionObserver(([inn]) => {
       window.clearInterval(id);
@@ -405,31 +423,24 @@ function useNedtelling(start: number) {
       io.disconnect();
       window.clearInterval(id);
     };
-  }, [start]);
+  }, [start, aktiv]);
   return { ref, tid: `${Math.floor(igjen / 60)}:${String(igjen % 60).padStart(2, "0")}` };
 }
 
 const SVAR = "Det er en protolyse fordi HCl gir fra seg et proton til vannet, så det blir H₃O⁺ og Cl⁻.";
 
+// Svaret skrives ord for ord, så retter KI det.
+const spillMiniprove = (tl: gsap.core.Timeline) =>
+  tl
+    .from("[data-svarord]", { opacity: 0, duration: 0.4, stagger: 0.06, ease: "sine.out" })
+    .from("[data-retting]", { opacity: 0.3, duration: 0.6, ease: "sine.inOut" }, "-=0.1")
+    .from("[data-krav]", { x: -10, autoAlpha: 0, duration: 0.7, ease: "power3.out", stagger: 0.35 }, "<0.15")
+    .from("[data-poeng]", { scale: 0.7, autoAlpha: 0, duration: 0.6, ease: "power3.out" }, "-=0.3");
+
 function Miniprove({ aktiv }: { aktiv: boolean }) {
   const oppgave = EKSEMPEL.skriveoppgave;
-  const { ref, tid } = useNedtelling(EKSEMPEL.minutter * 60 - 7 * 60 - 18);
-  // Første gang fanen åpnes: svaret skrives ord for ord, så retter KI det.
-  const spilt = useRef(false);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || !aktiv || spilt.current) return;
-    const mm = gsap.matchMedia();
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      gsap
-        .timeline({ delay: 0.65, onComplete: () => (spilt.current = true) })
-        .from("[data-svarord]", { opacity: 0, duration: 0.08, stagger: 0.07, ease: "none" })
-        .from("[data-retting]", { opacity: 0.25, duration: 0.4 }, "+=0.25")
-        .from("[data-krav]", { x: -10, autoAlpha: 0, duration: 0.45, ease: "power3.out", stagger: 0.4 }, "<0.1")
-        .from("[data-poeng]", { scale: 0, rotation: -14, duration: 0.6, ease: "back.out(2.6)" }, "-=0.05");
-    }, el);
-    return () => mm.revert();
-  }, [aktiv, ref]);
+  const { ref, tid } = useNedtelling(EKSEMPEL.minutter * 60 - 7 * 60 - 18, aktiv);
+  useForsteGang(ref, aktiv, spillMiniprove, 0.55);
   return (
     <div ref={ref}>
       <Demohode merke="Eksempel" />
@@ -473,23 +484,16 @@ function Miniprove({ aktiv }: { aktiv: boolean }) {
   );
 }
 
+const spillSamtale = (tl: gsap.core.Timeline) =>
+  tl
+    .from("[data-sporsmal]", { y: 14, autoAlpha: 0, duration: 0.7, ease: "power3.out" })
+    .fromTo("[data-skriver]", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.3 }, "+=0.1")
+    .to("[data-skriver]", { autoAlpha: 0, duration: 0.3 }, "+=0.8")
+    .from("[data-svar]", { y: 14, autoAlpha: 0, duration: 0.8, ease: "power3.out" }, "<0.1");
+
 function AiHjelp({ aktiv }: { aktiv: boolean }) {
   const rot = useRef<HTMLDivElement>(null);
-  // Samtalen spilles av første gang fanen åpnes.
-  const spilt = useRef(false);
-  useEffect(() => {
-    const el = rot.current;
-    if (!el || !aktiv || spilt.current) return;
-    const mm = gsap.matchMedia();
-    mm.add("(prefers-reduced-motion: no-preference)", () => {
-      const tl = gsap.timeline({ delay: 0.35, onComplete: () => (spilt.current = true) });
-      tl.from("[data-sporsmal]", { y: 12, autoAlpha: 0, duration: 0.5, ease: "power3.out" })
-        .fromTo("[data-skriver]", { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2 }, "+=0.25")
-        .to("[data-skriver]", { autoAlpha: 0, duration: 0.2 }, "+=0.9")
-        .from("[data-svar]", { y: 12, autoAlpha: 0, duration: 0.6, ease: "power3.out" }, "<");
-    }, el);
-    return () => mm.revert();
-  }, [aktiv]);
+  useForsteGang(rot, aktiv, spillSamtale, 0.4);
 
   return (
     <div ref={rot}>
@@ -637,23 +641,13 @@ function Formelmatch() {
         )}
       </div>
 
-      {ferdig ? (
-        <div className="rise-rask mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl bg-sunken px-5 py-4">
-          <p className="text-[15px] text-ink-soft">
-            <span className="font-semibold text-foreground">Ferdig på {sek} sekunder.</span>{" "}
-            {straffer ? `${straffer} feil par ga ${straffer} s ekstra.` : "Ingen feil – sterkt!"}
-          </p>
-          <button
-            type="button"
-            onClick={igjen}
-            className="shrink-0 inline-flex items-center gap-2 rounded-xl bg-foreground text-background px-4 py-2.5 text-sm font-semibold transition-[background-color,scale] duration-200 hover:bg-black active:scale-[0.98]"
-          >
-            <Repeat size={16} />
-            Spill igjen
-          </button>
-        </div>
-      ) : (
-        <div role="group" aria-label="Brikker" className="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2">
+      {/* Brikkene holder på plassen sin når runden er ferdig, så ingenting hopper. */}
+      <div className="mt-4 grid">
+        <div
+          role="group"
+          aria-label="Brikker"
+          className={`[grid-area:1/1] grid grid-cols-2 sm:grid-cols-4 gap-2 ${ferdig ? "invisible" : ""}`}
+        >
           {brikker.map((x) => {
             const erBorte = borte.includes(x.id);
             const iLikning = likning.some((l) => l.id === x.id);
@@ -680,7 +674,23 @@ function Formelmatch() {
             );
           })}
         </div>
-      )}
+        {ferdig && (
+          <div className="rise-rask [grid-area:1/1] self-start flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-2xl bg-sunken px-5 py-4">
+            <p className="text-[15px] text-ink-soft">
+              <span className="font-semibold text-foreground">Ferdig på {sek} sekunder.</span>{" "}
+              {straffer ? `${straffer} feil par ga ${straffer} s ekstra.` : "Ingen feil – sterkt!"}
+            </p>
+            <button
+              type="button"
+              onClick={igjen}
+              className="shrink-0 inline-flex items-center justify-center gap-2 rounded-xl bg-foreground text-background px-4 py-2.5 text-sm font-semibold transition-[background-color,scale] duration-200 hover:bg-black active:scale-[0.98]"
+            >
+              <Repeat size={16} />
+              Spill igjen
+            </button>
+          </div>
+        )}
+      </div>
       <p role="status" className="sr-only">
         {svar === "riktig" ? "Riktig par." : svar === "feil" ? "Feil par, ett sekund ekstra." : ferdig ? `Ferdig på ${sek} sekunder.` : ""}
       </p>
