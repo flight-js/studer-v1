@@ -1,6 +1,6 @@
 import Link from "next/link";
-import { ArrowRight, ChevronLeft } from "@/components/icons";
-import { Prikk } from "@/components/fag/Prikker";
+import { ArrowRight, Check, ChevronLeft, Repeat } from "@/components/icons";
+import { Strek } from "@/components/fag/Strek";
 import { PremiumMerke } from "@/components/Las";
 import { delbart, nesteTema, status, type Neste } from "@/lib/fagvalg";
 import { prosentGjennomgatt, REPETISJON, temaHref, type FagKort, type Fremdrift, type TemaIFag } from "@/lib/pensum";
@@ -13,8 +13,8 @@ const HVORFOR: Record<Neste<unknown>["hvorfor"], string> = {
 
 const rekkefolge = (i: number) => ({ "--i": i }) as React.CSSProperties;
 
-// Ett fag: navnet stort, forslaget til hva man bør ta nå, og temaene med hver
-// sin prikk. flyr: man kom hit ved å trykke på faget, så navnet og prikkene
+// Ett fag: navnet stort, forslaget til hva man bør ta nå, og temaene i nummerert
+// rekkefølge. flyr: man kom hit ved å trykke på faget, så navnet og streken
 // flyttes av fly() i flytt.ts og skal ikke tone inn selv.
 export function Fagside({
   fag,
@@ -40,7 +40,7 @@ export function Fagside({
 }) {
   const inn = flyr ? "" : "fv-inn";
   // Navnet flyr forbi teksten og knappen under, så de venter til det er framme.
-  const vent = flyr ? 7 : 0;
+  const vent = flyr ? 12 : 0;
   const { iGang, prosent } = status(temaer ?? [], fremdrift);
   const neste = temaer && fremdrift ? nesteTema(temaer, fremdrift) : null;
 
@@ -79,9 +79,14 @@ export function Fagside({
             {iGang ? `${iGang} av ${fag.antallTemaer} temaer i gang, ${prosent} % gjennomgått` : `${fag.antallTemaer} temaer`}
           </p>
         )}
+        {fag.antallTemaer > 0 && (
+          <span className={`mt-3 block w-full ${inn}`} style={rekkefolge(3)}>
+            <Strek prosent={iGang ? Math.max(1, prosent) : 0} />
+          </span>
+        )}
         {/* Plassen holdes av til vi vet hva som er neste, så lista ikke hopper. */}
         {fag.antallTemaer > 0 && !feil && (
-          <div className="mt-6 min-h-[5.25rem] w-full empty:hidden">
+          <div className="mt-5 min-h-[5.25rem] w-full empty:hidden">
             {neste && (
               <Link
                 href={temaHref("/tema", neste.tema.id)}
@@ -113,10 +118,10 @@ export function Fagside({
         ) : (
           <ol className="flex flex-col">
             {temaer
-              ? temaer.map((t, i) => <Temarad key={t.id} tema={t} i={i} inn={inn} fremdrift={fremdrift} visPremium={visPremium} />)
+              ? temaer.map((t, i) => <Temarad key={t.id} tema={t} i={i} fremdrift={fremdrift} visPremium={visPremium} />)
               : Array.from({ length: fag.antallTemaer }, (_, i) => (
-                  <li key={i} aria-hidden="true" className="flex min-h-[4.25rem] items-center gap-4 border-t border-border first:border-border-strong">
-                    <Prikk prosent={0} stor />
+                  <li key={i} aria-hidden="true" className="grid min-h-[4.25rem] grid-cols-[1.75rem_minmax(0,1fr)] items-center gap-2 border-t border-border first:border-border-strong">
+                    <Nummer>{i + 1}</Nummer>
                     <span className="h-5 w-2/3 animate-pulse rounded bg-sunken" />
                   </li>
                 ))}
@@ -127,29 +132,37 @@ export function Fagside({
   );
 }
 
+// Plassen foran temanavnet: nummeret i rekka, eller et ikon.
+const Nummer = ({ children }: { children: React.ReactNode }) => (
+  <span aria-hidden="true" className="flex text-[15px] font-medium text-muted tabular-nums">
+    {children}
+  </span>
+);
+
 function Temarad({
   tema: t,
   i,
-  inn,
   fremdrift,
   visPremium,
 }: {
   tema: TemaIFag;
   i: number;
-  inn: string;
   fremdrift: Record<string, Fremdrift> | undefined;
   visPremium: boolean;
 }) {
   const pst = prosentGjennomgatt(fremdrift?.[t.id]);
   const repetisjon = t.slug === REPETISJON;
   return (
-    <li className={repetisjon ? "mt-6 rounded-2xl bg-sunken" : "border-t border-border first:border-border-strong"}>
+    // Repetisjonen har egen flate som går litt utenfor, så innholdet flukter med radene over.
+    <li className={repetisjon ? "-mx-3 mt-5 rounded-2xl bg-sunken px-3" : "border-t border-border first:border-border-strong"}>
       <Link
         href={temaHref("/tema", t.id)}
-        className={`fv-rute group grid min-h-[4.25rem] grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-4 rounded-2xl py-4 ${repetisjon ? "px-5" : ""}`}
+        className="fv-rute group grid min-h-[4.25rem] grid-cols-[1.75rem_minmax(0,1fr)_auto] items-center gap-2 rounded-lg py-4"
       >
-        <span className={inn} style={rekkefolge(3 + i)}>
-          <Prikk prosent={pst} stor />
+        <span className="fv-inn" style={rekkefolge(3 + i)}>
+          <Nummer>
+            {repetisjon ? <Repeat size={18} /> : pst >= 100 ? <Check size={18} className="text-primary" /> : i + 1}
+          </Nummer>
         </span>
         <span className="fv-inn flex min-w-0 flex-col gap-1.5" style={rekkefolge(4 + i)}>
           <span lang="nb" className="break-words font-display text-[20px] sm:text-[22px] font-semibold leading-[1.2] tracking-[-0.01em]">
@@ -162,9 +175,9 @@ function Temarad({
             </span>
           )}
         </span>
-        <span className="fv-inn flex items-center gap-2.5 text-sm text-muted tabular-nums" style={rekkefolge(4 + i)}>
+        <span className="fv-inn flex items-center gap-2.5 pl-2 text-sm text-muted tabular-nums" style={rekkefolge(4 + i)}>
           {pst > 0 && (
-            <span>
+            <span className="font-semibold text-foreground">
               {pst} %<span className="sr-only"> gjennomgått</span>
             </span>
           )}

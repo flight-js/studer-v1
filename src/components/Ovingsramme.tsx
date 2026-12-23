@@ -33,7 +33,7 @@ export function useOvingsinnhold<T>(
   const tilbake = id ? temaHref("/tema", id) : "/fag";
 
   let tilstand: React.ReactNode = null;
-  if (!id) tilstand = <Feil tegn="sporsmal" tittel="Fant ikke temaet" tekst="Lenken mangler fag eller tema." />;
+  if (!id) tilstand = <Feil kort="ukjent" tittel="Fant ikke temaet" tekst="Lenken mangler fag eller tema." />;
   else if (tilgangLaster) tilstand = <Laster />;
   else if (!bruker) tilstand = <KreverInnlogging />;
   else if (!apen)

@@ -19,7 +19,7 @@ export default function RepeterPage() {
 
   let tilstand: React.ReactNode = null;
   if (laster) tilstand = <Laster />;
-  else if (!bruker) tilstand = <KreverInnlogging tittel="Logg inn for å repetere" tekst="Studer husker hva du bommet på, og tar det fram igjen når det er på tide." tegn="gjenta" />;
+  else if (!bruker) tilstand = <KreverInnlogging tittel="Logg inn for å repetere" tekst="Studer husker hva du bommet på, og tar det fram igjen når det er på tide." kort="repeter" />;
   else if (innhold.feil) tilstand = <Feil tekst="Fikk ikke hentet repetisjonen. Sjekk nettet og prøv igjen." href="/" lenketekst="Til startsiden" />;
   else if (innhold.laster) tilstand = <Laster tekst="Henter det du skal repetere" />;
 
@@ -41,7 +41,7 @@ export default function RepeterPage() {
         <>
           <Ovingstopp tilbake="/" avsluttTekst="Avslutt repetisjonen" />
           <Tilstandsside
-            tegn="hake"
+            kort="repeter"
             tittel="Ingenting å repetere nå"
             tekst="Når du øver, husker Studer hva du kan og hva du bommer på. Det dukker opp her når det er på tide å ta det igjen."
           >

@@ -8,6 +8,6 @@ import { useAuth } from "@/lib/auth";
 export default function KonkurransePage() {
   const { bruker, laster } = useAuth();
   if (laster) return <Ramme><Laster /></Ramme>;
-  if (!bruker) return <Ramme><KreverInnlogging tittel="Logg inn for å være med" tekst="Med en gratis konto samler du poeng når du øver, og kan være med på rangeringene." tegn="pokal" /></Ramme>;
+  if (!bruker) return <Ramme><KreverInnlogging tittel="Logg inn for å være med" tekst="Med en gratis konto samler du poeng når du øver, og kan være med på rangeringene." kort="konkurranse" /></Ramme>;
   return <Konkurranseside brukerId={bruker.id} />;
 }

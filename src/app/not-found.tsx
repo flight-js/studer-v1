@@ -11,7 +11,7 @@ export default function NotFound() {
         </Link>
       </header>
       <Tilstandsside
-        tegn="404"
+        kort="404"
         tittel="Denne siden står ikke i pensum"
         tekst="Lenken kan være feil, eller siden er flyttet. Gå tilbake og velg fag derfra."
       >

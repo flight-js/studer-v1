@@ -96,7 +96,7 @@ function Tema() {
       <div className="flex flex-col flex-1">
         <AppBar back="/notater" backLabel="Egne notater" />
         {egen.feil ? (
-          <Feil tegn="sporsmal" tittel="Fant ikke temaet" tekst="Temaet kan være slettet." href="/notater" lenketekst="Til egne notater" />
+          <Feil kort="ukjent" tittel="Fant ikke temaet" tekst="Temaet kan være slettet." href="/notater" lenketekst="Til egne notater" />
         ) : !egen.tema ? (
           <Laster />
         ) : egen.tema.status === "lager" ? (
@@ -112,7 +112,7 @@ function Tema() {
     return (
       <div className="flex flex-col flex-1">
         <AppBar back="/fag" backLabel="Fag" />
-        <Feil tegn="sporsmal" tittel="Fant ikke temaet" tekst="Lenken kan være feil, eller temaet er flyttet. Velg fag og tema på nytt." />
+        <Feil kort="ukjent" tittel="Fant ikke temaet" tekst="Lenken kan være feil, eller temaet er flyttet. Velg fag og tema på nytt." />
       </div>
     );
   }

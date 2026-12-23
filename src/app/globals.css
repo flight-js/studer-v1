@@ -1065,43 +1065,26 @@ html:not(.har-okt):has([data-forside]) body {
   color: var(--background);
 }
 
-/* Fagsiden (app/fag). Én prikk per tema: --p er hvor mye av den som er fylt. */
-.fv-prikk {
+/* Fagsiden (app/fag). Streken under et fag: --p er hvor mye som er gjennomgått. */
+.fv-strek {
   display: block;
-  flex: none;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  box-shadow: inset 0 0 0 var(--strek, 1.25px) var(--ring, color-mix(in oklab, var(--foreground) 32%, transparent));
-  background: linear-gradient(to top, var(--primary) calc(var(--p) * 100%), transparent 0);
+  width: 100%;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 99px;
+  background: color-mix(in oklab, var(--foreground) 14%, transparent);
+  transition: opacity 400ms ease;
 }
-.fv-prikkrad {
-  display: grid;
-  grid-template-columns: repeat(var(--smal), auto);
-  justify-content: start;
-  gap: 4.5px;
+.fv-strek:not([data-strek]) {
+  opacity: 0;
 }
-@media (min-width: 640px) {
-  .fv-prikkrad {
-    grid-template-columns: repeat(var(--bred), auto);
-  }
-}
-@media (max-width: 389px) {
-  .fv-prikkrad {
-    gap: 3px;
-  }
-  .fv-prikkrad .fv-prikk {
-    width: 8px;
-    height: 8px;
-  }
-}
-.fv-prikk-stor {
-  --strek: 1.75px;
-  width: 18px;
-  height: 18px;
-}
-.fv-prikk[data-begynt] {
-  --ring: var(--primary);
+.fv-strek > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--primary);
+  transform: translateX(calc((var(--p) - 1) * 100%));
+  transition: transform 900ms var(--ease-out-soft);
 }
 /* Rutene og radene kommer etter hverandre, men aldri så sent at man må vente. */
 .fv-inn {
@@ -1114,87 +1097,197 @@ html:not(.har-okt):has([data-forside]) body {
     transform: translate3d(0, 14px, 0);
   }
 }
-/* Prikkbildet (components/Prikkbilde.tsx): --pb er avstanden mellom prikkene,
-   alltid hele piksler, så ringene og de fylte prikkene ligger oppå hverandre. */
-:root {
-  --pb: 20px;
-}
-@media (min-width: 380px) and (min-height: 700px) {
-  :root {
-    --pb: 23px;
-  }
-}
-@media (min-width: 640px) {
-  :root {
-    --pb: 28px;
-  }
-}
-@media (max-height: 600px) {
-  :root {
-    --pb: 16px;
-  }
-}
-.pb {
-  --pb-farge: var(--primary);
-  --pb-ring: color-mix(in oklab, var(--foreground) 17%, transparent);
+/* Kortviften (components/Kortvifte.tsx): tre flashcards på sidene for innlogging,
+   feil og 404. --h er høyden på ett kort og følger plassen viften får. Alt annet
+   regnes ut fra den, så forholdene er like på alle skjermer. Kortene er lyst
+   papir i alle temaer, som notatkortene på natt-flatene. */
+.kv {
   position: relative;
-  overflow: hidden;
 }
-.pb-natt .pb {
-  --pb-farge: var(--merke);
-  --pb-ring: color-mix(in oklab, var(--background) 20%, transparent);
+/* Eget lag: høyden på selve .kv er ikke kjent før flex har fordelt plassen. */
+.kv-rom {
+  position: absolute;
+  inset: 10px 0 0;
+  container-type: size;
+  display: grid;
+  place-items: center;
 }
-.pb-maske {
+.kv-bunke {
+  --h: min(100cqh / 1.62, 62cqw, 290px);
+  --vipp: -1.5deg;
+  position: relative;
+  width: calc(var(--h) * 1.28);
+  height: calc(var(--h) * 1.42);
+  border-radius: calc(var(--h) * 0.1);
+  -webkit-tap-highlight-color: transparent;
+}
+.kv-kort {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--h);
+  perspective: 1200px;
+  transition: transform 560ms var(--ease-out-soft);
+  animation: kv-del 980ms backwards;
+}
+.kv-kort[data-plass="0"] {
+  z-index: 3;
+  transform: rotate(var(--vipp));
+}
+.kv-kort[data-plass="1"] {
+  z-index: 2;
+  transform: translate3d(0, -21%, 0) rotate(3deg);
+}
+.kv-kort[data-plass="2"] {
+  z-index: 1;
+  transform: translate3d(0, -42%, 0) rotate(-4deg);
+}
+@media (hover: hover) {
+  .kv-bunke:hover {
+    --vipp: 0deg;
+  }
+}
+/* Lite plass (de minste telefonene): mindre vinkel, så fagnavnene ikke dekkes. */
+@container (max-height: 260px) {
+  .kv-kort[data-plass="1"] {
+    transform: translate3d(0, -21%, 0) rotate(1.6deg);
+  }
+  .kv-kort[data-plass="2"] {
+    transform: translate3d(0, -42%, 0) rotate(-2.4deg);
+  }
+}
+/* Bunken legges ned, og så skyves de bakerste opp. */
+@keyframes kv-del {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 16%, 0) scale(0.95);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  42% {
+    opacity: 1;
+    transform: rotate(-1.5deg);
+    animation-timing-function: cubic-bezier(0.34, 1.35, 0.64, 1);
+  }
+}
+/* Det snudde kortet kastes til side, og kommer fram igjen bakerst i bunken. */
+.kv-bunke[data-rort] .kv-kort {
+  animation: none;
+}
+.kv-bunke .kv-kort[data-kastet] {
+  animation: kv-kast 700ms;
+}
+@keyframes kv-kast {
+  0% {
+    z-index: 4;
+    opacity: 1;
+    transform: rotate(-1.5deg);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.7, 0.6);
+  }
+  27% {
+    opacity: 1;
+  }
+  44% {
+    z-index: 4;
+    opacity: 0;
+    transform: translate3d(82%, -8%, 0) rotate(14deg);
+  }
+  45% {
+    z-index: 0;
+    opacity: 0;
+    transform: translate3d(0, -14%, 0);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  60% {
+    opacity: 1;
+  }
+}
+.kv-snu {
+  display: block;
+  position: relative;
+  height: 100%;
+  border-radius: calc(var(--h) * 0.1);
+  transform-style: preserve-3d;
+  transition: transform 520ms var(--ease-out-soft);
+}
+.kv-snu[data-snudd] {
+  transform: rotateY(180deg);
+}
+/* Snus tilbake mens det ikke synes. */
+.kv-kort[data-kastet] .kv-snu:not([data-snudd]) {
+  transition: transform 0s 312ms;
+}
+.kv-flate {
   position: absolute;
   inset: 0;
-  -webkit-mask-image: radial-gradient(ellipse 62% 60% at center, #000 35%, transparent);
-  mask-image: radial-gradient(ellipse 62% 60% at center, #000 35%, transparent);
-  animation: ton-inn 900ms ease-out both;
-}
-.pb-felt,
-.pb-ringer {
-  position: absolute;
-  left: calc(50% - var(--pb) * var(--kolonner) / 2);
-  top: calc(50% - var(--pb) * var(--rader) / 2);
-  width: calc(var(--pb) * var(--kolonner));
-  height: calc(var(--pb) * var(--rader));
-}
-.pb-ringer {
-  --r: calc(var(--pb) * 0.31);
-  background: radial-gradient(
-      circle at center,
-      transparent calc(var(--r) - 1.6px),
-      var(--pb-ring) calc(var(--r) - 1.1px),
-      var(--pb-ring) calc(var(--r) - 0.4px),
-      transparent var(--r)
-    )
-    0 0 / var(--pb) var(--pb);
-}
-.pb-felt {
   display: grid;
-  grid-template: repeat(var(--rader), var(--pb)) / repeat(var(--kolonner), var(--pb));
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  justify-items: center;
+  align-items: center;
+  padding: calc(var(--h) * 0.065) calc(var(--h) * 0.1);
+  border-radius: inherit;
+  background: #fffdf9;
+  color: var(--pa-merke);
+  text-align: center;
+  box-shadow:
+    inset 0 0 0 1px rgba(60, 48, 30, 0.13),
+    0 10px 24px -14px rgba(20, 16, 30, 0.5);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
 }
-.pb-prikk,
-.pb-spor {
-  margin: 19%;
-  border-radius: 50%;
-  background: var(--pb-farge);
+.kv-bak {
+  background: #1b1a2e;
+  color: #f7f4ee;
+  transform: rotateY(180deg);
+  box-shadow:
+    inset 0 0 0 1px rgba(247, 244, 238, 0.2),
+    0 10px 24px -14px rgba(20, 16, 30, 0.5);
 }
-.pb-prikk {
-  animation: pb-fyll 560ms cubic-bezier(0.34, 1.4, 0.64, 1) both;
-  animation-delay: calc(180ms + var(--nr) * 38ms);
+.kv-lapp {
+  font-size: clamp(12px, var(--h) * 0.066, 16px);
+  font-weight: 500;
+  line-height: 1.3;
+  white-space: nowrap;
+  opacity: 0.68;
 }
-.pb-liten {
-  margin: 33%;
+.kv-fag {
+  font-size: min(clamp(12px, var(--h) * 0.066, 16px), var(--h) * 2.1 / var(--fagtegn));
 }
-.pb-spor {
-  background: color-mix(in oklab, var(--pb-farge) 55%, transparent);
-  pointer-events: none;
+.kv-hint {
+  font-size: clamp(11.5px, var(--h) * 0.058, 14px);
 }
-@keyframes pb-fyll {
-  from {
-    transform: scale(0);
-  }
+.kv-term,
+.kv-def {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+/* Aldri bredere enn kortet: --tegn er antall bokstaver i begrepet. */
+.kv-term {
+  font-size: min(max(var(--h) * 0.2, var(--h) * 1.05 / var(--tegn)), var(--h) * 1.9 / var(--tegn));
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  white-space: nowrap;
+}
+.kv-def {
+  font-size: calc(var(--h) * 0.094);
+  font-weight: 500;
+  line-height: 1.28;
+}
+.kv-term,
+.kv-hint {
+  transition: opacity 260ms ease;
+}
+.kv-kort:not([data-plass="0"]) :is(.kv-term, .kv-hint) {
+  opacity: 0;
+}
+.kv-bunke:focus-visible {
+  outline: none;
+}
+.kv-bunke:focus-visible [data-plass="0"] .kv-snu {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+}
+.fs-natt .kv-bunke:focus-visible [data-plass="0"] .kv-snu {
+  outline-color: var(--merke);
 }
 .fv-ro .fv-inn {
   animation: none;

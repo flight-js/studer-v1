@@ -1,17 +1,18 @@
 import Link from "next/link";
-import { Prikkrad } from "@/components/fag/Prikker";
+import { Strek } from "@/components/fag/Strek";
 import { delbart } from "@/lib/fagvalg";
 
 export type Oppslag = {
   id: string;
   href: string;
   navn: string;
-  // Prosent gjennomgått for hver prikk i raden.
-  prikker: number[];
+  // Hvor mye som er gjennomgått. Uten: ingen strek (trinnene).
+  prosent?: number;
   tekst: string;
 };
 
-// Fagene (eller trinnene) som et register: navnet stort, med sin egen prikkrad.
+// Fagene (eller trinnene) som et register: navnet stort, og en strek
+// under dem man har begynt på.
 // stig: rutene kommer etter hverandre. Av når man kommer tilbake fra et fag –
 // da er det fly() i flytt.ts som flytter dem.
 export function Fagregister({
@@ -49,7 +50,7 @@ export function Fagregister({
               e.preventDefault();
               velg(o.id, e.currentTarget);
             }}
-            className="fv-rute group flex h-full flex-col gap-3 rounded-lg pt-3.5 pb-6 sm:pt-4 sm:pb-8"
+            className="fv-rute group flex h-full flex-col rounded-lg pt-3.5 pb-5 sm:pt-4 sm:pb-7"
           >
             <span
               data-navn
@@ -60,8 +61,8 @@ export function Fagregister({
             >
               <span className="fs-merk">{delbart(o.navn)}</span>
             </span>
-            <Prikkrad prosenter={o.prikker} />
-            <span data-tekst className="-mt-1 text-[13px] text-muted tabular-nums">{o.tekst}</span>
+            <span data-tekst className="mt-1.5 text-[13px] sm:text-sm text-muted tabular-nums">{o.tekst}</span>
+            {o.prosent !== undefined && <Strek prosent={o.prosent} className="mt-2.5" />}
           </Link>
         </li>
       ))}

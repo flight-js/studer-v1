@@ -14,7 +14,7 @@ import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { status } from "@/lib/fagvalg";
-import { hentKatalog, hentTrinnFremdrift, hentTrinnTemaer, prosentGjennomgatt } from "@/lib/pensum";
+import { hentKatalog, hentTrinnFremdrift, hentTrinnTemaer } from "@/lib/pensum";
 import { TIPS } from "@/lib/tips";
 import { useHent } from "@/lib/useHent";
 
@@ -39,7 +39,7 @@ const rullet = new Map<string, number>();
 let hilst = false;
 
 // Hvordan visningen kommer inn: «inn» = rutene og radene etter hverandre, «fly» =
-// navnet og prikkene flyr mellom faget og registeret, «ro» = står der med en gang
+// navnet og streken flyr mellom faget og registeret, «ro» = står der med en gang
 // (tilbake med sveip eller nettleserknappen, som har sin egen animasjon).
 type Ankomst = "inn" | "fly" | "ro";
 
@@ -111,7 +111,7 @@ function Fagvalg() {
   };
 
   // Etter et bytte mellom registeret og et fag: riktig plass på siden, fokus der
-  // eleven er, og så flyr navnet og prikkene dit de skal.
+  // eleven er, og så flyr navnet og streken dit de skal.
   const sted = trinn ? `${trinn.id}/${fag?.id ?? ""}` : null;
   useLayoutEffect(() => {
     const fra = forrige.current;
@@ -137,7 +137,7 @@ function Fagvalg() {
     rute?.querySelector("a")?.focus({ preventScroll: true });
     if (rute && flyr) {
       const andre = Array.from(el.querySelectorAll("[data-topp], [data-rute]")).filter((x) => x !== rute);
-      fly(rute, flyr, [...andre, ...rute.querySelectorAll("[data-tekst]")]);
+      fly(rute, flyr, andre);
     }
   }, [sted, trinn, fag]);
 
@@ -146,7 +146,7 @@ function Fagvalg() {
       <KreverInnlogging
         tittel="Logg inn for å se fagene"
         tekst="Det er gratis å lage konto. Da husker Studer hva du har øvd på, og hva du bør ta neste gang."
-        tegn="bok"
+        kort="fag"
       />
     );
   }
@@ -156,14 +156,12 @@ function Fagvalg() {
   const oppslag: Oppslag[] = trinn
     ? trinn.fag.map((f) => {
         const egne = temaer.data?.[f.id] ?? [];
-        const { iGang } = status(egne, fremdrift.data);
+        const { iGang, prosent } = status(egne, fremdrift.data);
         return {
           id: f.id,
           href: adresse(trinn.id, f.id),
           navn: f.navn,
-          prikker: Array.from({ length: f.antallTemaer }, (_, i) =>
-            egne[i] ? prosentGjennomgatt(fremdrift.data?.[egne[i].id]) : 0
-          ),
+          prosent: iGang ? Math.max(1, prosent) : 0,
           tekst: !f.antallTemaer ? "Kommer snart" : `${f.antallTemaer} temaer${iGang ? `, ${iGang} i gang` : ""}`,
         };
       })
@@ -171,7 +169,6 @@ function Fagvalg() {
         id: t.id,
         href: adresse(t.id),
         navn: t.navn,
-        prikker: [],
         tekst: `${t.fag.length} fag${t.id === profil?.trinn ? ", ditt trinn" : ""}`,
       }));
 
