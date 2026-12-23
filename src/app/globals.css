@@ -1119,6 +1119,16 @@ html:not(.har-okt):has([data-forside]) body {
   animation: none;
   opacity: 0;
 }
+/* Ferdig (Bevegelse.tsx): vanlig tekst uten masker og lag. */
+[data-ro] .fs-stig > span,
+[data-ord][data-ro] .ord-maske {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+[data-ro] .fs-stig > span > span,
+[data-ro] .fs-folg {
+  animation: none;
+}
 
 /* Overskrifter som kommer inn ord for ord. Hele teksten ligger i en sr-only-
    kopi; ordene er aria-hidden og synlige også uten JavaScript. */

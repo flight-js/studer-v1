@@ -7,6 +7,20 @@ import { useEffect } from "react";
 
 gsap.registerPlugin(ScrollTrigger);
 
+// Når de store ordene og teksten under har glidd på plass, tas masker og
+// animasjoner bort (data-ro i globals.css). Ellers ligger hvert ord igjen som
+// et eget lag, og Safari tegner dem litt etter hverandre når man ruller tilbake.
+function roEtterpaa(del: HTMLElement) {
+  const gaar = del
+    .getAnimations({ subtree: true })
+    .filter((a) => a instanceof CSSAnimation && ["fs-stig", "fs-folg", "ton-inn"].includes(a.animationName));
+  // Avbrytes de (delen gjøres klar på nytt), skal den ikke stilles i ro.
+  Promise.all(gaar.map((a) => a.finished)).then(
+    () => del.setAttribute("data-ro", ""),
+    () => {},
+  );
+}
+
 // Bevegelsene som går over hele forsiden: myk rulling (Lenis – den eneste
 // rullemotoren), overskrifter ord for ord, innslide av grupper, dybden mellom
 // flatene, menyfargen og lampelyset i avslutningen. Med «redusert bevegelse» står alt i sluttilstand
@@ -34,8 +48,19 @@ export function Bevegelse() {
         gsap.utils.toArray<HTMLElement>("[data-ord]", rot).forEach((h) => {
           const inn = { trigger: h, start: "top 86%", once: true };
           const ord = h.querySelectorAll(".ord");
-          gsap.from(ord, { y: "0.8em", duration: 1.5, ease: "expo.out", stagger: 0.055, scrollTrigger: inn });
           gsap.from(ord, { opacity: 0, duration: 0.75, ease: "sine.inOut", stagger: 0.055, scrollTrigger: inn });
+          gsap.from(ord, {
+            y: "0.8em",
+            duration: 1.5,
+            ease: "expo.out",
+            stagger: 0.055,
+            scrollTrigger: inn,
+            // Ferdig: rydd bort lag og masker, så overskriften står helt i ro.
+            onComplete: () => {
+              gsap.set(ord, { clearProps: "transform,opacity" });
+              h.setAttribute("data-ro", "");
+            },
+          });
         });
 
         gsap.utils.toArray<HTMLElement>("[data-vis-gruppe]", rot).forEach((g) => {
@@ -45,33 +70,58 @@ export function Bevegelse() {
             duration: 0.9,
             ease: "power3.out",
             stagger: 0.08,
+            clearProps: "transform,opacity,visibility",
             scrollTrigger: { trigger: g, start: "top 84%", once: true },
           });
         });
 
-        // Lampelyset i avslutningen følger musa, litt etter.
+        const hero = rot.querySelector<HTMLElement>(".fs-stig")?.closest("section");
+        if (hero) roEtterpaa(hero);
+
         const cta = rot.querySelector<HTMLElement>("[data-lampelys]");
 
         // Avslutningen speiler heroen: lyset brer seg rolig bak overskriften
-        // mens ordene glir opp av mørket (CSS-animasjonen starter da).
+        // mens ordene glir opp av mørket (CSS-animasjonen starter da). Når den
+        // er helt ute av bildet, gjøres den klar igjen, så den kommer likt inn
+        // hver gang. Er den så vidt synlig, røres den ikke.
         const slutt = cta?.querySelector<HTMLElement>(".fs-stig");
         const lys = cta?.querySelector<HTMLElement>("[data-lys]");
         const glod = cta?.querySelector<HTMLElement>("[data-glod]");
         if (cta && slutt && lys && glod) {
-          cta.setAttribute("data-vent", "");
-          gsap.set(lys, { opacity: 0 });
-          gsap.set(glod, { scale: 0.72 });
+          const lysOpp = gsap
+            .timeline({ paused: true })
+            .fromTo(lys, { opacity: 0 }, { opacity: 1, duration: 2.2, ease: "sine.inOut" }, 0)
+            .fromTo(glod, { scale: 0.72 }, { scale: 1, duration: 2.8, ease: "power2.out" }, 0);
+          // Berøringsskjermer har ingen mus å følge: der driver gløden sakte
+          // fram og tilbake, alltid fra midten.
+          const drift = window.matchMedia("(hover: none)").matches
+            ? gsap
+                .timeline({ repeat: -1, yoyo: true, paused: true, defaults: { duration: 4.5, ease: "sine.inOut" } })
+                .fromTo(glod, { x: 0, y: 0 }, { x: () => cta.offsetWidth * 0.2, y: () => -cta.offsetHeight * 0.12 })
+                .to(glod, { x: () => -cta.offsetWidth * 0.18, y: () => cta.offsetHeight * 0.1 })
+            : null;
+          const gjorKlar = () => {
+            cta.removeAttribute("data-ro");
+            cta.setAttribute("data-vent", "");
+            lysOpp.pause(0);
+            drift?.pause(0);
+          };
+          gjorKlar();
           ScrollTrigger.create({
             trigger: slutt,
             start: "top 74%",
-            once: true,
             onEnter: () => {
+              if (!cta.hasAttribute("data-vent")) return;
               cta.removeAttribute("data-vent");
-              gsap.to(lys, { opacity: 1, duration: 2.2, ease: "sine.inOut" });
-              gsap.to(glod, { scale: 1, duration: 2.8, ease: "power2.out" });
+              roEtterpaa(cta);
+              lysOpp.restart();
+              drift?.restart();
             },
           });
+          ScrollTrigger.create({ trigger: cta, start: "top bottom", onLeaveBack: gjorKlar });
         }
+
+        // Med mus følger lyset den, litt etter.
         let flyttGlod: ((e: PointerEvent) => void) | undefined;
         if (cta && glod) {
           const tilX = gsap.quickTo(glod, "x", { duration: 0.8, ease: "power3.out" });
@@ -83,26 +133,12 @@ export function Bevegelse() {
             tilY(e.clientY - b.top - b.height / 2);
           };
           cta.addEventListener("pointermove", flyttGlod);
-
-          // Berøringsskjermer har ingen mus å følge: der driver gløden sakte
-          // fram og tilbake mens avslutningen er synlig.
-          if (window.matchMedia("(hover: none)").matches) {
-            const drift = gsap
-              .timeline({ repeat: -1, yoyo: true, paused: true, defaults: { duration: 4.5, ease: "sine.inOut" } })
-              .to(glod, { x: () => cta.offsetWidth * 0.2, y: () => -cta.offsetHeight * 0.12 })
-              .to(glod, { x: () => -cta.offsetWidth * 0.18, y: () => cta.offsetHeight * 0.1 });
-            ScrollTrigger.create({
-              trigger: cta,
-              start: "top bottom",
-              end: "bottom top",
-              onToggle: (st) => (st.isActive ? drift.play() : drift.pause()),
-            });
-          }
         }
 
         return () => {
           if (cta && flyttGlod) cta.removeEventListener("pointermove", flyttGlod);
           cta?.removeAttribute("data-vent");
+          cta?.setAttribute("data-ro", "");
           gsap.ticker.remove(raf);
           gsap.ticker.lagSmoothing(500, 33);
           l.destroy();

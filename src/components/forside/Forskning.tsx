@@ -53,12 +53,19 @@ export function Forskning() {
           tall.textContent = `${Math.round(100 - p * (100 - maal))} %`;
         };
         sett(0);
+        // Bare framover: ordene som er glemt, blir borte når man ruller tilbake.
+        let kommet = 0;
+        const videre = (st: ScrollTrigger) => {
+          if (st.progress <= kommet) return;
+          kommet = st.progress;
+          sett(kommet);
+        };
         ScrollTrigger.create({
           trigger: gruppe,
           start: "top 74%",
           end: "top 36%",
-          onUpdate: (st) => sett(st.progress),
-          onRefresh: (st) => sett(st.progress),
+          onUpdate: videre,
+          onRefresh: videre,
         });
         return () => sett(1);
       });
@@ -77,9 +84,11 @@ export function Forskning() {
               <span className="sr-only">: {g.verdi} prosent husket en uke senere.</span>
               <span
                 aria-hidden="true"
-                className="font-display text-7xl sm:text-8xl font-semibold tracking-[-0.04em] leading-none tabular-nums whitespace-nowrap"
+                className="grid font-display text-7xl sm:text-8xl font-semibold tracking-[-0.04em] leading-none tabular-nums whitespace-nowrap"
               >
-                <span data-tall={g.verdi} data-ferdig="" className={g.uthevet ? "fs-strek" : "text-faint"}>
+                {/* Holder av plass til det bredeste tallet, så teksten ved siden av står stille. */}
+                <span className="invisible [grid-area:1/1]">100 %</span>
+                <span data-tall={g.verdi} data-ferdig="" className={`[grid-area:1/1] justify-self-end ${g.uthevet ? "fs-strek" : "text-faint"}`}>
                   {g.verdi} %
                 </span>
               </span>
