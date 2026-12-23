@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { Fragment, Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { AppBar } from "@/components/AppBar";
 import { Fagregister, type Oppslag } from "@/components/fag/Fagregister";
 import { Fagside } from "@/components/fag/Fagside";
@@ -9,6 +9,7 @@ import { fly, maal, type Overgang } from "@/components/fag/flytt";
 import { Bryter } from "@/components/forside/Bryter";
 import { Logo } from "@/components/Logo";
 import { Premiumkort } from "@/components/Las";
+import { Stigtittel } from "@/components/Stigtittel";
 import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import { useAuth, useTilgang } from "@/lib/auth";
@@ -144,7 +145,8 @@ function Fagvalg() {
     return (
       <KreverInnlogging
         tittel="Logg inn for å se fagene"
-        tekst="Du trenger en konto for å se fag, temaer og øvinger. Det er gratis å lage konto."
+        tekst="Det er gratis å lage konto. Da husker Studer hva du har øvd på, og hva du bør ta neste gang."
+        tegn="bok"
       />
     );
   }
@@ -196,7 +198,9 @@ function Fagvalg() {
         ) : (
           <div className="flex flex-col gap-9 sm:gap-12">
             <div data-topp className="flex flex-col gap-6 sm:gap-8">
-              <Overskrift animert={hils} />
+              <h1 className="text-[clamp(46px,14.4vw,88px)] font-semibold leading-[0.95] tracking-[-0.04em] text-balance">
+                <Stigtittel animert={hils}>Hva vil du øve på?</Stigtittel>
+              </h1>
               {trinn ? (
                 <Bryter
                   navn="Velg trinn"
@@ -225,30 +229,5 @@ function Fagvalg() {
 
       <Premiumkort neste={trinn ? adresse(trinn.id, fag?.id) : "/fag"} />
     </main>
-  );
-}
-
-const TITTEL = ["Hva", "vil", "du", "øve", "på?"];
-
-function Overskrift({ animert }: { animert: boolean }) {
-  return (
-    <h1 className="text-[clamp(46px,14.4vw,88px)] font-semibold leading-[0.95] tracking-[-0.04em] text-balance">
-      {animert ? (
-        <>
-          <span className="sr-only">{TITTEL.join(" ")}</span>
-          <span aria-hidden="true" className="fs-stig">
-            {TITTEL.map((ord, i) => (
-              <Fragment key={ord}>
-                <span>
-                  <span style={{ "--i": i } as React.CSSProperties}>{ord}</span>
-                </span>{" "}
-              </Fragment>
-            ))}
-          </span>
-        </>
-      ) : (
-        TITTEL.join(" ")
-      )}
-    </h1>
   );
 }

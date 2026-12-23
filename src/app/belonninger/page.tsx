@@ -8,6 +8,6 @@ import { useAuth } from "@/lib/auth";
 export default function BelonningerPage() {
   const { bruker, laster } = useAuth();
   if (laster) return <Ramme><Laster /></Ramme>;
-  if (!bruker) return <Ramme><KreverInnlogging /></Ramme>;
+  if (!bruker) return <Ramme><KreverInnlogging tittel="Logg inn for å se belønningene" tekst="Poengene du samler når du øver, kan du bytte i blant annet nye temaer og flammefarger." tegn="stjerne" /></Ramme>;
   return <Belonningsside brukerId={bruker.id} />;
 }

@@ -1,7 +1,11 @@
+"use client";
+
 import Link from "next/link";
 import { ArrowRight } from "@/components/icons";
+import { Prikkbilde, type Tegn } from "@/components/Prikkbilde";
+import { Stigtittel } from "@/components/Stigtittel";
 
-// Felles visninger for lasting, feil og innhold som krever innlogging.
+// Felles visninger for lasting, feil, tomme sider og innhold som krever innlogging.
 
 export function Laster({ tekst = "Henter innhold" }: { tekst?: string }) {
   return (
@@ -20,59 +24,118 @@ export function Laster({ tekst = "Henter innhold" }: { tekst?: string }) {
   );
 }
 
+export const hovedknapp =
+  "group trykk trykk-gul inline-flex min-h-13 items-center justify-center gap-2 rounded-xl bg-merke px-6 text-[15px] font-semibold text-pa-merke hover:bg-merke-dark";
+export const sideknapp =
+  "trykk inline-flex min-h-13 items-center justify-center rounded-xl border-[1.5px] border-border-strong bg-surface px-6 text-[15px] font-semibold text-foreground";
+
+export const Pil = () => (
+  <ArrowRight size={17} className="shrink-0 transition-transform duration-200 group-hover:translate-x-0.5" />
+);
+
+// Hel side med ett budskap: prikkbildet øverst (til høyre på store skjermer), så
+// overskriften, én setning og knappene nederst, der tommelen er.
+// natt: på de mørke flatene (.fs-natt), der tekstfargene er lyse.
+export function Tilstandsside({
+  tegn,
+  tittel,
+  tekst,
+  natt = false,
+  children,
+}: {
+  tegn: Tegn;
+  tittel: string;
+  tekst: string;
+  natt?: boolean;
+  children: React.ReactNode;
+}) {
+  return (
+    <main
+      id="innhold"
+      className={`flex-1 w-full max-w-5xl mx-auto flex flex-col px-5 sm:px-8 pb-12 lg:grid lg:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] lg:items-center lg:gap-10 lg:pb-0 ${
+        natt ? "pb-natt" : ""
+      }`}
+    >
+      <Prikkbilde
+        tegn={tegn}
+        className="-mx-5 sm:-mx-8 flex-1 min-h-[calc(13*var(--pb))] lg:order-2 lg:mx-0 lg:h-full lg:min-h-[calc(21*var(--pb))]"
+      />
+      <div className="flex flex-col items-start pt-2 lg:py-16">
+        <h1
+          className={`max-w-full break-words font-semibold tracking-[-0.035em] text-balance ${
+            tittel.length > 26
+              ? "text-[clamp(34px,10vw,60px)] leading-[1.02]"
+              : "text-[clamp(42px,12.4vw,76px)] leading-[0.98]"
+          }`}
+        >
+          <Stigtittel>{tittel}</Stigtittel>
+        </h1>
+        <p
+          className={`fv-inn mt-4 max-w-[40ch] text-[17px] sm:text-lg leading-relaxed ${natt ? "text-background/75" : "text-ink-soft"}`}
+          style={{ "--i": 6 } as React.CSSProperties}
+        >
+          {tekst}
+        </p>
+        <div className="fv-inn mt-7 flex w-full flex-wrap gap-3" style={{ "--i": 9 } as React.CSSProperties}>
+          {children}
+        </div>
+      </div>
+    </main>
+  );
+}
+
 export function Feil({
   tittel = "Noe gikk galt",
   tekst,
+  tegn = "nett",
   href = "/fag",
   lenketekst = "Til fagoversikten",
 }: {
   tittel?: string;
   tekst: string;
+  // «nett»: noe kunne ikke hentes, så det går an å prøve igjen.
+  tegn?: Tegn;
   href?: string;
   lenketekst?: string;
 }) {
+  const provIgjen = tegn === "nett";
   return (
-    <div className="flex-1 flex flex-col items-center justify-center gap-4 px-5 py-24 text-center rise">
-      <h1 className="font-display text-3xl font-semibold tracking-[-0.02em]">{tittel}</h1>
-      <p className="text-ink-soft max-w-[42ch]">{tekst}</p>
-      <Link
-        href={href}
-        className="mt-2 inline-flex items-center gap-2 border-[1.5px] border-border-strong px-5 py-3 rounded-xl text-sm font-semibold hover:border-foreground transition-[color,background-color,border-color,scale] active:scale-[0.98]"
-      >
+    <Tilstandsside tegn={tegn} tittel={tittel} tekst={tekst}>
+      {provIgjen && (
+        <button type="button" onClick={() => window.location.reload()} className={hovedknapp}>
+          Prøv igjen
+        </button>
+      )}
+      <Link href={href} className={provIgjen ? sideknapp : hovedknapp}>
         {lenketekst}
+        {!provIgjen && <Pil />}
       </Link>
-    </div>
+    </Tilstandsside>
   );
 }
 
 export function KreverInnlogging({
   tittel = "Logg inn for å øve",
-  tekst = "Du trenger en konto for å se flashcards, quiz og miniprøver i dette temaet.",
+  tekst = "Med en gratis konto kan du øve med flashcards, quiz og sammendrag i alle fag.",
+  tegn = "hake",
+  natt,
 }: {
   tittel?: string;
   tekst?: string;
+  tegn?: Tegn;
+  natt?: boolean;
 }) {
   const neste = typeof window === "undefined" ? "/fag" : window.location.pathname + window.location.search;
   const q = `?neste=${encodeURIComponent(neste)}`;
   return (
-    <div className="flex-1 flex flex-col items-center justify-center gap-5 px-5 py-24 text-center rise">
-      <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-[-0.02em]">{tittel}</h1>
-      <p className="text-lg text-ink-soft max-w-[40ch]">{tekst}</p>
-      <div className="flex flex-wrap justify-center gap-3 mt-1">
-        <Link
-          href={`/registrer${q}`}
-          className="group inline-flex items-center gap-2 bg-primary text-white px-5 py-3.5 rounded-xl text-sm font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98]"
-        >
-          Lag konto
-          <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-0.5" />
-        </Link>
-        <Link
-          href={`/logg-inn${q}`}
-          className="inline-flex items-center border-[1.5px] border-border-strong px-5 py-3.5 rounded-xl text-sm font-semibold hover:border-foreground transition-[color,background-color,border-color,scale] active:scale-[0.98]"
-        >
-          Logg inn
-        </Link>
-      </div>
-    </div>
+    <Tilstandsside tegn={tegn} tittel={tittel} tekst={tekst} natt={natt}>
+      <Link href={`/registrer${q}`} className={`${hovedknapp} grow sm:grow-0`}>
+        Lag gratis konto
+        <Pil />
+      </Link>
+      <Link href={`/logg-inn${q}`} className={`${sideknapp} max-[359px]:w-full`}>
+        Logg inn
+      </Link>
+    </Tilstandsside>
   );
 }

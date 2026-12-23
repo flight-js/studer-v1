@@ -65,7 +65,7 @@ function Velkommen() {
   }
 
   if (laster || (bruker && medNavn === null)) return <Ramme neste={neste}><Laster /></Ramme>;
-  if (!bruker) return <Ramme neste={neste}><KreverInnlogging /></Ramme>;
+  if (!bruker) return <Ramme neste={neste}><KreverInnlogging tittel="Logg inn først" tekst="Så velger du trinn og kommer i gang." natt /></Ramme>;
 
   // Skole og rangering bare når konkurransen er satt opp (eller under utvikling).
   const k = konkurranse.data;

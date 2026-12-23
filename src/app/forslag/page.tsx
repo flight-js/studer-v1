@@ -16,7 +16,7 @@ export default function ForslagPage() {
       {laster ? (
         <Laster />
       ) : !bruker ? (
-        <KreverInnlogging tittel="Logg inn for å sende forslag" tekst="Du trenger en konto for å sende oss forslag." />
+        <KreverInnlogging tittel="Logg inn for å sende forslag" tekst="Du trenger en konto for å sende oss forslag." tegn="boble" />
       ) : (
         <Skjema />
       )}

@@ -45,7 +45,7 @@ export default function KontoPage() {
       ) : laster ? (
         <Laster tekst="Henter kontoen" />
       ) : !bruker ? (
-        <KreverInnlogging tittel="Logg inn" tekst="Logg inn for å se kontoen din." />
+        <KreverInnlogging tittel="Logg inn for å se kontoen din" tekst="Her finner du profilen din, abonnementet og innstillingene." tegn="person" />
       ) : (
         <main id="innhold" className="px-5 sm:px-8 pt-10 pb-20 flex flex-col gap-10 max-w-2xl w-full mx-auto rise">
           <div className="flex flex-col gap-2">

@@ -2,10 +2,9 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { ArrowRight } from "@/components/icons";
 import { Repeterrunde } from "@/components/ovinger/Repeterrunde";
 import { Ovingstopp } from "@/components/Ovingsramme";
-import { Feil, KreverInnlogging, Laster } from "@/components/Tilstand";
+import { Feil, hovedknapp, KreverInnlogging, Laster, Pil, Tilstandsside } from "@/components/Tilstand";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { hentRepetisjon } from "@/lib/minne";
 import { useHent } from "@/lib/useHent";
@@ -20,7 +19,7 @@ export default function RepeterPage() {
 
   let tilstand: React.ReactNode = null;
   if (laster) tilstand = <Laster />;
-  else if (!bruker) tilstand = <KreverInnlogging />;
+  else if (!bruker) tilstand = <KreverInnlogging tittel="Logg inn for å repetere" tekst="Studer husker hva du bommet på, og tar det fram igjen når det er på tide." tegn="gjenta" />;
   else if (innhold.feil) tilstand = <Feil tekst="Fikk ikke hentet repetisjonen. Sjekk nettet og prøv igjen." href="/" lenketekst="Til startsiden" />;
   else if (innhold.laster) tilstand = <Laster tekst="Henter det du skal repetere" />;
 
@@ -41,24 +40,16 @@ export default function RepeterPage() {
       ) : (
         <>
           <Ovingstopp tilbake="/" avsluttTekst="Avslutt repetisjonen" />
-          <main id="innhold" className="flex-1 flex flex-col items-center justify-center gap-6 px-5 py-16 text-center">
-            <div className="w-full max-w-md flex flex-col items-center gap-5 rise">
-              <h1 className="font-display text-4xl sm:text-5xl font-semibold tracking-[-0.025em]">
-                Ingenting å repetere nå
-              </h1>
-              <p className="text-lg text-ink-soft">
-                Når du øver med flashcards, quiz og miniprøver, husker Studer hva du kan og hva du bommer på. Det dukker
-                opp her når det er på tide å ta det igjen.
-              </p>
-              <Link
-                href="/fag"
-                className="mt-2 inline-flex items-center gap-2 bg-primary text-white px-5 py-3.5 rounded-xl text-sm font-semibold hover:bg-primary-dark transition-[color,background-color,border-color,scale] active:scale-[0.98]"
-              >
-                Velg noe å øve på
-                <ArrowRight size={16} />
-              </Link>
-            </div>
-          </main>
+          <Tilstandsside
+            tegn="hake"
+            tittel="Ingenting å repetere nå"
+            tekst="Når du øver, husker Studer hva du kan og hva du bommer på. Det dukker opp her når det er på tide å ta det igjen."
+          >
+            <Link href="/fag" className={hovedknapp}>
+              Velg noe å øve på
+              <Pil />
+            </Link>
+          </Tilstandsside>
         </>
       )}
     </div>

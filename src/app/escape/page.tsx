@@ -42,6 +42,7 @@ function EscapeInnhold() {
       <>
         <Ovingstopp tilbake={tilbake} avsluttTekst="Tilbake" />
         <Feil
+          tegn="sporsmal"
           tittel="Escape room finnes ikke her"
           tekst="Escape room bygger et huskepalass av begrepene i ett tema i et fag. Velg et tema for å spille."
           href={tilbake}

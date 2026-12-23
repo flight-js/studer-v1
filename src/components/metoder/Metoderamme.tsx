@@ -47,7 +47,7 @@ export function Metoderamme({
   let innhold: React.ReactNode;
   if (laster || tilgangLaster) innhold = <Laster />;
   else if (!bruker)
-    innhold = <KreverInnlogging tittel={`Logg inn for å bruke ${m.navn}`} tekst="Studiemetodene er med i Premium." />;
+    innhold = <KreverInnlogging tittel={`Logg inn for å bruke ${m.navn}`} tekst="Studiemetodene er med i Premium." tegn="timeglass" />;
   else if (!premium)
     innhold = (
       <KreverPremium

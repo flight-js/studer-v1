@@ -1114,6 +1114,88 @@ html:not(.har-okt):has([data-forside]) body {
     transform: translate3d(0, 14px, 0);
   }
 }
+/* Prikkbildet (components/Prikkbilde.tsx): --pb er avstanden mellom prikkene,
+   alltid hele piksler, så ringene og de fylte prikkene ligger oppå hverandre. */
+:root {
+  --pb: 20px;
+}
+@media (min-width: 380px) and (min-height: 700px) {
+  :root {
+    --pb: 23px;
+  }
+}
+@media (min-width: 640px) {
+  :root {
+    --pb: 28px;
+  }
+}
+@media (max-height: 600px) {
+  :root {
+    --pb: 16px;
+  }
+}
+.pb {
+  --pb-farge: var(--primary);
+  --pb-ring: color-mix(in oklab, var(--foreground) 17%, transparent);
+  position: relative;
+  overflow: hidden;
+}
+.pb-natt .pb {
+  --pb-farge: var(--merke);
+  --pb-ring: color-mix(in oklab, var(--background) 20%, transparent);
+}
+.pb-maske {
+  position: absolute;
+  inset: 0;
+  -webkit-mask-image: radial-gradient(ellipse 62% 60% at center, #000 35%, transparent);
+  mask-image: radial-gradient(ellipse 62% 60% at center, #000 35%, transparent);
+  animation: ton-inn 900ms ease-out both;
+}
+.pb-felt,
+.pb-ringer {
+  position: absolute;
+  left: calc(50% - var(--pb) * var(--kolonner) / 2);
+  top: calc(50% - var(--pb) * var(--rader) / 2);
+  width: calc(var(--pb) * var(--kolonner));
+  height: calc(var(--pb) * var(--rader));
+}
+.pb-ringer {
+  --r: calc(var(--pb) * 0.31);
+  background: radial-gradient(
+      circle at center,
+      transparent calc(var(--r) - 1.6px),
+      var(--pb-ring) calc(var(--r) - 1.1px),
+      var(--pb-ring) calc(var(--r) - 0.4px),
+      transparent var(--r)
+    )
+    0 0 / var(--pb) var(--pb);
+}
+.pb-felt {
+  display: grid;
+  grid-template: repeat(var(--rader), var(--pb)) / repeat(var(--kolonner), var(--pb));
+}
+.pb-prikk,
+.pb-spor {
+  margin: 19%;
+  border-radius: 50%;
+  background: var(--pb-farge);
+}
+.pb-prikk {
+  animation: pb-fyll 560ms cubic-bezier(0.34, 1.4, 0.64, 1) both;
+  animation-delay: calc(180ms + var(--nr) * 38ms);
+}
+.pb-liten {
+  margin: 33%;
+}
+.pb-spor {
+  background: color-mix(in oklab, var(--pb-farge) 55%, transparent);
+  pointer-events: none;
+}
+@keyframes pb-fyll {
+  from {
+    transform: scale(0);
+  }
+}
 .fv-ro .fv-inn {
   animation: none;
 }

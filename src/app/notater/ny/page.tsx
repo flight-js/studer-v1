@@ -17,7 +17,7 @@ export default function NyttFraNotaterPage() {
       {laster || tilgangLaster ? (
         <Laster />
       ) : !bruker ? (
-        <KreverInnlogging tittel="Logg inn for å øve med notatene dine" tekst="Du trenger en konto for å lage øvinger av egne notater." />
+        <KreverInnlogging tittel="Logg inn for å øve med notatene dine" tekst="Ta bilde av notatene, så lager Studer øvinger av dem. Egne notater er med i Premium." tegn="notat" />
       ) : !premium ? (
         <KreverPremium
           tittel="Øv med egne notater med Premium"

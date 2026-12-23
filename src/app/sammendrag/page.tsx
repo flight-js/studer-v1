@@ -9,7 +9,7 @@ import { PremiumTilbud, useTilPremium } from "@/components/Las";
 import { Sammendragtekst } from "@/components/ovinger/Sammendragtekst";
 import { useOvingsinnhold } from "@/components/Ovingsramme";
 import { Tankekart } from "@/components/Tankekart";
-import { Feil, Laster } from "@/components/Tilstand";
+import { Laster, sideknapp } from "@/components/Tilstand";
 import { Tips } from "@/components/Tips";
 import { useAuth, useTilgang } from "@/lib/auth";
 import { hentBegreper, hentFlashcards, hentSammendrag, hentTankekart, hentTema, temaHref } from "@/lib/pensum";
@@ -118,7 +118,12 @@ function Sammendrag() {
                     tekst={`Se hele «${data.tema.navn}» på ett blikk, trykk på et begrep for forklaringen og test deg selv gren for gren. Sammendraget, flashcardsene og quizen er gratis.`}
                   />
                 ) : kart.feil ? (
-                  <Feil tekst="Fikk ikke hentet tankekartet. Sjekk nettet og prøv igjen." />
+                  <div className="flex flex-col items-start gap-5 border-t border-border-strong pt-6">
+                    <p className="text-lg text-ink-soft">Fikk ikke hentet tankekartet. Sjekk nettet og prøv igjen.</p>
+                    <button type="button" onClick={() => window.location.reload()} className={sideknapp}>
+                      Prøv igjen
+                    </button>
+                  </div>
                 ) : !kart.data ? (
                   <Laster />
                 ) : (
