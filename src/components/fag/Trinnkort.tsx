@@ -52,7 +52,7 @@ export function Trinnkort({
       <span aria-hidden="true" data-kant className="ks-kant" />
       <div data-flate className="ks-flate" />
 
-      <div data-topp className="ks-hode">
+      <div data-topp data-ditt={ditt || undefined} className="ks-hode">
         <h1
           id="trinn-navn"
           data-navn
@@ -100,7 +100,7 @@ export function Trinnkort({
                     <span className="fs-merk">{delbart(r.navn)}</span>
                   </span>
                   <span data-tekst className="flex shrink-0 items-center gap-1.5 text-sm text-muted">
-                    {r.kommer ? "Kommer snart" : r.prosent > 0 && <span className="font-semibold text-primary">{r.prosent} %</span>}
+                    {r.kommer ? "Kommer snart" : r.prosent > 0 && <span className="font-semibold text-(--kort-tall)">{r.prosent} %</span>}
                     <ChevronRight size={18} className="-mr-1 text-faint transition-[translate,color] duration-200 group-hover:translate-x-0.5 group-hover:text-foreground" />
                   </span>
                 </Link>

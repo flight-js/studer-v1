@@ -801,7 +801,8 @@ html:not(.har-okt):has([data-forside]) body {
 }
 /* I mørk modus er teksten lys, så streken må være svakere for at den skal
    kunne leses over den. */
-:root[data-tema="mork"] .fs-merk {
+:root[data-tema="mork"] .fs-merk,
+:root:is([data-premium="nordlys"], [data-premium="havdyp"], [data-premium="skog"], [data-premium="galakse"]) .fs-merk {
   background-image: linear-gradient(rgba(246, 224, 94, 0.32), rgba(246, 224, 94, 0.32));
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1081,27 +1082,40 @@ html:not(.har-okt):has([data-forside]) body {
   }
 }
 /* Kortstokken (components/fag/Kortstokk.tsx og Trinnkort.tsx): trinnene som en
-   bunke kort, og kortet man har tatt opp. Kortene er lyst papir i alle temaer,
-   så de har fargene fra lys modus. De lyse premiumtemaene har sine egne. */
+   bunke kort, og kortet man har tatt opp. Lyst papir i de lyse temaene, og mørke
+   kort i temaets egne farger i de mørke. --papir er kortet fremst i bunken og
+   --papir-bak det bakerste (Kortstokk.tsx blander dem), --papir-flate er flaten
+   under fagene. */
 .ks-papir {
   --papir: var(--surface);
   --papir-bak: var(--border-strong);
+  --papir-flate: var(--surface);
+  --papir-kant: rgb(60 48 30 / 0.12);
   --kortskygge: 0 -8px 18px -12px rgb(60 48 30 / 0.35);
+  --kort-tall: var(--primary);
+  /* Hvor lyse de to kortene som stikker opp bak det åpne, er. */
+  --kant-foran: 74%;
+  --kant-bak: 40%;
   color: var(--foreground);
 }
-:root:not([data-premium="solnedgang"], [data-premium="sakura"]) .ks-papir {
-  --surface: #fffdf9;
-  --sunken: #efeae0;
-  --foreground: #1b1a2e;
-  --ink-soft: #46434f;
-  --muted: #6b6760;
-  --faint: #938e84;
-  --border: #e4ded2;
-  --primary: #2c4bd4;
+:root:not([data-premium]) .ks-papir {
   --papir-bak: #b9ad94;
 }
-:root[data-tema="mork"] .ks-papir .fs-merk {
-  background-image: linear-gradient(var(--merke), var(--merke));
+:root[data-tema="mork"]:not([data-premium]) .ks-papir,
+:root:is([data-premium="nordlys"], [data-premium="havdyp"], [data-premium="skog"], [data-premium="galakse"]) .ks-papir {
+  --papir: color-mix(in oklab, var(--surface) 42%, var(--border-strong));
+  --papir-bak: color-mix(in oklab, var(--surface) 88%, var(--background));
+  --papir-kant: color-mix(in oklab, var(--foreground) 11%, transparent);
+  --kortskygge: 0 -10px 22px -12px rgb(0 0 0 / 0.6);
+  --kort-tall: var(--primary-dark);
+  --kant-foran: 100%;
+  --kant-bak: 72%;
+}
+/* Elevens eget trinn er gult i alle temaer, så skriften på det er alltid mørk. */
+.ks-kort[data-ditt],
+.ks-hode[data-ditt] {
+  --foreground: var(--pa-merke);
+  color: var(--pa-merke);
 }
 /* --synlig er stripen man ser av kortet. Resten av det ligger bak kortet foran. */
 .ks-bunke > li,
@@ -1140,7 +1154,7 @@ html:not(.har-okt):has([data-forside]) body {
   border-radius: 1.5rem;
   background: var(--farge);
   box-shadow:
-    inset 0 0 0 1px rgb(60 48 30 / 0.12),
+    inset 0 0 0 1px var(--papir-kant),
     var(--kortskygge);
 }
 .ks-kort[data-sist]::before {
@@ -1194,19 +1208,19 @@ html:not(.har-okt):has([data-forside]) body {
 }
 .ks-flate {
   inset: 0;
-  background: var(--papir);
-  box-shadow: inset 0 0 0 1px rgb(60 48 30 / 0.12);
+  background: var(--papir-flate);
+  box-shadow: inset 0 0 0 1px var(--papir-kant);
 }
 /* To av kortene i bunken stikker opp bak det åpne. */
 .ks-kant {
   inset: -0.65rem 0.8rem auto;
   height: 3rem;
-  background: color-mix(in oklab, var(--papir) 74%, var(--papir-bak));
-  box-shadow: inset 0 0 0 1px rgb(60 48 30 / 0.12);
+  background: color-mix(in oklab, var(--papir) var(--kant-foran), var(--papir-bak));
+  box-shadow: inset 0 0 0 1px var(--papir-kant);
 }
 .ks-kant:first-child {
   inset: -1.25rem 1.7rem auto;
-  background: color-mix(in oklab, var(--papir) 40%, var(--papir-bak));
+  background: color-mix(in oklab, var(--papir) var(--kant-bak), var(--papir-bak));
 }
 .ks-hode {
   display: flex;
@@ -1217,7 +1231,7 @@ html:not(.har-okt):has([data-forside]) body {
   padding: 1rem 1rem 1rem 1.375rem;
   border-radius: 1.5rem 1.5rem 0 0;
   background: var(--farge);
-  box-shadow: inset 0 0 0 1px rgb(60 48 30 / 0.12);
+  box-shadow: inset 0 0 0 1px var(--papir-kant);
 }
 .ks-bytt {
   background: color-mix(in oklab, var(--foreground) 9%, transparent);
