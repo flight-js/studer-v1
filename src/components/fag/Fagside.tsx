@@ -66,7 +66,7 @@ export function Fagside({
           data-navn
           tabIndex={-1}
           lang="nb"
-          className={`relative z-10 mt-3 max-w-full break-words font-semibold tracking-[-0.035em] outline-none ${inn} ${
+          className={`mt-3 max-w-full break-words font-semibold tracking-[-0.035em] outline-none ${inn} ${
             fag.navn.length > 22
               ? "text-[clamp(34px,10.4vw,56px)] leading-[1.02]"
               : "text-[clamp(46px,14vw,80px)] leading-[0.96]"

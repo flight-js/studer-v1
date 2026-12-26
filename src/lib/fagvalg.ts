@@ -32,6 +32,20 @@ export function status(temaer: Tema[], fremdrift: Alle) {
   };
 }
 
+// Fagene slik de står på kortet: de eleven har begynt på først, med det som ble
+// øvd på sist øverst. Resten i samme rekkefølge som i katalogen.
+export function begyntForst<F extends { id: string }>(fag: F[], temaer: Record<string, Tema[]> | undefined, fremdrift: Alle): F[] {
+  const sist = new Map(
+    fag.map((f) => [
+      f.id,
+      (temaer?.[f.id] ?? [])
+        .flatMap((t) => (prosentGjennomgatt(fremdrift?.[t.id]) > 0 ? Object.values(fremdrift?.[t.id] ?? {}) : []))
+        .reduce((nyest, r) => (r.sistOvd > nyest ? r.sistOvd : nyest), ""),
+    ]),
+  );
+  return [...fag].sort((a, b) => sist.get(b.id)!.localeCompare(sist.get(a.id)!));
+}
+
 // Under dette er det mest å hente på å fortsette med det samme temaet.
 const NOK = 60;
 

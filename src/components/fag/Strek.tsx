@@ -1,5 +1,5 @@
 // Hvor langt eleven er kommet i et fag, som en tynn strek. Uten noe begynt er
-// den usynlig, men holder av plassen, så rutene i registeret blir like.
+// den usynlig, men holder av plassen, så ingenting hopper når tallene kommer.
 // Bare pynt: tallene står som tekst ved siden av.
 export function Strek({ prosent, className = "" }: { prosent: number; className?: string }) {
   // Synlig med en gang man har begynt, og ikke full før alt er gjennomgått.

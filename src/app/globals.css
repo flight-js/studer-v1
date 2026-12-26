@@ -1048,23 +1048,6 @@ html:not(.har-okt):has([data-forside]) body {
   color: color-mix(in oklab, var(--background) 72%, transparent);
 }
 
-/* Bryteren på vanlige sider: mørk brikke, som profilknappen i topplinja. */
-.bryter-dag .bryter-brikke {
-  background: var(--foreground);
-  color: var(--background);
-}
-.bryter-dag .bryter-knapp,
-.bryter-dag[data-maalt] .bryter-knapp[aria-pressed="true"] {
-  color: var(--ink-soft);
-}
-.bryter-dag .bryter-knapp:hover {
-  color: var(--foreground);
-}
-.bryter-dag:not([data-maalt]) .bryter-knapp[aria-pressed="true"] {
-  background: var(--foreground);
-  color: var(--background);
-}
-
 /* Fagsiden (app/fag). Streken under et fag: --p er hvor mye som er gjennomgått. */
 .fv-strek {
   display: block;
@@ -1096,6 +1079,219 @@ html:not(.har-okt):has([data-forside]) body {
     opacity: 0;
     transform: translate3d(0, 14px, 0);
   }
+}
+/* Kortstokken (components/fag/Kortstokk.tsx og Trinnkort.tsx): trinnene som en
+   bunke kort, og kortet man har tatt opp. Kortene er lyst papir i alle temaer,
+   så de har fargene fra lys modus. De lyse premiumtemaene har sine egne. */
+.ks-papir {
+  --papir: var(--surface);
+  --papir-bak: var(--border-strong);
+  --kortskygge: 0 -8px 18px -12px rgb(60 48 30 / 0.35);
+  color: var(--foreground);
+}
+:root:not([data-premium="solnedgang"], [data-premium="sakura"]) .ks-papir {
+  --surface: #fffdf9;
+  --sunken: #efeae0;
+  --foreground: #1b1a2e;
+  --ink-soft: #46434f;
+  --muted: #6b6760;
+  --faint: #938e84;
+  --border: #e4ded2;
+  --primary: #2c4bd4;
+  --papir-bak: #b9ad94;
+}
+:root[data-tema="mork"] .ks-papir .fs-merk {
+  background-image: linear-gradient(var(--merke), var(--merke));
+}
+/* --synlig er stripen man ser av kortet. Resten av det ligger bak kortet foran. */
+.ks-bunke > li,
+.ks-kort {
+  --synlig: 3.7rem;
+}
+.ks-bunke > li[data-ditt],
+.ks-kort[data-ditt] {
+  --synlig: 4.6rem;
+}
+.ks-bunke > li {
+  position: relative;
+  height: var(--synlig);
+}
+.ks-bunke > li:last-child {
+  height: 8.2rem;
+}
+.ks-kort {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  display: grid;
+  grid-template: var(--synlig) / minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  padding-inline: 1.375rem;
+  transition: translate 320ms var(--ease-out-soft);
+  -webkit-tap-highlight-color: transparent;
+}
+/* Selve papiret. Lenken er bare så høy som stripen, så midten av den alltid synes. */
+.ks-kort::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -4.5rem;
+  z-index: -1;
+  border-radius: 1.5rem;
+  background: var(--farge);
+  box-shadow:
+    inset 0 0 0 1px rgb(60 48 30 / 0.12),
+    var(--kortskygge);
+}
+.ks-kort[data-sist]::before {
+  bottom: 0;
+}
+@media (hover: hover) {
+  .ks-kort:hover {
+    translate: 0 -0.5rem;
+  }
+}
+.ks-kort:active {
+  translate: 0 -0.35rem;
+  transition-duration: 120ms;
+}
+/* Fokusringen inni stripen, siden resten av kortet er dekket. */
+.ks-kort:focus-visible {
+  outline: none;
+}
+.ks-kort:focus-visible::after {
+  content: "";
+  position: absolute;
+  inset: 0.4rem 0.4rem auto;
+  height: calc(var(--synlig) - 0.8rem);
+  border: 2px solid var(--foreground);
+  border-radius: 1.15rem;
+}
+/* Bunken legges ned samlet og spres utover. */
+.ks-spre {
+  animation: ks-spre 820ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+}
+@keyframes ks-spre {
+  from {
+    opacity: 0;
+    transform: translate3d(0, calc(var(--i) * -2.6rem + 3rem), 0);
+  }
+  30% {
+    opacity: 1;
+  }
+}
+
+.ks-apent {
+  position: relative;
+  isolation: isolate;
+  margin-top: 1.25rem;
+}
+.ks-flate,
+.ks-kant {
+  position: absolute;
+  z-index: -1;
+  border-radius: 1.5rem;
+}
+.ks-flate {
+  inset: 0;
+  background: var(--papir);
+  box-shadow: inset 0 0 0 1px rgb(60 48 30 / 0.12);
+}
+/* To av kortene i bunken stikker opp bak det åpne. */
+.ks-kant {
+  inset: -0.65rem 0.8rem auto;
+  height: 3rem;
+  background: color-mix(in oklab, var(--papir) 74%, var(--papir-bak));
+  box-shadow: inset 0 0 0 1px rgb(60 48 30 / 0.12);
+}
+.ks-kant:first-child {
+  inset: -1.25rem 1.7rem auto;
+  background: color-mix(in oklab, var(--papir) 40%, var(--papir-bak));
+}
+.ks-hode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 5.25rem;
+  padding: 1rem 1rem 1rem 1.375rem;
+  border-radius: 1.5rem 1.5rem 0 0;
+  background: var(--farge);
+  box-shadow: inset 0 0 0 1px rgb(60 48 30 / 0.12);
+}
+.ks-bytt {
+  background: color-mix(in oklab, var(--foreground) 9%, transparent);
+  transition: background-color 200ms ease;
+}
+.ks-bytt:hover {
+  background: color-mix(in oklab, var(--foreground) 16%, transparent);
+}
+.ks-hode :focus-visible {
+  outline-color: var(--foreground);
+}
+.ks-liste {
+  display: grid;
+  column-gap: 2.5rem;
+  padding: 0.25rem 1.375rem 1.25rem;
+}
+.ks-liste > li {
+  position: relative;
+}
+.ks-skille {
+  position: absolute;
+  inset: auto 0 0;
+  height: 1px;
+  background: var(--border);
+}
+@media (min-width: 40rem) {
+  .ks-bunke > li,
+  .ks-kort {
+    --synlig: 4.2rem;
+  }
+  .ks-bunke > li[data-ditt],
+  .ks-kort[data-ditt] {
+    --synlig: 5.2rem;
+  }
+  .ks-kort {
+    padding-inline: 2rem;
+  }
+  .ks-hode {
+    min-height: 7rem;
+    padding: 1.25rem 1.5rem 1.25rem 2rem;
+  }
+  .ks-liste {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    padding: 0.5rem 2rem 2rem;
+  }
+}
+@media (min-width: 64rem) {
+  .ks-liste {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 39.99rem) {
+  .ks-liste > li:last-child .ks-skille {
+    display: none;
+  }
+}
+/* Visningen, og lagene der det gamle innholdet forsvinner (flytt.ts). */
+.ks-visning {
+  position: relative;
+  isolation: isolate;
+}
+.ks-lag {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.ks-lag-foran {
+  z-index: 1;
+}
+.ks-lag * {
+  animation: none !important;
+  transition: none !important;
 }
 /* Kortviften (components/Kortvifte.tsx): tre flashcards på sidene for innlogging,
    feil og 404. --h er høyden på ett kort og følger plassen viften får. Alt annet

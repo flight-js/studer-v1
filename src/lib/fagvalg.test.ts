@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from "vitest";
 import type { Fremdrift } from "./pensum";
 
 vi.mock("./supabase", () => ({ supabase: {} }));
-const { delbart, nesteTema, status } = await import("./fagvalg");
+const { begyntForst, delbart, nesteTema, status } = await import("./fagvalg");
 
 const temaer = ["a", "b", "c", "repetisjon"].map((slug) => ({ id: `fag:${slug}`, slug }));
 // Samme resultat i alle tre øvingene, så prosenten blir den som står her.
@@ -52,5 +52,23 @@ describe("delbart", () => {
     expect(delbart("Politikk og menneskerettigheter")).toBe("Politikk og menneske\u00adrettigheter");
     expect(delbart("Norsk")).toBe("Norsk");
     expect(delbart("Naturfag")).toBe("Naturfag");
+  });
+});
+
+describe("begyntForst", () => {
+  const fag = ["norsk", "tysk", "kjemi", "fysikk"].map((id) => ({ id }));
+  const perFag = Object.fromEntries(fag.map((f) => [f.id, [{ id: `${f.id}:a`, slug: "a" }]]));
+  const rekke = (f: Fremdrift | undefined | Record<string, Fremdrift>) =>
+    begyntForst(fag, perFag, f as Record<string, Fremdrift>).map((x) => x.id);
+
+  it("setter fagene eleven har begynt på først, det nyeste øverst", () => {
+    expect(rekke({ "tysk:a": ovd(20, 3), "fysikk:a": ovd(10, 9) })).toEqual(["fysikk", "tysk", "norsk", "kjemi"]);
+  });
+
+  it("beholder rekkefølgen fra katalogen når ingenting er begynt på", () => {
+    expect(rekke({})).toEqual(["norsk", "tysk", "kjemi", "fysikk"]);
+    expect(rekke(undefined)).toEqual(["norsk", "tysk", "kjemi", "fysikk"]);
+    // Prøvd, men uten noe riktig: ikke vist som begynt, så det skal ikke flyttes.
+    expect(rekke({ "kjemi:a": ovd(0, 9) })).toEqual(["norsk", "tysk", "kjemi", "fysikk"]);
   });
 });
